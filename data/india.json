@@ -2,12 +2,460 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-11-28T23:47:43.295Z",
+  "updatedAt": "2026-11-29T07:44:08.486Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s70dnmt",
+          "headline": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+          "source": "bbc",
+          "date": "2026-11-29T06:55:43.000Z",
+          "relevance": "medium",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+          "why": "The International Energy Agency's chief, Fatih Birol, warned that a harsh European winter could push energy prices even higher and said the energy system cannot return to its pre-war state. Higher global prices could raise India's import costs.",
+          "implications": [
+            "India imports most of its crude oil and a substantial share of its gas, so higher global prices could enlarge the import bill and widen the trade deficit.",
+            "If European buyers compete harder for liquefied natural gas cargoes during a cold winter, Asian importers, including India, could face tighter supply and higher prices."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:44:02.176Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "Global energy prices reach India through the cost of imported crude oil and gas, but retail fuel prices are cushioned by taxes and administered pricing, and the warning is conditional on winter weather."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The outcome depends on how severe the European winter is, and import contracts and retail pricing delay any effect on Indian consumers."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single BBC News report quoting the on-record head of the International Energy Agency; it is a warning, not a confirmed price move."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "fuel and gas prices",
+                "effect": "If global energy prices rise, oil and gas importers face higher costs, which could eventually feed into pump and cooking gas prices, although taxes and administered pricing may delay this.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "up",
+                "what": "energy import bill",
+                "effect": "Costlier imported crude oil and gas could raise India's import bill and put pressure on the government's finances if it chooses to cushion consumers.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further warnings or market updates from the International Energy Agency on winter energy supply and prices",
+                "why": "They would show whether the risk of even higher global energy prices is increasing or easing.",
+                "when": "",
+                "where": "International Energy Agency"
+              }
+            ],
+            "context": [
+              "India depends on imports for most of its crude oil, so global energy prices matter to it. Retail petrol and diesel prices are set by oil marketing companies and include heavy taxes, which blunt and delay the effect of global moves."
+            ],
+            "terms": [
+              {
+                "term": "International Energy Agency",
+                "meaning": "An intergovernmental body that advises countries on energy security and publishes widely used data and forecasts on oil, gas and electricity markets."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "Global energy prices, including oil and gas",
+                  "direction": "up",
+                  "size": ""
+                },
+                "product": "petrol & diesel",
+                "rungs": [
+                  {
+                    "stage": "Global energy prices → India's import costs",
+                    "pass": "likely",
+                    "damper": "India buys most of its crude oil abroad, so higher world prices raise its import costs, though some purchases are made under contracts that lag spot prices.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Import costs → Oil marketing companies' margins",
+                    "pass": "partial",
+                    "damper": "Oil marketing companies can absorb part of the rise in their margins, and the government has in the past asked them to keep retail prices steady.",
+                    "lag": "months"
+                  },
+                  {
+                    "stage": "Company costs → Retail petrol and diesel prices",
+                    "pass": "partial",
+                    "damper": "Taxes form a large share of the pump price, so changes in crude costs are diluted and the timing of any retail revision is discretionary.",
+                    "lag": "months"
+                  }
+                ],
+                "end_user": {
+                  "group": "Fuel & LPG users",
+                  "effect": "Motorists and households may notice higher fuel prices only after a delay, and only if global prices stay elevated and companies or the government choose not to absorb the increase."
+                }
+              }
+            }
+          },
+          "reports": [
+            {
+              "source": "bbc",
+              "headline": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+              "date": "2026-11-29T06:55:43.000Z",
+              "kind": "hard",
+              "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-11-29T07:44:04.139Z",
+            "series": [
+              {
+                "title": "Europe Brent crude spot price, monthly average",
+                "unit": "US$ per barrel",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "Jan 2026",
+                    "value": 66.6,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 70.89,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 103.13,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 117.29,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 107.14,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 85.4,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 83.76,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 91.08,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 114.16,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 123.93,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 0,
+                "why": "Monthly Brent crude spot prices directly track the global oil price level that the story says could rise further, and the European benchmark variant ties it to the European context.",
+                "reused": true,
+                "checkedAt": "2026-11-27T01:51:25.709Z"
+              },
+              {
+                "title": "Brent crude oil spot price, monthly average",
+                "unit": "US$ per barrel",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "Oct 2025",
+                    "value": 64.54,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 63.8,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 62.54,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 66.6,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 70.89,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 103.13,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 117.29,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 107.14,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 85.4,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 83.76,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 0,
+                "why": "Monthly Brent crude spot prices directly track the global oil price level that the story says could rise further, and the European benchmark variant ties it to the European context.",
+                "reused": true,
+                "checkedAt": "2026-11-20T13:53:22.927Z"
+              }
+            ]
+          },
+          "placeTried": true,
+          "thread": "tbdr91e"
+        },
+        {
+          "id": "s19s8186",
+          "headline": "Trump backs Iraqi PM’s oil smuggling crackdown",
+          "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown",
+          "source": "aljazeera",
+          "date": "2026-11-27T16:13:07.000Z",
+          "relevance": "medium",
+          "why": "Iraqi Prime Minister Ali al-Zaidi, with United States backing, has closed border crossings to curb oil smuggling, angering Kurdish authorities. India buys much of its crude from Iraq, so wider friction could affect Iraqi supply or prices.",
+          "implications": [
+            "Baghdad is trying to take control of smuggling routes, border crossings and oilfields, which shifts power over northern oil away from regional actors and towards the central government.",
+            "Kurdish authorities have warned of constitutional violations, and a prolonged dispute between Baghdad and the Kurds could unsettle oil production or movement in northern Iraq.",
+            "The moves also risk friction with neighbouring Iran, which could add political risk to a major oil-producing region that Indian refiners depend on.",
+            "Washington's public support could stiffen Baghdad's resolve, which may make a quick compromise with the Kurds or Iran less likely."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-28T17:58:35.376Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The channel is India's crude imports from Iraq. The crackdown targets illicit trade, and no disruption to Iraq's official exports has been reported, so any effect on India remains indirect."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect depends on whether the dispute with the Kurds and Iran escalates over time, rather than on an immediate change in supply."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Al Jazeera and France 24 both report the crackdown and the United States' support, but any effect on oil exports has not been reported."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "Iraqi crude supply risk",
+                "effect": "Indian refiners that buy Iraqi crude could face greater uncertainty over supply if the dispute between Baghdad and the Kurds disrupts oil flows from northern Iraq.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "fuel price pressure",
+                "effect": "If unrest in Iraq raised crude prices, refiners' higher costs could feed through to petrol and diesel prices for Indian consumers.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether Baghdad agrees to the meeting the Kurdish authorities requested, and what it produces",
+                "why": "A negotiated settlement would lower the risk of disruption to northern Iraqi oil, while a refusal could deepen the dispute.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Whether the closed border crossings reopen or further closures follow",
+                "why": "This would show whether the crackdown is widening or easing, and how much oil movement could be affected.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Iran's official response to Baghdad's anti-smuggling measures",
+                "why": "A hostile reaction from Iran would raise political risk in a region that supplies a large share of India's crude.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it refines, and Iraq has for years been one of its largest suppliers, so instability in Iraq matters to Indian refiners.",
+              "Baghdad and the Kurdish regional authorities in northern Iraq have a long-running dispute over who controls oil production there and who receives the revenue from it.",
+              "Most of Iraq's official crude exports leave through its southern ports, so measures aimed at smuggling in the north do not automatically reduce the main export flows."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Baghdad cracks down on smuggling",
+                    "detail": "Prime Minister Ali al-Zaidi has closed border crossings and is pushing to control smuggling routes, crossings and oilfields, with support from President Trump's administration.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Kurds and Iran push back",
+                    "detail": "Kurdish authorities have warned of constitutional violations and called for a meeting, and the moves risk putting Baghdad at odds with neighbouring Iran.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Oil flows face added risk",
+                    "detail": "A prolonged dispute over control of northern oilfields and routes could disrupt Iraqi oil movement or unsettle sentiment in oil markets.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Indian refiners feel the effect",
+                    "detail": "Because Iraq is a major crude supplier to India, any disruption or price rise could raise refiners' costs and eventually affect fuel prices.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if the crackdown removes only illicit volumes while Iraq's official exports, mostly shipped from its southern ports, continue without disruption."
+              }
+            }
+          },
+          "place": {
+            "name": "Baghdad",
+            "country": "Iraq",
+            "lat": 33.3,
+            "lon": 44.4,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Trump backs Iraqi PM’s oil smuggling crackdown",
+              "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown",
+              "date": "2026-11-27T16:13:07.000Z",
+              "kind": "hard",
+              "summary": "Baghdad closes border crossings as Kurdish authorities warn of constitutional violations and call for meeting.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09a50c-1795794188.jpg?resize=1920%2C1440"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+              "url": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign",
+              "date": "2026-11-28T10:32:42.000Z",
+              "kind": "feature",
+              "summary": "Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support.",
+              "summaryV": 3
+            },
+            {
+              "source": "france24",
+              "headline": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
+              "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
+              "date": "2026-11-28T10:45:18.000Z",
+              "kind": "hard",
+              "summary": "Iraqi Prime Minister Ali al-Zaidi is taking bold steps to curb rampant oil smuggling, moves that the US has praised but that risk putting him at odds with Iraq's Kurds and neighbouring Iran.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/d1bee63e-eb11-11f1-b2fc-1991d4929b54/w:1024/p:16x9/EN-20261128-081402-081553-CS.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+              "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown",
+              "date": "2026-11-28T23:57:47.000Z",
+              "kind": "hard",
+              "summary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+              "summaryV": 3
+            }
+          ],
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09a50c-1795794188.jpg?resize=1920%2C1440",
+          "thread": "t1ayj461"
+        },
         {
           "id": "s1sg7h9",
           "headline": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
@@ -1015,157 +1463,6 @@
             }
           ],
           "thread": "t1ibmsov"
-        },
-        {
-          "id": "s19s8186",
-          "headline": "Trump backs Iraqi PM’s oil smuggling crackdown",
-          "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown",
-          "source": "aljazeera",
-          "date": "2026-11-27T16:13:07.000Z",
-          "relevance": "medium",
-          "why": "Iraqi Prime Minister Ali al-Zaidi, with United States backing, has closed border crossings to curb oil smuggling, angering Kurdish authorities. India buys much of its crude from Iraq, so wider friction could affect Iraqi supply or prices.",
-          "implications": [
-            "Baghdad is trying to take control of smuggling routes, border crossings and oilfields, which shifts power over northern oil away from regional actors and towards the central government.",
-            "Kurdish authorities have warned of constitutional violations, and a prolonged dispute between Baghdad and the Kurds could unsettle oil production or movement in northern Iraq.",
-            "The moves also risk friction with neighbouring Iran, which could add political risk to a major oil-producing region that Indian refiners depend on.",
-            "Washington's public support could stiffen Baghdad's resolve, which may make a quick compromise with the Kurds or Iran less likely."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-11-28T17:58:35.376Z",
-            "tier": "standard",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The channel is India's crude imports from Iraq. The crackdown targets illicit trade, and no disruption to Iraq's official exports has been reported, so any effect on India remains indirect."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Any effect depends on whether the dispute with the Kurds and Iran escalates over time, rather than on an immediate change in supply."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Al Jazeera and France 24 both report the crackdown and the United States' support, but any effect on oil exports has not been reported."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Iraqi crude supply risk",
-                "effect": "Indian refiners that buy Iraqi crude could face greater uncertainty over supply if the dispute between Baghdad and the Kurds disrupts oil flows from northern Iraq.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel price pressure",
-                "effect": "If unrest in Iraq raised crude prices, refiners' higher costs could feed through to petrol and diesel prices for Indian consumers.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether Baghdad agrees to the meeting the Kurdish authorities requested, and what it produces",
-                "why": "A negotiated settlement would lower the risk of disruption to northern Iraqi oil, while a refusal could deepen the dispute.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Whether the closed border crossings reopen or further closures follow",
-                "why": "This would show whether the crackdown is widening or easing, and how much oil movement could be affected.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Iran's official response to Baghdad's anti-smuggling measures",
-                "why": "A hostile reaction from Iran would raise political risk in a region that supplies a large share of India's crude.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of the crude oil it refines, and Iraq has for years been one of its largest suppliers, so instability in Iraq matters to Indian refiners.",
-              "Baghdad and the Kurdish regional authorities in northern Iraq have a long-running dispute over who controls oil production there and who receives the revenue from it.",
-              "Most of Iraq's official crude exports leave through its southern ports, so measures aimed at smuggling in the north do not automatically reduce the main export flows."
-            ],
-            "terms": [],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Baghdad cracks down on smuggling",
-                    "detail": "Prime Minister Ali al-Zaidi has closed border crossings and is pushing to control smuggling routes, crossings and oilfields, with support from President Trump's administration.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Kurds and Iran push back",
-                    "detail": "Kurdish authorities have warned of constitutional violations and called for a meeting, and the moves risk putting Baghdad at odds with neighbouring Iran.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Oil flows face added risk",
-                    "detail": "A prolonged dispute over control of northern oilfields and routes could disrupt Iraqi oil movement or unsettle sentiment in oil markets.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "step": "Indian refiners feel the effect",
-                    "detail": "Because Iraq is a major crude supplier to India, any disruption or price rise could raise refiners' costs and eventually affect fuel prices.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would not reach India if the crackdown removes only illicit volumes while Iraq's official exports, mostly shipped from its southern ports, continue without disruption."
-              }
-            }
-          },
-          "place": {
-            "name": "Baghdad",
-            "country": "Iraq",
-            "lat": 33.3,
-            "lon": 44.4,
-            "involves": [
-              "United States"
-            ]
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Trump backs Iraqi PM’s oil smuggling crackdown",
-              "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown",
-              "date": "2026-11-27T16:13:07.000Z",
-              "kind": "hard",
-              "summary": "Baghdad closes border crossings as Kurdish authorities warn of constitutional violations and call for meeting.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09a50c-1795794188.jpg?resize=1920%2C1440"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-              "url": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign",
-              "date": "2026-11-28T10:32:42.000Z",
-              "kind": "feature",
-              "summary": "Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support.",
-              "summaryV": 3
-            },
-            {
-              "source": "france24",
-              "headline": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-              "url": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control",
-              "date": "2026-11-28T10:45:18.000Z",
-              "kind": "hard",
-              "summary": "Iraqi Prime Minister Ali al-Zaidi is taking bold steps to curb rampant oil smuggling, moves that the US has praised but that risk putting him at odds with Iraq's Kurds and neighbouring Iran.",
-              "summaryV": 3,
-              "image": "https://s.france24.com/media/display/d1bee63e-eb11-11f1-b2fc-1991d4929b54/w:1024/p:16x9/EN-20261128-081402-081553-CS.jpg"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09a50c-1795794188.jpg?resize=1920%2C1440",
-          "thread": "t1ayj461"
         },
         {
           "id": "s1n5gf6d",
@@ -80019,6 +80316,117 @@
       "name": "Technology",
       "items": [
         {
+          "id": "s1mjc5a5",
+          "headline": "Iran used Musk’s Starlink in attacks on US forces, report says",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+          "source": "scmp",
+          "date": "2026-11-28T23:54:42.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/f0d3b1d3-5da6-4c64-bbc0-7069d1b768ce_356a34ac.jpg?itok=Re_7BYmn&v=1795910073",
+          "why": "The Washington Post, citing unnamed sources, reports that Iran used SpaceX's Starlink satellite internet in attacks on US forces after US and Israeli strikes began. It shows the war continuing, with Gulf energy risks that matter to India.",
+          "implications": [
+            "If confirmed, the claim could put pressure on SpaceX and US authorities over how commercial satellite services are used in wartime, which may lead to tighter controls on access in conflict zones.",
+            "The claim adds no new rung to a war that already involves Iranian strikes on third countries and disruption of the Strait of Hormuz, so Gulf oil flows remain the main risk for India."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:43:23.739Z",
+            "tier": "quick",
+            "primary": "escalation",
+            "complement": null,
+            "features": [
+              "armed_conflict"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The story describes how Iran used satellite internet in attacks and names no direct channel to Indian households or trade. Any effect on India would come indirectly through the wider war and Gulf energy routes."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "No direct near-term effect on India is reported, and any policy or regulatory consequences for satellite services would take time to develop."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The claim rests on one outlet relaying a Washington Post report built on unnamed sources, and no official or SpaceX confirmation is reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "fuel supply risk",
+                "effect": "Continued fighting could keep Gulf energy routes disrupted, which may raise India's crude import costs and eventually fuel prices, though this story reports no direct price effect.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Official confirmation or denial from SpaceX or the US government that Starlink was used in Iranian attacks",
+                "why": "It would show whether the claim holds and whether restrictions on satellite services in the conflict follow.",
+                "when": "",
+                "where": "SpaceX statements; US Department of Defense briefings"
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share of Gulf supply passes through the Strait of Hormuz, so prolonged fighting there affects Indian fuel costs.",
+              "Commercial satellite internet can be used by civilians and militaries alike, which makes it hard for a provider to control who connects."
+            ],
+            "terms": [
+              {
+                "term": "Starlink",
+                "meaning": "Starlink is a satellite internet service run by SpaceX that connects users through many low-orbit satellites, including in places with little ground network coverage."
+              }
+            ],
+            "frameworks": {
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "The Washington Post reports that Iran used Starlink satellite internet in attacks on US forces after the United States and Israel launched strikes against Iran.",
+                "evidence": "The story describes how Iran carried out attacks and does not report a new strike or deployment after 20 October 2026. The war therefore stays at the level of strikes on critical infrastructure or third countries.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "The United States or Iran openly commits large ground or national forces, or declares a full-scale war, beyond the current strikes."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "shipping"
+                ],
+                "conflict": "w1ye2krf",
+                "applied": "none",
+                "from": 6
+              }
+            }
+          },
+          "conflict": "w1ye2krf",
+          "place": {
+            "name": "Iran",
+            "country": "Iran",
+            "lat": 32.4,
+            "lon": 53.7,
+            "involves": [
+              "United States",
+              "Israel"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Iran used Musk’s Starlink in attacks on US forces, report says",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376159/iran-used-musks-starlink-attacks-us-forces-report-says",
+              "date": "2026-11-28T23:54:42.000Z",
+              "kind": "hard",
+              "summary": "Iran used SpaceX’s Starlink satellite ⁠internet services ⁠in attacks on US forces ⁠after the United States and Israel launched strikes against Iran, The Washington Post said in a report on Saturday, citing sources.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/f0d3b1d3-5da6-4c64-bbc0-7069d1b768ce_356a34ac.jpg?itok=Re_7BYmn&v=1795910073"
+            }
+          ],
+          "thread": "t1kgkx9w"
+        },
+        {
           "id": "s1yrq9aw",
           "headline": "Dutch minister heads to China as Nvidia saga revives US push for tougher ASML curbs",
           "url": "https://www.scmp.com/economy/policy/article/3375565/dutch-minister-heads-china-nvidia-saga-revives-us-push-tougher-asml-curbs",
@@ -118672,16 +119080,17 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 48,
-      "kept": 2,
+      "judged": 68,
+      "kept": 3,
       "guarded": 0
     },
     "health": {
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "newStories24h": 7,
-      "keepRate2d": 0.065,
+      "keepRate2d": 0.044,
       "alarm": [
-        "only 7 new stories in 24 hours (expected 10+)"
+        "only 7 new stories in 24 hours (expected 10+)",
+        "filter kept 4.4% of headlines over two days (expected 6%+)"
       ]
     },
     "wars": {
@@ -118695,21 +119104,26 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-11-28T18:07:38.700Z",
+      "since": "2026-11-28T23:47:43.295Z",
       "counts": {
-        "live_blog": 1,
-        "section": 6
+        "video_audio": 1,
+        "section": 16,
+        "live_blog": 2
       },
       "examples": {
-        "live_blog": [
-          "Victorian election 2026 live results: Wilson win a ‘stunning and catastrophic rejection’ of Labor, Paterson says; One Na"
+        "video_audio": [
+          "Watch: Flight aborts landing at LAX due to earthquake"
         ],
         "section": [
-          "Neo-Nazi organisation marches through Sweden’s capital",
-          "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-          "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-          "Will Spain vote in the right wing for the first time in 50 years?",
-          "Afghan school rocked by deadly blast"
+          "What do people think of Translink's off-peak discount ending?",
+          "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
+          "Is there still hope for democracy in the Middle East?",
+          "Journalism is quietly stifled across Latin America",
+          "Domestic abuse survivors find strength through boxing"
+        ],
+        "live_blog": [
+          "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
+          "LIVE: Iran says US drone struck boat; fighting rages in Yemen"
         ]
       }
     },
@@ -118717,21 +119131,21 @@
       "moved": 0,
       "checked": 0
     },
-    "analysed": 48,
+    "analysed": 68,
     "added": 2,
-    "merged": 0,
-    "rejected": 46,
+    "merged": 1,
+    "rejected": 65,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 157
+        "items": 155
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 200
+        "items": 201
       },
       "npr": {
         "feedsOk": 4,
@@ -118741,7 +119155,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 12
+        "items": 11
       },
       "mercopress": {
         "feedsOk": 3,
@@ -118756,7 +119170,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 183
+        "items": 186
       },
       "cnbc": {
         "feedsOk": 3,
@@ -118766,7 +119180,7 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 43
+        "items": 42
       },
       "dw": {
         "feedsOk": 3,
@@ -118786,22 +119200,22 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 142
+        "items": 143
       }
     },
     "shareImages": {
-      "tried": 2,
-      "found": 2,
+      "tried": 0,
+      "found": 0,
       "summaries": 0
     },
     "threads": {
       "assigned": 2,
-      "created": 0,
+      "created": 1,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 2,
-      "due": 2
+      "written": 1,
+      "due": 1
     },
     "kinds": {
       "labelled": 0,
@@ -118824,7 +119238,7 @@
       "pagesFetched": 0,
       "samples": [
         {
-          "headline": "The Iran war could shatter rising expectations of surplus oil supply in coming m",
+          "headline": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warn",
           "result": "reused saved series"
         }
       ]
@@ -118832,29 +119246,29 @@
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 6,
-        "inputTokens": 20294,
-        "outputTokens": 6891,
-        "cost": 0.0055
+        "calls": 8,
+        "inputTokens": 27365,
+        "outputTokens": 8632,
+        "cost": 0.007
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 3863,
-        "outputTokens": 4546,
-        "cost": 0.0532
+        "calls": 2,
+        "inputTokens": 6420,
+        "outputTokens": 4938,
+        "cost": 0.0622
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 3,
-        "inputTokens": 13444,
-        "outputTokens": 1814,
-        "cost": 0.0451
+        "calls": 2,
+        "inputTokens": 9432,
+        "outputTokens": 249,
+        "cost": 0.0214
       }
     },
     "spend": {
-      "thisDesk": 0.1037,
-      "today": 0.1037,
+      "thisDesk": 0.0906,
+      "today": 0.1978,
       "cap": 6
     }
   },

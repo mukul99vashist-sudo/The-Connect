@@ -2,12 +2,186 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-11-28T23:48:03.560Z",
+  "updatedAt": "2026-11-29T07:48:36.726Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "ss8y2el",
+          "headline": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, Bengaluru",
+          "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-november-29-check-fuel-cost-in-delhi-mumbai-bengaluru-11795915563816.html",
+          "source": "mint",
+          "date": "2026-11-29T01:44:21.000Z",
+          "relevance": "high",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/INDIA-DIESEL-SALES-0_1795223967866_ohB7_1795223980_1795916464778_oL58_1795916464977_GnBt_f018557a-7888-4f9a-b364-4ded3fc21dce_MKzy.JPG",
+          "why": "Petrol and diesel prices in major cities such as Delhi, Mumbai and Bengaluru remain steady. The Union Petroleum Minister credits the Centre's cuts in excise duty and its management of domestic fuel supplies.",
+          "implications": [
+            "Because the Centre has lowered excise duty, part of any rise in fuel costs can be absorbed in the tax, which helps keep pump prices unchanged for motorists and transporters.",
+            "The same duty cuts reduce the revenue the Centre earns on each litre sold, which may add to pressure on government finances."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:45:30.621Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Petrol and diesel are household essentials and also feed into transport and goods costs, so steady pump prices reach almost every household and business."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "Pump prices are published daily, so the steadiness is visible immediately and any change would appear in the next daily revision."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one Mint report that relays the Petroleum Minister's on-record statement; no second outlet or underlying cost data is given."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "pump prices staying steady",
+                "effect": "Motorists and transporters see petrol and diesel prices unchanged for now, because excise duty cuts and supply management are cushioning the retail price.",
+                "basis": "reported"
+              },
+              {
+                "group": "Government finances",
+                "direction": "down",
+                "what": "excise revenue per litre",
+                "effect": "Lower excise duty on petrol and diesel means the Centre collects less tax on each litre sold.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The next daily revision of petrol and diesel prices in Delhi, Mumbai and Bengaluru",
+                "why": "It would show whether prices stay steady or begin to move.",
+                "when": "",
+                "where": "Indian Oil Corporation retail price page"
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, so global prices affect fuel costs. Retail petrol and diesel prices are also made up of central and state taxes, so tax changes can offset movements in crude."
+            ],
+            "terms": [
+              {
+                "term": "excise duty",
+                "meaning": "A tax the Central Government charges on fuel at the point of production, which forms part of the retail price at the pump."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "Central excise duty on petrol and diesel",
+                  "direction": "down",
+                  "size": ""
+                },
+                "product": "petrol & diesel",
+                "rungs": [
+                  {
+                    "stage": "Excise duty cut → Retail price build-up",
+                    "pass": "partial",
+                    "damper": "A lower excise duty reduces the tax component of the pump price, which offsets cost increases elsewhere instead of lowering prices outright.",
+                    "lag": "days"
+                  },
+                  {
+                    "stage": "Domestic supply management → Fuel availability",
+                    "pass": "likely",
+                    "damper": "Government management of domestic supplies helps avoid shortages, which keeps retail prices from being pushed up by scarcity.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Refiner and dealer prices → Pump price in cities",
+                    "pass": "likely",
+                    "damper": "Prices are revised daily, but the Centre's duty adjustments have kept the visible pump price steady in Delhi, Mumbai and Bengaluru.",
+                    "lag": "days"
+                  }
+                ],
+                "end_user": {
+                  "group": "Fuel & LPG users",
+                  "effect": "Motorists in major cities may continue to see unchanged petrol and diesel prices in the coming days, as long as the duty cushion and supply management hold."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, Bengaluru",
+              "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-november-29-check-fuel-cost-in-delhi-mumbai-bengaluru-11795915563816.html",
+              "date": "2026-11-29T01:44:21.000Z",
+              "kind": "hard",
+              "summary": "Union Petroleum Minister attributed India's steady fuel prices to the Centre's strategy of cutting excise duties and managing domestic fuel supplies.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/INDIA-DIESEL-SALES-0_1795223967866_ohB7_1795223980_1795916464778_oL58_1795916464977_GnBt_f018557a-7888-4f9a-b364-4ded3fc21dce_MKzy.JPG"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-11-29T07:47:40.792Z",
+            "series": [
+              {
+                "title": "Diesel retail price in Delhi, selected months",
+                "unit": "Rs per litre",
+                "publisher": "Petroleum Planning and Analysis Cell (PPAC), via Ministry of Petroleum & Natural",
+                "points": [
+                  {
+                    "period": "Jun 2022",
+                    "value": 89.62,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 87.67,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 87.67,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 95.2,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "title": "Ethanol Blended Petrol Programme- Q&A",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "It tracks retail diesel prices in Delhi, one of the cities named in the story, which is the same country and the same fuel-price subject.",
+                "reused": true,
+                "checkedAt": "2026-11-13T20:08:49.062Z"
+              }
+            ]
+          },
+          "thread": "t1qd7rgj"
+        },
         {
           "id": "sjlejml",
           "headline": "Same units, different electricity bill? When you use power could matter soon as Centre plans to introduce new rules",
@@ -16789,6 +16963,36 @@
       "name": "Logistics & Shipping",
       "items": [
         {
+          "id": "st35ljr",
+          "headline": "Mint Explainer | Inside the ₹2,632-crore plan to reinvent India Post",
+          "url": "https://www.livemint.com/news/india-post-logistics-cabinet-approval-e-commerce-market-11795925977630.html",
+          "source": "mint",
+          "date": "2026-11-29T05:38:46.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/2-0-1231524762-DSC-3158-0_1679620067283_1795930223350_4r3L_a2ae6f6d-3514-42f7-9780-80bc872aaec2_BPkQ.jpg",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Mint Explainer | Inside the ₹2,632-crore plan to reinvent India Post",
+              "url": "https://www.livemint.com/news/india-post-logistics-cabinet-approval-e-commerce-market-11795925977630.html",
+              "date": "2026-11-29T05:38:46.000Z",
+              "kind": "feature",
+              "summary": "The investment will upgrade the physical infrastructure of India Post, expand parcel-handling capacity, and deepen tech-enabled services to capture India's booming e-commerce market.&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/2-0-1231524762-DSC-3158-0_1679620067283_1795930223350_4r3L_a2ae6f6d-3514-42f7-9780-80bc872aaec2_BPkQ.jpg"
+            }
+          ],
+          "thread": "t1n3okjc"
+        },
+        {
           "id": "s1eeq5g",
           "headline": "India poised to gain from global ship recycling surge amid maritime disruptions",
           "url": "https://www.thehindu.com/business/Industry/india-poised-to-gain-from-global-ship-recycling-surge-amid-maritime-disruptions/article71755358.ece",
@@ -24220,6 +24424,633 @@
       "name": "Economy & Trade",
       "items": [
         {
+          "id": "s4vrt4y",
+          "headline": "Trump tariffs: How much duty does India face now, and how it compares with 13 other economies — full list",
+          "url": "https://www.livemint.com/news/india/trump-tariffs-how-much-duty-does-india-face-now-and-how-it-compares-with-13-other-economies-full-list-11795684735891.html",
+          "source": "mint",
+          "date": "2026-11-26T09:33:42.000Z",
+          "relevance": "high",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/26/1600x900/logo/USA-TRUMP-GREENLAND-TARIFF-23_1768872565328_1768872577039_1795685085431_iZ6r_ba73a1ac-d526-45da-8df4-7c5077102e9c_rF8C.JPG",
+          "why": "The Trump administration has proposed tariffs of up to 25% on Indian imports, which could fall to 17% under a trade deal. Either rate would make Indian goods dearer for American buyers and affect Indian exporters.",
+          "implications": [
+            "The 25% figure is a ceiling and the final rate is still pending, so Indian exporters may face uncertainty over pricing and contracts with American buyers until Washington settles it.",
+            "Because the lower 17% rate depends on a trade deal, the proposal puts pressure on New Delhi in its negotiations with Washington over the terms of an agreement.",
+            "The Hindu notes that the 17% offer gives India little edge over competing economies, which could reduce New Delhi's incentive to conclude a deal quickly.",
+            "India is one of several economies targeted alongside 13 others, so its rate relative to rival exporters could matter as much as the headline figure in decisions about where American buyers place orders."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:48:13.651Z",
+            "tier": "standard",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The proposed tariff applies to Indian exports to the United States, one of India's largest export markets. That makes the channel a top Indian export flow rather than a single industry."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The tariff is only a proposal, the final rate is pending, and the 17% option depends on trade talks that The Hindu says could take time."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Mint and The Hindu both report the 25% and 17% figures from the US proposal, but the final rate and the timing of any deal remain unconfirmed."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "down",
+                "what": "US market competitiveness",
+                "effect": "If the proposed tariff takes effect, large Indian exporters selling to the United States could find their goods priced higher for American buyers, which may squeeze orders or margins.",
+                "basis": "inferred"
+              },
+              {
+                "group": "MSME exporters",
+                "direction": "down",
+                "what": "export orders and margins",
+                "effect": "Small and medium exporters, who usually have thinner margins, could struggle to absorb a higher US duty and may lose orders to rivals facing lower rates.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "export-linked jobs",
+                "effect": "Workers in factories producing for the US market could be affected if higher duties reduce orders, though a trade deal at 17% may soften the impact.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The United States announces the final tariff rate that will apply to Indian imports.",
+                "why": "It would show whether India faces the 25% ceiling or a lower rate, and how that compares with competing economies.",
+                "when": "",
+                "where": "Office of the United States Trade Representative"
+              },
+              {
+                "what": "India and the United States conclude a trade deal that unlocks the 17% tariff rate.",
+                "why": "A deal would set the lower rate and reveal what market-access terms India accepted in return.",
+                "when": "",
+                "where": "Ministry of Commerce and Industry"
+              }
+            ],
+            "context": [
+              "The United States is one of India's largest export markets for goods such as engineering products, textiles and garments, gems and jewellery, and pharmaceuticals.",
+              "A tariff is a tax collected on imported goods. It raises their price in the destination market compared with goods from countries that face lower duties."
+            ],
+            "terms": [
+              {
+                "term": "USTR",
+                "meaning": "The Office of the United States Trade Representative is the US government agency that negotiates trade agreements and proposes trade measures such as tariffs."
+              },
+              {
+                "term": "structural excess capacity",
+                "meaning": "A lasting situation in which a country's industries can produce far more than demand absorbs, which trading partners say pushes cheap surplus goods into their markets."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Indian goods exported to the United States",
+                "actors": [
+                  {
+                    "country": "India",
+                    "role": "exporter",
+                    "is_india": true
+                  },
+                  {
+                    "country": "United States",
+                    "role": "importer",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "tariff",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "supplier",
+                  "note": "India sells a wide range of goods to the United States and would pay up to 25% duty under the proposal, or 17% with a trade deal. Higher duties could make Indian goods less competitive, depending on the rates rival exporters ultimately face."
+                },
+                "volumes": []
+              }
+            },
+            "reading": [
+              {
+                "headline": "US tariffs: India gets an edge over China, Vietnam, Bangladesh—but what must New Delhi do to secure it?",
+                "url": "https://www.livemint.com/economy/us-tariffs-india-gets-an-edge-over-china-vietnam-bangladesh-but-what-must-new-delhi-do-to-secure-it-11795754423053.html",
+                "source": "mint",
+                "date": "2026-11-27T04:48:30.000Z"
+              },
+              {
+                "headline": "What is China+1 strategy? How Trump’s tariffs threaten US push to reduce dependence on Beijing | Explained",
+                "url": "https://www.livemint.com/news/world/what-is-china-1-strategy-how-trump-s-tariffs-threaten-us-push-to-reduce-dependence-on-beijing-explained-11795712712859.html",
+                "source": "mint",
+                "date": "2026-11-26T17:37:23.000Z"
+              }
+            ]
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77.04,
+            "involves": [
+              "India"
+            ]
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Trump tariffs: How much duty does India face now, and how it compares with 13 other economies — full list",
+              "url": "https://www.livemint.com/news/india/trump-tariffs-how-much-duty-does-india-face-now-and-how-it-compares-with-13-other-economies-full-list-11795684735891.html",
+              "date": "2026-11-26T09:33:42.000Z",
+              "kind": "hard",
+              "summary": "The Trump administration proposed a tariff rate of up to 25% on Indian imports, but said it could be reduced to 17% if a trade deal between New Delhi and Washington is struck.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/26/1600x900/logo/USA-TRUMP-GREENLAND-TARIFF-23_1768872565328_1768872577039_1795685085431_iZ6r_ba73a1ac-d526-45da-8df4-7c5077102e9c_rF8C.JPG"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+              "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+              "date": "2026-11-29T05:43:03.000Z",
+              "kind": "feature",
+              "summary": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/news/national/9dy5dw/article71750428.ece/alternates/LANDSCAPE_1200/IMG_FILE_PHOTO__U.S._Pre_2_1_1ODUI2R9.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "Mint Explainer | Why the new US tariffs are much more than structural excess capacity",
+              "url": "https://www.livemint.com/economy/us-tariffs-on-india-25-percent-trump-trade-policy-11795929367028.html",
+              "date": "2026-11-29T06:22:39.000Z",
+              "kind": "feature",
+              "summary": "The Trump administration proposed a fresh set of tariffs on India and 13 other economies, accusing them of hurting American industry. Should India sign the trade deal?",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/FILES-JAPAN-US-TRADE-TARIFF-1_1795932987947_svf3_1795933001249_ATPH_d46c9875-374f-462c-8b0e-64973c280e57_SL3A.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t9rlf50",
+          "stats": {
+            "v": 2,
+            "at": "2026-11-27T01:57:49.579Z",
+            "series": [
+              {
+                "title": "US goods imports from India, monthly",
+                "unit": "US$ million",
+                "publisher": "U.S. Census Bureau",
+                "points": [
+                  {
+                    "period": "Jan 2026",
+                    "value": 7867.9,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 6778.7,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 8364.5,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 8260.1,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 9136.4,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 8887.3,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 9581.5,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 9165.1,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "title": "International Trade",
+                    "domain": "census.gov"
+                  }
+                ],
+                "domains": [
+                  "census.gov"
+                ],
+                "dropped": 0,
+                "why": "Both series measure the value of US goods imports from India, the same trade flow the tariffs would hit as Indian exporters sell into the US market.",
+                "reused": true,
+                "checkedAt": "2026-11-02T19:25:40.333Z"
+              },
+              {
+                "title": "US goods imports from India, annual total",
+                "unit": "US$ million",
+                "publisher": "U.S. Census Bureau",
+                "points": [
+                  {
+                    "period": "2019",
+                    "value": 57879,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2020",
+                    "value": 51254.6,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2021",
+                    "value": 73308.2,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2022",
+                    "value": 85517.4,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2023",
+                    "value": 83543.6,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2024",
+                    "value": 87284.8,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2025",
+                    "value": 103776.3,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "title": "International Trade",
+                    "domain": "census.gov"
+                  }
+                ],
+                "domains": [
+                  "census.gov"
+                ],
+                "dropped": 0,
+                "why": "Both series measure the value of US goods imports from India, the same trade flow the tariffs would hit as Indian exporters sell into the US market.",
+                "reused": true,
+                "checkedAt": "2026-11-02T19:25:40.333Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s1hfsxks",
+          "headline": "Surging prices, stagnant wages hit household budget",
+          "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+          "source": "thehindu",
+          "date": "2026-11-29T05:18:58.000Z",
+          "relevance": "high",
+          "image": "https://th-i.thgim.com/public/incoming/59fpv6/article71755690.ece/alternates/LANDSCAPE_1200/IMG_PO15_inflation_2_1_LBFJ5RU0.jpg",
+          "why": "The Hindu reports that food inflation has surged over the past year, with steep price rises in onion, sugar, rice and edible oil, while wages remain low and jobs for the educated are scarce.",
+          "implications": [
+            "Staples such as rice, sugar and cooking oil take a large share of spending in most households, so their price rises reduce what is left for other needs.",
+            "The Hindu reports that rents, school fees and health costs are also rising, so households face pressure from several directions while wages stay low."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:46:32.659Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Onion, sugar, rice and edible oil are household essentials bought by almost every family, so higher prices reach daily budgets directly."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The price rises have already occurred over the past year, so households are already paying the higher prices."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on one outlet's exclusive series, The Hindu, and the summary gives no official figures or named sources."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Food shoppers",
+                "direction": "up",
+                "what": "cost of staples",
+                "effect": "Households pay more for onion, sugar, rice and cooking oil, which squeezes budgets, especially for lower-income families who spend more of their income on food.",
+                "basis": "reported"
+              },
+              {
+                "group": "Salaried workers",
+                "direction": "down",
+                "what": "real purchasing power",
+                "effect": "With wages stagnant while food, rent, school and health costs rise, the amount of goods and services a salary can buy is shrinking.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further instalments of The Hindu's series on the price-rise scenario and the next official consumer price inflation release.",
+                "why": "They would show whether food price pressure is easing or spreading to other household costs.",
+                "when": "",
+                "where": "Ministry of Statistics and Programme Implementation"
+              }
+            ],
+            "context": [
+              "Food prices reach households through farm and wholesale markets, then traders and retailers. Government measures such as subsidised grain through the public distribution system can soften the effect for some families."
+            ],
+            "terms": [],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "Prices of onion, sugar, rice and edible oil",
+                  "direction": "up",
+                  "size": ""
+                },
+                "product": "food staples",
+                "rungs": [
+                  {
+                    "stage": "Farm and wholesale prices → Traders' purchase costs",
+                    "pass": "likely",
+                    "damper": "The causes of the rise are not detailed, so it is unclear whether supply, imports or stocks are limiting the increase at the wholesale stage.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Traders' costs → Retail shelf prices",
+                    "pass": "likely",
+                    "damper": "Retailers typically pass higher purchase costs to shoppers, and no cap on these staples' retail prices has been reported.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Retail prices → Household food budgets",
+                    "pass": "partial",
+                    "damper": "Subsidised grain under public schemes may cushion some households, but items such as onion, sugar and cooking oil are mostly bought at market prices.",
+                    "lag": "weeks"
+                  }
+                ],
+                "end_user": {
+                  "group": "Food shoppers",
+                  "effect": "Households may notice higher bills for everyday staples, with the strain made worse by wages that have not risen and by higher rents, school fees and health costs."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "India",
+            "country": "India",
+            "lat": 20.59,
+            "lon": 78.96
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Surging prices, stagnant wages hit household budget",
+              "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+              "date": "2026-11-29T05:18:58.000Z",
+              "kind": "investigative",
+              "summary": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social unrest: an exclusive series from The Hindu analysing the price-rise scenario",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/59fpv6/article71755690.ece/alternates/LANDSCAPE_1200/IMG_PO15_inflation_2_1_LBFJ5RU0.jpg"
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-11-29T07:47:39.716Z",
+            "series": [
+              {
+                "title": "India all-India CPI inflation (combined), year-on-year, by month",
+                "unit": "%",
+                "publisher": "Ministry of Statistics & Programme Implementation (via PIB)",
+                "points": [
+                  {
+                    "period": "Jan 2026",
+                    "value": 2.74,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 3.21,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 3.4,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 3.48,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 3.93,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 4.38,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 4.45,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 4.83,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 5.54,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 6.09,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "The all-India combined CPI inflation series tracks year-on-year changes in consumer prices faced by Indian households, which directly measures the surge in household costs described in the story.",
+                "reused": true,
+                "checkedAt": "2026-11-20T13:59:54.380Z"
+              }
+            ]
+          },
+          "thread": "t263cco"
+        },
+        {
+          "id": "swz0yun",
+          "headline": "Centre may have to trim capex to meet FY27 fiscal deficit target: NIPFP",
+          "url": "https://www.livemint.com/economy/centre-may-have-to-trim-capex-to-meet-fy27-fiscal-deficit-target-nipfp-11795780878762.html",
+          "source": "mint",
+          "date": "2026-11-29T01:40:20.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/27/1600x900/logo/retirement_fund_investment_strategy_money_PF_1747645814265_1795783332661_nptJ_7ae43466-de30-414a-bda3-9620360fe7bb_UZ1G.jpg",
+          "why": "The National Institute of Public Finance and Policy (NIPFP) says the Centre's plan to shrink major subsidies in FY27 may be hard to achieve. That could force the government to trim capital expenditure to meet its fiscal deficit target.",
+          "implications": [
+            "If subsidy spending does not fall as budgeted, the Centre may have to cut other spending to keep its deficit within the target, and the institute points to capital expenditure as the item at risk.",
+            "Lower government spending on assets such as roads and railways could reduce orders for construction and materials suppliers, which may affect jobs in those industries."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:45:30.621Z",
+            "tier": "quick",
+            "primary": "winners_losers",
+            "complement": null,
+            "features": [
+              "allocation"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches India through the Union Budget, mainly via government spending on infrastructure and the pressure on subsidy bills. It is not a direct household price or income change."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Budget targets are tested as spending and subsidy bills accumulate over the financial year, so any cut to capital spending would show gradually."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single Mint report of an NIPFP study, a public finance research institute; the government's response has not been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Government finances",
+                "direction": "down",
+                "what": "room to meet deficit target",
+                "effect": "If subsidies stay higher than assumed, the Centre has less room to meet its fiscal deficit target without cutting capital spending.",
+                "basis": "reported"
+              },
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "demand from public capital spending",
+                "effect": "Trimmed capital expenditure could soften demand for construction materials and equipment, which may affect jobs at suppliers.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any government statement on subsidy spending or capital expenditure plans for FY27",
+                "why": "It would show whether the Centre intends to protect capital spending or accept a wider deficit.",
+                "when": "",
+                "where": "Union Ministry of Finance"
+              }
+            ],
+            "context": [
+              "Subsidies on items such as food, fertiliser and fuel are among the largest recurring items in the Union Budget. Capital spending is often easier to adjust during the year than salaries, pensions or interest payments."
+            ],
+            "terms": [
+              {
+                "term": "fiscal deficit",
+                "meaning": "The gap between what the government spends and what it earns, excluding borrowing, which it must cover by borrowing."
+              }
+            ],
+            "frameworks": {
+              "winners_losers": {
+                "groups": [
+                  {
+                    "group": "Government finances",
+                    "direction": "lose",
+                    "directness": "direct",
+                    "mechanism": "If subsidies do not fall as assumed, the Centre faces a harder task of meeting its FY27 fiscal deficit target and may have to trim capital expenditure."
+                  },
+                  {
+                    "group": "Manufacturing workers",
+                    "direction": "lose",
+                    "directness": "indirect",
+                    "mechanism": "Reduced government capital spending could mean fewer orders for firms that supply infrastructure projects, which may weigh on hiring in those industries."
+                  }
+                ],
+                "not_affected": ""
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Centre may have to trim capex to meet FY27 fiscal deficit target: NIPFP",
+              "url": "https://www.livemint.com/economy/centre-may-have-to-trim-capex-to-meet-fy27-fiscal-deficit-target-nipfp-11795780878762.html",
+              "date": "2026-11-29T01:40:20.000Z",
+              "kind": "hard",
+              "summary": "The NIPFP report says that the Centre's assumption of a contraction in major subsidies in FY27 could prove difficult to achieve",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/27/1600x900/logo/retirement_fund_investment_strategy_money_PF_1747645814265_1795783332661_nptJ_7ae43466-de30-414a-bda3-9620360fe7bb_UZ1G.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "tg0efm1"
+        },
+        {
           "id": "s1iajwbp",
           "headline": "8th Pay Commission: Centre's expenditure in FY28 may rise by ₹3 lakh crore, warns a report – what did it reveal?",
           "url": "https://www.livemint.com/news/india/8th-pay-commission-centres-expenditure-in-fy28-may-rise-by-3-lakh-crore-warns-a-report-what-did-it-reveal-11795879825707.html",
@@ -25539,259 +26370,6 @@
           ],
           "finChecked": true,
           "thread": "trsn3dt"
-        },
-        {
-          "id": "s4vrt4y",
-          "headline": "Trump tariffs: How much duty does India face now, and how it compares with 13 other economies — full list",
-          "url": "https://www.livemint.com/news/india/trump-tariffs-how-much-duty-does-india-face-now-and-how-it-compares-with-13-other-economies-full-list-11795684735891.html",
-          "source": "mint",
-          "date": "2026-11-26T09:33:42.000Z",
-          "relevance": "high",
-          "image": "https://www.livemint.com/lm-img/img/2026/11/26/1600x900/logo/USA-TRUMP-GREENLAND-TARIFF-23_1768872565328_1768872577039_1795685085431_iZ6r_ba73a1ac-d526-45da-8df4-7c5077102e9c_rF8C.JPG",
-          "why": "The Trump administration has proposed a tariff of up to 25% on Indian imports, which could fall to 17% if India and the United States strike a trade deal. The rate would affect Indian exporters selling into the US.",
-          "implications": [
-            "A tariff is paid by the importer in the destination country, so a higher rate can make Indian goods costlier for American buyers and may weaken their price position against rivals facing lower duties.",
-            "The gap between 25% and 17% means the outcome of trade talks could decide how much of the cost exporters absorb or pass on to buyers."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-11-26T17:16:54.702Z",
-            "tier": "quick",
-            "primary": "trade_flow",
-            "complement": null,
-            "features": [
-              "trade_flow",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "The proposed duty applies to Indian goods entering the US, a top export destination, so it reaches exporters directly. The final impact depends on whether the rate is cut under a trade deal."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The tariff is a proposal, and its final rate depends on whether a trade deal between New Delhi and Washington is concluded."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single Mint report; the effective date and the final rate, which depends on a trade deal not yet struck, are unconfirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "down",
-                "what": "export price competitiveness",
-                "effect": "A US duty of up to 25% could raise the landed cost of Indian goods in the American market and squeeze exporters' margins or volumes.",
-                "basis": "inferred"
-              },
-              {
-                "group": "MSME exporters",
-                "direction": "down",
-                "what": "margins on US sales",
-                "effect": "Smaller exporters with thin margins may find it harder to absorb a higher US import duty or to pass it on to American buyers.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether India and the United States conclude a trade deal that lowers the proposed tariff to 17%",
-                "why": "It would show whether Indian exporters face the higher or the lower rate.",
-                "when": "",
-                "where": "Ministry of Commerce and Industry"
-              }
-            ],
-            "context": [
-              "The United States is one of the largest markets for Indian exports, covering goods such as textiles, gems and jewellery, pharmaceuticals and engineering products. India and the US have been negotiating a bilateral trade agreement."
-            ],
-            "terms": [],
-            "frameworks": {
-              "trade_flow": {
-                "good": "Indian goods exported to the United States",
-                "actors": [
-                  {
-                    "country": "United States",
-                    "role": "importer",
-                    "is_india": false
-                  },
-                  {
-                    "country": "India",
-                    "role": "exporter",
-                    "is_india": true
-                  }
-                ],
-                "change": {
-                  "type": "tariff",
-                  "effective": ""
-                },
-                "india_position": {
-                  "role": "supplier",
-                  "note": "India is the supplier whose goods would face the proposed US duty. Indian exporters could see higher costs or weaker demand in the US if the rate stays at the upper end, while a trade deal could lower it."
-                },
-                "volumes": []
-              }
-            }
-          },
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.9,
-            "lon": -77.04,
-            "involves": [
-              "India"
-            ]
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Trump tariffs: How much duty does India face now, and how it compares with 13 other economies — full list",
-              "url": "https://www.livemint.com/news/india/trump-tariffs-how-much-duty-does-india-face-now-and-how-it-compares-with-13-other-economies-full-list-11795684735891.html",
-              "date": "2026-11-26T09:33:42.000Z",
-              "kind": "hard",
-              "summary": "The Trump administration proposed a tariff rate of up to 25% on Indian imports, but said it could be reduced to 17% if a trade deal between New Delhi and Washington is struck.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/11/26/1600x900/logo/USA-TRUMP-GREENLAND-TARIFF-23_1768872565328_1768872577039_1795685085431_iZ6r_ba73a1ac-d526-45da-8df4-7c5077102e9c_rF8C.JPG"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t9rlf50",
-          "stats": {
-            "v": 2,
-            "at": "2026-11-27T01:57:49.579Z",
-            "series": [
-              {
-                "title": "US goods imports from India, monthly",
-                "unit": "US$ million",
-                "publisher": "U.S. Census Bureau",
-                "points": [
-                  {
-                    "period": "Jan 2026",
-                    "value": 7867.9,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "Feb 2026",
-                    "value": 6778.7,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "Mar 2026",
-                    "value": 8364.5,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "Apr 2026",
-                    "value": 8260.1,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "May 2026",
-                    "value": 9136.4,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "Jun 2026",
-                    "value": 8887.3,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "Jul 2026",
-                    "value": 9581.5,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "Aug 2026",
-                    "value": 9165.1,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "title": "International Trade",
-                    "domain": "census.gov"
-                  }
-                ],
-                "domains": [
-                  "census.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series measure the value of US goods imports from India, the same trade flow the tariffs would hit as Indian exporters sell into the US market.",
-                "reused": true,
-                "checkedAt": "2026-11-02T19:25:40.333Z"
-              },
-              {
-                "title": "US goods imports from India, annual total",
-                "unit": "US$ million",
-                "publisher": "U.S. Census Bureau",
-                "points": [
-                  {
-                    "period": "2019",
-                    "value": 57879,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "2020",
-                    "value": 51254.6,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 73308.2,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 85517.4,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "2023",
-                    "value": 83543.6,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "2024",
-                    "value": 87284.8,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  },
-                  {
-                    "period": "2025",
-                    "value": 103776.3,
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "source": "International Trade"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
-                    "title": "International Trade",
-                    "domain": "census.gov"
-                  }
-                ],
-                "domains": [
-                  "census.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series measure the value of US goods imports from India, the same trade flow the tariffs would hit as Indian exporters sell into the US market.",
-                "reused": true,
-                "checkedAt": "2026-11-02T19:25:40.333Z"
-              }
-            ]
-          }
         },
         {
           "id": "s1eilkya",
@@ -49470,6 +50048,400 @@
       "id": "finance",
       "name": "Finance",
       "items": [
+        {
+          "id": "s2fybu",
+          "headline": "India's forex reserves hit 16-week low: Gold crash accounts for 92% of weekly decline | What's next",
+          "url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+          "source": "mint",
+          "date": "2026-11-29T05:14:38.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/gold_1795928877061_DpNK_1795928885895_BoNd_e329ff1e-2169-4725-bd6f-1396b12ab943_Ohwc.png",
+          "why": "India's foreign exchange reserves fell $4.44 billion to $700.90 billion in the week ended 20 November 2026, a 16-week low. A $4.095 billion drop in gold reserves accounted for nearly 92% of the decline.",
+          "implications": [
+            "Because gold made up most of the fall, the decline may mostly reflect a lower value of the bullion the Reserve Bank of India holds, rather than heavy use of its foreign currency holdings.",
+            "The rest of the fall came from other reserve components, which have not been itemised. That leaves open how much the central bank may have drawn on them to manage the rupee."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:46:32.659Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "Reserves affect India's capacity to defend the rupee and pay for imports, but a fall driven mainly by gold has no direct channel to household prices or bills."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The figures are published weekly, so the next releases will show whether the decline continues or reverses."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single outlet, Mint, reporting weekly central bank data; the Reserve Bank of India's own release is not quoted directly."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "cushion for import payments",
+                "effect": "Reserves help pay for imports and steady the rupee, so a lower total could modestly affect confidence in the rupee, though the gold-led fall limits that concern.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The next weekly release of India's forex reserves, showing whether gold holdings and the total fall further.",
+                "why": "It would show whether the decline was a one-week valuation effect or the start of a longer slide.",
+                "when": "",
+                "where": "Reserve Bank of India weekly statistical supplement"
+              }
+            ],
+            "context": [
+              "Foreign exchange reserves include foreign currency assets and gold. The Reserve Bank of India uses them to pay for imports and to smooth sharp rupee movements, and publishes the figures weekly."
+            ],
+            "terms": [
+              {
+                "term": "forex reserves",
+                "meaning": "Foreign currency assets, gold and related holdings kept by the central bank to pay for imports, repay foreign debt and steady the rupee."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "India's forex reserves",
+                  "value": 700.9,
+                  "unit": "$ billion",
+                  "period": "week ended 20 November 2026",
+                  "previous": null,
+                  "previousLabel": "",
+                  "from": "Mint"
+                },
+                "comparisons": [
+                  {
+                    "label": "Weekly fall in total reserves",
+                    "value": 4.44,
+                    "unit": "$ billion",
+                    "from": "Mint"
+                  },
+                  {
+                    "label": "Weekly fall in gold reserves",
+                    "value": 4.095,
+                    "unit": "$ billion",
+                    "from": "Mint"
+                  }
+                ],
+                "drivers": [
+                  {
+                    "name": "Fall in gold reserves",
+                    "direction": "down",
+                    "how": "A $4.095 billion decline in gold reserves accounted for nearly 92% of the weekly drop in total reserves, according to Mint's report."
+                  }
+                ],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "India's forex reserves hit 16-week low: Gold crash accounts for 92% of weekly decline | What's next",
+              "url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+              "date": "2026-11-29T05:14:38.000Z",
+              "kind": "hard",
+              "summary": "India’s forex reserves fell $4.44 billion to $700.90 billion in the week ended November 20, 2026, a 16-week low. A $4.095 billion decline in gold reserves accounted for nearly 92% of the drop.&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/gold_1795928877061_DpNK_1795928885895_BoNd_e329ff1e-2169-4725-bd6f-1396b12ab943_Ohwc.png"
+            },
+            {
+              "source": "mint",
+              "headline": "Why falling gold prices can shrink India’s forex reserves even without RBI selling: 5 key things to know",
+              "url": "https://www.livemint.com/economy/why-falling-gold-prices-can-shrink-india-s-forex-reserves-even-without-rbi-selling-5-key-things-to-know-11795934271379.html",
+              "date": "2026-11-29T07:07:24.000Z",
+              "kind": "feature",
+              "summary": "Gold’s share of India’s foreign exchange reserves fell to 13.98% by November 13, 2026, from 19.02% in January. The decline largely reflects lower international gold prices, not significant sales: the RBI’s holdings rose by 0.34 tonnes over the past year.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/gold_vs_forex_1795935985199_JPLP_1795936006312_JGIP_aca1222b-100e-4557-817f-904529e26c72_USB9.png"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-11-29T07:47:24.986Z",
+            "series": [
+              {
+                "title": "RBI gold holdings in forex reserves, month-end",
+                "unit": "US$ million",
+                "publisher": "Reserve Bank of India",
+                "points": [
+                  {
+                    "period": "Sep 2025",
+                    "value": 97465,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Oct 2025",
+                    "value": 101726,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 106740,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 111262,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 126904,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 131630,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 115395,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23811",
+                    "title": "Publications | Official Website of Reserve Bank of India",
+                    "domain": "rbi.org.in"
+                  }
+                ],
+                "domains": [
+                  "rbi.org.in"
+                ],
+                "dropped": 0,
+                "why": "The RBI gold holdings series tracks the gold component that drove the weekly reserve drop, and the total forex reserves series measures the same headline reserve aggregate for India, though at an annu",
+                "reused": true,
+                "checkedAt": "2026-11-19T20:53:54.148Z"
+              },
+              {
+                "title": "India's total foreign exchange reserves, end of financial year",
+                "unit": "US$ million",
+                "publisher": "Reserve Bank of India",
+                "points": [
+                  {
+                    "period": "2018-19",
+                    "value": 412871,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2019-20",
+                    "value": 477807,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2020-21",
+                    "value": 576984,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2021-22",
+                    "value": 607309,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2022-23",
+                    "value": 578449,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2023-24",
+                    "value": 646419,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2024-25",
+                    "value": 668326,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2025-26",
+                    "value": 691108,
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23969",
+                    "title": "Publications | Official Website of Reserve Bank of India",
+                    "domain": "rbi.org.in"
+                  }
+                ],
+                "domains": [
+                  "rbi.org.in"
+                ],
+                "dropped": 0,
+                "why": "The RBI gold holdings series tracks the gold component that drove the weekly reserve drop, and the total forex reserves series measures the same headline reserve aggregate for India, though at an annu",
+                "reused": true,
+                "checkedAt": "2026-11-06T19:48:23.315Z"
+              }
+            ]
+          },
+          "thread": "t5sqh80"
+        },
+        {
+          "id": "s27i2g7",
+          "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
+          "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
+          "source": "mint",
+          "date": "2026-11-29T05:57:20.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/goldd_1795931371029_KJyz_1795931371250_aVuc_bbb2fbdf-9c8f-412b-a574-1737f68d180e_eX9U.png",
+          "why": "The Reserve Bank of India is stepping up scrutiny of gold lenders as falling gold prices weaken the collateral behind loans. IIFL Finance and Bajaj Finance have reported higher stress in their gold-loan portfolios.",
+          "implications": [
+            "When gold prices fall, the jewellery pledged against a loan is worth less relative to the amount lent, which reduces the lender's safety margin if a borrower stops repaying.",
+            "Lenders face checks on asset quality and lending limits. Tighter limits could reduce how much new credit gold-loan borrowers can obtain against their jewellery."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:46:32.660Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches borrowers with gold loans and the lenders that serve them, but there is no reported change in loan terms for the wider public yet."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": ""
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, Mint, and the regulator's actions are not attributed to an on-record official."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Borrowers",
+                "direction": "mixed",
+                "what": "gold-loan availability and terms",
+                "effect": "Borrowers with pledged gold may face stricter lending limits or more pressure to repay if collateral values keep falling, though no specific borrower measures are reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "down",
+                "what": "gold lenders' earnings outlook",
+                "effect": "Higher stress in gold-loan portfolios at lenders such as IIFL Finance and Bajaj Finance could weigh on their earnings and share prices.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any formal Reserve Bank of India instruction on gold-loan lending limits or asset quality norms.",
+                "why": "It would show how far the regulator's scrutiny is turning into rules that affect borrowers and lenders.",
+                "when": "",
+                "where": "Reserve Bank of India"
+              }
+            ],
+            "context": [
+              "Gold loans are secured by pledged jewellery, and lenders usually lend only a fraction of its value. Households and small businesses often use them for quick credit, so lenders and regulators watch bullion prices closely."
+            ],
+            "terms": [
+              {
+                "term": "asset quality",
+                "meaning": "A measure of how many of a lender's loans are being repaid on time compared with those at risk of default."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "Gold price",
+                  "direction": "down",
+                  "size": ""
+                },
+                "product": "other",
+                "rungs": [
+                  {
+                    "stage": "Falling gold price → Value of pledged collateral",
+                    "pass": "likely",
+                    "damper": "Lenders usually lend only part of the gold's value, which gives a buffer before the collateral falls below the loan amount.",
+                    "lag": "days"
+                  },
+                  {
+                    "stage": "Weaker collateral → Stress in lenders' loan portfolios",
+                    "pass": "likely",
+                    "damper": "IIFL Finance and Bajaj Finance have reported higher stress, though the extent of actual defaults has not been reported.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Tighter checks → Terms offered to borrowers",
+                    "pass": "unclear",
+                    "damper": "Whether lenders will lower loan amounts or ask for more collateral has not been reported, and borrowers' repayment capacity varies.",
+                    "lag": "months"
+                  }
+                ],
+                "end_user": {
+                  "group": "Borrowers",
+                  "effect": "Households with gold loans may find that lenders offer smaller loans against the same jewellery or ask for more security if gold prices stay low. No such change has been reported yet."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
+              "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
+              "date": "2026-11-29T05:57:20.000Z",
+              "kind": "hard",
+              "summary": "The RBI is stepping up scrutiny of gold lenders as falling bullion prices weaken collateral and raise concerns about repayment stress. IIFL Finance and Bajaj Finance have reported higher stress in gold-loan portfolios, while lenders face checks on asset quality and lending limits.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/goldd_1795931371029_KJyz_1795931371250_aVuc_bbb2fbdf-9c8f-412b-a574-1737f68d180e_eX9U.png"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-11-29T07:47:37.123Z",
+            "series": []
+          },
+          "thread": "t1l1wpur"
+        },
         {
           "id": "s1cqhaw0",
           "headline": "Exclusive: Two Mistry letters to govt, 16 RBI meetings—inside the Tata Sons listing push",
@@ -91237,6 +92209,116 @@
       "name": "Environment & Climate",
       "items": [
         {
+          "id": "s1joz1pk",
+          "headline": "Delhi air pollution today more than 10 times WHO guideline: AQI at Baljit Nagar records 797 on November 29",
+          "url": "https://www.livemint.com/news/india/delhi-air-pollution-today-more-than-10-times-who-guideline-aqi-at-baljit-nagar-records-797-on-november-29-11795923451867.html",
+          "source": "mint",
+          "date": "2026-11-29T03:47:24.000Z",
+          "relevance": "high",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/Delhi_AQI_Nov_29_1795923692937_0lbj_1795923698864_4MOn_97bd6d23-eb8a-4cf5-af2d-5a0bdce2a3ba_TXrw.jpg",
+          "why": "Delhi's air quality reached hazardous levels on the morning of Sunday 29 November, with a citywide Air Quality Index of 522. Baljit Nagar recorded 797, more than 10 times the World Health Organization guideline, which exposes Delhi's residents to serious health risk.",
+          "implications": [
+            "Readings this high mean even healthy people may feel effects from outdoor exposure. Children, older people and those with heart or lung conditions are generally at greater risk.",
+            "Outdoor workers and daily commuters in Delhi cannot easily avoid the polluted air. Employers and schools may come under pressure to change working and teaching arrangements if the readings persist."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:45:30.621Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "high",
+              "reason": "The channel is direct breathing of polluted air by residents of the national capital, which bears on the health and safety of a very large urban population. Exposure is concentrated in Delhi rather than nationwide."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The hazardous readings were recorded on Sunday morning, so residents are exposed to the polluted air immediately."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Mint report that does not name the monitoring agency, so the readings are not independently confirmed by other outlets or an on-record official."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "down",
+                "what": "Delhi air quality",
+                "effect": "Delhi residents face hazardous air, with Baljit Nagar the worst neighbourhood at 797, which raises the risk of breathing problems and other health effects.",
+                "basis": "reported"
+              },
+              {
+                "group": "Salaried workers",
+                "direction": "unclear",
+                "what": "working conditions in Delhi",
+                "effect": "Employees who commute or work outdoors in Delhi may face greater health exposure, and employers could adjust working arrangements if the air stays hazardous.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether Delhi's citywide AQI stays at hazardous levels over the coming days",
+                "why": "Persistent readings would show whether the exposure is a brief spike or a prolonged episode that could prompt official restrictions.",
+                "when": "",
+                "where": "Central Pollution Control Board AQI bulletin"
+              }
+            ],
+            "context": [
+              "Delhi's air typically worsens in winter, when cool, still conditions trap pollutants near the ground. Vehicle exhaust, dust and smoke from burning in the wider region are commonly cited contributors.",
+              "Authorities in Delhi often respond to severe readings with graded restrictions on polluting activity."
+            ],
+            "terms": [
+              {
+                "term": "AQI",
+                "meaning": "The Air Quality Index converts the concentrations of several pollutants into a single number, where a higher number means more polluted and more harmful air."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Delhi air reaches hazardous levels",
+                    "detail": "Delhi's citywide AQI reached 522 on Sunday morning, 29 November, and Baljit Nagar recorded the highest neighbourhood reading of 797.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Pollution far above WHO guideline",
+                    "detail": "The readings were more than 10 times the World Health Organization guideline, so residents are breathing air well beyond what is considered safe.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Health risk for Delhi residents",
+                    "detail": "Sustained exposure at these levels could worsen respiratory and heart conditions and may prompt authorities or employers to limit outdoor activity.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Winds, rain or a fall in emissions disperse the pollutants quickly enough that readings drop well below hazardous levels."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Delhi air pollution today more than 10 times WHO guideline: AQI at Baljit Nagar records 797 on November 29",
+              "url": "https://www.livemint.com/news/india/delhi-air-pollution-today-more-than-10-times-who-guideline-aqi-at-baljit-nagar-records-797-on-november-29-11795923451867.html",
+              "date": "2026-11-29T03:47:24.000Z",
+              "kind": "hard",
+              "summary": "Delhi’s air quality reached hazardous levels Sunday morning, with a citywide AQI of 522. Baljit Nagar recorded 797, the highest neighbourhood reading.&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/Delhi_AQI_Nov_29_1795923692937_0lbj_1795923698864_4MOn_97bd6d23-eb8a-4cf5-af2d-5a0bdce2a3ba_TXrw.jpg"
+            }
+          ],
+          "thread": "te72dyc"
+        },
+        {
           "id": "s16dvwcs",
           "headline": "India attracts $31 billion in climate equity funding, but capital remains concentrated in power, transport",
           "url": "https://www.thehindu.com/business/india-attracts-31-billion-in-climate-equity-funding-but-capital-remains-concentrated-in-power-transport/article71747748.ece",
@@ -110761,6 +111843,347 @@
       "id": "governance",
       "name": "Policy & Governance",
       "items": [
+        {
+          "id": "s1k32oax",
+          "headline": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+          "source": "thehindu",
+          "date": "2026-11-29T06:56:45.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/2kh6ql/article71757137.ece/alternates/LANDSCAPE_1200/PTI08_27_2025_000145B.jpg",
+          "why": "Opposition INDIA bloc leaders are travelling to Chennai and Mumbai to persuade the DMK and the NCP to back the Delimitation Bill. The outcome could shape how parliamentary seats are shared across Indian states.",
+          "implications": [
+            "The leaders are travelling in person, which may mean the Bill's fate depends on the DMK and NCP, parties whose positions have not been settled.",
+            "If the Bill proceeds, it could change how many constituencies each state gets, so states and parties may weigh it by what it does to their share of seats."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:47:20.025Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The available report describes political lobbying only and names no channel to prices, jobs or household finances. Any effect would come later, through changes in political representation."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "Even if Parliament acts, redrawn constituencies would affect representation only at later elections, and the reports give no timetable."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Hindu report, with no official source quoted, and the Bill's contents and voting date are not reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "parliamentary representation",
+                "effect": "Tamil Nadu and Maharashtra, home to the DMK and NCP, may be affected if the Bill changes how seats are shared, though its provisions are not reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether the DMK and the NCP announce support for or opposition to the Delimitation Bill after meeting INDIA bloc leaders",
+                "why": "Their stance would show whether the Bill can gather enough support in Parliament.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Listing of the Delimitation Bill for debate or a vote in Parliament",
+                "why": "A scheduled vote would show how close the Bill is to adoption.",
+                "when": "",
+                "where": "Lok Sabha Secretariat"
+              }
+            ],
+            "context": [
+              "Delimitation is the redrawing of constituency boundaries and seat numbers to reflect population. Southern states have long worried that slower population growth could reduce their weight in Parliament."
+            ],
+            "terms": [
+              {
+                "term": "Delimitation",
+                "meaning": "Delimitation is the process of redrawing the boundaries and number of Lok Sabha and state assembly constituencies, usually based on population data."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Delimitation Bill",
+                  "issuer": "Parliament of India",
+                  "jurisdiction": "India"
+                },
+                "stages": [
+                  {
+                    "stage": "draft",
+                    "date": "",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [],
+                "applies_to_india": "yes",
+                "india_note": "The Bill concerns India's own parliamentary arrangements, so it could affect how states and communities are represented. Its specific provisions have not been reported."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+              "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+              "date": "2026-11-29T06:56:45.000Z",
+              "kind": "hard",
+              "summary": "Congress Parliamentary Party chief Sonia Gandhi will be part of the group travelling to Chennai and Mumbai, along with Trinamool Congress chief Mamata Banerjee and Samajwadi Party chief Akhilesh Yadav",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/2kh6ql/article71757137.ece/alternates/LANDSCAPE_1200/PTI08_27_2025_000145B.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bill Live: Stalin rejects Rahul’s overture as INDIA bloc delegation heads to Chennai; Shiv Sena UBT MPs to discuss Bill in Delhi",
+              "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+              "date": "2026-11-29T07:29:18.000Z",
+              "kind": "hard",
+              "summary": "DMK’s Kanimozhi to meet Kharge to convey that the party is committed to support the delimitation Bill, ruling out the need for an INDIA bloc delegation to meet Stalin",
+              "summaryV": 3
+            },
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bill: Stalin firm on party’s stand as Congress leaders approach DMK",
+              "url": "https://www.thehindu.com/news/national/tamil-nadu/delimitation-bill-stalin-rejects-rahuls-overture-as-india-bloc-delegation-heads-to-chennai/article71757127.ece",
+              "date": "2026-11-29T07:35:25.000Z",
+              "kind": "hard",
+              "summary": "It was stated that top leaders of INDIA bloc will be making a last minute effort to persuade DMK to vote agaisnt the Delimitation Bill",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/jwh0ta/article71757138.ece/alternates/LANDSCAPE_1200/2085_4_11_2026_21_17_6_5_DSC_0764.JPG"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1mkbsmz"
+        },
+        {
+          "id": "s1u4z2rf",
+          "headline": "CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore",
+          "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
+          "source": "thehindu",
+          "date": "2026-11-29T07:03:32.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/news/national/i7y0kp/article71757145.ece/alternates/LANDSCAPE_1200/CAG%20INDIA%20DELHI%202025%20INDEX_06_05_5.jpg",
+          "why": "The Comptroller and Auditor General of India (CAG) signed 249 audit reports in 2025-26 and says its audits led to recoveries of ₹4,251.34 crore. It now treats data-led, remote and hybrid audit as standard practice.",
+          "implications": [
+            "Data-led and remote methods may let auditors examine more government records without visiting each office, which could widen the range of spending that gets checked.",
+            "The recovery figure is the CAG's own claim about its audit interventions, and the reported summary does not say which bodies repaid the money or how it was recovered."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:47:20.025Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The channel is public accounts: audit findings and recoveries affect government finances and accountability, not household essentials or a major trade flow."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Audit findings reach legislatures and departments over time, and any further recoveries depend on follow-up by the audited bodies."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one Hindu report relaying the CAG's own figures; the breakdown of recoveries and the audited bodies are not given."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Government finances",
+                "direction": "up",
+                "what": "money recovered after audit",
+                "effect": "Recoveries of ₹4,251.34 crore may return public money to government accounts, though the summary does not say which governments or bodies received it.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Tabling of CAG audit reports in Parliament and state legislatures",
+                "why": "Tabling makes the detailed findings public and opens them to scrutiny by legislative committees.",
+                "when": "",
+                "where": "Comptroller and Auditor General of India website"
+              }
+            ],
+            "context": [
+              "The CAG is the constitutional auditor of central and state government accounts. Its reports are placed before Parliament and state legislatures, where committees examine the findings and follow up with departments."
+            ],
+            "terms": [
+              {
+                "term": "hybrid audit",
+                "meaning": "Hybrid audit combines on-site checks by auditors with remote examination of electronic records and data."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "CAG signs reports and reports recoveries",
+                    "detail": "The CAG signed 249 audit reports in 2025-26 and says its audit interventions led to recoveries of ₹4,251.34 crore.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Data-led audit becomes standard method",
+                    "detail": "The CAG says data-led audit, including remote and hybrid audit, is now part of its standard approach, which changes how records are examined.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Wider checks may flag more lapses",
+                    "detail": "Data-based methods could let auditors screen more transactions and flag irregularities, which may lead to further recoveries or corrections in public spending.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": ""
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "CAG signs 249 audit reports in 2025-26; recoveries at ₹4,251 crore",
+              "url": "https://www.thehindu.com/news/national/cag-signs-249-audit-reports-in-2025-26-recoveries-at-4251-crore/article71757110.ece",
+              "date": "2026-11-29T07:03:32.000Z",
+              "kind": "hard",
+              "summary": "The Comptroller and Auditor General of India says its audit interventions led to recoveries of ₹4,251.34 crore, and that data-led audit, including remote and hybrid audit, is now part of its standard approach",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/news/national/i7y0kp/article71757145.ece/alternates/LANDSCAPE_1200/CAG%20INDIA%20DELHI%202025%20INDEX_06_05_5.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t12opgcn"
+        },
+        {
+          "id": "s1bd5c7v",
+          "headline": "OBC associations stage protest, to boycott Census 2027 until Government changes caste count method",
+          "url": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece",
+          "source": "thehindu",
+          "date": "2026-11-29T02:19:51.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/9hutvs/article71754652.ece/alternates/LANDSCAPE_1200/2026-11-28T102907Z_1034336526_RC2VWOAJCLUD_RTRMADP_3_INDIA-POPULATION-CENSUS.JPG",
+          "why": "Thousands of people from Other Backward Classes (OBC) associations protested at Ramlila Maidan in New Delhi on Saturday. They say they will boycott Census 2027 until the Government changes its method of counting castes.",
+          "implications": [
+            "A sustained boycott could weaken participation in the household count, which could affect how complete and trusted the census data are.",
+            "The dispute over how castes are counted may also shape how the data are later used for welfare schemes and reservation policy."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:45:30.621Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The census underpins planning and welfare targeting for a large population, but the story does not yet show a direct effect on prices, incomes or services."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Census 2027 is still ahead, so any effect of a boycott would be felt as enumeration approaches and the data are later used."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single report from The Hindu about a protest by associations; the Government's response and the scale of any boycott are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "Census participation in Delhi",
+                "effect": "The protest took place in New Delhi, and whether the boycott call spreads to other states has not been reported.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "A response from the Government on the caste count method for Census 2027",
+                "why": "It would show whether the protesters' demand is accepted and whether the boycott threat continues.",
+                "when": "",
+                "where": "Office of the Registrar General and Census Commissioner, India"
+              }
+            ],
+            "context": [
+              "The census is the country's main population count, run by the Union Government. Caste data matter because they influence debates on reservations and the targeting of welfare schemes."
+            ],
+            "terms": [
+              {
+                "term": "OBC",
+                "meaning": "Other Backward Classes, an official category of socially and educationally disadvantaged communities that are eligible for reservations in education and government jobs."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "OBC associations protest in Delhi",
+                    "detail": "Thousands demonstrated at Ramlila Maidan on Saturday, objecting to the way the Government plans to count castes in Census 2027.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Boycott called until method changes",
+                    "detail": "The associations say they will boycott Census 2027 until the Government changes the caste count method, which puts participation by their communities in question.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Census data and policy use may be contested",
+                    "detail": "If many households stay out or the method remains disputed, the caste data could be seen as incomplete, which may complicate later reservation and welfare decisions.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The Government revises the caste count method to the associations' satisfaction, or the boycott call fails to gain wide participation among households."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.64,
+            "lon": 77.24
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "OBC associations stage protest, to boycott Census 2027 until Government changes caste count method",
+              "url": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece",
+              "date": "2026-11-29T02:19:51.000Z",
+              "kind": "hard",
+              "summary": "Thousands of people demonstrated at New Delhi’s Ramlila Maidan on Saturday",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/9hutvs/article71754652.ece/alternates/LANDSCAPE_1200/2026-11-28T102907Z_1034336526_RC2VWOAJCLUD_RTRMADP_3_INDIA-POPULATION-CENSUS.JPG"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1tuojxv"
+        },
         {
           "id": "sd0ax55",
           "headline": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
@@ -139358,14 +140781,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 41,
-      "kept": 0,
+      "judged": 69,
+      "kept": 15,
       "guarded": 0
     },
     "health": {
-      "day": "2026-11-28",
-      "newStories24h": 18,
-      "keepRate2d": 0.168
+      "day": "2026-11-29",
+      "newStories24h": 21,
+      "keepRate2d": 0.183
     },
     "wars": {
       "linked": 0,
@@ -139378,30 +140801,24 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-11-28T18:08:37.034Z",
-      "counts": {
-        "section": 1
-      },
-      "examples": {
-        "section": [
-          "Bhupen Hazarika: The voice that gave philosophy a song"
-        ]
-      }
+      "since": "2026-11-28T23:48:03.560Z",
+      "counts": {},
+      "examples": {}
     },
     "finance": {
       "moved": 0,
-      "checked": 0
+      "checked": 5
     },
-    "analysed": 41,
-    "added": 0,
-    "merged": 0,
-    "rejected": 41,
+    "analysed": 69,
+    "added": 10,
+    "merged": 5,
+    "rejected": 54,
     "failedBatches": 0,
     "feeds": {
       "thehindu": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 352
+        "items": 353
       },
       "mint": {
         "feedsOk": 6,
@@ -139420,13 +140837,13 @@
       "summaries": 0
     },
     "threads": {
-      "assigned": 0,
-      "created": 0,
+      "assigned": 10,
+      "created": 5,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 0,
-      "due": 0
+      "written": 5,
+      "due": 5
     },
     "kinds": {
       "labelled": 0,
@@ -139434,33 +140851,83 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 0,
+      "done": 1,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 0,
+      "searched": 4,
       "found": 0,
-      "reused": 0,
-      "none": 0,
+      "reused": 3,
+      "none": 1,
       "failed": 0,
       "proposed": 0,
       "droppedPoints": 0,
-      "pagesFetched": 0,
-      "samples": []
+      "pagesFetched": 2,
+      "samples": [
+        {
+          "headline": "India's forex reserves hit 16-week low: Gold crash accounts for 92% of weekly de",
+          "result": "reused saved series"
+        },
+        {
+          "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worryin",
+          "result": "none",
+          "proposed": 0,
+          "checked": 0,
+          "pagesFetched": 2
+        },
+        {
+          "headline": "Surging prices, stagnant wages hit household budget",
+          "result": "reused saved series"
+        },
+        {
+          "headline": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, B",
+          "result": "reused saved series"
+        }
+      ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 2,
-        "inputTokens": 14969,
-        "outputTokens": 4049,
-        "cost": 0.0036
+        "calls": 12,
+        "inputTokens": 47576,
+        "outputTokens": 14088,
+        "cost": 0.0118
+      },
+      "analysis_quick": {
+        "model": "claude-sonnet-5-5",
+        "calls": 4,
+        "inputTokens": 13613,
+        "outputTokens": 18642,
+        "cost": 0.2136
+      },
+      "stats": {
+        "model": "claude-sonnet-5-5",
+        "calls": 1,
+        "inputTokens": 132887,
+        "outputTokens": 949,
+        "searches": 2,
+        "fetches": 2,
+        "cost": 0.2953
+      },
+      "analysis": {
+        "model": "claude-opus-5-5",
+        "calls": 1,
+        "inputTokens": 3533,
+        "outputTokens": 2944,
+        "cost": 0.073
+      },
+      "threads": {
+        "model": "claude-sonnet-5-5",
+        "calls": 6,
+        "inputTokens": 18157,
+        "outputTokens": 3033,
+        "cost": 0.0667
       }
     },
     "spend": {
-      "thisDesk": 0.0035,
-      "today": 0.1072,
+      "thisDesk": 0.6604,
+      "today": 0.8582,
       "cap": 6
     }
   },
