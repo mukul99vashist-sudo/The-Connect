@@ -2,7 +2,7 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-01T18:31:54.766Z",
+  "updatedAt": "2026-12-02T03:16:17.388Z",
   "sectors": [
     {
       "id": "energy",
@@ -271,15 +271,17 @@
           "date": "2026-12-01T05:26:35.000Z",
           "relevance": "medium",
           "image": "https://th-i.thgim.com/public/incoming/8s77r8/article71763740.ece/alternates/LANDSCAPE_1200/PTI10_26_2026_000259B.jpg",
-          "why": "Fuel prices were revised from 1 December: commercial LPG cylinders rose by ₹20 and the 5-kg Free Trade LPG cylinder by ₹5, to ₹787 in Delhi, while aviation turbine fuel (ATF) was cut by ₹23.58 per litre.",
+          "why": "From 1 December, commercial LPG prices rose by ₹20 to ₹2,840 for a 19-kg cylinder in Delhi, while aviation turbine fuel was cut by ₹23.58 per litre. Domestic LPG prices are unchanged.",
           "implications": [
-            "Restaurants, caterers and other businesses that burn commercial LPG face higher running costs, which they may absorb or pass on to customers through menu prices.",
-            "The ATF cut lowers a major cost for airlines, although fares also depend on demand, airport charges and taxes."
+            "Restaurants, hotels and other businesses that cook with 19-kg commercial cylinders now pay more for fuel, which could squeeze their margins or feed into menu prices.",
+            "The 5-kg Free Trade LPG (FTL) cylinder rose by ₹5 to ₹787 in Delhi, raising costs for households and workers who rely on these smaller cylinders.",
+            "The cut in aviation turbine fuel (ATF) prices lowers a major operating cost for airlines, which could ease pressure on air fares.",
+            "Households using subsidised domestic LPG cylinders see no change in what they pay, so the increase is confined to commercial and small free-trade cylinders."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-01T06:09:24.442Z",
-            "tier": "quick",
+            "at": "2026-12-02T03:15:37.486Z",
+            "tier": "standard",
             "primary": "pass_through",
             "complement": null,
             "features": [
@@ -287,81 +289,106 @@
             ],
             "exposure": {
               "level": "medium",
-              "reason": "The change reaches small food businesses through commercial cylinders and airlines through ATF. The report does not mention household LPG or petrol and diesel, so the effect is limited to specific industries."
+              "reason": "The increase hits commercial cooking-gas users and small-cylinder buyers, while domestic household LPG is unchanged, so the effect falls mainly on businesses such as eateries."
             },
             "horizon": {
               "value": "now",
-              "reason": "The new prices took effect on 1 December, so businesses buying cylinders and airlines buying fuel face them immediately."
+              "reason": "The revised prices took effect on 1 December, so commercial buyers pay them immediately."
             },
             "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, The Hindu, and the summary quotes no company notification, so the price details are not independently confirmed."
+              "level": "medium",
+              "reason": "The Hindu and Mint agree on the commercial LPG and ATF price changes, but the cause of the revision has not been reported."
             },
-            "outlets": 1,
+            "outlets": 2,
             "affected": [
               {
                 "group": "Fuel & LPG users",
                 "direction": "up",
-                "what": "commercial cylinder prices",
-                "effect": "Businesses that buy commercial and 5-kg Free Trade LPG cylinders pay more per cylinder from 1 December.",
+                "what": "commercial and FTL cylinder prices",
+                "effect": "Businesses buying 19-kg commercial cylinders and users of 5-kg Free Trade LPG cylinders now pay more per cylinder from 1 December.",
                 "basis": "reported"
               },
               {
+                "group": "Food shoppers",
+                "direction": "up",
+                "what": "eatery menu prices",
+                "effect": "Restaurants and food stalls facing higher commercial LPG costs could pass part of the increase on to customers through menu prices.",
+                "basis": "inferred"
+              },
+              {
                 "group": "Travellers & pilgrims",
-                "direction": "unclear",
-                "what": "airfares",
-                "effect": "Cheaper ATF may ease airline costs, but whether fares change depends on airline pricing decisions that the report does not cover.",
+                "direction": "down",
+                "what": "airline fuel costs",
+                "effect": "The cut in aviation turbine fuel prices lowers airlines' costs, which could ease air fares over time.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Whether airlines or restaurants change fares or menu prices after the December fuel revisions",
-                "why": "It would show how much of the cost change passes on to consumers.",
+                "what": "The next monthly revision of commercial LPG and aviation turbine fuel prices",
+                "why": "It will show whether the commercial LPG increase continues or reverses.",
+                "when": "",
+                "where": "Indian Oil Corporation"
+              },
+              {
+                "what": "Changes in domestic airline fares after the aviation fuel price cut",
+                "why": "Fare moves would show whether lower fuel costs are reaching air travellers.",
                 "when": "",
                 "where": ""
               }
             ],
             "context": [
-              "Oil marketing companies in India revise commercial LPG and ATF prices at the start of each month, following international benchmark prices and the exchange rate."
+              "State-run oil marketing companies usually revise commercial LPG and aviation fuel prices on the first day of each month, broadly in line with international benchmark prices and exchange rates.",
+              "India imports a large share of the LPG it consumes, so international prices strongly influence domestic cylinder costs.",
+              "Domestic household LPG prices are set separately and change less often, reflecting government policy on cooking fuel for families."
             ],
             "terms": [
               {
                 "term": "ATF",
-                "meaning": "Aviation turbine fuel, the refined kerosene-type fuel that powers commercial aircraft and is a large part of airline operating costs."
+                "meaning": "Aviation turbine fuel, the jet fuel used by airlines and one of their largest operating costs."
+              },
+              {
+                "term": "Free Trade LPG",
+                "meaning": "Small LPG cylinders sold at market prices without a regular subsidised domestic connection, often used by migrant workers and small users."
               }
             ],
             "frameworks": {
               "pass_through": {
                 "driver": {
-                  "variable": "Commercial LPG price",
+                  "variable": "Commercial LPG cylinder price",
                   "direction": "up",
-                  "size": "₹20 per cylinder"
+                  "size": "₹20 per 19-kg cylinder in Delhi"
                 },
                 "product": "LPG",
                 "rungs": [
                   {
-                    "stage": "Oil companies' monthly revision → commercial cylinder price",
-                    "pass": "likely",
-                    "damper": "The revision is applied directly to the notified price from the first day of the month, so little slows this step.",
-                    "lag": "days"
-                  },
-                  {
-                    "stage": "Cylinder price → restaurant and caterer costs",
-                    "pass": "partial",
-                    "damper": "Fuel is only one cost for a food business, and the ₹20 rise is small relative to cylinder value, so some firms may absorb it.",
+                    "stage": "Input costs to monthly price revision",
+                    "pass": "unclear",
+                    "damper": "The reason for the increase has not been reported, so it is not known which cost change drove the revision.",
                     "lag": "weeks"
                   },
                   {
-                    "stage": "Business costs → prices paid by customers",
+                    "stage": "Price revision to commercial cylinder price",
+                    "pass": "likely",
+                    "damper": "The new commercial price applied directly from 1 December, with no reported subsidy cushioning commercial buyers.",
+                    "lag": "days"
+                  },
+                  {
+                    "stage": "Commercial cylinder price to eatery costs",
+                    "pass": "partial",
+                    "damper": "Cooking gas is only one part of a restaurant's costs, so a ₹20 rise has a limited effect on total expenses.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Eatery costs to customer menu prices",
                     "pass": "unclear",
-                    "damper": "Eateries often change menu prices only occasionally, and competition may limit how much of the cost increase they can pass on.",
+                    "damper": "Competition and the small size of the increase may lead businesses to absorb it rather than raise menu prices.",
                     "lag": "months"
                   }
                 ],
                 "end_user": {
                   "group": "Fuel & LPG users",
-                  "effect": "Small businesses using commercial cylinders may see slightly higher fuel bills now. Customers may notice any change in eating-out prices only later, if businesses decide to pass it on."
+                  "effect": "Commercial LPG buyers pay more per cylinder immediately, while households on domestic connections see no change; any effect on what diners pay is likely to be small and gradual."
                 }
               }
             }
@@ -25474,6 +25501,141 @@
       "id": "economy",
       "name": "Economy & Trade",
       "items": [
+        {
+          "id": "s3v97w6",
+          "headline": "Private capex gathers steam as govt takes foot off the pedal",
+          "url": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html",
+          "source": "mint",
+          "date": "2026-12-02T00:00:15.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/rupee_1708592614056_1796132891653_r2n6_6d9fee76-5002-4d48-90be-e546fd96adc8_BhGz.jpg",
+          "why": "Gross fixed capital formation, the economy's spending on factories, machinery and infrastructure, grew 10.4% year-on-year in the September quarter. Investment reached 35.8% of GDP, which suggests private companies are driving the investment cycle.",
+          "implications": [
+            "Stronger private investment can add factory capacity and construction activity, which may in time support hiring in manufacturing and related supplier industries.",
+            "Private firms now appear to be carrying more of the investment effort as the government reduces its own capital spending, which makes growth more reliant on corporate confidence."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-02T03:13:08.282Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches India through industrial expansion and jobs in capital-spending sectors. It touches no household essential directly, so the exposure is not high."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "New plants and equipment take months to build and commission before they affect output and hiring."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The figures rest on a single Mint report that cites economists, and the underlying official data release is not named."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Manufacturing workers",
+                "direction": "up",
+                "what": "job and capacity prospects",
+                "effect": "Companies expanding capacity because of high utilisation may add production lines and hire more workers over time.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "capital spending burden",
+                "effect": "If private investment keeps rising while the government eases its own capital spending, the state may carry a smaller share of the investment effort.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The next quarterly GDP release showing whether investment growth and its share of GDP are sustained",
+                "why": "It would show whether the private investment revival is lasting or a single-quarter result.",
+                "when": "",
+                "where": "Ministry of Statistics and Programme Implementation"
+              }
+            ],
+            "context": [
+              "Investment is a key driver of long-term growth. India's government has led capital spending for several years, and a durable recovery usually needs private companies to commit their own money."
+            ],
+            "terms": [
+              {
+                "term": "gross fixed capital formation",
+                "meaning": "The total spending in an economy on lasting assets such as factories, machinery, buildings and infrastructure."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "Gross fixed capital formation growth",
+                  "value": 10.4,
+                  "unit": "% year-on-year",
+                  "period": "September quarter",
+                  "previous": null,
+                  "previousLabel": "Previous quarter not reported",
+                  "from": "Mint"
+                },
+                "comparisons": [
+                  {
+                    "label": "Investment as share of GDP",
+                    "value": 35.8,
+                    "unit": "% of GDP",
+                    "from": "Mint"
+                  }
+                ],
+                "drivers": [
+                  {
+                    "name": "Steady demand",
+                    "direction": "up",
+                    "how": "Economists quoted by Mint credit steady demand for the strengthening of the private investment cycle."
+                  },
+                  {
+                    "name": "Healthier corporate balance sheets",
+                    "direction": "up",
+                    "how": "Economists quoted by Mint say stronger company balance sheets have given firms more room to invest."
+                  },
+                  {
+                    "name": "High capacity use",
+                    "direction": "up",
+                    "how": "Economists quoted by Mint say high use of existing capacity is encouraging firms to build more."
+                  }
+                ],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Private capex gathers steam as govt takes foot off the pedal",
+              "url": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html",
+              "date": "2026-12-02T00:00:15.000Z",
+              "kind": "hard",
+              "summary": "Private investment cycle appears to be strengthening as gross fixed capital formation grew 10.4% year-on-year in the September quarter and investment reached 35.8% of GDP. Economists credit this to steady demand, healthier corporate balance sheets and high capacity use.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/rupee_1708592614056_1796132891653_r2n6_6d9fee76-5002-4d48-90be-e546fd96adc8_BhGz.jpg"
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-12-02T03:13:39.107Z",
+            "series": []
+          },
+          "thread": "t999m2q"
+        },
         {
           "id": "suyajit",
           "headline": "India's gross GST collections rise 27.2% to over ₹2 lakh crore in November driven by festival demand",
@@ -52016,6 +52178,144 @@
       "name": "Finance",
       "items": [
         {
+          "id": "s27i2g7",
+          "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
+          "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
+          "source": "mint",
+          "date": "2026-11-29T05:57:20.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/goldd_1795931371029_KJyz_1795931371250_aVuc_bbb2fbdf-9c8f-412b-a574-1737f68d180e_eX9U.png",
+          "why": "The Reserve Bank of India is stepping up scrutiny of gold lenders as falling gold prices weaken the collateral behind loans. IIFL Finance and Bajaj Finance have reported higher stress in their gold-loan portfolios.",
+          "implications": [
+            "When gold prices fall, the jewellery pledged against a loan is worth less relative to the amount lent, which reduces the lender's safety margin if a borrower stops repaying.",
+            "Lenders face checks on asset quality and lending limits. Tighter limits could reduce how much new credit gold-loan borrowers can obtain against their jewellery."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-11-29T07:46:32.660Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches borrowers with gold loans and the lenders that serve them, but there is no reported change in loan terms for the wider public yet."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": ""
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, Mint, and the regulator's actions are not attributed to an on-record official."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Borrowers",
+                "direction": "mixed",
+                "what": "gold-loan availability and terms",
+                "effect": "Borrowers with pledged gold may face stricter lending limits or more pressure to repay if collateral values keep falling, though no specific borrower measures are reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "down",
+                "what": "gold lenders' earnings outlook",
+                "effect": "Higher stress in gold-loan portfolios at lenders such as IIFL Finance and Bajaj Finance could weigh on their earnings and share prices.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any formal Reserve Bank of India instruction on gold-loan lending limits or asset quality norms.",
+                "why": "It would show how far the regulator's scrutiny is turning into rules that affect borrowers and lenders.",
+                "when": "",
+                "where": "Reserve Bank of India"
+              }
+            ],
+            "context": [
+              "Gold loans are secured by pledged jewellery, and lenders usually lend only a fraction of its value. Households and small businesses often use them for quick credit, so lenders and regulators watch bullion prices closely."
+            ],
+            "terms": [
+              {
+                "term": "asset quality",
+                "meaning": "A measure of how many of a lender's loans are being repaid on time compared with those at risk of default."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "Gold price",
+                  "direction": "down",
+                  "size": ""
+                },
+                "product": "other",
+                "rungs": [
+                  {
+                    "stage": "Falling gold price → Value of pledged collateral",
+                    "pass": "likely",
+                    "damper": "Lenders usually lend only part of the gold's value, which gives a buffer before the collateral falls below the loan amount.",
+                    "lag": "days"
+                  },
+                  {
+                    "stage": "Weaker collateral → Stress in lenders' loan portfolios",
+                    "pass": "likely",
+                    "damper": "IIFL Finance and Bajaj Finance have reported higher stress, though the extent of actual defaults has not been reported.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Tighter checks → Terms offered to borrowers",
+                    "pass": "unclear",
+                    "damper": "Whether lenders will lower loan amounts or ask for more collateral has not been reported, and borrowers' repayment capacity varies.",
+                    "lag": "months"
+                  }
+                ],
+                "end_user": {
+                  "group": "Borrowers",
+                  "effect": "Households with gold loans may find that lenders offer smaller loans against the same jewellery or ask for more security if gold prices stay low. No such change has been reported yet."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
+              "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
+              "date": "2026-11-29T05:57:20.000Z",
+              "kind": "hard",
+              "summary": "The RBI is stepping up scrutiny of gold lenders as falling bullion prices weaken collateral and raise concerns about repayment stress. IIFL Finance and Bajaj Finance have reported higher stress in gold-loan portfolios, while lenders face checks on asset quality and lending limits.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/goldd_1795931371029_KJyz_1795931371250_aVuc_bbb2fbdf-9c8f-412b-a574-1737f68d180e_eX9U.png"
+            },
+            {
+              "source": "mint",
+              "headline": "A flurry of lenders' auction ads as gold slumps, stress mounts",
+              "url": "https://www.livemint.com/industry/banking/banks-and-nbfcs-flood-newspapers-with-gold-auction-notices-as-prices-slip-and-stress-mounts-11796133081162.html",
+              "date": "2026-12-02T00:05:35.000Z",
+              "kind": "hard",
+              "summary": "Falling bullion prices are thinning loan-to-value cushions and squeezing borrower repayments, even as rating agencies see limited downgrade risk for established lenders.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/zlataky-cz-44ewivJ9t1k-unsplash_1646898717970_1700546618527_1796146957015_iKym_781f00a0-12b9-4be7-9423-1e0fcae6da0e_fstN.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-11-29T07:47:37.123Z",
+            "series": []
+          },
+          "thread": "t1l1wpur"
+        },
+        {
           "id": "s1gbxkz7",
           "headline": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3",
           "url": "https://www.thehindu.com/business/sebi-eyes-faster-reit-invit-listings-to-accelerate-asset-monetisation-reduce-listing-timeline-to-t3/article71765535.ece",
@@ -52252,15 +52552,16 @@
           "date": null,
           "relevance": "medium",
           "image": "https://www.livemint.com/lm-img/img/2026/11/24/1600x900/logo/IDBI_Bank_Strike_Protest_1795523304368_PVNR_1795523338727_4KFg_a7e6d937-845b-4617-b00d-106e5d811a71_YpeT.jpg",
-          "why": "Bank employees have threatened a strike on December 3 against the proposed sale of a combined 60.72 per cent stake in IDBI Bank, held by the government and LIC, to Fairfax Financial Holdings.",
+          "why": "Bank employees under the United Forum have called a strike on 3 December. They oppose the sale of a combined 60.72% stake in IDBI Bank, held by the government and LIC, to Fairfax Financial Holdings.",
           "implications": [
-            "A strike at IDBI Bank, if it goes ahead, could disrupt branch services for the bank's customers on the day.",
-            "The threat shows that employee concerns over the sale remain unresolved, which could complicate the timetable for transferring control of the lender."
+            "The unions are demanding that the sale be halted and that a Joint Parliamentary Committee (JPC) investigate the deal, which raises political pressure on the government's privatisation plan.",
+            "The strike could disrupt branch services for some bank customers on 3 December, depending on how widely employees take part.",
+            "The deal would transfer control of IDBI Bank from public ownership to a private foreign investor, which may change how the bank is run over time."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-11-24T14:06:46.290Z",
-            "tier": "quick",
+            "at": "2026-12-02T03:15:37.486Z",
+            "tier": "standard",
             "primary": "winners_losers",
             "complement": null,
             "features": [
@@ -52269,62 +52570,92 @@
             ],
             "exposure": {
               "level": "medium",
-              "reason": "The channel is one bank: its employees and customers could be affected by a strike, and a change of control would follow from the sale. No household essential is directly involved."
+              "reason": "The dispute concerns one bank's ownership and a one-day strike, so its effect is limited to IDBI Bank's customers and staff and to government revenue."
             },
             "horizon": {
-              "value": "weeks",
-              "reason": "The strike is threatened for December 3, and the timing of the sale itself has not been reported."
+              "value": "now",
+              "reason": "The strike is called for 3 December, within days, while the timing of the stake sale has not been reported."
             },
             "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, Mint, and the strike is only threatened by employee groups; their demands and any official response are not detailed."
+              "level": "medium",
+              "reason": "Mint and The Hindu both report the strike call and the stake details, but whether the strike will proceed and how widely it will spread is unconfirmed."
             },
-            "outlets": 1,
+            "outlets": 2,
             "affected": [
               {
-                "group": "Salaried workers",
-                "direction": "unclear",
-                "what": "IDBI employees' job terms",
-                "effect": "IDBI Bank employees have threatened a strike against the sale, which indicates concern about how a change of ownership will affect them.",
-                "basis": "reported"
+                "group": "Depositors & savers",
+                "direction": "down",
+                "what": "branch service availability",
+                "effect": "Bank customers may face disrupted branch services on 3 December if employees go ahead with the strike against the sale.",
+                "basis": "inferred"
               },
               {
                 "group": "Government finances",
+                "direction": "up",
+                "what": "disinvestment proceeds",
+                "effect": "Selling its share of the 60.72% stake to Fairfax could bring the government sale proceeds, although the amount has not been reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Salaried workers",
                 "direction": "unclear",
-                "what": "proceeds from stake sale",
-                "effect": "The government and LIC would transfer their combined stake to Fairfax Financial Holdings, which could bring in sale proceeds if the deal is completed.",
+                "what": "bank staff job conditions",
+                "effect": "IDBI Bank employees oppose the transfer to private ownership, which could change their employer and working terms.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Whether the bank employees go ahead with the threatened strike or call it off",
-                "why": "It would show how serious the opposition to the Fairfax deal is and whether talks resolve it.",
-                "when": "December 3",
-                "where": ""
+                "what": "Whether bank employees go ahead with the strike against the IDBI Bank sale",
+                "why": "The turnout will show how strong union resistance to the privatisation is.",
+                "when": "2026-12-03",
+                "where": "United Forum"
+              },
+              {
+                "what": "Government response to the demand for a Joint Parliamentary Committee inquiry into the deal",
+                "why": "Agreeing to an inquiry could delay the sale, while rejecting it would signal the deal is proceeding.",
+                "when": "",
+                "where": "Department of Investment and Public Asset Management"
               }
             ],
             "context": [
-              "Bank employee unions in India have often opposed the privatisation of public-sector lenders and have used strike notices to press their demands. IDBI Bank is a lender in which the government and LIC hold large stakes."
+              "The government has for several years pursued strategic disinvestment, meaning the sale of controlling stakes in state-owned firms, to raise revenue and reduce its role in commercial business.",
+              "Bank employee unions have repeatedly opposed privatisation of public-sector banks, often through nationwide or institution-specific strikes.",
+              "Life Insurance Corporation of India (LIC) became a major shareholder in IDBI Bank after the bank struggled with bad loans."
             ],
-            "terms": [],
+            "terms": [
+              {
+                "term": "Joint Parliamentary Committee",
+                "meaning": "A committee of members from both Houses of Parliament set up to examine a specific matter in detail."
+              },
+              {
+                "term": "LIC",
+                "meaning": "Life Insurance Corporation of India, the state-owned insurer that jointly holds the IDBI Bank stake with the government."
+              }
+            ],
             "frameworks": {
               "winners_losers": {
                 "groups": [
                   {
+                    "group": "Government finances",
+                    "direction": "gain",
+                    "directness": "direct",
+                    "mechanism": "The government is selling its share of the 60.72% stake to Fairfax, which could bring it sale proceeds and reduce its exposure to the bank."
+                  },
+                  {
                     "group": "Salaried workers",
                     "direction": "unclear",
                     "directness": "direct",
-                    "mechanism": "IDBI Bank employees are threatening a strike against the transfer of the bank to Fairfax Financial Holdings, so they are directly affected by the sale, though their specific demands are not set out here."
+                    "mechanism": "Bank employees oppose the transfer to Fairfax and have called a strike, signalling concern about how private ownership could affect their jobs and conditions."
                   },
                   {
-                    "group": "Government finances",
-                    "direction": "unclear",
-                    "directness": "direct",
-                    "mechanism": "The government and LIC hold the combined 60.72 per cent stake that is proposed to be transferred, so any sale outcome reaches them directly."
+                    "group": "Depositors & savers",
+                    "direction": "lose",
+                    "directness": "indirect",
+                    "mechanism": "A strike on 3 December may temporarily disrupt branch services for customers, although its scale has not been reported."
                   }
                 ],
-                "not_affected": "Customers of other banks are not directly affected, because the proposed sale and the strike threat concern only IDBI Bank."
+                "not_affected": ""
               }
             }
           },
@@ -54425,134 +54756,6 @@
             ]
           },
           "thread": "t5sqh80"
-        },
-        {
-          "id": "s27i2g7",
-          "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
-          "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
-          "source": "mint",
-          "date": "2026-11-29T05:57:20.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/goldd_1795931371029_KJyz_1795931371250_aVuc_bbb2fbdf-9c8f-412b-a574-1737f68d180e_eX9U.png",
-          "why": "The Reserve Bank of India is stepping up scrutiny of gold lenders as falling gold prices weaken the collateral behind loans. IIFL Finance and Bajaj Finance have reported higher stress in their gold-loan portfolios.",
-          "implications": [
-            "When gold prices fall, the jewellery pledged against a loan is worth less relative to the amount lent, which reduces the lender's safety margin if a borrower stops repaying.",
-            "Lenders face checks on asset quality and lending limits. Tighter limits could reduce how much new credit gold-loan borrowers can obtain against their jewellery."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-11-29T07:46:32.660Z",
-            "tier": "quick",
-            "primary": "pass_through",
-            "complement": null,
-            "features": [
-              "price_move"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The effect reaches borrowers with gold loans and the lenders that serve them, but there is no reported change in loan terms for the wider public yet."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": ""
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, Mint, and the regulator's actions are not attributed to an on-record official."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Borrowers",
-                "direction": "mixed",
-                "what": "gold-loan availability and terms",
-                "effect": "Borrowers with pledged gold may face stricter lending limits or more pressure to repay if collateral values keep falling, though no specific borrower measures are reported.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Equity & mutual fund investors",
-                "direction": "down",
-                "what": "gold lenders' earnings outlook",
-                "effect": "Higher stress in gold-loan portfolios at lenders such as IIFL Finance and Bajaj Finance could weigh on their earnings and share prices.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any formal Reserve Bank of India instruction on gold-loan lending limits or asset quality norms.",
-                "why": "It would show how far the regulator's scrutiny is turning into rules that affect borrowers and lenders.",
-                "when": "",
-                "where": "Reserve Bank of India"
-              }
-            ],
-            "context": [
-              "Gold loans are secured by pledged jewellery, and lenders usually lend only a fraction of its value. Households and small businesses often use them for quick credit, so lenders and regulators watch bullion prices closely."
-            ],
-            "terms": [
-              {
-                "term": "asset quality",
-                "meaning": "A measure of how many of a lender's loans are being repaid on time compared with those at risk of default."
-              }
-            ],
-            "frameworks": {
-              "pass_through": {
-                "driver": {
-                  "variable": "Gold price",
-                  "direction": "down",
-                  "size": ""
-                },
-                "product": "other",
-                "rungs": [
-                  {
-                    "stage": "Falling gold price → Value of pledged collateral",
-                    "pass": "likely",
-                    "damper": "Lenders usually lend only part of the gold's value, which gives a buffer before the collateral falls below the loan amount.",
-                    "lag": "days"
-                  },
-                  {
-                    "stage": "Weaker collateral → Stress in lenders' loan portfolios",
-                    "pass": "likely",
-                    "damper": "IIFL Finance and Bajaj Finance have reported higher stress, though the extent of actual defaults has not been reported.",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Tighter checks → Terms offered to borrowers",
-                    "pass": "unclear",
-                    "damper": "Whether lenders will lower loan amounts or ask for more collateral has not been reported, and borrowers' repayment capacity varies.",
-                    "lag": "months"
-                  }
-                ],
-                "end_user": {
-                  "group": "Borrowers",
-                  "effect": "Households with gold loans may find that lenders offer smaller loans against the same jewellery or ask for more security if gold prices stay low. No such change has been reported yet."
-                }
-              }
-            }
-          },
-          "place": {
-            "name": "Mumbai",
-            "country": "India",
-            "lat": 19.08,
-            "lon": 72.88
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
-              "url": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
-              "date": "2026-11-29T05:57:20.000Z",
-              "kind": "hard",
-              "summary": "The RBI is stepping up scrutiny of gold lenders as falling bullion prices weaken collateral and raise concerns about repayment stress. IIFL Finance and Bajaj Finance have reported higher stress in gold-loan portfolios, while lenders face checks on asset quality and lending limits.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/goldd_1795931371029_KJyz_1795931371250_aVuc_bbb2fbdf-9c8f-412b-a574-1737f68d180e_eX9U.png"
-            }
-          ],
-          "stats": {
-            "v": 2,
-            "at": "2026-11-29T07:47:37.123Z",
-            "series": []
-          },
-          "thread": "t1l1wpur"
         },
         {
           "id": "s1cqhaw0",
@@ -88141,64 +88344,6 @@
           "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
           "thread": "t1k3koa6",
           "priority": 25
-        },
-        {
-          "id": "s191nii8",
-          "headline": "Data centre pre-leasing doubles amid rising AI demand",
-          "url": "https://www.livemint.com/industry/infotech/data-centre-pre-leasing-doubles-amid-rising-ai-demand-11790836267049.html",
-          "source": "mint",
-          "date": "2026-10-03T00:00:42.000Z",
-          "relevance": "medium",
-          "why": "Doubling of data centre pre-leasing points to fast growth in the digital infrastructure that supports AI and online services.",
-          "implications": [
-            "More data centre capacity could improve availability of cloud and AI services for Indian businesses.",
-            "Construction and operations may create jobs but could also raise power and water demand."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Data centre pre-leasing doubles amid rising AI demand",
-              "url": "https://www.livemint.com/industry/infotech/data-centre-pre-leasing-doubles-amid-rising-ai-demand-11790836267049.html",
-              "date": "2026-10-03T00:00:42.000Z",
-              "ogTried": true,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/02/1600x900/logo/g4d1235eeba32e338_1790949631925_zmm8_1790949632096_fsmf_79fdfdaf-3c54-48af-9e82-0c3c3dc274ef_pDZf.jpg",
-              "descTried": true,
-              "summary": "Demand is being driven by rising smartphone use and consumer AI applications such as OpenAI’s ChatGPT and Google’s Gemini.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://www.livemint.com/lm-img/img/2026/10/02/1600x900/logo/g4d1235eeba32e338_1790949631925_zmm8_1790949632096_fsmf_79fdfdaf-3c54-48af-9e82-0c3c3dc274ef_pDZf.jpg",
-          "thread": "t1tqo310",
-          "priority": 25
-        },
-        {
-          "id": "sxssrch",
-          "headline": "What is happening to the Indian IT bench? | Explained",
-          "url": "https://www.thehindu.com/business/Industry/what-is-happening-to-the-indian-it-bench-explained/article71536828.ece",
-          "source": "thehindu",
-          "date": "2026-10-02T21:47:55.000Z",
-          "relevance": "medium",
-          "why": "Tighter management of the IT bench signals a shift in how India's largest services sector hires and keeps staff.",
-          "implications": [
-            "Generalist IT workers may face fewer idle-time cushions and more pressure to reskill.",
-            "Demand could favour specialised skills, which may change fresher hiring and pay."
-          ],
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "What is happening to the Indian IT bench? | Explained",
-              "url": "https://www.thehindu.com/business/Industry/what-is-happening-to-the-indian-it-bench-explained/article71536828.ece",
-              "date": "2026-10-02T21:47:55.000Z",
-              "image": "https://th-i.thgim.com/public/incoming/n4oknb/article71538620.ece/alternates/LANDSCAPE_1200/2026-09-10T093612Z_51762436_RC266GAP3YI9_RTRMADP_3_WIPRO-AI.JPG",
-              "summary": "Once a strategic buffer against fluctuating project demand, the IT bench is becoming a more tightly managed pool of talent, shaped by utilisation, changing demand and the growing premium on specialised skills",
-              "summaryV": 3,
-              "kind": "feature"
-            }
-          ],
-          "image": "https://th-i.thgim.com/public/incoming/n4oknb/article71538620.ece/alternates/LANDSCAPE_1200/2026-09-10T093612Z_51762436_RC266GAP3YI9_RTRMADP_3_WIPRO-AI.JPG",
-          "thread": "t1ehfi7c",
-          "priority": 25
         }
       ]
     },
@@ -88206,6 +88351,110 @@
       "id": "manufacturing",
       "name": "Manufacturing",
       "items": [
+        {
+          "id": "s56ac8q",
+          "headline": "Power equipment makers struggle to keep pace with India’s data centre boom",
+          "url": "https://www.livemint.com/technology/power-equipment-makers-struggle-to-keep-pace-with-india-s-data-centre-boom-11796047329350.html",
+          "source": "mint",
+          "date": "2026-12-02T00:30:56.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/HPE-RESULTS--1_1782280445118_1782280457770_cb42ada8-2b64-465f-8244-a133a088d16a_1796125851702_nCvA_bd755f04-b31a-4382-ab9c-d9bc82a0b1da_yd4G.JPG",
+          "why": "Demand for critical power equipment, from transformers to backup generators, is outstripping manufacturing capacity as India's data centre boom continues. The supply crunch is likely to last another two to three years.",
+          "implications": [
+            "Makers of power equipment hold strong demand, but they cannot expand output quickly enough, so buyers may face long waits for the equipment they order.",
+            "Data centre operators may find that equipment availability, rather than land or capital, sets the pace at which they can bring new capacity online."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-02T03:13:08.282Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect is concentrated in the power equipment and data centre industries, with a possible knock-on to the wider grid. It touches no household essential directly."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "The crunch is expected to persist for another two to three years, which is the time new manufacturing capacity takes to come on stream."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Mint report, and the forecast that the crunch will last two to three years is an expectation that is not independently confirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Manufacturing workers",
+                "direction": "up",
+                "what": "demand for factory output",
+                "effect": "Strong orders for transformers and generators may lead equipment makers to expand plants and hire more workers.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Power consumers",
+                "direction": "unclear",
+                "what": "grid equipment availability",
+                "effect": "Utilities compete for similar equipment, so a prolonged shortage could slow grid upgrades, although the effect on consumers has not been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Announcements by equipment makers of new factories or expanded output for transformers and generators",
+                "why": "They would show whether supply is catching up with data centre demand sooner than expected.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Data centres need uninterrupted electricity, so operators install transformers and backup generators. Heavy electrical equipment is built to order and takes time to scale up, because factories need new machinery and skilled workers."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Data centre demand outpaces factories",
+                    "detail": "Demand for transformers, backup generators and other critical power equipment is growing faster than manufacturers can produce it. This leaves orders unfilled.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Shortage expected to last years",
+                    "detail": "The supply crunch is likely to persist for another two to three years, because adding manufacturing capacity takes a long time.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Project timelines and costs come under pressure",
+                    "detail": "Data centre builders and other buyers of the same equipment may face longer delivery times and higher costs, which could slow projects.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "New manufacturing capacity arrives faster than expected, or data centre construction slows enough for equipment supply to catch up with demand."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Power equipment makers struggle to keep pace with India’s data centre boom",
+              "url": "https://www.livemint.com/technology/power-equipment-makers-struggle-to-keep-pace-with-india-s-data-centre-boom-11796047329350.html",
+              "date": "2026-12-02T00:30:56.000Z",
+              "kind": "hard",
+              "summary": "From transformers to backup generators, demand for critical power equipment is outstripping manufacturing capacity, with the supply crunch likely to persist for another two to three years.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/HPE-RESULTS--1_1782280445118_1782280457770_cb42ada8-2b64-465f-8244-a133a088d16a_1796125851702_nCvA_bd755f04-b31a-4382-ab9c-d9bc82a0b1da_yd4G.JPG"
+            }
+          ],
+          "thread": "t1fampgp"
+        },
         {
           "id": "s16gxy4x",
           "headline": "Auto industry posts modest 5% growth as GST-led surge fades",
@@ -117968,203 +118217,96 @@
       "name": "Policy & Governance",
       "items": [
         {
-          "id": "ssrdu3t",
-          "headline": "Over one lakh workers march through Delhi, seek minimum wage of ₹42,000",
-          "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece",
+          "id": "spewgnq",
+          "headline": "Special Parliament session on delimitation: Lok Sabha adjourns for an hour in mark of respect over death of sitting member Abhijit Gangopadhyay",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
           "source": "thehindu",
-          "date": "2026-12-01T17:39:40.000Z",
+          "date": "2026-12-01T05:47:28.000Z",
           "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/myn9hm/article71765706.ece/alternates/LANDSCAPE_1200/CITU%20PROTEST%20DELHI%2024.JPG",
-          "why": "Over one lakh workers marched through Delhi and continue a sit-in at Ramlila Maidan, seeking a minimum wage of ₹42,000 and repeal of the four labour codes. The trade union body CITU is holding talks with three Union Ministries.",
+          "why": "The Lok Sabha passed the Delimitation Bill by 363 votes to 166. The bill would expand the House from 543 to 850 seats, redraw constituencies across India and enable 33% reservation for women, but it still needs Rajya Sabha approval.",
           "implications": [
-            "The workers also want MGNREGA restored and ASHA, anganwadi and mid-day meal workers recognised as formal workers, which would change how millions of scheme workers are paid and classed.",
-            "Any concession on wages or the labour codes would affect employers' compliance obligations and government spending, so the outcome of the talks matters beyond the protesters."
+            "The bill proposes a 50% increase in seats across states, so each state's number of MPs and the boundaries its voters elect them from would be redrawn.",
+            "The bill would enable 33% reservation for women in the Lok Sabha, which would change who can contest a large share of seats once it is in force.",
+            "The Hindu reports that Telangana may lose out, because an earlier assurance under the Andhra Pradesh Reorganisation Act (APRA) would have taken the state's total seats past 225.",
+            "An expert cited by Mint estimates the expansion of Parliament and state assemblies at about ₹215 crore a year, and notes that governments have several ways to finance such spending."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-01T18:31:02.348Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The demands concern wages, worker status and labour rules, which would affect employers' compliance obligations and public spending on scheme workers if accepted, but no change is yet agreed."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Talks with Union Ministries are under way, and any change to wages, labour codes or worker status would need government decisions that usually take months."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The account rests on one outlet, The Hindu, and the turnout figure and demands come from the protesting unions, with no government response reported."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Salaried workers",
-                "direction": "unclear",
-                "what": "minimum wage and worker status",
-                "effect": "Workers' demands for a ₹42,000 minimum wage and formal status for scheme workers would raise pay and protections if accepted, but no agreement has been reported.",
-                "basis": "reported"
-              },
-              {
-                "group": "Government finances",
-                "direction": "up",
-                "what": "wage and scheme costs",
-                "effect": "Higher minimum wages and formal status for ASHA, anganwadi and mid-day meal workers could raise public spending, though the reports give no cost estimate.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "The outcome of the talks between CITU and the three Union Ministries",
-                "why": "It would show whether the government will concede any demand on wages, labour codes or scheme workers.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Whether the sit-in at Ramlila Maidan continues or ends",
-                "why": "It would indicate whether the unions regard their demands as met or are escalating the protest.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India's four labour codes merge a large set of older labour laws on wages, industrial relations, social security and workplace safety. ASHA, anganwadi and mid-day meal workers deliver government schemes and are generally paid honorariums, not regular salaries."
-            ],
-            "terms": [
-              {
-                "term": "four labour codes",
-                "meaning": "Four laws that combine many older labour statutes covering wages, industrial relations, social security and occupational safety, which the unions want repealed."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Mass march and sit-in",
-                    "detail": "Over one lakh workers marched through Delhi and continue to sit in at Ramlila Maidan, demanding a ₹42,000 minimum wage and repeal of the four labour codes.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Talks with Union Ministries",
-                    "detail": "The union body CITU is holding talks with three Union Ministries on demands that include restoring MGNREGA and recognising ASHA, anganwadi and mid-day meal workers as formal workers.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Possible policy concessions",
-                    "detail": "If the government accepts any demand, changes to wages, labour rules or scheme-worker status could raise costs for employers and for public finances.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would not reach workers or employers if the government rejects the demands, or if the talks end without changes to the labour codes, minimum wages or scheme-worker status."
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.63,
-            "lon": 77.24
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Over one lakh workers march through Delhi, seek minimum wage of ₹42,000",
-              "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece",
-              "date": "2026-12-01T17:39:40.000Z",
-              "kind": "hard",
-              "summary": "Protesters continue sit-in at Ramlila Maidan; CITU holds talks with three Union Ministries; workers seek repeal of four labour codes, restoration of MGNREGA, and recognition of ASHA, anganwadi and mid-day meal workers as formal workers",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/myn9hm/article71765706.ece/alternates/LANDSCAPE_1200/CITU%20PROTEST%20DELHI%2024.JPG"
-            }
-          ],
-          "finChecked": true,
-          "thread": "trw7u6"
-        },
-        {
-          "id": "s1k32oax",
-          "headline": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
-          "source": "thehindu",
-          "date": "2026-11-29T06:56:45.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/2kh6ql/article71757137.ece/alternates/LANDSCAPE_1200/PTI08_27_2025_000145B.jpg",
-          "why": "DMK leader M.K. Stalin said on 29 November that his party has no option but to support the Delimitation Bill, after an INDIA bloc delegation failed to dissuade him. The Constitution (132nd Amendment) Bill, 2026 is heading for a vote in Parliament.",
-          "implications": [
-            "The DMK's 22 Lok Sabha and eight Rajya Sabha members are described as crucial for passage, so its decision to back the Bill could greatly improve the government's chances of securing the required majority.",
-            "AIADMK leader Edappadi Palaniswami says the DMK backed the Bill after the Centre accepted its demands. What those demands were has not been reported, and Sharad Pawar has made no commitment either way."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-11-30T00:33:41.350Z",
-            "tier": "quick",
+            "at": "2026-12-02T03:15:37.485Z",
+            "tier": "deep",
             "primary": "policy_tracker",
-            "complement": null,
+            "complement": "scenarios",
             "features": [
               "policy_stage",
               "fast_moving",
               "pending_outcome"
             ],
             "exposure": {
-              "level": "low",
-              "reason": "The reports describe the political contest over the Bill, not its provisions, so any effect on Indians would come indirectly through how states are represented in Parliament rather than through prices, jobs or services."
+              "level": "medium",
+              "reason": "The bill reaches Indians through political representation, constituency boundaries and legislature costs, not through household prices or incomes, so its direct economic effect is limited."
             },
             "horizon": {
-              "value": "now",
-              "reason": "The vote is reported as imminent, with the opposition meeting on 30 November, although any change in seat allocation would follow only after later steps."
+              "value": "years",
+              "reason": "The bill must clear the Rajya Sabha, and constituencies must then be redrawn before any change in seats takes effect."
             },
             "confidence": {
               "level": "medium",
-              "reason": "All reports come from The Hindu, quoting Stalin and Palaniswami on record; the Bill's contents, the vote date and the NCP's position are not confirmed."
+              "reason": "The Hindu and Mint agree on the 363-166 vote and the seat figures, but the Rajya Sabha outcome and the Opposition's claims about blocked votes are unresolved."
             },
-            "outlets": 1,
+            "outlets": 2,
             "affected": [
               {
-                "group": "A named state or region",
-                "direction": "unclear",
-                "what": "Tamil Nadu's parliamentary leverage",
-                "effect": "Tamil Nadu's DMK members are pivotal to the Bill's passage, so their support gives the state's party significant influence, though the Bill's effect on the state's seats is not described.",
+                "group": "Government finances",
+                "direction": "up",
+                "what": "legislature running costs",
+                "effect": "An expert cited by Mint estimates that a Parliament of more than 800 MPs and larger state assemblies would cost about ₹215 crore more each year.",
                 "basis": "reported"
               }
             ],
             "watch": [
               {
-                "what": "The INDIA bloc leaders' morning meeting to assess numbers and finalise strategy against the Bill",
-                "why": "It would show whether the opposition still believes it can block the amendment or is shifting to a damage-limiting approach.",
-                "when": "2026-11-30",
-                "where": ""
+                "what": "Rajya Sabha debate and vote on the Delimitation Bill and the 132nd Constitution Amendment Bill",
+                "why": "Passage in the upper house is required before seats can increase and constituency boundaries can be redrawn.",
+                "when": "2026-12-02",
+                "where": "Rajya Sabha"
               },
               {
-                "what": "The vote on the Constitution (132nd Amendment) Bill, 2026 in the Lok Sabha and Rajya Sabha",
-                "why": "It would show whether the government can assemble the special majority a constitutional amendment requires.",
+                "what": "Opposition action over claims that some MPs were prevented from voting in the Lok Sabha",
+                "why": "A formal challenge could prolong the dispute over how the bill was passed.",
                 "when": "",
-                "where": "Lok Sabha and Rajya Sabha"
+                "where": ""
               }
             ],
             "context": [
-              "Delimitation is the redrawing of constituency boundaries and the allocation of seats among states. It is politically sensitive because states have long disagreed over how population should determine their share of seats in Parliament."
+              "Delimitation sets how many seats each state has and where constituency boundaries lie. Allocation among states has been frozen for decades, partly because southern states fear that population-based redistribution would reduce their relative weight.",
+              "A constitutional amendment needs a special majority in each House of Parliament. Amendments that alter states' representation in Parliament also need ratification by at least half of the state legislatures.",
+              "Parliament earlier passed a law reserving a third of legislative seats for women, but its implementation was tied to a fresh delimitation exercise."
             ],
             "terms": [
               {
                 "term": "Delimitation",
-                "meaning": "The process of redrawing the boundaries of parliamentary and assembly constituencies and deciding how many seats each state gets, usually on the basis of population."
+                "meaning": "The process of fixing how many legislative seats each state gets and redrawing the boundaries of electoral constituencies."
+              },
+              {
+                "term": "two-thirds majority",
+                "meaning": "The special majority of members present and voting that a constitutional amendment must win in each House of Parliament."
+              },
+              {
+                "term": "APRA",
+                "meaning": "The Andhra Pradesh Reorganisation Act, the law that split Andhra Pradesh and created Telangana, including assurances on future assembly seats."
               }
             ],
             "frameworks": {
               "policy_tracker": {
                 "instrument": {
-                  "name": "Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill)",
-                  "issuer": "Government of India (the Centre)",
+                  "name": "Constitution (132nd Amendment) Bill and Delimitation Bill",
+                  "issuer": "Parliament of India",
                   "jurisdiction": "India"
                 },
                 "stages": [
                   {
                     "stage": "draft",
-                    "date": "",
+                    "date": "1 Dec 2026",
                     "status": "current"
                   },
                   {
@@ -118175,13 +118317,231 @@
                 ],
                 "obligations": [
                   {
-                    "who": "Members of the Lok Sabha and Rajya Sabha",
-                    "what": "They must vote on the Bill, and as a constitutional amendment it needs a special majority in each House, which is why the DMK's votes matter.",
+                    "who": "Rajya Sabha",
+                    "what": "The upper house must approve the bills before the strength of the legislatures can rise by 50% and constituency boundaries can be redrawn.",
+                    "from": "2 Dec 2026"
+                  }
+                ],
+                "applies_to_india": "yes",
+                "india_note": "If enacted, the bills would expand the Lok Sabha to 850 seats, redraw constituencies nationwide and enable women's reservation. Some states, such as Telangana, may gain less than earlier assurances implied."
+              },
+              "scenarios": {
+                "question": "Will the Rajya Sabha approve the delimitation and constitutional amendment bills, allowing the seat expansion and redrawing of constituencies to proceed?",
+                "scenarios": [
+                  {
+                    "name": "Rajya Sabha passes bills",
+                    "what": "The upper house approves the bills after its allotted 16 hours of discussion, clearing the way for a larger Lok Sabha and nationwide delimitation.",
+                    "signal": "A recorded Rajya Sabha vote in favour by the required special majority.",
+                    "india_effect": "Work on redrawing constituencies and putting women's reservation into effect could begin, while disputes over individual states' shares, such as Telangana's, may continue."
+                  },
+                  {
+                    "name": "Bills stall in upper house",
+                    "what": "The bills fail to win the required majority in the Rajya Sabha, so the Lok Sabha vote alone does not change the size of the legislatures.",
+                    "signal": "The bills are defeated or deferred in the Rajya Sabha, or Opposition objections prevent a vote.",
+                    "india_effect": "Current seat numbers and constituency boundaries would stay in place, and women's reservation linked to delimitation could be delayed."
+                  }
+                ]
+              }
+            },
+            "reading": [
+              {
+                "headline": "What are the four delimitation models examined by the Justice Kurian Joseph Committee?",
+                "url": "https://www.thehindu.com/news/national/what-are-the-four-delimitation-models-examined-by-the-justice-kurian-joseph-committee/article71763833.ece",
+                "source": "thehindu",
+                "date": "2026-12-01T04:55:35.000Z"
+              },
+              {
+                "headline": "New Bills will expand Presidential electoral college, dilute value of MP-MLA votes",
+                "url": "https://www.thehindu.com/news/national/new-bills-will-expand-presidential-electoral-college-dilute-value-of-mp-mla-votes/article71754699.ece",
+                "source": "thehindu",
+                "date": "2026-11-28T18:01:00.000Z"
+              }
+            ]
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Special Parliament session on delimitation: Lok Sabha adjourns for an hour in mark of respect over death of sitting member Abhijit Gangopadhyay",
+              "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+              "date": "2026-12-01T05:47:28.000Z",
+              "kind": "hard",
+              "summary": "Lok Sabha is slated to vote on the 132nd Constitution Amendment Bill at 4 p.m. today, after 14 hours were allotted for a discussion on the Bills",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://th-i.thgim.com/public/news/national/ctpmm4/article71764055.ece/alternates/LANDSCAPE_1200/LS.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "Delimitation Bill impact on taxpayers: ‘ ₹215 cr annual cost’ — What’ll Parliament with 800+ MPs mean if it becomes law",
+              "url": "https://www.livemint.com/news/india/delimitation-bill-impact-on-taxpayers-215-cr-annual-cost-what-ll-parliament-with-800-mps-mean-if-bill-becomes-law-11796113944389.html",
+              "date": "2026-12-01T09:21:58.000Z",
+              "kind": "feature",
+              "summary": "An expert said that while the expansion of Parliament and State Assemblies would have significant financial implications, “governments have several ways of financing additional expenditure”.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/Delimitation_Bill_1796114325844_bltm_1796114329992_St8q_9932860f-ebd5-4847-b445-cd1a7a0cc593_xj7e.png"
+            },
+            {
+              "source": "mint",
+              "headline": "Delimitation Bill: Passed or not? Check Ayes and Noes, BJP, Congress and NCP (SP) voting results",
+              "url": "https://www.livemint.com/news/india/delimitation-bill-passed-or-not-bjp-congress-ncp-sp-voting-results-party-wise-breakdown-of-ayes-and-noes-11796129265697.html",
+              "date": "2026-12-01T13:19:25.000Z",
+              "kind": "hard",
+              "summary": "The Lok Sabha passed the amended women's reservation and delimitation bill with a 363-166 majority, with one abstention, proposing a 50% increase in seats across states. The bill has not yet passed; a separate vote is required. If enacted, it would enable 33% reservation for women in the House.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/rahulmodi_1796129268114_pQJP_1796129272102_hAUm_420e28fc-d25a-4090-b23a-09d8b17f02e3_2Koy.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "Delimitation Bill passed in Lok Sabha with 363-166 vote",
+              "url": "https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html",
+              "date": "2026-12-01T13:30:14.000Z",
+              "kind": "breaking",
+              "summary": "The bill also needs to be approved by the upper house before the strength of the legislative bodies can be increased by 50% and the boundaries of electoral constituencies redrawn.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/ANI-20230526147-0_1685243351009_1796131768007_dL2Z_c5d2d4d9-46e1-4105-92cf-c0d2433433ab_aZEy.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Telangana likely to end up as loser after passage of Delimitation Bill?",
+              "url": "https://www.thehindu.com/news/national/telangana/telangana-likely-to-end-up-as-loser-after-passage-of-delimitation-bill/article71765003.ece",
+              "date": "2026-12-01T17:09:45.000Z",
+              "kind": "feature",
+              "summary": "Implementation of APRA assurance would have taken total seats past 225",
+              "summaryV": 3
+            },
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bill passes the Lok Sabha test with a 363-166 vote margin",
+              "url": "https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece",
+              "date": "2026-12-02T01:49:00.000Z",
+              "kind": "hard",
+              "summary": "Bill expands Lok Sabha from 543 to 850 seats, paves the way for nationwide delimitation, women’s reservation in legislatures; Opposition says some MPs were “held hostage”, prevented from voting; DMK, NCP (SP) defend vote in favour; cross-voting, absenteeism whittles down Opposition tally",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/vml2kk/article71766702.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000473B.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Special Parliament session on delimitation LIVE: Bill clears Lok Sabha with 363 votes in favour; Rajya Sabha debate today",
+              "url": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+              "date": "2026-12-02T02:08:12.000Z",
+              "kind": "breaking",
+              "summary": "The Bills will now be taken up in the Rajya Sabha, with 16 hours allotted for discussion",
+              "summaryV": 3
+            },
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bill Parliament session: Key developments on Day 2",
+              "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-key-developments-on-day2/article71765138.ece",
+              "date": "2026-12-02T02:58:31.000Z",
+              "kind": "hard",
+              "summary": "The Delimitation Bill was passed in the Lok Sabha with a two-thirds majority: 363 votes in favour and 166 votes against",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/news/national/1re7ij/article71767717.ece/alternates/LANDSCAPE_1200/image%2013.jpeg"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://th-i.thgim.com/public/news/national/ctpmm4/article71764055.ece/alternates/LANDSCAPE_1200/LS.jpg",
+          "thread": "t1mkbsmz"
+        },
+        {
+          "id": "s1k32oax",
+          "headline": "Delimitation Bill: INDIA bloc leaders head to Chennai and Mumbai in last minute effort to convince DMK, NCP",
+          "url": "https://www.thehindu.com/news/national/delimitation-bill-congress-leaders-likely-to-meet-stalin-sharad-pawar-to-seek-support/article71756958.ece",
+          "source": "thehindu",
+          "date": "2026-11-29T06:56:45.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/2kh6ql/article71757137.ece/alternates/LANDSCAPE_1200/PTI08_27_2025_000145B.jpg",
+          "why": "The Lok Sabha passed a delimitation-linked Constitution Amendment Bill by 363 votes to 166, reaching two-thirds with help from cross-voting and absentees. The Bill, tied to women's reservation, now goes to the Rajya Sabha, where DMK support is described as crucial.",
+          "implications": [
+            "DMK president M. K. Stalin said his party had no option but to support the Bill. This undercut the INDIA bloc's attempt to assemble a blocking opposition in Parliament.",
+            "Supporters present the Bill as a step towards implementing the Nari Shakti Vandan Adhiniyam, the women's reservation law. Opponents ask why reservation could not be implemented within Parliament's existing strength."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-02T03:15:37.486Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage",
+              "fast_moving",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The Bill reaches India through how parliamentary seats are allocated and how women's reservation is put into effect. This concerns every voter, but the change works through a slow constitutional process."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "Any change in seats or boundaries would follow enactment and a later delimitation exercise, so voters would feel it in future elections rather than within weeks."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "All the reports come from The Hindu, which gives the vote count; the Bill's full text and the Rajya Sabha outcome are not yet reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "mixed",
+                "what": "Assam's delimitation dispute",
+                "effect": "Assam's first delimitation in roughly 37 years is cited by the opposition as gerrymandering. The state government calls it a correction of decades of imbalance.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Rajya Sabha vote on the delimitation-linked Constitution Amendment Bill, including how the DMK's eight members vote",
+                "why": "It would show whether the Bill clears the second House and can proceed towards becoming law.",
+                "when": "",
+                "where": "Rajya Sabha Secretariat"
+              }
+            ],
+            "context": [
+              "Delimitation redraws constituency boundaries and distributes seats. Earlier exercises used population as the basis, which is why states that slowed population growth have worried about losing influence.",
+              "A Constitution amendment needs a special majority in each House of Parliament, so the Rajya Sabha vote is a separate hurdle."
+            ],
+            "terms": [
+              {
+                "term": "delimitation",
+                "meaning": "Delimitation is the process of redrawing the boundaries of electoral constituencies and deciding how many seats each state or region gets in the legislature."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Delimitation-linked Constitution Amendment Bill",
+                  "issuer": "Union Government, through Parliament",
+                  "jurisdiction": "India"
+                },
+                "stages": [
+                  {
+                    "stage": "draft",
+                    "date": "2026-12-01",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [
+                  {
+                    "who": "Rajya Sabha members",
+                    "what": "They must vote on the Bill after its Lok Sabha passage. The DMK's eight members in the House are described as crucial to its passage.",
                     "from": ""
                   }
                 ],
                 "applies_to_india": "yes",
-                "india_note": "The Bill is a constitutional amendment on delimitation, so it concerns how seats are shared among Indian states. Its detailed provisions are not described in the reports."
+                "india_note": "The Bill concerns how seats in Parliament are allocated and is linked to implementing women's reservation. If enacted, it could change the weight of states and of women in India's legislatures."
               }
             }
           },
@@ -118300,10 +118660,170 @@
               "summary": "BJP national media convenor Ashish Usha Agarwal said the passage of the delimitation-linked Bill in the Lok Sabha was a step toward the effective implementation of the ‘Nari Shakti Vandan Adhiniyam’",
               "summaryV": 3,
               "image": "https://th-i.thgim.com/public/incoming/7tnlx9/article71766546.ece/alternates/LANDSCAPE_1200/20261201656L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bill: BJP hails it as historic, Congress calls passage setback to democracy",
+              "url": "https://www.thehindu.com/news/national/karnataka/delimitation-bill-bjp-hails-it-as-historic-congress-calls-passage-setback-to-democracy/article71766155.ece",
+              "date": "2026-12-01T19:29:43.000Z",
+              "kind": "hard",
+              "summary": "Siddaramaiah questions why women’s reservation could not be implemented within existing strength of Parliament; Ashok argues the two moves address two important democratic imperatives",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/2g4dha/article71766736.ece/alternates/LANDSCAPE_1200/DSC_5512.JPEG"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Women’s reservation will make Indian democracy more representative, says Minister",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/womens-reservation-will-make-indian-democracy-more-representative-says-minister/article71766115.ece",
+              "date": "2026-12-01T19:46:57.000Z",
+              "kind": "hard",
+              "ogTried": true,
+              "descTried": true,
+              "summary": "Women's reservation bills praised as a historic step to enhance female representation and empower women in India's democracy.",
+              "summaryV": 3,
+              "image": "https://www.thehindu.com/theme/images/og-image.png"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Delimitation Bills: Cross-voting, absentees help Govt. reach two-thirds majority",
+              "url": "https://www.thehindu.com/news/national/delimitation-bills-cross-voting-absentees-help-govt-reach-two-thirds-majority/article71766595.ece",
+              "date": "2026-12-01T20:25:46.000Z",
+              "kind": "hard",
+              "summary": "The effective strength in the Lok Sabha was 539 after the demise of BJP MP from West Bengal Abhijit Gangopadhyay. Of these MPs, 530 members voted, excluding the Speaker, and 363 MPs were in favour of the Bill, while 166 opposed it with one abstention from AIMIM chief Asaduddin Owaisi",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/hsoro2/article71766764.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000425B.jpg"
             }
           ],
           "finChecked": true,
           "thread": "t1mkbsmz"
+        },
+        {
+          "id": "ssrdu3t",
+          "headline": "Over one lakh workers march through Delhi, seek minimum wage of ₹42,000",
+          "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece",
+          "source": "thehindu",
+          "date": "2026-12-01T17:39:40.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/myn9hm/article71765706.ece/alternates/LANDSCAPE_1200/CITU%20PROTEST%20DELHI%2024.JPG",
+          "why": "Over one lakh workers marched through Delhi and continue a sit-in at Ramlila Maidan, seeking a minimum wage of ₹42,000 and repeal of the four labour codes. The trade union body CITU is holding talks with three Union Ministries.",
+          "implications": [
+            "The workers also want MGNREGA restored and ASHA, anganwadi and mid-day meal workers recognised as formal workers, which would change how millions of scheme workers are paid and classed.",
+            "Any concession on wages or the labour codes would affect employers' compliance obligations and government spending, so the outcome of the talks matters beyond the protesters."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-01T18:31:02.348Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The demands concern wages, worker status and labour rules, which would affect employers' compliance obligations and public spending on scheme workers if accepted, but no change is yet agreed."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Talks with Union Ministries are under way, and any change to wages, labour codes or worker status would need government decisions that usually take months."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The account rests on one outlet, The Hindu, and the turnout figure and demands come from the protesting unions, with no government response reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Salaried workers",
+                "direction": "unclear",
+                "what": "minimum wage and worker status",
+                "effect": "Workers' demands for a ₹42,000 minimum wage and formal status for scheme workers would raise pay and protections if accepted, but no agreement has been reported.",
+                "basis": "reported"
+              },
+              {
+                "group": "Government finances",
+                "direction": "up",
+                "what": "wage and scheme costs",
+                "effect": "Higher minimum wages and formal status for ASHA, anganwadi and mid-day meal workers could raise public spending, though the reports give no cost estimate.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The outcome of the talks between CITU and the three Union Ministries",
+                "why": "It would show whether the government will concede any demand on wages, labour codes or scheme workers.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Whether the sit-in at Ramlila Maidan continues or ends",
+                "why": "It would indicate whether the unions regard their demands as met or are escalating the protest.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India's four labour codes merge a large set of older labour laws on wages, industrial relations, social security and workplace safety. ASHA, anganwadi and mid-day meal workers deliver government schemes and are generally paid honorariums, not regular salaries."
+            ],
+            "terms": [
+              {
+                "term": "four labour codes",
+                "meaning": "Four laws that combine many older labour statutes covering wages, industrial relations, social security and occupational safety, which the unions want repealed."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Mass march and sit-in",
+                    "detail": "Over one lakh workers marched through Delhi and continue to sit in at Ramlila Maidan, demanding a ₹42,000 minimum wage and repeal of the four labour codes.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Talks with Union Ministries",
+                    "detail": "The union body CITU is holding talks with three Union Ministries on demands that include restoring MGNREGA and recognising ASHA, anganwadi and mid-day meal workers as formal workers.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Possible policy concessions",
+                    "detail": "If the government accepts any demand, changes to wages, labour rules or scheme-worker status could raise costs for employers and for public finances.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach workers or employers if the government rejects the demands, or if the talks end without changes to the labour codes, minimum wages or scheme-worker status."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.63,
+            "lon": 77.24
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Over one lakh workers march through Delhi, seek minimum wage of ₹42,000",
+              "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece",
+              "date": "2026-12-01T17:39:40.000Z",
+              "kind": "hard",
+              "summary": "Protesters continue sit-in at Ramlila Maidan; CITU holds talks with three Union Ministries; workers seek repeal of four labour codes, restoration of MGNREGA, and recognition of ASHA, anganwadi and mid-day meal workers as formal workers",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/myn9hm/article71765706.ece/alternates/LANDSCAPE_1200/CITU%20PROTEST%20DELHI%2024.JPG"
+            },
+            {
+              "source": "thehindu",
+              "headline": "2,500 km, 35 hours and a fight for dignity: Workers from across India bring their struggles to Delhi’s streets",
+              "url": "https://www.thehindu.com/news/cities/Delhi/2500-km-35-hours-and-a-fight-for-dignity-workers-from-across-india-bring-their-struggles-to-delhis-streets/article71766124.ece",
+              "date": "2026-12-01T18:30:33.000Z",
+              "kind": "hard",
+              "summary": "From Anganwadi workers earning ₹12,500 a month to construction and gig workers demanding safety and social security, over one lakh protesters from across India take their fight to the Capital",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/y6f5et/article71766112.ece/alternates/LANDSCAPE_1200/Karnataka%20workers%20.jpeg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "trw7u6"
         },
         {
           "id": "s8aqdz9",
@@ -118407,161 +118927,6 @@
           ],
           "finChecked": true,
           "thread": "twta9jl"
-        },
-        {
-          "id": "spewgnq",
-          "headline": "Special Parliament session on delimitation: Lok Sabha adjourns for an hour in mark of respect over death of sitting member Abhijit Gangopadhyay",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-          "source": "thehindu",
-          "date": "2026-12-01T05:47:28.000Z",
-          "relevance": "medium",
-          "why": "Lok Sabha is due to vote at 4 p.m. on 1 December on the 132nd Constitution Amendment Bill during a special session on delimitation, after 14 hours of debate were allotted. The sitting began with an adjournment of an hour.",
-          "implications": [
-            "A Constitution amendment on delimitation could affect how parliamentary seats and constituencies are shared among states, which is why the vote matters to voters across India.",
-            "The House paused for an hour in respect for sitting member Abhijit Gangopadhyay, who has died, so the debate and vote may have started later than planned."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-01T06:09:24.443Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports describe no direct channel to household costs, jobs or travel. Any effect would come later through political representation, and the contents of the bill are not described."
-            },
-            "horizon": {
-              "value": "years",
-              "reason": "Even if the bill passes, redrawing constituencies is a lengthy process, and no timetable for it is given."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, The Hindu, with no named official quoted, and the bill's provisions and the outcome of the vote are not yet known."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "A named state or region",
-                "direction": "unclear",
-                "what": "parliamentary representation",
-                "effect": "States and regions could see a change in their weight in Lok Sabha if the bill alters delimitation, but the reports do not describe its provisions or name affected states.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "The outcome of the Lok Sabha vote on the 132nd Constitution Amendment Bill",
-                "why": "It would show whether the bill secures the support needed to move on to the next stage.",
-                "when": "2026-12-01",
-                "where": "Lok Sabha Secretariat"
-              }
-            ],
-            "context": [
-              "Delimitation is the process of redrawing constituency boundaries and the number of seats, and a constitutional amendment normally needs a special majority in both Houses of Parliament."
-            ],
-            "terms": [
-              {
-                "term": "delimitation",
-                "meaning": "The redrawing of constituency boundaries and, in some cases, the allocation of seats in Parliament and state assemblies among regions."
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "132nd Constitution Amendment Bill",
-                  "issuer": "Parliament of India (Lok Sabha)",
-                  "jurisdiction": "India"
-                },
-                "stages": [
-                  {
-                    "stage": "draft",
-                    "date": "2026-12-01",
-                    "status": "current"
-                  },
-                  {
-                    "stage": "adopted",
-                    "date": "",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "Members of Lok Sabha",
-                    "what": "They must vote on the bill at 4 p.m. after the 14 hours allotted for discussion on the Bills.",
-                    "from": "2026-12-01"
-                  }
-                ],
-                "applies_to_india": "yes",
-                "india_note": "Delimitation concerns how constituencies and seats are drawn, which affects representation for voters and states across India. What this bill specifically changes has not been reported."
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Special Parliament session on delimitation: Lok Sabha adjourns for an hour in mark of respect over death of sitting member Abhijit Gangopadhyay",
-              "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-              "date": "2026-12-01T05:47:28.000Z",
-              "kind": "hard",
-              "summary": "Lok Sabha is slated to vote on the 132nd Constitution Amendment Bill at 4 p.m. today, after 14 hours were allotted for a discussion on the Bills",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://th-i.thgim.com/public/news/national/ctpmm4/article71764055.ece/alternates/LANDSCAPE_1200/LS.jpg"
-            },
-            {
-              "source": "mint",
-              "headline": "Delimitation Bill impact on taxpayers: ‘ ₹215 cr annual cost’ — What’ll Parliament with 800+ MPs mean if it becomes law",
-              "url": "https://www.livemint.com/news/india/delimitation-bill-impact-on-taxpayers-215-cr-annual-cost-what-ll-parliament-with-800-mps-mean-if-bill-becomes-law-11796113944389.html",
-              "date": "2026-12-01T09:21:58.000Z",
-              "kind": "feature",
-              "summary": "An expert said that while the expansion of Parliament and State Assemblies would have significant financial implications, “governments have several ways of financing additional expenditure”.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/Delimitation_Bill_1796114325844_bltm_1796114329992_St8q_9932860f-ebd5-4847-b445-cd1a7a0cc593_xj7e.png"
-            },
-            {
-              "source": "mint",
-              "headline": "Delimitation Bill: Passed or not? Check Ayes and Noes, BJP, Congress and NCP (SP) voting results",
-              "url": "https://www.livemint.com/news/india/delimitation-bill-passed-or-not-bjp-congress-ncp-sp-voting-results-party-wise-breakdown-of-ayes-and-noes-11796129265697.html",
-              "date": "2026-12-01T13:19:25.000Z",
-              "kind": "hard",
-              "summary": "The Lok Sabha passed the amended women's reservation and delimitation bill with a 363-166 majority, with one abstention, proposing a 50% increase in seats across states. The bill has not yet passed; a separate vote is required. If enacted, it would enable 33% reservation for women in the House.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/rahulmodi_1796129268114_pQJP_1796129272102_hAUm_420e28fc-d25a-4090-b23a-09d8b17f02e3_2Koy.jpg"
-            },
-            {
-              "source": "mint",
-              "headline": "Delimitation Bill passed in Lok Sabha with 363-166 vote",
-              "url": "https://www.livemint.com/news/india/delimitation-bill-passed-lok-sabha-11796131645193.html",
-              "date": "2026-12-01T13:30:14.000Z",
-              "kind": "breaking",
-              "summary": "The bill also needs to be approved by the upper house before the strength of the legislative bodies can be increased by 50% and the boundaries of electoral constituencies redrawn.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/01/1600x900/logo/ANI-20230526147-0_1685243351009_1796131768007_dL2Z_c5d2d4d9-46e1-4105-92cf-c0d2433433ab_aZEy.jpg"
-            },
-            {
-              "source": "thehindu",
-              "headline": "Telangana likely to end up as loser after passage of Delimitation Bill?",
-              "url": "https://www.thehindu.com/news/national/telangana/telangana-likely-to-end-up-as-loser-after-passage-of-delimitation-bill/article71765003.ece",
-              "date": "2026-12-01T17:09:45.000Z",
-              "kind": "feature",
-              "summary": "Implementation of APRA assurance would have taken total seats past 225",
-              "summaryV": 3
-            }
-          ],
-          "finChecked": true,
-          "image": "https://th-i.thgim.com/public/news/national/ctpmm4/article71764055.ece/alternates/LANDSCAPE_1200/LS.jpg",
-          "thread": "t1mkbsmz"
         },
         {
           "id": "s10qjqs5",
@@ -148445,14 +148810,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 152,
-      "kept": 28,
+      "judged": 67,
+      "kept": 10,
       "guarded": 0
     },
     "health": {
-      "day": "2026-12-01",
-      "newStories24h": 24,
-      "keepRate2d": 0.19
+      "day": "2026-12-02",
+      "newStories24h": 25,
+      "keepRate2d": 0.183
     },
     "wars": {
       "linked": 0,
@@ -148465,30 +148830,30 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-01T06:13:22.532Z",
+      "since": "2026-12-01T18:31:54.766Z",
       "counts": {
         "section": 1
       },
       "examples": {
         "section": [
-          "Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls"
+          "Tamil Nadu can lead States in local body audits"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 4
+      "checked": 1
     },
-    "analysed": 152,
-    "added": 17,
-    "merged": 11,
-    "rejected": 124,
+    "analysed": 67,
+    "added": 2,
+    "merged": 8,
+    "rejected": 57,
     "failedBatches": 0,
     "feeds": {
       "thehindu": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 351
+        "items": 350
       },
       "mint": {
         "feedsOk": 6,
@@ -148502,18 +148867,18 @@
       }
     },
     "shareImages": {
-      "tried": 0,
-      "found": 0,
-      "summaries": 0
+      "tried": 1,
+      "found": 1,
+      "summaries": 1
     },
     "threads": {
-      "assigned": 17,
-      "created": 11,
+      "assigned": 2,
+      "created": 0,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 0,
-      "due": 6
+      "written": 8,
+      "due": 8
     },
     "kinds": {
       "labelled": 0,
@@ -148521,87 +148886,71 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 0,
-      "waiting": 4,
-      "failedBatches": 0,
-      "budgetStopped": true
+      "done": 4,
+      "waiting": 0,
+      "failedBatches": 0
     },
     "stats": {
-      "searched": 5,
+      "searched": 1,
       "found": 0,
-      "reused": 2,
-      "none": 3,
+      "reused": 0,
+      "none": 1,
       "failed": 0,
-      "proposed": 3,
-      "droppedPoints": 3,
-      "pagesFetched": 2,
+      "proposed": 8,
+      "droppedPoints": 8,
+      "pagesFetched": 0,
       "samples": [
         {
-          "headline": "Diesel consumption falls 3.2% in November; petrol demand rises 9.7%",
-          "result": "none",
-          "proposed": 0,
-          "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Morocco fertilizer supplies to India fall as West Asia turmoil disrupts producti",
-          "result": "nothing",
-          "proposed": 0,
-          "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "UPI transactions ease from festive high to ₹31.13 lakh crore in November",
+          "headline": "Private capex gathers steam as govt takes foot off the pedal",
           "result": "no figure found on an official page",
-          "proposed": 3,
+          "proposed": 8,
           "checked": 0,
           "pagesFetched": 0
-        },
-        {
-          "headline": "Indian factories shift gear as orders surge and hiring picks up pace: PMI Manufa",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "Samsung, Motorola, OnePlus and Poco hike smartphone prices by up to ₹10,000",
-          "result": "reused saved series"
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 19,
-        "inputTokens": 85048,
-        "outputTokens": 27899,
-        "cost": 0.0225
+        "calls": 7,
+        "inputTokens": 33464,
+        "outputTokens": 14006,
+        "cost": 0.0103
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 7,
-        "inputTokens": 22056,
-        "outputTokens": 30101,
-        "cost": 0.345
+        "calls": 2,
+        "inputTokens": 7246,
+        "outputTokens": 7480,
+        "cost": 0.0893
       },
       "stats": {
         "model": "claude-sonnet-5-5",
-        "calls": 3,
-        "inputTokens": 314452,
-        "outputTokens": 3209,
-        "searches": 6,
-        "fetches": 9,
-        "cost": 0.721
+        "calls": 1,
+        "inputTokens": 124615,
+        "outputTokens": 1179,
+        "searches": 2,
+        "fetches": 2,
+        "cost": 0.281
+      },
+      "analysis": {
+        "model": "claude-opus-5-5",
+        "calls": 1,
+        "inputTokens": 5551,
+        "outputTokens": 9511,
+        "cost": 0.2124
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 11279,
-        "outputTokens": 512,
-        "cost": 0.0277
+        "calls": 9,
+        "inputTokens": 17519,
+        "outputTokens": 5095,
+        "cost": 0.086
       }
     },
     "spend": {
-      "thisDesk": 1.1162,
-      "today": 4.6873,
+      "thisDesk": 0.6791,
+      "today": 1.3646,
       "cap": 6
     }
   },
