@@ -2,12 +2,190 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-05T18:15:04.373Z",
+  "updatedAt": "2026-12-06T00:21:45.192Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s1yaxsej",
+          "headline": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+          "source": "aljazeera",
+          "date": "2026-12-05T23:34:18.000Z",
+          "relevance": "medium",
+          "why": "Iran says five oil tankers caught fire in the Strait of Hormuz, and its Revolutionary Guard naval forces describe them as carrying crude illicitly on unauthorised routes. The strait is a key passage for crude oil that India imports.",
+          "implications": [
+            "The cause of the fires and the extent of the damage have not been confirmed, so the effect on tanker traffic is uncertain. Any disruption could raise freight and insurance costs for cargoes bound for India.",
+            "If supply through the strait were to tighten, higher global crude prices could raise Indian refiners' costs, which can feed through to petrol and diesel prices over time."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T00:18:03.273Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Crude oil is a top Indian import and the base for petrol and diesel, and the strait is a route for Gulf supplies. No halt to shipping has yet been reported."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Any effect on freight, insurance and crude prices would depend on whether shipping through the strait is actually disrupted in the coming days and weeks."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single early Al Jazeera report citing Iran's Revolutionary Guard, a party to the matter, and the cause and damage are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "fuel price pressure",
+                "effect": "If crude supplies through the strait were disrupted, higher import costs could eventually feed through to petrol and diesel prices, but no disruption has been reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "shipping and insurance costs",
+                "effect": "Tanker incidents in the strait could raise insurance and freight charges for cargoes passing through it, which importers would have to absorb or pass on.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Independent confirmation of the fires, the damage and whether tanker traffic through the Strait of Hormuz continues normally",
+                "why": "It would show whether this is an isolated incident or a disruption to a major crude route.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share of Gulf supplies to Asia travels through the narrow Strait of Hormuz.",
+              "Incidents involving tankers in busy sea lanes often raise insurance premiums and freight rates, even when ships keep moving."
+            ],
+            "terms": [
+              {
+                "term": "IRGC",
+                "meaning": "The Islamic Revolutionary Guard Corps is a branch of Iran's armed forces, separate from the regular army, with its own naval force that operates in the Gulf."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Strait of Hormuz",
+                  "type": "strait",
+                  "status": "unknown",
+                  "as_of": "5 Dec 2026"
+                },
+                "cause": {
+                  "text": "The cause of the fires has not been reported; Iran's Revolutionary Guard naval forces say the vessels were carrying crude oil illicitly and using unauthorised routes.",
+                  "status": "claimed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "Crude oil from Gulf producers passes through the strait on its way to Indian refineries, so any lasting disruption could affect India's fuel supply chain.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "LNG",
+                    "india_link": "Liquefied natural gas from Gulf suppliers also moves through the strait, and India's power, fertiliser and city gas users depend on those imports.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Strait of Hormuz",
+            "country": "Iran",
+            "lat": 26.6,
+            "lon": 56.3
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+              "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+              "date": "2026-12-05T23:34:18.000Z",
+              "kind": "breaking",
+              "summary": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-06T00:18:04.796Z",
+            "series": [
+              {
+                "title": "Oil flows through Strait of Hormuz, by quarter",
+                "unit": "million barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 20.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 21,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 21.3,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 21.6,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "1Q26",
+                    "value": 14.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "The series tracks oil flows through the Strait of Hormuz itself, the same passage and commodity at the centre of the tanker fire story.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              }
+            ]
+          },
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440",
+          "thread": "tevcnqh"
+        },
         {
           "id": "s19rmsl2",
           "headline": "US F-16 fighter jet goes down near Strait of Hormuz",
@@ -15,152 +193,193 @@
           "source": "dw",
           "date": "2026-12-05T00:33:00.000Z",
           "relevance": "medium",
-          "why": "A US F-16 fighter jet went down near the Strait of Hormuz, and its pilot was rescued. The cause is still unknown. The incident matters to India because much of its imported oil and gas passes through this waterway during the US–Iran war.",
+          "why": "A US F-16 crashed near the Strait of Hormuz on Friday. Iran's military first claimed it shot the jet down, then blamed friendly fire. The incident matters to India because the strait is a main route for its oil and gas imports.",
           "implications": [
-            "If investigators find the jet was shot down, it would show that Iranian forces can still hit US aircraft over the strait, which could make tanker operators more cautious about the route.",
-            "If investigators find a mechanical fault, the incident adds little new military pressure, although it still shows US aircraft operating close to a waterway that is critical for energy supplies.",
-            "The pilot ejected near the coast of Oman and was recovered by a US drone boat, which places the incident close to busy shipping lanes that serve Indian importers.",
-            "Until the cause is established, uncertainty about safety in the strait could weigh on shipping insurance costs and freight rates for cargoes bound for India."
+            "Iran's military has moved from claiming a shootdown to blaming friendly fire. Because it is no longer taking credit for an attack, the immediate pressure for a US military response may ease.",
+            "At least 82 US aircraft, mostly drones, have been lost or damaged since the US-Israel war on Iran began in February. Military activity around the Gulf therefore remains intense.",
+            "Repeated military incidents near the strait could raise war-risk insurance premiums and freight rates for tankers. Indian refiners and gas importers may eventually pass these costs on.",
+            "Every account of the cause comes from Iran's military, and no US statement on the cause has been reported, so the explanation of the crash could still change."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-05T08:06:41.603Z",
+            "at": "2026-12-06T00:21:20.707Z",
             "tier": "deep",
-            "primary": "escalation",
-            "complement": "scenarios",
+            "primary": "conflicting",
+            "complement": "impact_chain",
             "features": [
+              "conflict",
               "armed_conflict",
-              "fast_moving",
-              "pending_outcome"
+              "fast_moving"
             ],
             "exposure": {
               "level": "medium",
-              "reason": "India's exposure runs through oil, LPG and shipping via the Strait of Hormuz. This incident has not been linked to any new disruption of that traffic, so its added effect is limited unless a shoot-down is confirmed."
+              "reason": "The incident reaches India only through the possible effect of military activity on shipping through Hormuz, which carries much of India's oil and gas. No disruption to tanker traffic has been reported."
             },
             "horizon": {
               "value": "weeks",
-              "reason": "Any effect on India depends on what the investigation into the crash finds, and the time that will take has not been reported."
+              "reason": "Any effect depends on whether insurers and ship operators change prices or routes in the coming weeks after this and similar incidents."
             },
             "confidence": {
               "level": "medium",
-              "reason": "Seven outlets and President Trump confirm the crash and the rescue, but this is an early report and the central question of whether the jet was shot down is unresolved."
+              "reason": "Several outlets agree that the jet crashed, but the friendly-fire cause rests on Iran's military, and the pilot's rescue rests on Trump's account via France 24."
             },
-            "outlets": 7,
+            "outlets": 9,
             "affected": [
               {
                 "group": "Fuel & LPG users",
                 "direction": "unclear",
-                "what": "fuel and cooking gas prices",
-                "effect": "A confirmed shoot-down could raise perceived risk in the strait, which may push up crude and LPG import costs that can eventually reach Indian consumers.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "regional safety concerns",
-                "effect": "Military incidents near Oman and the Gulf could add to anxiety among Indian workers in the region and their families at home.",
+                "what": "fuel and cooking-gas costs",
+                "effect": "If incidents near Hormuz raise shipping and insurance costs for Gulf cargoes, the cost of importing fuel and LPG into India could rise, although retail prices are often administered.",
                 "basis": "inferred"
               },
               {
                 "group": "Importers & traders",
+                "direction": "up",
+                "what": "shipping and insurance costs",
+                "effect": "Indian importers moving goods through the Gulf could face higher freight and war-risk insurance charges if military incidents make carriers more cautious about the strait.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
                 "direction": "unclear",
-                "what": "freight and insurance costs",
-                "effect": "Uncertainty over the crash's cause may keep shipping insurance and freight rates elevated for cargoes moving through the strait to Indian ports.",
+                "what": "oil import bill",
+                "effect": "Higher landed costs for Gulf crude and gas could enlarge India's import bill and add pressure on fuel subsidies or taxes if shipping risks rise.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "The US military announces whether the F-16 was downed by enemy fire or by mechanical failure",
-                "why": "It would show whether Iranian forces are still able to strike US aircraft over a key energy route.",
-                "when": "",
-                "where": "US Department of Defense"
-              },
-              {
-                "what": "Iran claims or denies responsibility for bringing down the US jet",
-                "why": "A claim of responsibility would signal intent to keep contesting US operations near the strait.",
+                "what": "A US military statement on what caused the F-16 to crash",
+                "why": "It would confirm or contradict Iran's friendly-fire account and show whether either side treats the crash as hostile action.",
                 "when": "",
                 "where": ""
               },
               {
-                "what": "Tanker traffic and war-risk insurance premiums for the Strait of Hormuz change noticeably",
-                "why": "Changes would show whether shipping markets see the incident as raising the risk to energy cargoes headed for India.",
+                "what": "Changes in tanker traffic or war-risk insurance premiums for ships crossing the Strait of Hormuz",
+                "why": "It would show whether military incidents are raising the cost of moving Gulf oil and gas to India.",
                 "when": "",
                 "where": ""
+              },
+              {
+                "what": "Further reports of US aircraft lost or damaged near Iran",
+                "why": "A rising count would signal more intense military activity close to a shipping lane vital to India.",
+                "when": "",
+                "where": "Khatam al-Anbiya Central Headquarters"
               }
             ],
             "context": [
-              "The Strait of Hormuz is the narrow channel linking the Persian Gulf to the open sea, and a large share of the world's seaborne crude oil and liquefied gas passes through it.",
-              "India imports most of the crude oil it uses and much of its liquefied petroleum gas (LPG), and a significant portion of both comes from Gulf producers whose exports use the strait.",
-              "The Gulf states host a large Indian workforce whose earnings sent home support many households, so insecurity in the region also concerns families in states such as Kerala."
+              "The Strait of Hormuz is a narrow channel between Iran and Oman. A large share of the world's seaborne oil, and much of the Gulf's gas exports, pass through it.",
+              "India imports most of the crude oil it refines and a large share of its liquefied petroleum gas (LPG). Much of that supply comes from Gulf producers whose cargoes must cross the strait.",
+              "Analysts describe the wider US-Iran confrontation as an unstable 'no war, no peace' deadlock. Commercial ship operators crossing the strait have taken visible precautions, such as signalling their crew's nationality, to avoid being targeted."
             ],
             "terms": [
               {
-                "term": "Strait of Hormuz",
-                "meaning": "A narrow sea passage between Iran and Oman that connects Gulf oil and gas producers to world markets."
+                "term": "friendly fire",
+                "meaning": "Fire from a country's own forces or allies that mistakenly hits its own troops, ships or aircraft."
               },
               {
-                "term": "drone boat",
-                "meaning": "A vessel operated remotely or autonomously, without a crew on board, used here to reach and recover the pilot."
+                "term": "Khatam al-Anbiya Central Headquarters",
+                "meaning": "Iran's main military command, which coordinates the country's armed forces during operations."
               },
               {
                 "term": "F-16",
-                "meaning": "A single-seat fighter jet widely used by the United States Air Force for combat missions."
+                "meaning": "A single-engine US-made fighter jet widely used by the US Air Force and allied air forces."
               }
             ],
             "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "A US F-16 went down near the Strait of Hormuz and its pilot was rescued, but officials have not established whether hostile fire or a technical fault caused the crash.",
-                "evidence": "The cause of the crash is unknown, and no new attack on critical infrastructure or escalation to full-scale war is reported. The war therefore remains at the rung set on 20 October 2026.",
-                "next_signals": [
+              "conflicting": {
+                "disputed": {
+                  "item": "cause of the US F-16 crash",
+                  "unit": "cause"
+                },
+                "accounts": [
                   {
-                    "rung": 7,
-                    "signal": "The United States or Iran launches a full-scale military campaign, such as a ground invasion or a declared all-out offensive against the other's territory."
+                    "outlet": "Al Jazeera",
+                    "value": "conflicting reports on how the jet went down",
+                    "origin": "unspecified reports",
+                    "time": "5 Dec 2026"
                   },
                   {
-                    "rung": 5,
-                    "signal": "Iranian attacks on third countries and on shipping in the Strait of Hormuz stop, while strikes between the two parties continue."
+                    "outlet": "France 24",
+                    "value": "shot down by Iran's military",
+                    "origin": "Iran's military (initial claim)",
+                    "time": "initially"
+                  },
+                  {
+                    "outlet": "France 24",
+                    "value": "mistakenly shot down by another US F-16",
+                    "origin": "Iran's military headquarters",
+                    "time": "Saturday"
+                  },
+                  {
+                    "outlet": "ABC News",
+                    "value": "mistakenly shot down by another US jet",
+                    "origin": "Iran",
+                    "time": "5 Dec 2026"
+                  },
+                  {
+                    "outlet": "Africanews",
+                    "value": "caused by friendly fire",
+                    "origin": "Khatam al-Anbiya Central Headquarters",
+                    "time": "Saturday"
                   }
                 ],
-                "india_channels": [
-                  "oil",
-                  "shipping",
-                  "remittances",
-                  "diaspora safety",
-                  "flights"
+                "agreed": [
+                  "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday.",
+                  "Iran's military now says the jet was brought down by fire from another US aircraft."
                 ],
-                "conflict": "w1ye2krf",
-                "applied": "none",
-                "from": 6
+                "explanations": [
+                  {
+                    "type": "different time",
+                    "note": "Iran's military changed its account between its initial claim and its Saturday statement, so earlier and later reports reflect different stages of its position."
+                  },
+                  {
+                    "type": "different source",
+                    "note": "Every account of the cause comes from Iran's military. No US statement on the cause has been reported, so there is no independent confirmation."
+                  }
+                ],
+                "status": "unresolved"
               },
-              "scenarios": {
-                "question": "Was the US F-16 that went down near the Strait of Hormuz shot down by enemy fire, or did it suffer a mechanical failure?",
-                "scenarios": [
+              "impact_chain": {
+                "chain": [
                   {
-                    "name": "Shot down by enemy fire",
-                    "what": "Investigators conclude that hostile fire brought down the jet, confirming that forces in the area can still hit US aircraft over the strait.",
-                    "signal": "US officials publicly attribute the loss to enemy action, or Iran credibly claims responsibility for downing the jet.",
-                    "india_effect": "Shipping and insurance markets could treat the strait as riskier, which may raise the cost of crude and LPG imports for India and add to concern for Indians in the Gulf."
+                    "step": "F-16 crashes near Strait of Hormuz",
+                    "detail": "A US F-16 went down near the strait on Friday. Iran's military first claimed it, then blamed friendly fire, adding to military activity along a vital shipping lane.",
+                    "basis": "reported"
                   },
                   {
-                    "name": "Mechanical failure",
-                    "what": "Investigators find that a technical malfunction caused the crash, and no hostile action was involved.",
-                    "signal": "US officials announce that the crash resulted from a mechanical or technical problem with the aircraft.",
-                    "india_effect": "The incident would add little to existing war risks, and India's exposure would continue to depend on the wider state of the conflict around the strait."
+                    "step": "War keeps taking a toll on aircraft",
+                    "detail": "At least 82 US aircraft, mostly drones, have been lost or damaged since the US-Israel war on Iran began in February. This points to sustained operations near the Gulf.",
+                    "basis": "reported"
                   },
                   {
-                    "name": "Cause remains unresolved",
-                    "what": "The investigation continues for an extended period without a public finding, leaving the incident ambiguous.",
-                    "signal": "Officials keep saying the cause is unknown, and no party claims responsibility.",
-                    "india_effect": "Lingering uncertainty may keep risk perceptions around the strait elevated, which could keep freight and insurance costs for Indian energy imports high."
+                    "step": "Shipping risk around Hormuz may rise",
+                    "detail": "Repeated military incidents near the strait could lead insurers and ship operators to charge more or move more cautiously, raising the cost of carrying Gulf crude and gas.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Costs could reach Indian importers",
+                    "detail": "Higher freight and insurance costs could raise the landed price of crude oil and LPG for Indian refiners and importers. That would add pressure on fuel prices and the import bill.",
+                    "basis": "inferred"
                   }
-                ]
+                ],
+                "breaks_if": "The effect would not reach India if commercial shipping through the strait continues normally and insurers do not raise premiums after this incident."
               }
-            }
+            },
+            "reading": [
+              {
+                "headline": "A Chinese captain’s guide for cargo ships navigating the Strait of Hormuz",
+                "url": "https://www.scmp.com/news/china/science/article/3376835/chinese-captains-guide-cargo-ships-navigating-strait-hormuz",
+                "source": "scmp",
+                "date": "2026-12-05T12:00:11.000Z"
+              },
+              {
+                "headline": "‘No war, no peace’: Can Iran break the deadlock with the US?",
+                "url": "https://www.aljazeera.com/news/2026/11/12/no-war-no-peace-can-iran-break-the-deadlock-with-the-us",
+                "source": "aljazeera",
+                "date": "2026-11-12T14:27:54.000Z"
+              }
+            ]
           },
           "conflict": "w1ye2krf",
           "place": {
@@ -301,6 +520,25 @@
               "date": "2026-12-05T17:02:04.000Z",
               "kind": "hard",
               "summary": "Iran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire",
+              "summaryV": 3
+            },
+            {
+              "source": "france24",
+              "headline": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+              "url": "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire",
+              "date": "2026-12-05T14:55:22.000Z",
+              "kind": "hard",
+              "summary": "The pilot of a US F-16 lost near Iran is in'great shape' after being rescued off the coast of Oman, US President Donald Trump said on Friday.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/e55fc942-f0bb-11f1-8c1a-bb901a9e300d/w:1024/p:16x9/6b177b7126951e6c0a6d5fc5b32c98ae0ad2df60.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+              "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
+              "date": "2026-12-05T22:16:18.000Z",
+              "kind": "hard",
+              "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
               "summaryV": 3
             }
           ],
@@ -642,89 +880,85 @@
           "date": "2026-12-03T02:26:10.000Z",
           "relevance": "medium",
           "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/1f6457e7-6a22-49b0-a34d-c6d80e892902_99bc1257.jpg?itok=OSmvUEp3&v=1796264758",
-          "why": "Shrapnel from an intercepted Houthi missile hit an office tower in Riyadh and injured four people, as fighting intensifies. The attack matters to India through its large worker community in Saudi Arabia and its reliance on Saudi crude oil.",
+          "why": "A Houthi missile intercepted over Riyadh on Thursday sent shrapnel into a central office tower and injured four people. The Houthis have also warned airlines over Saudi airspace, which touches Indians living in Saudi Arabia and flights crossing the kingdom.",
           "implications": [
-            "Missiles reaching central Riyadh show that even intercepted attacks can endanger offices and homes, so Indian workers living in the Saudi capital may face continuing personal risk.",
-            "If Houthi strikes return to Saudi oil facilities, as they did earlier in this war, supply worries could lift crude prices and raise costs for Indian refiners.",
-            "A sustained campaign against Saudi cities could disrupt flights between India and Saudi Arabia and could unsettle the jobs and earnings of Indian workers there."
+            "This is the first reported strike to hit central Riyadh in the years-long war. It brings the danger into the capital's business district, where foreign workers, including Indians, may be employed.",
+            "The Houthi warning to airlines could lead carriers on routes from India to Saudi Arabia, the Gulf or Europe to reroute or suspend services. That would lengthen journeys and could raise fares.",
+            "Coalition air raids on the Yemeni capital Sanaa show Saudi Arabia answering with force, which could prompt further Houthi missile fire at Saudi cities."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-03T18:45:23.057Z",
+            "at": "2026-12-06T00:21:20.708Z",
             "tier": "standard",
             "primary": "escalation",
             "complement": null,
             "features": [
-              "armed_conflict"
+              "armed_conflict",
+              "fast_moving",
+              "pending_outcome"
             ],
             "exposure": {
               "level": "high",
-              "reason": "Attacks on Riyadh threaten the safety of the many Indians living in Saudi Arabia. The wider war also puts at risk a major source of India's crude oil imports."
+              "reason": "The attacks reach India through the safety of the large Indian community in Saudi Arabia and through flights crossing Saudi airspace. Both directly concern the safety and travel of Indians."
             },
             "horizon": {
               "value": "now",
-              "reason": "Risks to Indians in Riyadh are immediate, while any effect on oil prices depends on whether strikes reach energy facilities."
+              "reason": "The Houthi airline warning and continuing missile fire bear on travel and personal safety immediately, rather than through slower economic channels."
             },
             "confidence": {
-              "level": "medium",
-              "reason": "Two outlets report the attack and the South China Morning Post cites Saudi Civil Defence, but The Guardian's account is an early breaking report."
+              "level": "high",
+              "reason": "Four outlets carry Saudi Civil Defence's account of the Riyadh strike. Casualties from the coalition raids on Sanaa and the exact terms of the airline warning have not been reported."
             },
-            "outlets": 2,
+            "outlets": 4,
             "affected": [
               {
                 "group": "Gulf & overseas workers and families",
-                "direction": "down",
-                "what": "personal safety in Riyadh",
-                "effect": "Indian workers in Riyadh could face greater danger from missile debris as Houthi strikes on Saudi cities increase, which may worry their families in India.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Fuel & LPG users",
                 "direction": "unclear",
-                "what": "fuel price risk",
-                "effect": "If the fighting spreads to Saudi oil installations, higher crude prices could raise refiners' costs and may eventually feed through to petrol, diesel and LPG prices.",
+                "what": "safety in Saudi cities",
+                "effect": "Missile debris reaching central Riyadh could raise safety concerns for Indian workers in Saudi cities and anxiety among their families in India.",
                 "basis": "inferred"
               },
               {
                 "group": "Travellers & pilgrims",
-                "direction": "unclear",
+                "direction": "down",
                 "what": "flight availability",
-                "effect": "Further attacks on Saudi cities could disrupt flights between India and Saudi Arabia, which may affect travellers and pilgrims.",
+                "effect": "If airlines avoid Saudi airspace after the Houthi warning, Indian travellers and pilgrims flying to or across Saudi Arabia could face reroutings, cancellations or higher fares.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Houthi missile or drone strikes on Saudi oil facilities",
-                "why": "Strikes on energy infrastructure would show whether the conflict threatens crude supplies and prices for India.",
+                "what": "Further Houthi missile or drone strikes reaching central Riyadh or other Saudi cities",
+                "why": "Repeated hits would raise the risk to residents, including Indian workers, and the chance of wider disruption.",
+                "when": "",
+                "where": "Saudi Civil Defence"
+              },
+              {
+                "what": "Airlines suspending or rerouting flights over Saudi Arabia after the Houthi warning",
+                "why": "It would show whether the threat is disrupting travel for Indians flying to or through the Gulf.",
                 "when": "",
                 "where": ""
               },
               {
-                "what": "Safety advisories for Indian nationals issued by the Indian Embassy in Riyadh",
-                "why": "An advisory would show how seriously Indian authorities judge the risk to Indians in Saudi Arabia.",
-                "when": "",
-                "where": "Embassy of India, Riyadh"
-              },
-              {
-                "what": "Closures or suspensions at Saudi airports following further attacks",
-                "why": "Airport closures would directly disrupt travel by Indian workers, families and pilgrims to and from Saudi Arabia.",
+                "what": "Additional Saudi-led coalition air raids on Sanaa",
+                "why": "Continued raids would suggest a cycle of retaliation that could bring more Houthi strikes on Saudi cities.",
                 "when": "",
                 "where": ""
               }
             ],
             "context": [
-              "Saudi Arabia is one of India's largest suppliers of crude oil and hosts one of the biggest Indian expatriate communities, whose remittances support many families in India.",
-              "Air defences can destroy a missile in flight, but falling debris can still damage buildings and injure people on the ground."
+              "Saudi Arabia hosts one of the largest communities of Indian workers abroad. The money they send home supports many households, particularly in states such as Kerala.",
+              "Saudi Arabia is a leading supplier of crude oil to India. Its airspace lies on routes used by Indian airlines and by pilgrims travelling for Umrah and Hajj.",
+              "Saudi Arabia began the year expecting strong growth, but its economy has contracted as it has been drawn into wars in its region."
             ],
             "terms": [
               {
                 "term": "Houthis",
-                "meaning": "An Iran-aligned armed movement in Yemen that is fighting a Saudi-led military coalition."
+                "meaning": "An Iran-aligned armed movement that controls much of northern Yemen, including the capital Sanaa, and has fought a Saudi-led coalition for years."
               },
               {
-                "term": "Saudi Civil Defence",
-                "meaning": "The Saudi government agency responsible for emergency response and for protecting civilians during disasters and attacks."
+                "term": "Saudi-led coalition",
+                "meaning": "A group of mainly Arab states, led by Saudi Arabia, that intervened militarily in Yemen against the Houthis."
               }
             ],
             "frameworks": {
@@ -733,22 +967,22 @@
                 "rung": 6,
                 "current_rung": 6,
                 "previous_rung": null,
-                "development": "The Houthis fired another missile at Riyadh, and shrapnel from its interception damaged an office tower and injured four people, amid what officials describe as escalating fighting.",
-                "evidence": "The war was already at the level of strikes on critical infrastructure and on Saudi territory. Another missile attack on Riyadh continues this pattern, and it does not amount to full-scale war.",
+                "development": "This story adds the first reported Houthi missile strike on central Riyadh, a Houthi warning to airlines over Saudi airspace and coalition air raids on Sanaa.",
+                "evidence": "Houthi strikes on Saudi cities and infrastructure have held the war at rung 6 since 12 October. The Riyadh tower hit and the Sanaa raids continue that pattern without amounting to full-scale war.",
                 "next_signals": [
                   {
                     "rung": 7,
-                    "signal": "Saudi Arabia launches a large ground offensive into Yemen, or both sides commit their full military forces to open war."
+                    "signal": "Large ground offensives or an all-out war involving Saudi and Houthi forces across Yemeni and Saudi territory."
                   },
                   {
                     "rung": 5,
-                    "signal": "The Houthis stop targeting Saudi cities, airports and oil facilities, while fighting continues inside Yemen."
+                    "signal": "Houthi attacks on Saudi airports, oil facilities and cities stop, with fighting continuing only as sustained exchanges between military forces."
                   }
                 ],
                 "india_channels": [
                   "diaspora safety",
-                  "oil",
                   "flights",
+                  "oil",
                   "remittances"
                 ],
                 "conflict": "w1f5pudc",
@@ -757,6 +991,12 @@
               }
             },
             "reading": [
+              {
+                "headline": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+                "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+                "source": "nyt",
+                "date": "2026-12-03T17:00:23.000Z"
+              },
               {
                 "headline": "Are Houthis using Russian satellites as Saudi Arabia fends off strikes?",
                 "url": "https://www.aljazeera.com/news/2026/10/31/are-houthis-using-russian-satellites-as-saudi-arabia-faces-hits",
@@ -1003,69 +1243,95 @@
           "source": "aljazeera",
           "date": "2026-12-04T18:00:30.000Z",
           "relevance": "medium",
-          "why": "Ukraine's Western allies, meeting in Paris, vowed stricter inspections, sanctions and interdictions against oil tankers in Russia's so-called shadow fleet. This could affect the supply and cost of Russian crude that Indian refiners buy.",
+          "why": "At a Paris meeting, Ukraine's Western allies agreed stricter inspections, sanctions and interdictions on the 'shadow fleet' of tankers Russia uses to ship oil past sanctions. This could affect Indian refiners that buy Russian crude through tanker availability and shipping costs.",
           "implications": [
-            "Tougher inspections and interdictions could make it harder or costlier to ship Russian oil, which may narrow the discounts Indian refiners have sometimes obtained on it."
+            "If more tankers are inspected, sanctioned or stopped, fewer ships may be willing to carry Russian oil. That could raise freight costs for cargoes bound for Asian buyers such as India.",
+            "Indian refiners, and the banks and insurers that serve them, could face closer scrutiny over which vessels deliver their crude. That would add compliance work to each purchase.",
+            "If Russian exports become harder to move, Russia could deepen price discounts to keep buyers. Alternatively, Indian refiners may turn to Gulf or other suppliers at different prices."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-04T22:38:12.505Z",
-            "tier": "quick",
+            "at": "2026-12-06T00:21:20.708Z",
+            "tier": "standard",
             "primary": "trade_flow",
             "complement": null,
             "features": [
-              "trade_flow",
-              "pending_outcome"
+              "trade_flow"
             ],
             "exposure": {
               "level": "medium",
-              "reason": "The channel is India's crude imports, because Russian oil is part of what Indian refiners buy. It is not high because the measures are only pledged and it is unclear how many Indian cargoes use shadow-fleet tankers."
+              "reason": "The measures touch India through refiners' purchases of Russian crude and the ships that carry it. They target vessels rather than buyers, and no specific steps have been detailed."
             },
             "horizon": {
               "value": "months",
-              "reason": "The allies have only announced intentions, and no start dates or specific measures have been reported, so any effect on cargoes and prices would take time to appear."
+              "reason": "The pledges must be turned into specific sanctions listings and inspections before they change how much Russian oil reaches buyers."
             },
             "confidence": {
               "level": "medium",
-              "reason": "This rests on a single Al Jazeera report of a statement issued after the Paris meeting; the specific measures, their timing and which countries will act are unconfirmed."
+              "reason": "Al Jazeera and France 24 both report the agreed statement from the Paris meeting. The specific ships, measures and start dates have not been reported."
             },
-            "outlets": 1,
+            "outlets": 2,
             "affected": [
               {
                 "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Russian crude sourcing costs",
-                "effect": "Indian refiners that buy Russian crude could face disrupted shipments or higher freight and insurance costs if tanker inspections and interdictions tighten.",
+                "direction": "up",
+                "what": "crude shipping costs",
+                "effect": "Indian refiners buying Russian crude could face higher freight and insurance costs, or fewer available tankers, if more shadow fleet vessels are sanctioned or stopped.",
                 "basis": "inferred"
               },
               {
                 "group": "Fuel & LPG users",
                 "direction": "unclear",
-                "what": "petrol and diesel prices",
-                "effect": "If higher crude import costs persist, refiners' costs could rise, which may eventually feed through to petrol and diesel prices.",
+                "what": "fuel prices",
+                "effect": "If refiners' crude costs rise because Russian supply is harder to ship, pressure on petrol and diesel prices could increase, though retail prices are often administered.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "oil import bill",
+                "effect": "Smaller Russian discounts or a switch to costlier suppliers could enlarge India's oil import bill and affect fuel tax and subsidy decisions.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Announcements of specific sanctions listings, inspection rules or tanker interdictions by the countries that attended the Paris meeting",
-                "why": "These would show how far the pledge turns into real enforcement and whether Russian oil cargoes bound for Asia are affected.",
+                "what": "New sanctions listings by the European Union or the UK naming specific tankers",
+                "why": "It would show how many vessels carrying Russian oil are affected and how wide the clampdown is.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "European navies or coast guards inspecting or detaining tankers at sea",
+                "why": "Physical interdictions would show the clampdown is being enforced, which could tighten shipping for Russian oil.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Changes in India's monthly imports of Russian crude",
+                "why": "A fall or shift would show whether the measures are reaching Indian refiners' purchases.",
                 "when": "",
                 "where": ""
               }
             ],
             "context": [
-              "India imports most of the crude oil it uses, and Indian refiners have bought Russian crude in recent years. Sanctions enforcement on tankers and shipping can therefore reach India's import costs and supply choices."
+              "After the invasion of Ukraine, Western countries imposed sanctions and a price cap on Russian oil. Since then, India has been among the largest buyers of Russian crude, often at a discount.",
+              "The 'shadow fleet' consists largely of older tankers with opaque ownership and insurance. Western governments say these ships help Russia evade sanctions and pose safety and environmental risks.",
+              "India imports most of its crude oil, so changes in supply routes and shipping costs can affect refiners' margins and the government's choices on fuel taxes and pricing."
             ],
             "terms": [
               {
                 "term": "shadow fleet",
-                "meaning": "A group of often older tankers with opaque ownership and insurance that carry sanctioned oil, helping Russia sell crude despite Western restrictions."
+                "meaning": "Tankers with unclear ownership and insurance that carry Russian oil outside Western oversight, helping Moscow avoid sanctions and price limits."
+              },
+              {
+                "term": "interdictions",
+                "meaning": "Actions by navies or coast guards to stop, board or detain ships at sea."
               }
             ],
             "frameworks": {
               "trade_flow": {
-                "good": "Russian crude oil carried by tankers",
+                "good": "Russian crude oil",
                 "actors": [
                   {
                     "country": "Russia",
@@ -1073,9 +1339,24 @@
                     "is_india": false
                   },
                   {
-                    "country": "Ukraine's Western allies",
+                    "country": "France",
                     "role": "third_party",
                     "is_india": false
+                  },
+                  {
+                    "country": "United Kingdom",
+                    "role": "third_party",
+                    "is_india": false
+                  },
+                  {
+                    "country": "European Union",
+                    "role": "third_party",
+                    "is_india": false
+                  },
+                  {
+                    "country": "India",
+                    "role": "importer",
+                    "is_india": true
                   }
                 ],
                 "change": {
@@ -1084,7 +1365,7 @@
                 },
                 "india_position": {
                   "role": "competing_buyer",
-                  "note": "India is a buyer of Russian crude and so could be affected if shadow-fleet shipments are restricted. Indian refiners could face tighter supply or higher costs, though it is not yet known how many Indian cargoes are involved."
+                  "note": "India has been a major buyer of Russian crude, some of it carried by tankers outside Western insurance and oversight. Tighter enforcement could make some deliveries harder or costlier for Indian refiners, but the scale depends on measures not yet detailed."
                 },
                 "volumes": []
               }
@@ -43791,36 +44072,6 @@
             }
           ],
           "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2024-10-03T132152Z_1517472793_RC21DAAKPAO9_RTRMADP_3_ISRAEL-PALESTINIANS-QATAR-SUMMIT-1791289075.jpg?resize=1920%2C1440",
-          "thread": "t1ibmsov",
-          "priority": 25
-        },
-        {
-          "id": "sbktx77",
-          "headline": "Ukraine says South Korean exports helped ease Russia's drone-strike crisis",
-          "url": "https://www.abc.net.au/news/2026-10-07/south-korea-weapons-to-russia-ukraine-says-easing-crisis/107237356",
-          "source": "abc",
-          "date": "2026-10-06T22:49:40.000Z",
-          "relevance": "medium",
-          "why": "Russia is sourcing fuel from South Korea to offset refinery damage, which affects global fuel flows and sanctions enforcement.",
-          "implications": [
-            "Russian fuel supply may be more resilient than expected, which could limit upward pressure on global fuel prices that India imports at.",
-            "Scrutiny of sanctions workarounds could widen to third-country fuel trade, which may affect India's own Russian-linked energy dealings."
-          ],
-          "reports": [
-            {
-              "source": "abc",
-              "headline": "Ukraine says South Korean exports helped ease Russia's drone-strike crisis",
-              "url": "https://www.abc.net.au/news/2026-10-07/south-korea-weapons-to-russia-ukraine-says-easing-crisis/107237356",
-              "date": "2026-10-06T22:49:40.000Z",
-              "ogTried": true,
-              "image": "https://live-production.wcms.abc-cdn.net.au/355478ab05e951dccd9c5eed9b1ed30d?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
-              "descTried": true,
-              "summary": "Russia has imported fuel from South Korean ports, easing the impact of a fuel crisis caused by Ukrainian drone strikes on Russian oil refineries, Ukraine's top sanctions official says.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://live-production.wcms.abc-cdn.net.au/355478ab05e951dccd9c5eed9b1ed30d?impolicy=wcms_watermark_news&cropH=2812&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
           "thread": "t1ibmsov",
           "priority": 25
         }
@@ -89533,6 +89784,129 @@
       "name": "Technology",
       "items": [
         {
+          "id": "s1audmbl",
+          "headline": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+          "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+          "source": "abc",
+          "date": "2026-12-05T18:00:00.000Z",
+          "relevance": "medium",
+          "image": "https://live-production.wcms.abc-cdn.net.au/28da87b0286b0c92e19f8a9e3f9dadab?impolicy=wcms_crop_resize&cropH=617&cropW=1096&xPos=0&yPos=52&width=862&height=485",
+          "why": "ABC News reports that the technology rivalry between the United States and China has widened to humanoid robots, where China leads and new export restrictions have appeared. The effect on India is indirect and depends on the restrictions' details.",
+          "implications": [
+            "Indian factories, warehouses and start-ups that want humanoid robots or their components could find supply narrower or costlier if the new restrictions cover products and parts that China currently dominates.",
+            "India could gain interest as an alternative site for robotics manufacturing and assembly, but this depends on details of the restrictions that have not been reported."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T00:17:20.293Z",
+            "tier": "quick",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "No direct channel to Indian households or major imports or exports has been reported. Any effect would come indirectly through robotics supply for Indian industry, which is why exposure is low."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "Humanoid robots are an emerging industry, so any change in Indian access to them or in investment would take a long time to appear."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single ABC News summary, and it does not say who imposed the restrictions, what they cover or when they apply."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "automation and factory jobs",
+                "effect": "If Indian factories adopt humanoid robots more slowly or more quickly because of the restrictions, the pace of automation on shop floors could change, though no such effect has been reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "robot and component availability",
+                "effect": "Indian firms that import robots or parts from China could face tighter supply or higher costs if the restrictions reach products sold to India.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Official details of the new export restrictions, including which country imposed them and which robot products and components they cover",
+                "why": "These details would show whether Indian buyers or manufacturers are directly affected.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Technology rivalry between Washington and Beijing has often moved from one product category to another through export controls, and third countries such as India then have to adjust their sourcing and investment plans."
+            ],
+            "terms": [
+              {
+                "term": "humanoid robots",
+                "meaning": "Humanoid robots are machines built with a human-like body, usually with arms and legs, so that they can carry out tasks in spaces designed for people."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Humanoid robots and related technology",
+                "actors": [
+                  {
+                    "country": "China",
+                    "role": "exporter",
+                    "is_india": false
+                  },
+                  {
+                    "country": "United States",
+                    "role": "third_party",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "other",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "not_involved",
+                  "note": "India is not named in the report, so its role in this trade is unclear. Indian buyers of robots or components could be affected if the restrictions limit supply from China, but that has not been reported."
+                },
+                "volumes": []
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "abc",
+              "headline": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+              "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+              "date": "2026-12-05T18:00:00.000Z",
+              "kind": "hard",
+              "summary": "China leads the humanoid robots industry, but new trade restrictions on exports reveal growing tensions between superpowers.",
+              "summaryV": 3,
+              "image": "https://live-production.wcms.abc-cdn.net.au/28da87b0286b0c92e19f8a9e3f9dadab?impolicy=wcms_crop_resize&cropH=617&cropW=1096&xPos=0&yPos=52&width=862&height=485"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-06T00:18:27.234Z",
+            "series": []
+          },
+          "thread": "tyvbcek"
+        },
+        {
           "id": "s1etpmap",
           "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
           "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
@@ -100985,6 +101359,39 @@
       "name": "Manufacturing",
       "items": [
         {
+          "id": "sf2jrud",
+          "headline": "India’s drone makers race to build a home-grown attack fleet",
+          "url": "https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet",
+          "source": "scmp",
+          "date": "2026-12-06T00:00:12.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/290513c0-57c0-4a46-8702-d09b6cbf7041_91b4dc15.jpg?itok=0np-6ceU&v=1796379680",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2,
+            "involves": [
+              "Pakistan"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "India’s drone makers race to build a home-grown attack fleet",
+              "url": "https://www.scmp.com/week-asia/politics/article/3376898/indias-drone-makers-race-build-home-grown-attack-fleet",
+              "date": "2026-12-06T00:00:12.000Z",
+              "kind": "feature",
+              "summary": "India’s security forces have been closely watching the lighter, faster and cheaper drones changing modern warfare, from the Strait of Hormuz to Ukraine’s front lines against Russia. Tensions with neighbouring Pakistan, which is expanding its own drone arsenal, have only sharpened that focus.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/290513c0-57c0-4a46-8702-d09b6cbf7041_91b4dc15.jpg?itok=0np-6ceU&v=1796379680"
+            }
+          ],
+          "thread": "tvel6q6"
+        },
+        {
           "id": "s7uzn40",
           "headline": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
           "url": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
@@ -104742,111 +105149,106 @@
           "relevance": "medium",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
           "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-          "why": "The UN weather agency says this year's El Niño is the strongest since records began in 1950 and will peak in December-January. El Niño often brings heat and weaker rainfall to India, threatening crops, food prices and power demand.",
+          "why": "The UN's weather and climate agency says this year's El Niño is the strongest since records began in 1950 and will persist into next year. It could affect India through altered rainfall and heat that shape crop output and food prices.",
           "implications": [
-            "Because the event is expected to persist well into next year, warmer-than-usual conditions could affect India's winter-sown crops, such as wheat, which are sensitive to heat during grain filling.",
-            "If El Niño conditions last into the monsoon season, rainfall could weaken, which may reduce rain-fed farm output and raise food prices for households.",
-            "Record global temperatures could push up electricity demand for cooling in India, straining power supply during the hotter months."
+            "The UN agency expects the event to peak in December-January, so its influence on weather patterns may extend well beyond the current winter into the next growing seasons.",
+            "Indian farmers who depend on rain rather than irrigation could face greater uncertainty over sowing and yields if El Niño shifts rainfall away from normal patterns.",
+            "Weaker harvests, if they occur, could push up prices of staples such as pulses, vegetables and cereals, which may raise household food bills and broader inflation.",
+            "Higher temperatures could raise demand for electricity for cooling, which may strain power supply and distribution companies' finances in hotter regions."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-03T18:45:23.057Z",
+            "at": "2026-12-06T00:21:20.708Z",
             "tier": "standard",
             "primary": "impact_chain",
             "complement": null,
             "features": [],
             "exposure": {
-              "level": "high",
-              "reason": "El Niño can affect India's monsoon and temperatures, which touch food staples and power demand, both household essentials, making exposure high."
+              "level": "medium",
+              "reason": "The channel is weather affecting Indian crops, food prices and power demand. No India-specific effect has yet been reported, so the impact remains possible rather than established."
             },
             "horizon": {
               "value": "months",
-              "reason": "The event peaks in December-January and persists into next year, so effects on crops, food prices and heat would build over the following months."
+              "reason": "The event is expected to peak in December-January and persist well into next year, so effects on Indian harvests and prices would unfold over coming seasons."
             },
             "confidence": {
-              "level": "medium",
-              "reason": "BBC News and Al Jazeera both cite the UN weather agency; how strongly and how long the event will affect India has not been reported."
+              "level": "high",
+              "reason": "BBC News, Al Jazeera and The New York Times agree, citing the UN's weather agency on record, though effects on India specifically have not been reported."
             },
-            "outlets": 2,
+            "outlets": 3,
             "affected": [
               {
                 "group": "Farmers",
-                "direction": "down",
-                "what": "crop yields and incomes",
-                "effect": "Heat and weaker rainfall linked to El Niño could reduce yields of winter and rain-fed crops, lowering incomes for farmers.",
+                "direction": "unclear",
+                "what": "rainfall and crop yields",
+                "effect": "Farmers could face disrupted rainfall and heat stress if El Niño alters Indian weather, which may reduce yields, particularly on rain-fed land.",
                 "basis": "inferred"
               },
               {
                 "group": "Food shoppers",
                 "direction": "up",
                 "what": "food prices",
-                "effect": "Lower harvests could tighten supplies of staples such as grains and vegetables, which may raise prices for households.",
+                "effect": "If weather extremes cut harvests, reduced supply of staples could raise retail food prices for households across India.",
                 "basis": "inferred"
               },
               {
                 "group": "Power consumers",
-                "direction": "up",
-                "what": "electricity demand",
-                "effect": "Hotter conditions could raise electricity demand for cooling, which may strain supply and lead to outages in some areas.",
+                "direction": "unclear",
+                "what": "electricity demand and supply",
+                "effect": "Hotter conditions may increase demand for cooling, which could strain electricity supply and lead to outages in some areas.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "El Niño reaching its peak strength",
-                "why": "The strength of the peak would indicate how severe the global weather disruption, including in South Asia, is likely to be.",
+                "what": "Whether the El Niño peaks in December-January as the UN weather agency expects",
+                "why": "The strength and timing of the peak will indicate how long the event's influence on global weather may last.",
                 "when": "December-January",
-                "where": "World Meteorological Organization"
+                "where": "UN weather and climate agency"
               },
               {
-                "what": "Updates on how long El Niño conditions will persist into next year",
-                "why": "Persistence into the monsoon season would raise the risk of weaker rainfall over India.",
-                "when": "",
-                "where": "World Meteorological Organization"
-              },
-              {
-                "what": "India Meteorological Department forecasts for winter temperatures and the next monsoon",
-                "why": "These would show whether El Niño is expected to bring heat or rainfall shortfalls to India specifically.",
+                "what": "India Meteorological Department seasonal outlooks on rainfall and temperature",
+                "why": "These outlooks would show whether forecasters expect El Niño to affect Indian rainfall and heat.",
                 "when": "",
                 "where": "India Meteorological Department"
               }
             ],
             "context": [
-              "El Niño years have historically been associated with weaker monsoon rainfall and hotter conditions in India, although the link does not hold every year.",
-              "A large share of Indian farmland depends on monsoon rain rather than irrigation, so rainfall shortfalls can quickly affect farm incomes and the prices of food staples.",
-              "Food makes up a large part of India's consumer price index, so weather shocks to crops often feed through to overall inflation."
+              "El Niño is a periodic warming of surface waters in the central and eastern tropical Pacific Ocean that shifts rainfall and temperature patterns around the world.",
+              "In India, El Niño years have historically been associated with weaker monsoon rains and hotter conditions, although the link does not hold every time.",
+              "A large share of India's farmland is rain-fed, so the monsoon strongly influences crop output, rural incomes and food inflation."
             ],
             "terms": [
               {
                 "term": "El Niño",
-                "meaning": "A periodic warming of surface waters in the central and eastern tropical Pacific Ocean that shifts weather patterns around the world."
+                "meaning": "A natural climate pattern in which Pacific Ocean waters warm unusually, disrupting weather worldwide, often bringing drought to some regions and floods to others."
               }
             ],
             "frameworks": {
               "impact_chain": {
                 "chain": [
                   {
-                    "step": "Strongest El Niño on record",
-                    "detail": "The UN weather agency says this year's El Niño is the strongest since records began in 1950 and is pushing global temperatures to new highs.",
+                    "step": "Record El Niño declared",
+                    "detail": "The UN's weather and climate agency says this year's El Niño is the strongest since records began in 1950, pushing global temperatures to new highs.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Peak and persistence into next year",
-                    "detail": "The event is expected to peak in December-January and persist well into next year, extending the period of disrupted global weather.",
+                    "step": "Extreme weather spreads worldwide",
+                    "detail": "The event is expected to peak in December-January and persist into next year, and it is already helping to drive floods, wildfires and other weather extremes globally.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Heat and weaker rain in India",
-                    "detail": "El Niño could bring warmer winter conditions and, if it lasts long enough, a weaker monsoon to India, reducing crop yields.",
+                    "step": "Indian rainfall and heat could shift",
+                    "detail": "Because El Niño has historically been linked to weaker monsoons and hotter conditions in India, Indian weather could depart from normal in the coming seasons.",
                     "basis": "inferred"
                   },
                   {
-                    "step": "Higher food prices and power demand",
-                    "detail": "Smaller harvests could raise food prices, while heat could lift electricity demand, affecting household budgets across India.",
+                    "step": "Crops and prices could suffer",
+                    "detail": "Disrupted rainfall and heat could lower crop yields, which may tighten food supply and raise prices for Indian households.",
                     "basis": "inferred"
                   }
                 ],
-                "breaks_if": "The effect would be limited if El Niño weakens before the monsoon season or if local weather in India stays near normal despite the global pattern."
+                "breaks_if": "The effect would not reach India if the El Niño fades before the next monsoon, or if Indian rainfall stays near normal despite the event."
               }
             }
           },
@@ -133489,14 +133891,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 134,
-      "kept": 16,
+      "judged": 65,
+      "kept": 5,
       "guarded": 0
     },
     "health": {
-      "day": "2026-12-05",
+      "day": "2026-12-06",
       "newStories24h": 11,
-      "keepRate2d": 0.113
+      "keepRate2d": 0.109
     },
     "wars": {
       "linked": 0,
@@ -133509,28 +133911,32 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-05T08:06:52.466Z",
+      "since": "2026-12-05T18:15:04.373Z",
       "counts": {
-        "section": 18
+        "video_audio": 1,
+        "section": 16
       },
       "examples": {
+        "video_audio": [
+          "Watch: What we know about attack on Pakistan mine"
+        ],
         "section": [
-          "Anthropic investor warns of 'human extinction' threat from AI",
-          "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
-          "Rare white lion cubs delight visitors at Pakistan zoo",
-          "ICE officers shoot and critically injure Texas man",
-          "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum"
+          "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+          "Bethlehem Christmas tree lights up during troubled times",
+          "How Google Maps is failing Palestinians",
+          "Al Mayadeen correspondent struck by rubber bullets live on air",
+          "Iran’s national identity in the face of the US-Israeli War"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 2
+      "checked": 0
     },
-    "analysed": 134,
-    "added": 6,
-    "merged": 9,
-    "rejected": 119,
+    "analysed": 65,
+    "added": 3,
+    "merged": 2,
+    "rejected": 60,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
@@ -133541,7 +133947,7 @@
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 201
+        "items": 202
       },
       "npr": {
         "feedsOk": 4,
@@ -133551,7 +133957,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 15
+        "items": 11
       },
       "mercopress": {
         "feedsOk": 3,
@@ -133566,7 +133972,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 182
+        "items": 181
       },
       "cnbc": {
         "feedsOk": 3,
@@ -133581,7 +133987,7 @@
       "dw": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 32
+        "items": 33
       },
       "france24": {
         "feedsOk": 3,
@@ -133596,22 +134002,22 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 143
+        "items": 142
       }
     },
     "shareImages": {
-      "tried": 3,
-      "found": 3,
+      "tried": 1,
+      "found": 1,
       "summaries": 0
     },
     "threads": {
-      "assigned": 6,
-      "created": 0,
+      "assigned": 3,
+      "created": 1,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 0,
-      "due": 3
+      "written": 5,
+      "due": 5
     },
     "kinds": {
       "labelled": 0,
@@ -133619,77 +134025,75 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 0,
-      "waiting": 4,
-      "failedBatches": 0,
-      "budgetStopped": true
+      "done": 4,
+      "waiting": 0,
+      "failedBatches": 0
     },
     "stats": {
-      "searched": 4,
+      "searched": 2,
       "found": 0,
-      "reused": 3,
+      "reused": 1,
       "none": 1,
       "failed": 0,
-      "proposed": 0,
+      "proposed": 1,
       "droppedPoints": 0,
-      "pagesFetched": 2,
+      "pagesFetched": 1,
       "samples": [
         {
-          "headline": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secre",
+          "headline": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
           "result": "reused saved series"
         },
         {
-          "headline": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-          "result": "none",
-          "proposed": 0,
-          "checked": 0,
-          "pagesFetched": 2
-        },
-        {
-          "headline": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy mini",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "US F-16 fighter jet goes down near Strait of Hormuz",
-          "result": "reused saved series"
+          "headline": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+          "result": "too few checked figures",
+          "proposed": 1,
+          "checked": 1,
+          "pagesFetched": 1
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 15,
-        "inputTokens": 63302,
-        "outputTokens": 22935,
-        "cost": 0.0177
+        "calls": 8,
+        "inputTokens": 33876,
+        "outputTokens": 10578,
+        "cost": 0.0085
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 3,
-        "inputTokens": 10796,
-        "outputTokens": 12104,
-        "cost": 0.1426
+        "calls": 2,
+        "inputTokens": 5909,
+        "outputTokens": 4733,
+        "cost": 0.0591
       },
       "stats": {
         "model": "claude-sonnet-5-5",
         "calls": 1,
-        "inputTokens": 51243,
-        "outputTokens": 501,
-        "searches": 2,
-        "fetches": 2,
-        "cost": 0.1275
+        "inputTokens": 77554,
+        "outputTokens": 2101,
+        "searches": 3,
+        "fetches": 1,
+        "cost": 0.2061
+      },
+      "analysis": {
+        "model": "claude-opus-5-5",
+        "calls": 2,
+        "inputTokens": 9670,
+        "outputTokens": 18671,
+        "cost": 0.4121
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 9561,
-        "outputTokens": 551,
-        "cost": 0.0246
+        "calls": 6,
+        "inputTokens": 18419,
+        "outputTokens": 2915,
+        "cost": 0.0659
       }
     },
     "spend": {
-      "thisDesk": 0.3126,
-      "today": 3.7871,
+      "thisDesk": 0.752,
+      "today": 0.752,
       "cap": 6
     }
   },
