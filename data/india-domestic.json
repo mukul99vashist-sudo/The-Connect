@@ -2,12 +2,186 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-06T00:23:10.671Z",
+  "updatedAt": "2026-12-06T07:54:20.461Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s92kcsw",
+          "headline": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices",
+          "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-fuel-rates-stay-unchanged-across-metros-on-december-6-saudi-arabia-cuts-asia-crude-prices-11796520246420.html",
+          "source": "mint",
+          "date": "2026-12-06T01:44:06.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/20261002-DNO-SGH-MN-No-PUC-No-Petrol-001-0_1796521_1796521201688_LBeF_1796521201816_IBqR_93fde817-accc-4b33-948c-9a93502b5829_6mWF.jpg",
+          "why": "Saudi Arabia has cut its crude prices for Asian buyers for a third straight month as fuel-making profits slump. Indian petrol and diesel prices in the metros were unchanged on 6 December.",
+          "implications": [
+            "Cheaper Saudi crude can lower the import cost for Indian refiners, who buy part of their oil from the Gulf. The saving depends on which grades and contracts each refiner actually uses.",
+            "Pump prices did not move on 6 December, and any saving may reach motorists slowly because taxes form a large part of the price and companies adjust retail rates only occasionally."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T07:52:14.257Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Crude oil is the main input for petrol and diesel, which are household essentials, and India imports most of its crude. The effect on pump prices is slow and not yet visible."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Monthly crude pricing feeds into refiners' costs over weeks, but pump prices change infrequently and were unchanged on 6 December."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Mint report with no official source quoted, and it gives no figures for the size of the Saudi price cut."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "petrol and diesel prices",
+                "effect": "Lower crude costs could eventually ease pressure on pump prices, but prices were unchanged on 6 December and no cut has been reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "down",
+                "what": "crude import bill",
+                "effect": "Cheaper crude could reduce what India pays for oil imports, which may ease pressure on the import bill if the lower prices last.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any change in petrol and diesel prices announced by oil marketing companies in the metros",
+                "why": "It would show whether cheaper crude is being passed on to motorists or absorbed by companies and taxes.",
+                "when": "",
+                "where": "Indian Oil Corporation retail selling price page"
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it uses, so international prices shape refiners' costs. Retail petrol and diesel prices are set by oil marketing companies and include central and state taxes."
+            ],
+            "terms": [
+              {
+                "term": "fuel-making profits",
+                "meaning": "The margin refiners earn by turning crude oil into products such as petrol and diesel; a weak margin usually signals soft demand for fuel."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "Saudi crude prices for Asian buyers",
+                  "direction": "down",
+                  "size": "third straight monthly cut"
+                },
+                "product": "petrol & diesel",
+                "rungs": [
+                  {
+                    "stage": "Saudi selling price → Indian refiners' crude cost",
+                    "pass": "partial",
+                    "damper": "Refiners buy from several suppliers on different contract terms, so only part of their crude basket is priced off the Saudi cut.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Refiners' crude cost → oil companies' fuel costs",
+                    "pass": "partial",
+                    "damper": "Fuel costs also depend on refining margins, the rupee exchange rate and crude already held in inventory, which can blunt the fall.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Oil companies' costs → pump prices",
+                    "pass": "unclear",
+                    "damper": "Central and state taxes form a large part of the pump price, and companies change retail rates infrequently; prices were unchanged on 6 December.",
+                    "lag": "months"
+                  }
+                ],
+                "end_user": {
+                  "group": "Fuel & LPG users",
+                  "effect": "Motorists may not notice any change soon, because pump prices were unchanged on 6 December. Any benefit from cheaper crude would depend on company pricing decisions and taxes."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "Riyadh",
+            "country": "Saudi Arabia",
+            "lat": 24.7,
+            "lon": 46.7
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices",
+              "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-fuel-rates-stay-unchanged-across-metros-on-december-6-saudi-arabia-cuts-asia-crude-prices-11796520246420.html",
+              "date": "2026-12-06T01:44:06.000Z",
+              "kind": "hard",
+              "summary": "Saudi Arabia lowered crude prices for buyers in Asia—its biggest market—for a third straight month as fuel-making profits slump&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/20261002-DNO-SGH-MN-No-PUC-No-Petrol-001-0_1796521_1796521201688_LBeF_1796521201816_IBqR_93fde817-accc-4b33-948c-9a93502b5829_6mWF.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-06T07:53:45.854Z",
+            "series": [
+              {
+                "title": "Diesel retail price in Delhi, selected months",
+                "unit": "Rs per litre",
+                "publisher": "Petroleum Planning and Analysis Cell (PPAC), via Ministry of Petroleum & Natural",
+                "points": [
+                  {
+                    "period": "Jun 2022",
+                    "value": 89.62,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 87.67,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 87.67,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 95.2,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "source": "Ethanol Blended Petrol Programme- Q&A"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283118&reg=48&lang=2",
+                    "title": "Ethanol Blended Petrol Programme- Q&A",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "The series tracks Indian diesel retail prices in Delhi, the same country and fuel-price subject the story reports as unchanged across metros.",
+                "reused": true,
+                "checkedAt": "2026-11-13T20:08:49.062Z"
+              }
+            ]
+          },
+          "thread": "t1qd7rgj"
+        },
         {
           "id": "sn2vnab",
           "headline": "Qatar LPG supplies to India rebound to pre-war levels",
@@ -18144,37 +18318,6 @@
           ],
           "thread": "t1wry2eb",
           "priority": 25
-        },
-        {
-          "id": "s577zy8",
-          "headline": "US tariffs, missing cells, evening power gaps: inside India’s solar energy bottlenecks",
-          "url": "https://www.livemint.com/news/india-solar-power-capacity-cell-panel-manufacturing-us-solar-tariffs-11791279430659.html",
-          "source": "mint",
-          "date": "2026-10-07T00:30:53.000Z",
-          "relevance": "medium",
-          "why": "India's solar build-out now depends on domestic cell, wafer and storage capacity, which shapes clean power supply and energy security.",
-          "implications": [
-            "Gaps in domestic cell and wafer supply may keep solar equipment costs exposed to import tariffs and trade disruptions.",
-            "Limited storage could leave evening power shortfalls unresolved, which may strain grids and raise reliance on costlier supply.",
-            "Capital-heavy upstream manufacturing may take time to scale, delaying cheaper solar power for households and industry."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "US tariffs, missing cells, evening power gaps: inside India’s solar energy bottlenecks",
-              "url": "https://www.livemint.com/news/india-solar-power-capacity-cell-panel-manufacturing-us-solar-tariffs-11791279430659.html",
-              "date": "2026-10-07T00:30:53.000Z",
-              "ogTried": true,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/06/1600x900/logo/Image_4_1736501707060_1791284409159_JU2I_691c5ff6-5f96-4059-bfc4-0d4d88fef58e_SM1h.jpg",
-              "descTried": true,
-              "summary": "India’s solar capacity has boomed in the past decade. Now, the way ahead lies upstream: capital-heavy steps to boost cells, wafers and storage.",
-              "summaryV": 3,
-              "kind": "feature"
-            }
-          ],
-          "image": "https://www.livemint.com/lm-img/img/2026/10/06/1600x900/logo/Image_4_1736501707060_1791284409159_JU2I_691c5ff6-5f96-4059-bfc4-0d4d88fef58e_SM1h.jpg",
-          "thread": "t1wry2eb",
-          "priority": 25
         }
       ]
     },
@@ -18182,6 +18325,304 @@
       "id": "logistics",
       "name": "Logistics & Shipping",
       "items": [
+        {
+          "id": "syapvdb",
+          "headline": "64.60 crore passengers in a month! Indian Railways logs festive travel surge as November freight hits 140.63 MT",
+          "url": "https://www.livemint.com/industry/infrastructure/6460-crore-passengers-in-a-month-indian-railways-logs-festive-travel-surge-as-november-freight-hits-140-63-mt-11796537962725.html",
+          "source": "mint",
+          "date": "2026-12-06T06:47:56.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/ANI-20260908473-0_1796538229482_ySBp_1796538241816_xmc0_1c96376f-4c87-45e4-99ac-85dfe550ff53_w1RE.jpg",
+          "why": "Indian Railways carried 64.60 crore passengers in November 2026, helped by festive travel, and loaded 140.63 million tonnes (MT) of freight, 3.63% more than a year earlier. Both figures show strong demand for rail transport.",
+          "implications": [
+            "Freight loading above last year's level suggests that industries which depend on rail, such as those moving bulk raw materials, saw steady demand for wagons through the month.",
+            "A passenger surge of this size can crowd trains and tighten seat availability during festive periods, which mainly affects ordinary travellers who rely on rail for long journeys."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T07:53:31.447Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The figures reach India through rail passenger travel and rail freight, which matter to one transport industry and the businesses that use it. They do not directly change a household essential such as fuel or food prices."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The figures describe November, so any effect on travel or freight capacity would show in the next monthly data, expected within the coming weeks."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The figures rest on a single Mint report, and no official source or second outlet is named in it to confirm them."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "up",
+                "what": "rail passenger demand",
+                "effect": "Festive travel pushed passenger numbers to 64.60 crore in November, which may mean fuller trains and tighter seat availability on popular routes.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "rail freight volumes",
+                "effect": "Freight loading rose 3.63% from a year earlier, which suggests that more goods moved by rail and that wagon demand stayed firm.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Indian Railways' freight loading and passenger figures for December 2026",
+                "why": "They would show whether the festive-season boost and the growth in freight loading continued after November.",
+                "when": "",
+                "where": "Ministry of Railways"
+              }
+            ],
+            "context": [
+              "Indian Railways is the country's largest carrier of bulk goods such as coal, and also its most widely used long-distance passenger service. Its monthly volumes are therefore a common gauge of travel demand and goods movement."
+            ],
+            "terms": [
+              {
+                "term": "freight loading",
+                "meaning": "The weight of goods loaded onto railway wagons in a period, measured in million tonnes (MT), and used as a measure of rail cargo activity."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "Railway freight loading",
+                  "value": 140.63,
+                  "unit": "million tonnes (MT)",
+                  "period": "November 2026",
+                  "previous": null,
+                  "previousLabel": "Growth from a year earlier: 3.63%",
+                  "from": "Mint"
+                },
+                "comparisons": [
+                  {
+                    "label": "Cumulative freight loading, April to November 2026",
+                    "value": 1119.41,
+                    "unit": "million tonnes (MT)",
+                    "from": "Mint"
+                  },
+                  {
+                    "label": "Passengers carried in November 2026",
+                    "value": 64.6,
+                    "unit": "crore passengers",
+                    "from": "Mint"
+                  }
+                ],
+                "drivers": [
+                  {
+                    "name": "Festive-season travel",
+                    "direction": "up",
+                    "how": "Mint reports that festive-season travel lifted Indian Railways passenger numbers to 64.60 crore in November 2026."
+                  }
+                ],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "64.60 crore passengers in a month! Indian Railways logs festive travel surge as November freight hits 140.63 MT",
+              "url": "https://www.livemint.com/industry/infrastructure/6460-crore-passengers-in-a-month-indian-railways-logs-festive-travel-surge-as-november-freight-hits-140-63-mt-11796537962725.html",
+              "date": "2026-12-06T06:47:56.000Z",
+              "kind": "hard",
+              "summary": "Festive-season travel lifted Indian Railways passenger numbers to 64.60 crore in November 2026. Freight loading reached 140.63 MT, up 3.63% from a year earlier, and cumulative April–November loading climbed to 1,119.41 MT.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/ANI-20260908473-0_1796538229482_ySBp_1796538241816_xmc0_1c96376f-4c87-45e4-99ac-85dfe550ff53_w1RE.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-06T07:53:43.982Z",
+            "series": [
+              {
+                "title": "Indian Railways freight loading, by financial year",
+                "unit": "million tonnes",
+                "publisher": "Ministry of Railways (via Press Information Bureau)",
+                "points": [
+                  {
+                    "period": "2019-20",
+                    "value": 1210,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  },
+                  {
+                    "period": "2020-21",
+                    "value": 1233,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  },
+                  {
+                    "period": "2021-22",
+                    "value": 1418,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  },
+                  {
+                    "period": "2022-23",
+                    "value": 1512,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  },
+                  {
+                    "period": "2023-24",
+                    "value": 1591,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  },
+                  {
+                    "period": "2024-25",
+                    "value": 1617,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  },
+                  {
+                    "period": "2025-26",
+                    "value": 1670,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "source": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 "
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295944&reg=3&lang=1",
+                    "title": "Full-Fledged DFC Operations and GCT Push Accelerate Freight Growth; Loading Rises Consistently from 1,098 MT in 2014-15 ",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "This series tracks Indian Railways freight loading over time, the same subject as the story's freight figures, though at an annual rather than monthly frequency.",
+                "reused": true,
+                "checkedAt": "2026-11-06T19:49:19.239Z"
+              }
+            ]
+          },
+          "thread": "t1x376m2"
+        },
+        {
+          "id": "s1fml11",
+          "headline": "AAIB asks DGCA to conduct audits of busiest airports to ensure adequate time margins for aircraft landings | Here’s why",
+          "url": "https://www.livemint.com/industry/aaib-asks-dgca-to-conduct-audits-of-busiest-airports-to-ensure-adequate-time-margins-for-aircraft-landings-here-s-why-11796532261554.html",
+          "source": "mint",
+          "date": "2026-12-06T04:52:06.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/pexels-photo-230976_1796532453996_Qj1f_1796532471710_52vV_b02d2bcf-9dc9-4011-aaa4-4ad1a64ea49a_SC2E.jpeg",
+          "why": "India's Aircraft Accident Investigation Bureau (AAIB) has asked the aviation regulator, the Directorate General of Civil Aviation (DGCA), to audit the busiest airports that use time-to-threshold procedures. This follows a June 2024 runway incursion at Mumbai involving Air India and IndiGo aircraft.",
+          "implications": [
+            "The AAIB report flagged lapses by the air traffic controller and by the IndiGo flight crew, so the findings concern both ground control and cockpit practice rather than a single failure.",
+            "Audits at the busiest airports would test whether landing sequences leave enough time margin, which matters most where many aircraft land in quick succession."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T07:53:31.446Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The recommendation concerns safety procedures at India's busiest airports, which reach air travellers. No change to flights or schedules has been reported, so the effect is indirect for now."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Audits must first be ordered and carried out by the DGCA, and any change to landing procedures would follow only after the findings are reviewed."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "The account rests on one outlet, Mint, summarising an official AAIB report; whether the DGCA will order the audits is unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "airport landing safety margins",
+                "effect": "Audits could lead to changes in landing spacing at busy airports, which may affect runway safety and, in some cases, flight timings.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The DGCA announcing audits of airports that use time-to-threshold procedures",
+                "why": "It would show whether the regulator is acting on the AAIB recommendation.",
+                "when": "",
+                "where": "Directorate General of Civil Aviation"
+              }
+            ],
+            "context": [
+              "The AAIB investigates serious aviation incidents and makes safety recommendations, while the DGCA is the regulator that decides how to act on them and can order audits of airports and airlines."
+            ],
+            "terms": [
+              {
+                "term": "time-to-threshold procedures",
+                "meaning": "Procedures that manage the time an aircraft needs to reach the runway threshold, so that landings and other runway movements are spaced with an adequate safety margin."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "AAIB report on Mumbai incursion",
+                    "detail": "The AAIB investigated a June 2024 runway incursion involving Air India and IndiGo aircraft at Mumbai airport. It flagged lapses by the air traffic controller and by the IndiGo flight crew.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Audit recommendation to the DGCA",
+                    "detail": "The AAIB has recommended that the DGCA audit the busiest airports that use time-to-threshold procedures, to ensure adequate time margins for aircraft landings.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Possible tightening of landing practice",
+                    "detail": "If the DGCA orders the audits, airports may adjust landing spacing or controller procedures, which could change how landings are sequenced for passengers using busy airports.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The DGCA does not order the audits, or its audits find that existing time margins at the busiest airports are already adequate."
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "AAIB asks DGCA to conduct audits of busiest airports to ensure adequate time margins for aircraft landings | Here’s why",
+              "url": "https://www.livemint.com/industry/aaib-asks-dgca-to-conduct-audits-of-busiest-airports-to-ensure-adequate-time-margins-for-aircraft-landings-here-s-why-11796532261554.html",
+              "date": "2026-12-06T04:52:06.000Z",
+              "kind": "hard",
+              "summary": "The AAIB has recommended DGCA audits of airports implementing time-to-threshold procedures after a runway incursion involving Air India and IndiGo aircraft at Mumbai airport in June 2024. The report flagged lapses by the air traffic controller and IndiGo flight crew.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/pexels-photo-230976_1796532453996_Qj1f_1796532471710_52vV_b02d2bcf-9dc9-4011-aaa4-4ad1a64ea49a_SC2E.jpeg"
+            }
+          ],
+          "thread": "t1uvhsof"
+        },
         {
           "id": "sqirzrt",
           "headline": "Navy deploys 20 warships in Arabian Sea to safeguard Indian trade amid West Asia crisis",
@@ -25798,116 +26239,6 @@
           "image": "https://www.livemint.com/lm-img/img/2026/10/06/1600x900/logo/naidu_1740227991844_1791274880573_P5kP_946c9f01-2e2d-4ae8-a8a4-055a86c68e50_jl3x.jpg",
           "thread": "t14a3bf6",
           "priority": 25
-        },
-        {
-          "id": "spd98hj",
-          "headline": "‘Longer but safer’ routes may beat speed: France says IMEC ‘more necessary amid Gaza, Iran, Hormuz crises’",
-          "url": "https://www.livemint.com/news/world/longer-but-safer-routes-may-beat-speed-france-says-imec-more-necessary-amid-gaza-iran-hormuz-crises-11791303247567.html",
-          "source": "mint",
-          "date": "2026-10-06T17:12:21.000Z",
-          "relevance": "medium",
-          "why": "Hormuz and West Asia risks are strengthening the case for the IMEC corridor as an alternative trade route for India.",
-          "implications": [
-            "Safer alternative routes could reduce Indian exporters' exposure to disruptions in Hormuz and nearby sea lanes.",
-            "Corridor development may take years, so near-term shipping costs and delays are unlikely to ease soon.",
-            "Greater focus on resilient routes could shape future port and logistics investment plans."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "‘Longer but safer’ routes may beat speed: France says IMEC ‘more necessary amid Gaza, Iran, Hormuz crises’",
-              "url": "https://www.livemint.com/news/world/longer-but-safer-routes-may-beat-speed-france-says-imec-more-necessary-amid-gaza-iran-hormuz-crises-11791303247567.html",
-              "date": "2026-10-06T17:12:21.000Z",
-              "ogTried": true,
-              "descTried": true,
-              "summary": "France’s India-Middle East-Europe Economic Corridor envoy Gérard Mestrallet said Gaza, Iran tensions and Strait of Hormuz risks have made IMEC more necessary. He said “longer but safer” routes could become preferable, with the corridor evolving into a resilient network of alternative routes.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/06/1600x900/logo/IMECINDIA_1791305179486_s265_1791305196562_ytH2_00673275-1209-4b89-949c-473cb49493a9_bpAX.png",
-              "kind": "feature"
-            },
-            {
-              "source": "mint",
-              "headline": "‘Cannot compare’: French envoy on why IMEC’s financing model is ‘very different’ from China’s BRI | Exclusive",
-              "url": "https://www.livemint.com/news/world/cannot-compare-french-envoy-on-why-imec-s-financing-model-is-very-different-from-china-s-bri-exclusive-11791343053450.html",
-              "date": "2026-10-07T04:18:40.000Z",
-              "ogTried": true,
-              "descTried": true,
-              "summary": "French envoy Gérard Mestrallet said IMEC’s financing model cannot be compared with China’s BRI, as the two projects follow fundamentally different approaches. He said Gaza, Iran and Hormuz risks have made IMEC more necessary as a resilient network of alternative trade routes.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/IMECINDIA_179130_1791344129153_yTBv_1791344129273_zPNw_085906e6-5a12-4f51-9753-e9d269079c0d_sHSe.png",
-              "kind": "feature"
-            },
-            {
-              "source": "mint",
-              "headline": "Egypt, Lebanon, Oman, Cyprus keen to join: ‘Multiple routes’ key for IMEC amid Hormuz crisis, says French envoy",
-              "url": "https://www.livemint.com/news/world/egypt-lebanon-oman-cyprus-keen-to-join-multiple-routes-key-for-imec-amid-hormuz-crisis-says-french-envoy-11791352889250.html",
-              "date": "2026-10-07T07:07:02.000Z",
-              "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/IMECINDIA_179130517948_1791353254192_fNWD_1791353254301_k3ax_75daab32-9bd3-4e70-aa47-1dede68a0d22_hyXd.png",
-              "ogTried": true,
-              "descTried": true,
-              "summary": "Egypt, Lebanon, Oman and Cyprus are interested in joining IMEC, French envoy Gérard Mestrallet said. An IMEC ministerial meeting could be held by year-end to consider expanding the corridor, as Gaza, Iran and Hormuz disruptions have increased the need for resilient trade routes.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://www.livemint.com/lm-img/img/2026/10/06/1600x900/logo/IMECINDIA_1791305179486_s265_1791305196562_ytH2_00673275-1209-4b89-949c-473cb49493a9_bpAX.png",
-          "thread": "t5diw6y",
-          "priority": 25
-        },
-        {
-          "id": "s1jctn2o",
-          "headline": "Indians favour two-wheelers, but buses and trains dominate overnight travel: NSO survey",
-          "url": "https://www.livemint.com/news/india/twowheelers-dominate-work-commute-buses-and-rail-drive-overnight-travel-nso-survey-11791202775009.html",
-          "source": "mint",
-          "date": "2026-10-05T14:19:40.000Z",
-          "relevance": "medium",
-          "why": "The first national travel survey gives official data on how Indians commute and travel, which can guide transport planning and public investment.",
-          "implications": [
-            "Findings on buses and trains for overnight travel may shape public transport and rail capacity planning.",
-            "Dominance of two-wheelers could influence fuel demand, road and urban mobility policy over time.",
-            "Better travel data may help states and operators plan services for work and education journeys."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Indians favour two-wheelers, but buses and trains dominate overnight travel: NSO survey",
-              "url": "https://www.livemint.com/news/india/twowheelers-dominate-work-commute-buses-and-rail-drive-overnight-travel-nso-survey-11791202775009.html",
-              "date": "2026-10-05T14:19:40.000Z",
-              "ogTried": true,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/05/1600x900/logo/2-0-1420259121-20150327-BPL-MF-MN-Helmet-checking-_1791209515840_ROMW_1791209515957_FIjy_dd3530cd-ee03-4292-ae11-a60d6fc7b640_0bGW.jpg",
-              "descTried": true,
-              "summary": "First national travel survey maps how Indians move for work, education and longer journeys.",
-              "summaryV": 3,
-              "kind": "hard"
-            },
-            {
-              "source": "thehindu",
-              "headline": "Buses carry most overnight travellers, two-wheelers dominate the daily work commute",
-              "url": "https://www.thehindu.com/news/national/buses-carry-most-overnight-travellers-two-wheelers-dominate-the-daily-work-commute/article71551659.ece",
-              "date": "2026-10-06T13:48:21.000Z",
-              "ogTried": true,
-              "image": "https://th-i.thgim.com/public/incoming/g2wlfz/article71551998.ece/alternates/LANDSCAPE_1200/05_mn%20KSRTC.jpg",
-              "descTried": true,
-              "summary": "India's first National Household Travel Survey reveals buses dominate overnight travel; two-wheelers lead daily work commutes, with notable urban rail usage and gender disparities.",
-              "summaryV": 3,
-              "kind": "hard"
-            },
-            {
-              "source": "mint",
-              "headline": "Your gender dictates your path to work: men use two-wheelers, women walk or take a bus",
-              "url": "https://www.livemint.com/news/national-household-travel-survey-workplace-mobility-women-gender-gap-commute-to-work-public-transport-11791344761602.html",
-              "date": "2026-10-07T05:15:17.000Z",
-              "ogTried": true,
-              "descTried": true,
-              "summary": "India’s first National Household Travel Survey reveals a sharp mobility divide: while men rely on two-wheelers, working women walk or take public transit, signalling constrains of regional infrastructure and safety-driven curfews.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/g6c5c37df827b4052fca3c192d29e1c4e5fad733d70a6a2b01_1791347918073_5sH9_1791347918277_RPJ5_1756ea2b-3bcb-4e64-91b6-03ecbcef0a5c_jro0.jpg",
-              "kind": "feature"
-            }
-          ],
-          "image": "https://th-i.thgim.com/public/incoming/g2wlfz/article71551998.ece/alternates/LANDSCAPE_1200/05_mn%20KSRTC.jpg",
-          "thread": "t799ig4",
-          "priority": 30
         }
       ]
     },
@@ -26409,7 +26740,12 @@
             }
           ],
           "finChecked": true,
-          "thread": "t10m5txp"
+          "thread": "t10m5txp",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-06T07:53:55.471Z",
+            "series": []
+          }
         },
         {
           "id": "s1v7h9ua",
@@ -54367,36 +54703,6 @@
           "thread": "tidp1qs",
           "finChecked": true,
           "priority": 25
-        },
-        {
-          "id": "si9sjrx",
-          "headline": "RBI raises FY27 inflation projection to 5.2% amid higher crude oil prices",
-          "url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-inflation-projection-to-51-amid-higher-crude-oil-prices/article71554389.ece",
-          "source": "thehindu",
-          "date": "2026-10-07T05:59:09.000Z",
-          "relevance": "high",
-          "why": "A higher RBI inflation projection driven by crude prices signals sustained price pressure and shapes the interest rate outlook for the whole economy.",
-          "implications": [
-            "Household costs for fuel, food and transport may stay elevated through FY27.",
-            "Loan EMIs could stay high or rise if the RBI tightens policy.",
-            "Businesses may face higher input costs and pass some on to consumers."
-          ],
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "RBI raises FY27 inflation projection to 5.2% amid higher crude oil prices",
-              "url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-inflation-projection-to-51-amid-higher-crude-oil-prices/article71554389.ece",
-              "date": "2026-10-07T05:59:09.000Z",
-              "image": "https://th-i.thgim.com/public/incoming/pryjo0/article71554388.ece/alternates/LANDSCAPE_1200/2026-10-07T042156Z_593725133_RC25GJA5O81V_RTRMADP_3_INDIA-ECONOMY-RATES.JPG",
-              "summary": "Consumer inflation accelerated in August to 4.82% from ⁠a year earlier, above the Reserve Bank of India’s 4% medium-term target for ‌a third consecutive month",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://th-i.thgim.com/public/incoming/pryjo0/article71554388.ece/alternates/LANDSCAPE_1200/2026-10-07T042156Z_593725133_RC25GJA5O81V_RTRMADP_3_INDIA-ECONOMY-RATES.JPG",
-          "thread": "t1nf6bbl",
-          "finChecked": true,
-          "priority": 25
         }
       ]
     },
@@ -54404,6 +54710,108 @@
       "id": "finance",
       "name": "Finance",
       "items": [
+        {
+          "id": "s3lhlf2",
+          "headline": "Amended Section 12A on insolvency withdrawal not to cover earlier settlements: NCLAT",
+          "url": "https://www.thehindu.com/business/Industry/amended-section-12a-on-insolvency-withdrawal-not-to-cover-earlier-settlements-nclat/article71783215.ece",
+          "source": "thehindu",
+          "date": "2026-12-06T06:29:14.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/g4h1oe/article71783219.ece/alternates/LANDSCAPE_1200/close-up-coins-table.jpg",
+          "why": "The National Company Law Appellate Tribunal (NCLAT) ruled that the amended Section 12A, which governs withdrawal from insolvency, does not cover settlement proposals filed before 26 May 2026. Those proposals stay under the unamended provision.",
+          "implications": [
+            "Lenders and promoters in insolvency cases where a withdrawal proposal was filed before the cut-off date can proceed on the earlier procedure, without having to meet conditions added by the amendment.",
+            "The ruling uses the filing date as the dividing line, so proposals filed on or after 26 May 2026 may be assessed under the amended provision."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T07:53:31.446Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The ruling affects the procedure for insolvency settlements, which concerns lenders and companies in insolvency proceedings. It has no direct link to household finances."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The ruling applies as pending insolvency cases come up for hearing, and these proceedings normally take months to conclude."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "The account rests on one outlet, The Hindu, reporting a two-member NCLAT bench's ruling; whether the decision will be appealed is unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Borrowers",
+                "direction": "unclear",
+                "what": "insolvency withdrawal rules",
+                "effect": "Companies and promoters whose settlement proposals were filed before 26 May 2026 may have them judged under the earlier rules rather than the amended ones.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any appeal against the NCLAT ruling before the Supreme Court",
+                "why": "A different view from a higher court could change which rules apply to earlier settlement proposals.",
+                "when": "",
+                "where": "National Company Law Appellate Tribunal orders"
+              }
+            ],
+            "context": [
+              "Under India's Insolvency and Bankruptcy Code, a company already admitted to insolvency can exit only through Section 12A, which needs creditor approval. When the rules change, disputes often arise over whether they apply to pending cases."
+            ],
+            "terms": [
+              {
+                "term": "Section 12A",
+                "meaning": "The provision of the insolvency law that allows an insolvency application to be withdrawn after admission, subject to approval from the company's creditors."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "NCLAT sets the cut-off",
+                    "detail": "A two-member NCLAT bench held that the amended Section 12A does not apply to settlement proposals filed before 26 May 2026.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Earlier rules continue to apply",
+                    "detail": "Such proposals continue to be governed by the unamended Section 12A read with the then-prevailing Regulation 30A of the Corporate Insolvency Resolution Process (CIRP) Regulations, 2016.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Pending cases follow old conditions",
+                    "detail": "Insolvency cases with early filings may be decided on the old conditions, giving lenders and promoters clarity on which procedure applies, while later cases follow the amended rules.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "A higher court or a larger bench takes a different view and applies the amended Section 12A to proposals filed before 26 May 2026."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Amended Section 12A on insolvency withdrawal not to cover earlier settlements: NCLAT",
+              "url": "https://www.thehindu.com/business/Industry/amended-section-12a-on-insolvency-withdrawal-not-to-cover-earlier-settlements-nclat/article71783215.ece",
+              "date": "2026-12-06T06:29:14.000Z",
+              "kind": "hard",
+              "summary": "A two-member NCLAT bench said such amendment proposal, filed before May 26, 2026, will continue to be governed by the unamended Section 12A read with the then-prevailing Regulation 30A of the CIRP Regulations, 2016",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/g4h1oe/article71783219.ece/alternates/LANDSCAPE_1200/close-up-coins-table.jpg"
+            }
+          ],
+          "thread": "tfr7ms"
+        },
         {
           "id": "s14mhhrj",
           "headline": "Reserve Bank of India raises key interest rate for second consecutive time",
@@ -94055,34 +94463,6 @@
           "image": "https://th-i.thgim.com/public/incoming/3y6hga/article71548841.ece/alternates/LANDSCAPE_1200/BVR_4911.JPG",
           "thread": "t1m3ppj6",
           "priority": 25
-        },
-        {
-          "id": "sx87ysh",
-          "headline": "Mobile bills may rise again: 12–15% telecom tariff hike likely in 4–5 months. What it means for Jio, Airtel, Vi users",
-          "url": "https://www.livemint.com/companies/news/mobile-bills-may-rise-again-12-15-telecom-tariff-hike-likely-in-4-5-months-what-it-means-for-jio-airtel-vi-users-11791357460014.html",
-          "source": "mint",
-          "date": "2026-10-07T07:35:44.000Z",
-          "relevance": "medium",
-          "why": "A broker forecast of a 12–15% mobile tariff hike, which operators have not confirmed, could raise connectivity costs for most Indian households.",
-          "implications": [
-            "Prepaid and postpaid users may face higher monthly bills if operators revise plans within the next few months.",
-            "Low-income and data-heavy users could cut usage or move to cheaper plans if prices rise."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Mobile bills may rise again: 12–15% telecom tariff hike likely in 4–5 months. What it means for Jio, Airtel, Vi users",
-              "url": "https://www.livemint.com/companies/news/mobile-bills-may-rise-again-12-15-telecom-tariff-hike-likely-in-4-5-months-what-it-means-for-jio-airtel-vi-users-11791357460014.html",
-              "date": "2026-10-07T07:35:44.000Z",
-              "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/Mobile-recharge__1791358504069_FmFR_1791358504199_D91h_3f772539-0992-495c-8ec6-175b9b631e00_TWrm.jpg",
-              "summary": "Indian mobile tariffs could rise by 12–15% within four to five months, according to Centrum Institutional Research. While Jio, Airtel and Vi have not confirmed any hike, prepaid and postpaid users may face higher bills if operators revise their plans.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/Mobile-recharge__1791358504069_FmFR_1791358504199_D91h_3f772539-0992-495c-8ec6-175b9b631e00_TWrm.jpg",
-          "thread": "t1krkq69",
-          "priority": 25
         }
       ]
     },
@@ -125048,36 +125428,6 @@
           "image": "https://www.livemint.com/lm-img/img/2026/10/06/1600x900/logo/fssai_1789637343885_J1jk_1789637371085_Ramy_2bc016_1791291798461_NfTF_1791291798592_Um4E_6323d07f-1a0a-413d-81ee-da9bac28217b_ZRDj.png",
           "thread": "t1b7ry38",
           "priority": 25
-        },
-        {
-          "id": "s12jq6qy",
-          "headline": "Mint Explainer: South India pins hope on northeast monsoon for rainfall relief",
-          "url": "https://www.livemint.com/news/india/northeast-monsoon-south-india-rainfall-deficit-11791350428826.html",
-          "source": "mint",
-          "date": "2026-10-07T07:43:30.000Z",
-          "relevance": "medium",
-          "why": "A significant southwest monsoon rainfall deficit across five southern states makes the northeast monsoon important for crops and water supply.",
-          "implications": [
-            "Weak northeast monsoon rains could hurt crop output and farm incomes in southern states.",
-            "Reservoir and water availability may tighten, which could affect irrigation and drinking supply."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Mint Explainer: South India pins hope on northeast monsoon for rainfall relief",
-              "url": "https://www.livemint.com/news/india/northeast-monsoon-south-india-rainfall-deficit-11791350428826.html",
-              "date": "2026-10-07T07:43:30.000Z",
-              "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/INDIA-WEATHER-RAIN-11_1785311327176_1785311361469_cfdd4b84-7c88-4199-9175-083953c92a88_1791358710998_JS4B_01e16361-f7bc-49de-a72e-6e4ced4257d0_x9hF.jpg",
-              "ogTried": true,
-              "descTried": true,
-              "summary": "South Peninsular India—Andhra Pradesh, Karnataka, Kerala, Tamil Nadu and Telangana—experienced a significant rainfall deficit during the southwest monsoon. Now, the region is looking to the northeast monsoon to make up for the shortfall.",
-              "summaryV": 3,
-              "kind": "feature"
-            }
-          ],
-          "image": "https://www.livemint.com/lm-img/img/2026/10/07/1600x900/logo/INDIA-WEATHER-RAIN-11_1785311327176_1785311361469_cfdd4b84-7c88-4199-9175-083953c92a88_1791358710998_JS4B_01e16361-f7bc-49de-a72e-6e4ced4257d0_x9hF.jpg",
-          "thread": "t25dibr",
-          "priority": 25
         }
       ]
     },
@@ -125085,6 +125435,448 @@
       "id": "governance",
       "name": "Policy & Governance",
       "items": [
+        {
+          "id": "s107kezq",
+          "headline": "10-day Winter Session of Parliament to begin on December 21",
+          "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
+          "source": "thehindu",
+          "date": "2026-12-04T14:17:42.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/sfjhjw/article71777735.ece/alternates/LANDSCAPE_1200/20261203403L.jpg",
+          "why": "The government has scheduled a 10-day Winter Session of Parliament from 21 to 30 December 2026. The opposition says the short sitting reduces Parliament's role, which bears on how much scrutiny any new laws will receive.",
+          "implications": [
+            "A compact calendar leaves limited sitting days, so the government's legislative agenda will have to be fitted into a small number of debates.",
+            "The opposition's criticism sets up a dispute over parliamentary time, which could shape how cooperative or contentious the sittings turn out to be."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T07:54:15.471Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The reports describe only the session's dates and the political reaction, with no direct channel to prices, incomes or services. Any effect on households would depend on bills that have not yet been named."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The session opens on 21 December 2026, roughly two weeks after the announcement, and any legislative outcomes would emerge during the following sittings."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "All three reports come from The Hindu, but the dates are confirmed on record by Parliamentary Affairs Minister Kiren Rijiju; the session's agenda has not been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "time for legislative business",
+                "effect": "A short session could limit the time available to consider government bills, including any with financial implications, although the reports name no such bill.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Winter Session opens on 21 December and the government publishes its list of bills for the session",
+                "why": "The list would show which laws the government prioritises in a short window and what could reach citizens.",
+                "when": "2026-12-21",
+                "where": "Ministry of Parliamentary Affairs"
+              },
+              {
+                "what": "The Winter Session concludes on 30 December, or the sittings are extended or curtailed",
+                "why": "A change to the schedule would show whether the opposition's concerns about limited parliamentary time were addressed.",
+                "when": "2026-12-30",
+                "where": "Ministry of Parliamentary Affairs"
+              }
+            ],
+            "context": [
+              "The government decides when a Parliament session begins and ends, and the length of a session determines how much time is available to debate bills and question ministers.",
+              "A bill generally becomes law only after both Houses of Parliament pass it, so the number of sitting days affects how much legislation can be considered."
+            ],
+            "terms": [
+              {
+                "term": "Delimitation Bills",
+                "meaning": "Legislation dealing with delimitation, the redrawing of electoral constituency boundaries, which decides how seats are distributed and how people are represented."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Short session is announced",
+                    "detail": "The government has fixed a 10-day Winter Session from 21 to 30 December 2026, and Minister Kiren Rijiju says the Christmas holiday will be taken into account.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Opposition objects to the length",
+                    "detail": "Opposition parties say the short session makes Parliament increasingly irrelevant, which turns the calendar into a political dispute over how much time is given to debate.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Scrutiny of bills may be limited",
+                    "detail": "With few sitting days, there could be less time to debate and examine proposed laws, which may affect what legislation is passed and how closely it is reviewed.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The session is extended, or the agenda is light enough that all business receives full debate, in which case the short calendar would not reduce scrutiny."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "10-day Winter Session of Parliament to begin on December 21",
+              "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
+              "date": "2026-12-04T14:17:42.000Z",
+              "kind": "hard",
+              "summary": "Announcement comes a day after the extended Monsoon Session concluded after the passage of the Delimitation Bills.",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/sfjhjw/article71777735.ece/alternates/LANDSCAPE_1200/20261203403L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Parliament Winter Session from December 21 to 30; Christmas holiday to be taken care of: Rijiju",
+              "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
+              "date": "2026-12-05T06:21:17.000Z",
+              "kind": "hard",
+              "summary": "\"The Session will commence on 21 December, 2026 and continue till 30 December, 2026, for constructive debate, discussion and decisions on issues of national importance,” says Kiren Rijiju",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/h8mntj/article71780109.ece/alternates/LANDSCAPE_1200/20261203060L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
+              "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece",
+              "date": "2026-12-06T07:22:39.000Z",
+              "kind": "hard",
+              "summary": "The winter session will be held from December 21 to 30, with Parliamentary Affairs Minister Kiren Rijiju saying that the Christmas holiday would be taken into consideration",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/8xxpw1/article71780312.ece/alternates/LANDSCAPE_1200/NH23JohnBrittas003.JPEG"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1mkbsmz",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-04T22:47:02.842Z",
+            "series": [
+              {
+                "title": "Lok Sabha sittings held, by Lok Sabha term",
+                "unit": "number of sittings",
+                "publisher": "Press Information Bureau (Government of India)",
+                "why": "This shows how much sitting time the Lok Sabha has had in each term, which is the background for adding a further session to the calendar.",
+                "points": [
+                  {
+                    "period": "16th Lok Sabha",
+                    "value": 331,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
+                    "source": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo"
+                  },
+                  {
+                    "period": "17th Lok Sabha",
+                    "value": 274,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
+                    "source": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo"
+                  },
+                  {
+                    "period": "18th Lok Sabha (up to 2025)",
+                    "value": 103,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
+                    "source": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo"
+                  }
+                ],
+                "dropped": 0,
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
+                    "title": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ]
+              },
+              {
+                "title": "Lok Sabha sittings per session, 2025",
+                "unit": "number of sittings",
+                "publisher": "Lok Sabha Secretariat (via Press Information Bureau)",
+                "why": "",
+                "points": [
+                  {
+                    "period": "Budget Session 2025",
+                    "value": 26,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
+                    "source": "YEAR END REVIEW 2025"
+                  },
+                  {
+                    "period": "Monsoon Session 2025",
+                    "value": 21,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
+                    "source": "YEAR END REVIEW 2025"
+                  },
+                  {
+                    "period": "Winter Session 2025",
+                    "value": 15,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
+                    "source": "YEAR END REVIEW 2025"
+                  }
+                ],
+                "dropped": 0,
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
+                    "title": "YEAR END REVIEW 2025",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s1h62ujc",
+          "headline": "Bihar to ratify delimitation, women's quota bills at special session on December 7: CM",
+          "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
+          "source": "thehindu",
+          "date": "2026-12-05T07:04:14.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/c97kis/article71780179.ece/alternates/LANDSCAPE_1200/20261202452L.jpg",
+          "why": "Chief Minister Choudhary said Bihar will put delimitation and women's quota bills to a special legislature session on 7 December for ratification, describing the aim as giving the state's women greater leadership opportunities.",
+          "implications": [
+            "If the bills are constitutional amendments already passed by Parliament, Bihar's vote would add one state legislature's approval towards the number of states usually required before they take effect.",
+            "The Chief Minister framed the step as widening women's leadership and participation, so the session may also serve as a political signal on women's representation in the state."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-05T08:08:42.237Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The reports describe a legislative ratification step with no direct channel to prices, loans, jobs or travel, so any effect on Indian households would come later through representation rather than through everyday costs."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "The ratification vote is due within days, but any change in seats or reservations would depend on later steps and elections that the reports do not date."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, The Hindu, quoting the Chief Minister on record; the content of the bills and the outcome of the vote are not yet confirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "women's political representation in Bihar",
+                "effect": "Bihar's women could gain more leadership opportunities, as the Chief Minister stated, if the ratified measures later lead to reserved seats or redrawn constituencies.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Bihar's special legislature session votes to ratify the delimitation and women's quota bills",
+                "why": "It would show whether the state completes its ratification step as announced by the Chief Minister.",
+                "when": "2026-12-07",
+                "where": "Bihar Legislative Assembly"
+              }
+            ],
+            "context": [
+              "Delimitation is the redrawing of constituency boundaries to reflect population, and India's women's reservation law links the start of reserved seats to it.",
+              "Constitutional amendments that touch the states' role usually need approval from at least half of the state legislatures after Parliament passes them."
+            ],
+            "terms": [
+              {
+                "term": "delimitation",
+                "meaning": "Delimitation is the process of redrawing the boundaries of legislative constituencies so that they reflect population, which can change how many seats each area holds."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Delimitation and women's quota bills",
+                  "issuer": "Government of Bihar (state ratification)",
+                  "jurisdiction": "Bihar, India"
+                },
+                "stages": [
+                  {
+                    "stage": "announced",
+                    "date": "2026-12-05",
+                    "status": "done"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "2026-12-07",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [
+                  {
+                    "who": "Bihar legislature",
+                    "what": "The legislature is to take up the delimitation and women's quota bills for ratification at a special session called for this purpose.",
+                    "from": "2026-12-07"
+                  }
+                ],
+                "applies_to_india": "yes",
+                "india_note": "Bihar's ratification is one state's step on measures that concern women's representation and constituency boundaries. Its wider effect on Indian voters and legislatures depends on the content of the bills, which has not been detailed."
+              }
+            }
+          },
+          "place": {
+            "name": "Patna",
+            "country": "India",
+            "lat": 25.6,
+            "lon": 85.1
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Bihar to ratify delimitation, women's quota bills at special session on December 7: CM",
+              "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
+              "date": "2026-12-05T07:04:14.000Z",
+              "kind": "hard",
+              "summary": "CM Choudhary said his government's resolve is to ensure that the State's women have greater opportunities for leadership and participation in democracy.",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/c97kis/article71780179.ece/alternates/LANDSCAPE_1200/20261202452L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "RJD MLAs to meet at Tejashwi's house before special Assembly session on 132nd amendment ratification",
+              "url": "https://www.thehindu.com/news/national/bihar/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece",
+              "date": "2026-12-06T06:35:25.000Z",
+              "kind": "hard",
+              "summary": "The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/gltljj/article71783129.ece/alternates/LANDSCAPE_1200/20261202562L.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1mkbsmz"
+        },
+        {
+          "id": "ss1gjb2",
+          "headline": "Poverty reduction: Centre seeks impact assessment of key government schemes",
+          "url": "https://www.livemint.com/economy/poverty-reduction-centre-seeks-impact-assessment-of-key-government-schemes-11796526191975.html",
+          "source": "mint",
+          "date": "2026-12-06T06:05:37.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/2-0-112601376-OPED-Poverty-4C-0_1681872978175_1796536731458_83rf_889212b1-1f8c-42cf-b57d-754db710a36f_Kj4U.jpg",
+          "why": "The Centre has asked ministries to quantify how their schemes have affected household living standards, including access to financial services, health insurance, tap water and cooking gas, as part of assessing poverty reduction.",
+          "implications": [
+            "The request covers services such as tap water and cooking gas that households use daily, so the findings could show how far welfare schemes have reached ordinary families.",
+            "Because ministries must put numbers on outcomes, schemes that cannot show a measurable effect on living standards may face closer questions from the government."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-06T07:53:31.446Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The exercise measures the results of existing schemes, and no change to benefits, prices or eligibility has been reported, so any effect on households is indirect."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Ministries must first compile their assessments, and any decisions based on them would come later, for example in budget planning."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The account rests on a single outlet, Mint, with no named official source in the summary, and the scope and deadline of the exercise are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "scheme evaluation and spending",
+                "effect": "Assessment results could inform which welfare schemes the government continues, redesigns or funds more heavily in future.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "cooking gas scheme review",
+                "effect": "Cooking gas access is one of the outcomes ministries must quantify, so schemes supplying it will be measured for their effect on household living standards.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Publication of the ministries' impact assessments of poverty reduction schemes",
+                "why": "The findings would show which schemes the government credits with improving household living standards.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Indian welfare schemes are run by individual ministries, and impact assessments are one way the government judges whether spending has achieved its aims and how future budgets and scheme designs might be shaped."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Centre asks ministries for assessments",
+                    "detail": "The Centre has asked ministries to quantify the impact of their schemes on household living standards, including financial services, health insurance, tap water and cooking gas.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Focus on poverty reduction",
+                    "detail": "The exercise is framed around poverty reduction, so ministries must show measurable gains in households' access to essential services rather than only report spending.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Findings may shape scheme decisions",
+                    "detail": "The assessments could influence how the government designs or funds schemes later, which would reach households that depend on those services.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Ministries do not complete the assessments, or the government does not use the findings in decisions on scheme design or funding."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Poverty reduction: Centre seeks impact assessment of key government schemes",
+              "url": "https://www.livemint.com/economy/poverty-reduction-centre-seeks-impact-assessment-of-key-government-schemes-11796526191975.html",
+              "date": "2026-12-06T06:05:37.000Z",
+              "kind": "hard",
+              "summary": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/2-0-112601376-OPED-Poverty-4C-0_1681872978175_1796536731458_83rf_889212b1-1f8c-42cf-b57d-754db710a36f_Kj4U.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "tkssqm9"
+        },
         {
           "id": "s1yohymt",
           "headline": "What changes does delimitation package propose? | Explained",
@@ -125735,315 +126527,6 @@
           ],
           "finChecked": true,
           "thread": "t111fc9z"
-        },
-        {
-          "id": "s1h62ujc",
-          "headline": "Bihar to ratify delimitation, women's quota bills at special session on December 7: CM",
-          "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
-          "source": "thehindu",
-          "date": "2026-12-05T07:04:14.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/c97kis/article71780179.ece/alternates/LANDSCAPE_1200/20261202452L.jpg",
-          "why": "Chief Minister Choudhary said Bihar will put delimitation and women's quota bills to a special legislature session on 7 December for ratification, describing the aim as giving the state's women greater leadership opportunities.",
-          "implications": [
-            "If the bills are constitutional amendments already passed by Parliament, Bihar's vote would add one state legislature's approval towards the number of states usually required before they take effect.",
-            "The Chief Minister framed the step as widening women's leadership and participation, so the session may also serve as a political signal on women's representation in the state."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-05T08:08:42.237Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports describe a legislative ratification step with no direct channel to prices, loans, jobs or travel, so any effect on Indian households would come later through representation rather than through everyday costs."
-            },
-            "horizon": {
-              "value": "years",
-              "reason": "The ratification vote is due within days, but any change in seats or reservations would depend on later steps and elections that the reports do not date."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on one outlet, The Hindu, quoting the Chief Minister on record; the content of the bills and the outcome of the vote are not yet confirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "A named state or region",
-                "direction": "unclear",
-                "what": "women's political representation in Bihar",
-                "effect": "Bihar's women could gain more leadership opportunities, as the Chief Minister stated, if the ratified measures later lead to reserved seats or redrawn constituencies.",
-                "basis": "reported"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Bihar's special legislature session votes to ratify the delimitation and women's quota bills",
-                "why": "It would show whether the state completes its ratification step as announced by the Chief Minister.",
-                "when": "2026-12-07",
-                "where": "Bihar Legislative Assembly"
-              }
-            ],
-            "context": [
-              "Delimitation is the redrawing of constituency boundaries to reflect population, and India's women's reservation law links the start of reserved seats to it.",
-              "Constitutional amendments that touch the states' role usually need approval from at least half of the state legislatures after Parliament passes them."
-            ],
-            "terms": [
-              {
-                "term": "delimitation",
-                "meaning": "Delimitation is the process of redrawing the boundaries of legislative constituencies so that they reflect population, which can change how many seats each area holds."
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "Delimitation and women's quota bills",
-                  "issuer": "Government of Bihar (state ratification)",
-                  "jurisdiction": "Bihar, India"
-                },
-                "stages": [
-                  {
-                    "stage": "announced",
-                    "date": "2026-12-05",
-                    "status": "done"
-                  },
-                  {
-                    "stage": "adopted",
-                    "date": "2026-12-07",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "Bihar legislature",
-                    "what": "The legislature is to take up the delimitation and women's quota bills for ratification at a special session called for this purpose.",
-                    "from": "2026-12-07"
-                  }
-                ],
-                "applies_to_india": "yes",
-                "india_note": "Bihar's ratification is one state's step on measures that concern women's representation and constituency boundaries. Its wider effect on Indian voters and legislatures depends on the content of the bills, which has not been detailed."
-              }
-            }
-          },
-          "place": {
-            "name": "Patna",
-            "country": "India",
-            "lat": 25.6,
-            "lon": 85.1
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Bihar to ratify delimitation, women's quota bills at special session on December 7: CM",
-              "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece",
-              "date": "2026-12-05T07:04:14.000Z",
-              "kind": "hard",
-              "summary": "CM Choudhary said his government's resolve is to ensure that the State's women have greater opportunities for leadership and participation in democracy.",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/c97kis/article71780179.ece/alternates/LANDSCAPE_1200/20261202452L.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1mkbsmz"
-        },
-        {
-          "id": "s107kezq",
-          "headline": "10-day Winter Session of Parliament to begin on December 21",
-          "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
-          "source": "thehindu",
-          "date": "2026-12-04T14:17:42.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/sfjhjw/article71777735.ece/alternates/LANDSCAPE_1200/20261203403L.jpg",
-          "why": "A 10-day Winter Session of Parliament will begin on December 21. The announcement came a day after the extended Monsoon Session ended with the passage of the Delimitation Bills.",
-          "implications": [
-            "The session is short, so the time available for legislation and debate is limited, and the government's agenda for it has not yet been reported.",
-            "Coming straight after the passage of the Delimitation Bills, the session may be watched for follow-up measures, though none has been reported."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-04T15:16:07.088Z",
-            "tier": "quick",
-            "primary": "decoder",
-            "complement": null,
-            "features": [
-              "scheduled"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The announcement is about the parliamentary calendar, and no direct channel to household finances, prices or travel has been reported. Any effect would come later, through legislation."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The session begins on December 21, roughly two and a half weeks after the announcement, and runs for ten days."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a single report from The Hindu on the announcement; the session agenda and the body that announced it have not been detailed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "A named state or region",
-                "direction": "unclear",
-                "what": "representation after delimitation",
-                "effect": "Because the Delimitation Bills have just passed, the way seats are distributed among states and regions could be affected, although the reports give no details of their provisions.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Start of the 10-day Winter Session and publication of its list of business",
-                "why": "It would show which bills the government prioritises after the Delimitation Bills.",
-                "when": "2026-12-21",
-                "where": "Parliament of India (Lok Sabha and Rajya Sabha secretariats)"
-              }
-            ],
-            "context": [
-              "Parliament usually meets in three sessions a year: Budget, Monsoon and Winter. Delimitation is the redrawing of constituency boundaries, which determines how seats are distributed."
-            ],
-            "terms": [
-              {
-                "term": "Delimitation Bills",
-                "meaning": "Legislation dealing with delimitation, the process of redrawing constituency boundaries, which determines how parliamentary and assembly seats are distributed."
-              }
-            ],
-            "frameworks": {
-              "decoder": {
-                "kind": "decision",
-                "headline": {
-                  "label": "Length of Winter Session",
-                  "value": 10,
-                  "unit": "days",
-                  "period": "Session begins 21 December 2026",
-                  "previous": null,
-                  "previousLabel": "",
-                  "from": "The Hindu"
-                },
-                "comparisons": [],
-                "drivers": [],
-                "decision": {
-                  "action": "other",
-                  "size": "10-day Winter Session starting December 21",
-                  "stance": "The reasoning behind the schedule has not been reported. The announcement followed the end of the extended Monsoon Session and the passage of the Delimitation Bills."
-                }
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "10-day Winter Session of Parliament to begin on December 21",
-              "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
-              "date": "2026-12-04T14:17:42.000Z",
-              "kind": "hard",
-              "summary": "Announcement comes a day after the extended Monsoon Session concluded after the passage of the Delimitation Bills.",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/sfjhjw/article71777735.ece/alternates/LANDSCAPE_1200/20261203403L.jpg"
-            },
-            {
-              "source": "thehindu",
-              "headline": "Parliament Winter Session from December 21 to 30; Christmas holiday to be taken care of: Rijiju",
-              "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
-              "date": "2026-12-05T06:21:17.000Z",
-              "kind": "hard",
-              "summary": "\"The Session will commence on 21 December, 2026 and continue till 30 December, 2026, for constructive debate, discussion and decisions on issues of national importance,” says Kiren Rijiju",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/h8mntj/article71780109.ece/alternates/LANDSCAPE_1200/20261203060L.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1mkbsmz",
-          "stats": {
-            "v": 2,
-            "at": "2026-12-04T22:47:02.842Z",
-            "series": [
-              {
-                "title": "Lok Sabha sittings held, by Lok Sabha term",
-                "unit": "number of sittings",
-                "publisher": "Press Information Bureau (Government of India)",
-                "why": "This shows how much sitting time the Lok Sabha has had in each term, which is the background for adding a further session to the calendar.",
-                "points": [
-                  {
-                    "period": "16th Lok Sabha",
-                    "value": 331,
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
-                    "source": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo"
-                  },
-                  {
-                    "period": "17th Lok Sabha",
-                    "value": 274,
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
-                    "source": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo"
-                  },
-                  {
-                    "period": "18th Lok Sabha (up to 2025)",
-                    "value": 103,
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
-                    "source": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo"
-                  }
-                ],
-                "dropped": 0,
-                "sources": [
-                  {
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238660&reg=48&lang=2",
-                    "title": "Union Home Minister and Minister of Cooperation, Shri Amit Shah replies to the discussion on the No-Confidence Motion mo",
-                    "domain": "pib.gov.in"
-                  }
-                ],
-                "domains": [
-                  "pib.gov.in"
-                ]
-              },
-              {
-                "title": "Lok Sabha sittings per session, 2025",
-                "unit": "number of sittings",
-                "publisher": "Lok Sabha Secretariat (via Press Information Bureau)",
-                "why": "",
-                "points": [
-                  {
-                    "period": "Budget Session 2025",
-                    "value": 26,
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
-                    "source": "YEAR END REVIEW 2025"
-                  },
-                  {
-                    "period": "Monsoon Session 2025",
-                    "value": 21,
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
-                    "source": "YEAR END REVIEW 2025"
-                  },
-                  {
-                    "period": "Winter Session 2025",
-                    "value": 15,
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
-                    "source": "YEAR END REVIEW 2025"
-                  }
-                ],
-                "dropped": 0,
-                "sources": [
-                  {
-                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214155&reg=48&lang=2",
-                    "title": "YEAR END REVIEW 2025",
-                    "domain": "pib.gov.in"
-                  }
-                ],
-                "domains": [
-                  "pib.gov.in"
-                ]
-              }
-            ]
-          }
         },
         {
           "id": "s16156eb",
@@ -158074,14 +158557,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 21,
-      "kept": 2,
+      "judged": 64,
+      "kept": 7,
       "guarded": 0
     },
     "health": {
       "day": "2026-12-06",
-      "newStories24h": 13,
-      "keepRate2d": 0.141
+      "newStories24h": 14,
+      "keepRate2d": 0.133
     },
     "wars": {
       "linked": 0,
@@ -158094,24 +158577,31 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-05T18:17:41.860Z",
-      "counts": {},
-      "examples": {}
+      "since": "2026-12-06T00:23:10.671Z",
+      "counts": {
+        "video_audio": 2
+      },
+      "examples": {
+        "video_audio": [
+          "Watch: Pidari Ekaveeri: a fierce Goddess, a captivating smile, and Raja Raja’s mother-in-law’s grant",
+          "Watch: Saraswati without a veena: Early South Indian temple art offers a different vision of the Goddess"
+        ]
+      }
     },
     "finance": {
       "moved": 0,
-      "checked": 0
+      "checked": 1
     },
-    "analysed": 21,
-    "added": 1,
-    "merged": 1,
-    "rejected": 19,
+    "analysed": 64,
+    "added": 5,
+    "merged": 2,
+    "rejected": 57,
     "failedBatches": 0,
     "feeds": {
       "thehindu": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 351
+        "items": 349
       },
       "mint": {
         "feedsOk": 6,
@@ -158130,13 +158620,13 @@
       "summaries": 0
     },
     "threads": {
-      "assigned": 1,
-      "created": 1,
+      "assigned": 5,
+      "created": 4,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 2,
-      "due": 2
+      "written": 1,
+      "due": 1
     },
     "kinds": {
       "labelled": 0,
@@ -158144,47 +158634,72 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 2,
+      "done": 1,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 0,
+      "searched": 3,
       "found": 0,
-      "reused": 0,
-      "none": 0,
+      "reused": 2,
+      "none": 1,
       "failed": 0,
       "proposed": 0,
       "droppedPoints": 0,
       "pagesFetched": 0,
-      "samples": []
+      "samples": [
+        {
+          "headline": "64.60 crore passengers in a month! Indian Railways logs festive travel surge as ",
+          "result": "reused saved series"
+        },
+        {
+          "headline": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December",
+          "result": "reused saved series"
+        },
+        {
+          "headline": "Illegal gold rush: seizures of smuggled gold jump after duty hike",
+          "result": "none",
+          "proposed": 0,
+          "checked": 0,
+          "pagesFetched": 0
+        }
+      ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 2,
-        "inputTokens": 9308,
-        "outputTokens": 3488,
-        "cost": 0.0027
+        "calls": 10,
+        "inputTokens": 40465,
+        "outputTokens": 11813,
+        "cost": 0.0098
       },
-      "analysis": {
-        "model": "claude-opus-5-5",
+      "analysis_quick": {
+        "model": "claude-sonnet-5-5",
+        "calls": 4,
+        "inputTokens": 12413,
+        "outputTokens": 13430,
+        "cost": 0.1591
+      },
+      "stats": {
+        "model": "claude-sonnet-5-5",
         "calls": 1,
-        "inputTokens": 3493,
-        "outputTokens": 6493,
-        "cost": 0.1438
+        "inputTokens": 109352,
+        "outputTokens": 539,
+        "searches": 3,
+        "fetches": 1,
+        "cost": 0.2541
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 3,
-        "inputTokens": 12412,
-        "outputTokens": 1242,
-        "cost": 0.0372
+        "calls": 2,
+        "inputTokens": 11349,
+        "outputTokens": 495,
+        "cost": 0.0277
       }
     },
     "spend": {
-      "thisDesk": 0.1838,
-      "today": 0.9358,
+      "thisDesk": 0.4508,
+      "today": 1.4429,
       "cap": 6
     }
   },
