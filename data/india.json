@@ -2,12 +2,47 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-08T13:38:03.955Z",
+  "updatedAt": "2026-12-08T18:55:38.673Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s1p487qp",
+          "headline": "Iran war has cost the typical household $2,340, economist estimates",
+          "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
+          "source": "cbs",
+          "date": "2026-12-08T18:01:54.000Z",
+          "relevance": "medium",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Persian Gulf",
+            "country": "Iran",
+            "lat": 26.6,
+            "lon": 56.3,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "cbs",
+              "headline": "Iran war has cost the typical household $2,340, economist estimates",
+              "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
+              "date": "2026-12-08T18:01:54.000Z",
+              "kind": "feature",
+              "summary": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/82ca8075-fdeb-4c7c-b090-39f67a2693df/thumbnail/1200x630/279701f314aa7812270f9cb5dfed2df6/gettyimages-2280955104.jpg"
+            }
+          ],
+          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/82ca8075-fdeb-4c7c-b090-39f67a2693df/thumbnail/1200x630/279701f314aa7812270f9cb5dfed2df6/gettyimages-2280955104.jpg",
+          "thread": "t2ogxay"
+        },
         {
           "id": "smaexz4",
           "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
@@ -15,91 +50,97 @@
           "source": "cnbc",
           "date": "2026-12-08T07:53:49.000Z",
           "relevance": "high",
-          "why": "A liquefied natural gas (LNG) carrier, the Umm Slal, was attacked in the Strait of Hormuz, and Qatar blamed Iran. This raises risks for the route that carries much of India's imported gas and crude oil.",
+          "why": "The Qatari gas carrier Umm Slal was attacked in the Strait of Hormuz, and Qatar blames Iran. The attack threatens recent gains in Gulf liquefied natural gas shipments, a key source of gas for India's fertiliser plants, power stations and city gas networks.",
           "implications": [
-            "Attacks on tankers can lead insurers to raise war-risk premiums on vessels, which increases the cost of shipping gas and oil to buyers such as India.",
-            "Further military action in the strait could reduce oil flows and push up prices, raising costs for Indian refiners and possibly for fuel consumers.",
-            "Indian fertiliser plants, city gas distributors and some power stations depend on imported LNG, so supply disruption could raise their input costs.",
-            "US Vice President JD Vance said the United States is not considering major combat operations against Iran, which may limit how far the conflict widens."
+            "Analysts fear the attack could set back recent increases in liquefied natural gas flows from the Persian Gulf, which would tighten supply for import-dependent buyers such as India.",
+            "Any wider military action in the strait could reduce oil flows and raise risk premia on vessels, making shipping and insurance costlier for cargoes bound for Indian ports.",
+            "Higher gas import costs could feed through to compressed natural gas and piped cooking gas prices, and to fertiliser production costs that the Indian government partly absorbs through subsidies.",
+            "Vance has said the United States is not eyeing major combat operations against Iran, but attacks on tankers in the Gulf have escalated even as efforts to end the war continue."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-08T13:37:07.906Z",
-            "tier": "standard",
+            "at": "2026-12-08T18:54:59.752Z",
+            "tier": "deep",
             "primary": "disruption_map",
-            "complement": null,
+            "complement": "escalation",
             "features": [
               "disruption",
-              "armed_conflict"
+              "armed_conflict",
+              "pending_outcome"
             ],
             "exposure": {
               "level": "high",
-              "reason": "Hormuz carries India's imported LNG, crude oil and cooking gas. These are top imports that touch fuel, LPG, fertiliser and power costs for households."
+              "reason": "Liquefied natural gas and crude oil moving through Hormuz supply Indian fertiliser plants, city gas networks and fuel markets, so disruption touches household essentials and one of India's top imports."
             },
             "horizon": {
               "value": "weeks",
-              "reason": "Shipping insurance and freight costs react quickly, but higher costs take some weeks to pass through to Indian fuel and gas prices."
+              "reason": "The timing depends on whether attacks reduce cargo flows, since higher freight and insurance costs and any supply gaps usually reach Indian buyers within weeks."
             },
             "confidence": {
               "level": "medium",
-              "reason": "CNBC and Al Jazeera both report the attack. Iran's responsibility rests on Qatar's condemnation, and the damage and any effect on shipping are unreported."
+              "reason": "CNBC, Al Jazeera and The New York Times report the attack and Qatar's condemnation of Iran, but this is an early report and Iran's role is not independently confirmed."
             },
-            "outlets": 2,
+            "outlets": 3,
             "affected": [
               {
                 "group": "Fuel & LPG users",
                 "direction": "up",
-                "what": "fuel and gas prices",
-                "effect": "Lower flows or higher shipping costs through Hormuz could raise the cost of crude, LPG and LNG, which may feed into Indian fuel and gas prices.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "up",
-                "what": "freight and insurance costs",
-                "effect": "Higher risk premia on vessels using the strait could raise the cost of moving energy cargoes to Indian ports.",
+                "what": "CNG and piped gas costs",
+                "effect": "If Gulf gas shipments slow, higher import costs for liquefied natural gas could push up prices of compressed natural gas and piped cooking gas in Indian cities.",
                 "basis": "inferred"
               },
               {
                 "group": "Farmers",
                 "direction": "unclear",
-                "what": "fertiliser input costs",
-                "effect": "Indian urea plants use imported LNG, so costlier gas could raise fertiliser production costs, though government subsidies may shield farm prices.",
+                "what": "fertiliser supply and cost",
+                "effect": "Indian urea plants run largely on imported gas, so supply disruption could raise production costs or tighten fertiliser availability for farmers.",
                 "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "shipping risk premia",
+                "effect": "Escalation in the strait raises risk premia on vessels, increasing freight and insurance costs for goods moving to and from the Gulf.",
+                "basis": "reported"
               }
             ],
             "watch": [
               {
-                "what": "Further attacks on oil or gas tankers in the Strait of Hormuz",
-                "why": "Repeated attacks would show whether shipping through the strait faces a sustained threat rather than an isolated incident.",
+                "what": "Further attacks on tankers or gas carriers in the Strait of Hormuz",
+                "why": "Repeated attacks would show the threat to Gulf energy shipping is widening rather than isolated.",
                 "when": "",
                 "where": ""
               },
               {
-                "what": "Changes to Qatar's LNG shipments or loading schedules",
-                "why": "A change would show whether gas supplies to buyers such as India are being directly affected.",
+                "what": "Changes in liquefied natural gas shipments leaving Qatar",
+                "why": "A fall in loadings would show whether the attack has reversed the recent increase in Gulf gas flows.",
                 "when": "",
                 "where": "QatarEnergy"
               },
               {
-                "what": "Movement in war-risk insurance premiums for Gulf shipping",
-                "why": "Rising premiums would show how much extra cost is being added to India's energy imports.",
+                "what": "Any US decision to move towards major combat operations against Iran",
+                "why": "Such a shift would signal a wider war, with greater risk to oil and gas flows India depends on.",
                 "when": "",
-                "where": ""
+                "where": "The White House"
               }
             ],
             "context": [
-              "The Strait of Hormuz is the narrow sea passage out of the Persian Gulf, and a large share of the world's seaborne oil and LNG passes through it.",
-              "Qatar is one of India's largest suppliers of LNG, and India also imports much of its crude oil and cooking gas from Gulf producers that ship through Hormuz."
+              "Qatar is one of India's largest suppliers of liquefied natural gas under long-term contracts, and its cargoes must pass through the Strait of Hormuz to reach buyers.",
+              "India imports a large share of the natural gas it uses, mainly as liquefied natural gas, which supplies fertiliser plants, city gas networks, industry and some power stations.",
+              "Mediators have been working to end the US–Iran war without a breakthrough so far, and attacks on Gulf shipping have continued alongside those diplomatic efforts."
             ],
             "terms": [
               {
                 "term": "LNG",
-                "meaning": "Liquefied natural gas: natural gas cooled into liquid form so it can be shipped by sea in specialised tankers."
+                "meaning": "Liquefied natural gas: natural gas cooled into liquid form so that it can be shipped by tanker over long distances."
               },
               {
                 "term": "risk premia",
-                "meaning": "Extra charges, such as higher insurance costs, that ship operators and buyers pay to cover the danger of sailing through a conflict zone."
+                "meaning": "Extra charges that shipowners and insurers add to freight and cover costs when a route is considered dangerous."
+              },
+              {
+                "term": "Strait of Hormuz",
+                "meaning": "The narrow sea passage linking the Persian Gulf to the open ocean, through which Gulf oil and gas exports must travel."
               }
             ],
             "frameworks": {
@@ -111,30 +152,65 @@
                   "as_of": "8 Dec 2026"
                 },
                 "cause": {
-                  "text": "The Qatari gas carrier Umm Slal was attacked in the Strait of Hormuz, and Qatar condemned Iran for the attacks.",
+                  "text": "The Qatari gas carrier Umm Slal was attacked in the Strait of Hormuz, and Qatar has condemned Iran for carrying out the attack.",
                   "status": "claimed"
                 },
                 "flows": [
                   {
                     "flow": "LNG",
-                    "india_link": "Gas carriers from Qatar pass through Hormuz to deliver LNG to India. Fertiliser makers, city gas networks and power plants depend on these cargoes.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "crude",
-                    "india_link": "Indian refiners import large volumes of Gulf crude through Hormuz. Reduced oil flows would raise their costs, which could reach petrol and diesel prices.",
+                    "india_link": "Qatar ships liquefied natural gas to India under long-term contracts, and Indian fertiliser plants, city gas networks and power stations depend on those cargoes passing through the strait.",
                     "basis": "reported"
                   },
                   {
-                    "flow": "other",
-                    "india_link": "Much of India's imported LPG for household cooking comes from Gulf producers through the strait. Disruption could affect cooking-gas supply costs.",
-                    "basis": "inferred"
+                    "flow": "crude",
+                    "india_link": "India imports most of its crude oil, much of it from Gulf producers whose tankers use the strait, so reduced oil flows could raise refiners' costs and fuel prices.",
+                    "basis": "reported"
                   }
                 ],
                 "alternatives": [],
                 "duration": "not reported"
+              },
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "This story adds a new attack, which Qatar blames on Iran, on a Qatari gas carrier in the Strait of Hormuz, during continuing efforts to end the war.",
+                "evidence": "The attack on a third country's energy shipping fits the existing level of strikes on critical infrastructure and third countries. Vance has said the United States is not eyeing major combat operations, so there is no move to full-scale war.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "The United States launches major combat operations against Iran, which Vance has said Washington is not currently eyeing."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Attacks on third-country ships and Gulf energy infrastructure stop, while strikes between the United States and Iran continue."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "shipping",
+                  "trade"
+                ],
+                "conflict": "w1ye2krf",
+                "applied": "none",
+                "from": 6
               }
-            }
+            },
+            "reading": [
+              {
+                "headline": "Does the US have an exit strategy for the Iran war?",
+                "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war",
+                "source": "aljazeera",
+                "date": "2026-12-07T11:29:04.000Z"
+              },
+              {
+                "headline": "A Chinese captain’s guide for cargo ships navigating the Strait of Hormuz",
+                "url": "https://www.scmp.com/news/china/science/article/3376835/chinese-captains-guide-cargo-ships-navigating-strait-hormuz",
+                "source": "scmp",
+                "date": "2026-12-05T12:00:11.000Z"
+              }
+            ]
           },
           "place": {
             "name": "Strait of Hormuz",
@@ -169,6 +245,16 @@
               "ogTried": true,
               "descTried": true,
               "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440"
+            },
+            {
+              "source": "nyt",
+              "headline": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+              "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+              "date": "2026-12-08T17:06:06.000Z",
+              "kind": "hard",
+              "summary": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg"
             }
           ],
           "stats": {
@@ -274,7 +360,280 @@
             ]
           },
           "image": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080",
-          "thread": "t2ogxay"
+          "thread": "t2ogxay",
+          "conflict": "w1ye2krf"
+        },
+        {
+          "id": "s1o239t",
+          "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+          "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+          "source": "cnbc",
+          "date": "2026-12-08T16:58:06.000Z",
+          "relevance": "medium",
+          "why": "US Treasury Secretary Scott Bessent warned that Iran will face a \"devastating response\" if it lashes out at US forces as American economic pressure grows. The war is already disrupting a key Gulf energy route that India depends on.",
+          "implications": [
+            "A warning of this kind is a threat, not a new attack, so it does not by itself change the military situation around the Gulf.",
+            "If Iran did strike US forces and the United States retaliated, risks to Gulf shipping and oil supply could rise, with consequences for Indian fuel costs and for Indians living in the region."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:51:26.126Z",
+            "tier": "quick",
+            "primary": "escalation",
+            "complement": null,
+            "features": [
+              "armed_conflict",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is the Gulf oil and shipping route, on which India relies for crude. The statement itself changes no flows, so the exposure comes from the risk of further escalation."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Effects on India would depend on whether Iran acts and how the United States responds, which could happen quickly but is not yet reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "The story rests on one outlet, CNBC, quoting an on-record US official. Iran's response and any actual military moves are not reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "oil supply risk",
+                "effect": "Further escalation around the Gulf could disrupt crude shipments and raise import costs for Indian refiners, which may feed into fuel prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "unclear",
+                "what": "safety and remittance risk",
+                "effect": "A wider confrontation involving US forces could raise safety concerns for Indians in the Gulf and may affect the jobs that support remittances.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any Iranian attack on US forces, or a US military response to one",
+                "why": "It would show whether the warning is turning into action that raises the war above its current level.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share of the oil and gas it uses travels from Gulf producers through the Strait of Hormuz.",
+              "Millions of Indians live and work in Gulf countries, so conflict in the region raises concern for their safety and for the money they send home."
+            ],
+            "terms": [],
+            "frameworks": {
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "Bessent warned that Iran would face a devastating response if it attacked US forces, while Washington increases economic pressure during the ongoing war.",
+                "evidence": "The story reports a threat and continued economic pressure, with no new strike, deployment or other action at a higher rung. Threats and statements do not move the war's level.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "Large-scale US and Iranian military operations across several fronts, going beyond strikes on infrastructure and third countries, would show a move to full-scale war."
+                  },
+                  {
+                    "rung": 2,
+                    "signal": "A ceasefire or truce coming into force, with fighting stopped and only sanctions and diplomatic measures continuing, would show a move down."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "shipping"
+                ],
+                "conflict": "w1ye2krf",
+                "applied": "none",
+                "from": 6
+              }
+            }
+          },
+          "conflict": "w1ye2krf",
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Iran"
+            ]
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+              "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+              "date": "2026-12-08T16:58:06.000Z",
+              "kind": "hard",
+              "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108566421-17967413102026-12-08t144334z_1669743115_rc2q3payw8z6_rtrmadp_0_iran-crisis-usa-sanctions.jpeg?v=1796741330&w=1920&h=1080"
+            }
+          ],
+          "image": "https://image.cnbcfm.com/api/v1/image/108566421-17967413102026-12-08t144334z_1669743115_rc2q3payw8z6_rtrmadp_0_iran-crisis-usa-sanctions.jpeg?v=1796741330&w=1920&h=1080",
+          "thread": "t16cvpel"
+        },
+        {
+          "id": "s6aylf8",
+          "headline": "China a ‘very good partner’ in US campaign to isolate Iran, Bessent says",
+          "url": "https://www.scmp.com/news/us/article/3377345/china-very-good-partner-us-campaign-isolate-iran-bessent-says",
+          "source": "scmp",
+          "date": "2026-12-08T16:43:27.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/83a16bf9-6794-4361-88fd-28076d572d88_115f6ceb.jpg?itok=5aViqdF5&v=1796748195",
+          "why": "US Treasury Secretary Scott Bessent said on Tuesday that China is a \"very good partner\" in Washington's campaign to isolate Iran economically. He rejected suggestions that Beijing is central to keeping Iran's oil trade going, a trade that bears on global crude supply and so on India.",
+          "implications": [
+            "If Chinese buyers do cut back on Iranian crude, Iran would lose a major source of income, and some of that oil could be left looking for other buyers.",
+            "Bessent's remarks are a US government account of Chinese cooperation. Whether Iranian oil sales to China have actually changed has not been reported, so the effect on world crude supply is unclear."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:51:26.126Z",
+            "tier": "quick",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The story is about US and Chinese positions on Iranian oil, and India is not named. Any effect would be indirect, through global crude supply and prices, and no such mechanism is reported."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "A policy stance on sanctions enforcement shows up in oil flows and prices only gradually, and no new measure or date has been reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "The story rests on one outlet, the South China Morning Post, quoting an on-record US official. Chinese views and actual oil trade data are not reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "crude supply and prices",
+                "effect": "Tighter pressure on Iranian oil sales could change the global crude balance, which may eventually influence the import costs of Indian refiners and, through them, fuel prices.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "New US sanctions or enforcement actions against buyers of Iranian oil, including Chinese buyers",
+                "why": "Such actions would show whether the stated cooperation with China is turning into measures that affect Iranian oil sales.",
+                "when": "",
+                "where": "US Treasury Department"
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it uses, so changes in global supply or in sanctions on major producers can alter the prices Indian refiners pay.",
+              "US sanctions on Iranian oil work mainly by pressuring the countries and companies that buy it, which is why the stance of large buyers such as China matters."
+            ],
+            "terms": [],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Iranian crude oil",
+                "actors": [
+                  {
+                    "country": "Iran",
+                    "role": "exporter",
+                    "is_india": false
+                  },
+                  {
+                    "country": "China",
+                    "role": "importer",
+                    "is_india": false
+                  },
+                  {
+                    "country": "United States",
+                    "role": "third_party",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "sanction",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "not_involved",
+                  "note": "India is not mentioned in this story. If Chinese purchases of Iranian oil were to fall, more crude could compete for other buyers, which may matter to Indian refiners, although no such effect is reported."
+                },
+                "volumes": []
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "China",
+              "Iran"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "China a ‘very good partner’ in US campaign to isolate Iran, Bessent says",
+              "url": "https://www.scmp.com/news/us/article/3377345/china-very-good-partner-us-campaign-isolate-iran-bessent-says",
+              "date": "2026-12-08T16:43:27.000Z",
+              "kind": "hard",
+              "summary": "China has emerged as a “very good partner” in Washington’s campaign to turn Iran into a global economic pariah, US Treasury Secretary Scott Bessent said on Tuesday, pushing back against suggestions that Beijing remains central to sustaining Tehran’s oil trade.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/83a16bf9-6794-4361-88fd-28076d572d88_115f6ceb.jpg?itok=5aViqdF5&v=1796748195"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T18:52:18.486Z",
+            "series": []
+          },
+          "thread": "t16cvpel"
+        },
+        {
+          "id": "sebe6vb",
+          "headline": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
+          "source": "aljazeera",
+          "date": "2026-12-08T15:51:59.000Z",
+          "relevance": "medium",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Iran"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+              "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet",
+              "date": "2026-12-08T15:51:59.000Z",
+              "kind": "feature",
+              "summary": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1920%2C1440"
+            }
+          ],
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1920%2C1440",
+          "thread": "t16cvpel"
         },
         {
           "id": "s19rmsl2",
@@ -44752,210 +45111,6 @@
             "series": []
           },
           "priority": 95
-        },
-        {
-          "id": "s1x0d3c4",
-          "headline": "Hurricane Isaias strengthens into Category 3 storm with US in its sights",
-          "url": "https://www.aljazeera.com/news/2026/10/9/hurricane-isaias-strengthens-into-category-3-storm-with-us-in-its-sights",
-          "source": "aljazeera",
-          "date": "2026-10-09T15:25:27.000Z",
-          "relevance": "medium",
-          "why": "Hurricane Isaias is disrupting US Gulf oil output and threatening refineries in an already strained fuel market. This could push up global fuel prices India pays.",
-          "implications": [
-            "CNBC reports the hurricane could tighten a fuel market already disrupted by wars in Eastern Europe and the Middle East.",
-            "Higher global fuel prices could raise India's oil import costs.",
-            "The scale of any effect depends on refinery damage after landfall."
-          ],
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Hurricane Isaias strengthens into Category 3 storm with US in its sights",
-              "url": "https://www.aljazeera.com/news/2026/10/9/hurricane-isaias-strengthens-into-category-3-storm-with-us-in-its-sights",
-              "date": "2026-10-09T15:25:27.000Z",
-              "summary": "The major storm is expected to make landfall along the US Gulf Coast later on Friday or early Saturday.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ac8fc073a45-1791556615.jpg?resize=1420%2C1080",
-              "kind": "breaking"
-            },
-            {
-              "source": "npr",
-              "headline": "How the oil industry is preparing for Hurricane Isaias",
-              "url": "https://www.npr.org/2026/10/09/nx-s1-5995417/hurricane-isaias-oil-refineries-diesel-gasoline-prices",
-              "date": "2026-10-09T16:03:32.000Z",
-              "summary": "Hurricane Isaias is this season's first Atlantic hurricane, and is on a path to hit the northern Gulf Coast. How is the oil industry preparing?",
-              "summaryV": 3,
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe0%2Fc1%2Fe80e7e06427d888749e4131db8a2%2Fgettyimages-2298728974.jpg",
-              "kind": "feature"
-            },
-            {
-              "source": "cnbc",
-              "headline": "Hurricane Isaias disrupts U.S. oil production in Gulf of Mexico, threatens refineries",
-              "url": "https://www.cnbc.com/2026/10/09/hurricane-isaias-gulf-mexico-oil-refinery.html",
-              "date": "2026-10-09T17:12:17.000Z",
-              "summary": "The hurricane could tighten a fuel market that is already facing big disruptions from the wars in Eastern Europe and the Middle East.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ac8fc073a45-1791556615.jpg?resize=1420%2C1080",
-          "thread": "t1hbw7xu",
-          "analysis": {
-            "v": 2,
-            "at": "2026-10-13T23:08:27.646Z",
-            "tier": "standard",
-            "primary": "timeline",
-            "complement": null,
-            "features": [
-              "fast_moving"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Could affect global fuel prices, a household essential and top Indian import."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Effects depend on landfall damage and refinery restarts."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Three outlets report it, but no official source and it is breaking."
-            },
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel prices",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "unclear",
-                "what": "oil import bill",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Hurricane Isaias landfall along US Gulf Coast",
-                "when": "Friday or early Saturday",
-                "where": ""
-              },
-              {
-                "what": "Reports of Gulf Coast refinery shutdowns or damage",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "frameworks": {
-              "timeline": {
-                "entries": [
-                  {
-                    "when": "2026-10-09T15:25",
-                    "what": "Isaias strengthens into a Category 3 storm heading for the US.",
-                    "actor": "Hurricane Isaias",
-                    "outlet": "Al Jazeera",
-                    "type": "action",
-                    "verification": "confirmed"
-                  },
-                  {
-                    "when": "2026-10-09T15:25",
-                    "what": "Landfall expected on US Gulf Coast Friday or early Saturday.",
-                    "actor": "Forecast",
-                    "outlet": "Al Jazeera",
-                    "type": "claim",
-                    "verification": "claimed"
-                  },
-                  {
-                    "when": "2026-10-09T16:03",
-                    "what": "Oil industry prepares for season's first Atlantic hurricane.",
-                    "actor": "Oil industry",
-                    "outlet": "NPR",
-                    "type": "action",
-                    "verification": "claimed"
-                  },
-                  {
-                    "when": "2026-10-09T17:12",
-                    "what": "Hurricane disrupts US Gulf of Mexico oil production and threatens refineries.",
-                    "actor": "Hurricane Isaias",
-                    "outlet": "CNBC",
-                    "type": "action",
-                    "verification": "claimed"
-                  }
-                ],
-                "current_status": "Category 3 storm approaching the US Gulf Coast. Oil production is already disrupted.",
-                "open_questions": [
-                  "Will refineries be damaged or shut after landfall?",
-                  "How long will Gulf of Mexico oil output stay disrupted?"
-                ]
-              }
-            }
-          },
-          "stats": {
-            "v": 2,
-            "at": "2026-10-17T04:43:10.544Z",
-            "series": [
-              {
-                "title": "Brent crude spot price, daily",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "29 Sep 2026",
-                    "value": 113.96,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "30 Sep 2026",
-                    "value": 115.91,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "1 Oct 2026",
-                    "value": 114.82,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "2 Oct 2026",
-                    "value": 135.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "5 Oct 2026",
-                    "value": 125.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "6 Oct 2026",
-                    "value": 125.44,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "title": "Spot Prices for Crude Oil and Petroleum Products",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The Brent crude spot price is the global benchmark that would rise if a hurricane cuts US Gulf oil output and refinery runs, which is the mechanism the story says could raise fuel prices India pays.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:11:10.422Z"
-              }
-            ]
-          },
-          "priority": 90
         }
       ]
     },
@@ -45116,7 +45271,58 @@
               "summaryV": 3
             }
           ],
-          "thread": "t1f1y2j2"
+          "thread": "t1f1y2j2",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T18:52:31.079Z",
+            "series": [
+              {
+                "title": "Air (Passenger) Service Price Index, base 2022-23",
+                "unit": "index (base year 2022-23 = 100)",
+                "publisher": "Ministry of Commerce & Industry (PIB)",
+                "points": [
+                  {
+                    "period": "Q2 2025-26",
+                    "value": 94.3,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302610&reg=48&lang=1",
+                    "source": "PROVISIONAL ESTIMATES OF SERVICE PRODUCER PRICE INDICES (BASE YEAR 2022-23)  FOR Q1 OF FY 2026-27 AND FINAL INDICES FOR "
+                  },
+                  {
+                    "period": "Q3 2025-26",
+                    "value": 107.3,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302610&reg=48&lang=1",
+                    "source": "PROVISIONAL ESTIMATES OF SERVICE PRODUCER PRICE INDICES (BASE YEAR 2022-23)  FOR Q1 OF FY 2026-27 AND FINAL INDICES FOR "
+                  },
+                  {
+                    "period": "Q4 2025-26",
+                    "value": 106.9,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302610&reg=48&lang=1",
+                    "source": "PROVISIONAL ESTIMATES OF SERVICE PRODUCER PRICE INDICES (BASE YEAR 2022-23)  FOR Q1 OF FY 2026-27 AND FINAL INDICES FOR "
+                  },
+                  {
+                    "period": "Q1 2026-27",
+                    "value": 126.4,
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302610&reg=48&lang=1",
+                    "source": "PROVISIONAL ESTIMATES OF SERVICE PRODUCER PRICE INDICES (BASE YEAR 2022-23)  FOR Q1 OF FY 2026-27 AND FINAL INDICES FOR "
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2302610&reg=48&lang=1",
+                    "title": "PROVISIONAL ESTIMATES OF SERVICE PRODUCER PRICE INDICES (BASE YEAR 2022-23)  FOR Q1 OF FY 2026-27 AND FINAL INDICES FOR ",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "The Air (Passenger) Service Price Index tracks the prices Indian air travellers pay for airline services, which is the same market the story describes as losing seats while SpiceJet's flights are grou",
+                "reused": true,
+                "checkedAt": "2026-11-25T19:45:02.729Z"
+              }
+            ]
+          }
         },
         {
           "id": "svmrod2",
@@ -55083,6 +55289,317 @@
       "id": "economy",
       "name": "Economy & Trade",
       "items": [
+        {
+          "id": "s118l88j",
+          "headline": "EU reaches for economic heavy artillery as China trade fears mount",
+          "url": "https://www.scmp.com/news/china/article/3377349/eu-reaches-economic-heavy-artillery-china-trade-fears-mount",
+          "source": "scmp",
+          "date": "2026-12-08T18:16:22.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/1d706580-a374-4298-bb6d-2a531c0cc6a6_74dc99d1.jpg?itok=7bKOinNo&v=1796753770",
+          "why": "The European Commission is due to propose an overhaul of EU economic defences that would make it easier to impose tariffs on Chinese goods. India could feel indirect effects through shifting trade flows and its own trade with the EU.",
+          "implications": [
+            "If Chinese goods find it harder to enter the EU, Chinese exporters may look for other markets. India, as a large and open consumer market, could see more competition in some product categories.",
+            "Indian exporters to Europe could face either a gap left by restricted Chinese goods or tougher scrutiny, depending on how the final EU tools are written and applied."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:52:01.488Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The measures target China, not India, so any effect would be indirect, through diverted Chinese exports or changed EU trade rules. The reports describe no direct mechanism reaching Indian households or industries."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The proposal has to pass through the EU's approval process before it can be used, so any change in trade flows affecting India would come well after the announcement."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, the South China Morning Post, and the detailed contents of the proposal and any Chinese response are not yet confirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "competition from diverted Chinese goods",
+                "effect": "If Chinese exporters redirect goods away from the EU, Indian factories making similar products could face more import competition at home.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "access to the EU market",
+                "effect": "Indian exporters selling to Europe could gain room if Chinese goods face tariffs, or face stricter checks, depending on how the new tools are designed.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The European Commission publishing its proposed overhaul of EU economic defences against Chinese goods",
+                "why": "The text will show which tools are proposed and whether they are aimed only at China or could affect other exporters, including India.",
+                "when": "2026-12-09",
+                "where": "European Commission"
+              },
+              {
+                "what": "Any retaliation or official response from Beijing to the EU proposal",
+                "why": "A Chinese response would show whether the dispute is escalating, which affects how far trade is diverted to other markets.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "EU trade proposals normally have to be negotiated and approved by member states and the European Parliament before they become law, so a Commission announcement is a first step rather than a final rule.",
+              "The EU is one of India's largest trading partners, so changes in EU trade rules can affect Indian exporters even when the measures are aimed at another country."
+            ],
+            "terms": [
+              {
+                "term": "economic defences",
+                "meaning": "The set of tools, such as tariffs and countermeasures, that a trading bloc uses to protect its industries and to respond to economic pressure from other countries."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "EU proposes tougher trade tools",
+                    "detail": "The European Commission will propose an overhaul of EU economic defences that would make it easier to impose tariffs on Chinese goods and to respond to economic retaliation by Beijing.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "EU-China trade tensions rise",
+                    "detail": "Fears about trade with China are mounting in the EU, and the new tools are designed to answer any retaliation from Beijing, so the dispute could deepen.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Chinese goods may seek other markets",
+                    "detail": "Chinese exporters facing EU tariffs may redirect goods to other markets, including India, which could increase competition for Indian manufacturers while also changing Indian exporters' position in Europe.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The EU proposal is diluted or not adopted, or Chinese exporters absorb the tariffs and keep selling to Europe rather than redirecting goods to markets such as India."
+              }
+            }
+          },
+          "place": {
+            "name": "Brussels",
+            "country": "Belgium",
+            "lat": 50.85,
+            "lon": 4.35,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "EU reaches for economic heavy artillery as China trade fears mount",
+              "url": "https://www.scmp.com/news/china/article/3377349/eu-reaches-economic-heavy-artillery-china-trade-fears-mount",
+              "date": "2026-12-08T18:16:22.000Z",
+              "kind": "hard",
+              "summary": "The European Commission will launch a sweeping overhaul of EU economic defences on Wednesday, proposing a muscular new arsenal that would make it easier to impose tariffs on Chinese goods and respond to economic retaliation by Beijing.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/1d706580-a374-4298-bb6d-2a531c0cc6a6_74dc99d1.jpg?itok=7bKOinNo&v=1796753770"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t44j8ta"
+        },
+        {
+          "id": "s1ovvs80",
+          "headline": "Germany treads carefully in 'de-risking' China partnership",
+          "url": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369",
+          "source": "dw",
+          "date": "2026-12-08T15:29:00.000Z",
+          "relevance": "medium",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Berlin",
+            "country": "Germany",
+            "lat": 52.52,
+            "lon": 13.41,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "dw",
+              "headline": "Germany treads carefully in 'de-risking' China partnership",
+              "url": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369",
+              "date": "2026-12-08T15:29:00.000Z",
+              "kind": "feature",
+              "summary": "For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://static.dw.com/image/73819201_6.jpg"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://static.dw.com/image/73819201_6.jpg",
+          "thread": "t1dli5cp"
+        },
+        {
+          "id": "s15t2dgp",
+          "headline": "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
+          "source": "scmp",
+          "date": "2026-12-08T15:00:07.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/a5654451-ad93-4ffc-8d2b-243c25f2889e_ead36167.jpg?itok=iH-NU0-A&v=1796743384",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "What to expect when Xi Jinping and Donald Trump meet for a 4th time in 2026",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026",
+              "date": "2026-12-08T15:00:07.000Z",
+              "kind": "feature",
+              "summary": "US President Donald Trump and his Chinese counterpart Xi Jinping are unlikely to announce any breakthroughs on key issues when they meet in Miami next week amid renewed tensions between the two powers.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/a5654451-ad93-4ffc-8d2b-243c25f2889e_ead36167.jpg?itok=iH-NU0-A&v=1796743384"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1tc0guw"
+        },
+        {
+          "id": "s1v83dtp",
+          "headline": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+          "source": "nyt",
+          "date": "2026-12-08T14:35:43.000Z",
+          "relevance": "medium",
+          "why": "The New York Times reports that the U.S. trade deficit widened again in October as the country imported expensive artificial intelligence chips for a data centre boom. This runs against President Trump's stated goals and bears on India's trade with the United States.",
+          "implications": [
+            "A growing deficit gives U.S. officials a continuing reason to pressure trading partners, so countries that sell more to the United States than they buy, including India, may face renewed demands.",
+            "Heavy U.S. spending on data centres could support demand for technology services, which could matter to Indian information technology firms that earn much of their revenue in the United States."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:49:50.118Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The material does not mention India. The effect would be indirect, through U.S. trade policy toward partners and through demand for technology services linked to the data centre boom."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Trade policy responses and changes in technology spending develop over several months, and no specific measure linked to this data is reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single outlet, The New York Times, reporting a monthly trade figure; the size of the deficit and any official comment are not included in the material."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "U.S. trade policy pressure",
+                "effect": "A widening U.S. deficit could keep tariff and trade pressure on partners, which may affect Indian firms that export to the United States. The material reports no India-specific measure.",
+                "basis": "inferred"
+              },
+              {
+                "group": "IT & services workers",
+                "direction": "unclear",
+                "what": "demand for technology services",
+                "effect": "Continued U.S. investment in data centres and artificial intelligence could support demand for services from Indian technology firms, though the material does not say so.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The next monthly U.S. trade report showing whether the deficit keeps rising or narrows",
+                "why": "It would show whether chip imports for data centres continue to push the deficit up and sustain trade pressure.",
+                "when": "",
+                "where": "U.S. Census Bureau and Bureau of Economic Analysis"
+              }
+            ],
+            "context": [
+              "A trade deficit arises when a country imports more than it exports. The Trump administration has made reducing the U.S. deficit a goal and has used tariffs on imports as a tool.",
+              "India typically sells more goods to the United States than it buys from it, so U.S. trade policy aimed at deficits is closely followed by Indian exporters."
+            ],
+            "terms": [
+              {
+                "term": "trade deficit",
+                "meaning": "The amount by which a country's imports exceed its exports over a given period, usually measured monthly."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "U.S. trade deficit",
+                  "value": null,
+                  "unit": "",
+                  "period": "October",
+                  "previous": null,
+                  "previousLabel": "Recent months, when the deficit also climbed",
+                  "from": "The New York Times"
+                },
+                "comparisons": [],
+                "drivers": [
+                  {
+                    "name": "Imports of A.I. chips",
+                    "direction": "up",
+                    "how": "The New York Times reports that the country is importing expensive artificial intelligence chips to feed a data centre boom, which has widened the deficit."
+                  }
+                ],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77.04
+          },
+          "reports": [
+            {
+              "source": "nyt",
+              "headline": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+              "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+              "date": "2026-12-08T14:35:43.000Z",
+              "kind": "hard",
+              "summary": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T18:52:29.036Z",
+            "series": []
+          },
+          "thread": "topaoh5"
+        },
         {
           "id": "sukxwv",
           "headline": "China’s subsidies fuel global industrial policy arms race, report finds",
@@ -77977,6 +78494,275 @@
       "name": "Finance",
       "items": [
         {
+          "id": "s1cisirf",
+          "headline": "Federal Reserve set to raise rates despite Trump's pressure for cuts",
+          "url": "https://en.mercopress.com/2026/12/08/federal-reserve-set-to-raise-rates-despite-trump-s-pressure-for-cuts",
+          "source": "mercopress",
+          "date": "2026-12-08T16:35:00.000Z",
+          "relevance": "medium",
+          "image": "https://en.mercopress.com/data/cache/noticias/112360/100x80/federal-reserve.jpg",
+          "why": "The US Federal Reserve is expected to raise interest rates by a quarter point on Wednesday despite President Trump's demands for cuts. Higher US rates can pull foreign money out of India and put pressure on the rupee.",
+          "implications": [
+            "Higher US interest rates make dollar assets more rewarding, which could lead foreign investors to sell Indian shares and bonds and move money back to the United States.",
+            "A weaker rupee could raise the rupee cost of dollar-priced imports such as crude oil and electronics, and this may add to inflation pressure in India.",
+            "Economists expect US inflation to stay well above the Federal Reserve's 2% target, so further hikes next year could prolong pressure on emerging-market currencies and capital flows.",
+            "The Reserve Bank of India may weigh a Fed hike when it sets its own rates, which could limit how far Indian borrowing costs can fall."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:54:59.753Z",
+            "tier": "standard",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled",
+              "price_move",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches India indirectly through foreign investment flows, the rupee's exchange rate and the Reserve Bank of India's policy choices, rather than directly through a household essential."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Currency and stock markets react within days of the decision, but any pass-through to import prices or Indian interest rates would take several weeks."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Two outlets, MercoPress and CBS News, report an expected hike, but the decision has not yet been announced and there is no on-record Federal Reserve source."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "down",
+                "what": "foreign selling pressure on markets",
+                "effect": "Higher US rates could lead foreign portfolio investors to withdraw money from Indian shares and bonds, which may weigh on market prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "rupee cost of imports",
+                "effect": "If the rupee weakens against the dollar, importers could pay more in rupees for goods priced in dollars, which may squeeze margins or raise prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Students abroad",
+                "direction": "up",
+                "what": "cost of fees and living",
+                "effect": "A weaker rupee could make tuition and living costs in the United States more expensive for Indian students and their families paying in rupees.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Borrowers",
+                "direction": "unclear",
+                "what": "room for rate cuts",
+                "effect": "A Fed hike could make the Reserve Bank of India more cautious about cutting rates, which may delay any fall in loan EMIs.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Federal Reserve's interest-rate announcement on Wednesday",
+                "why": "It will confirm whether the expected quarter-point hike happens, which would set the direction for global capital flows and the rupee.",
+                "when": "2026-12-09",
+                "where": "US Federal Reserve"
+              },
+              {
+                "what": "Federal Reserve signals on further rate hikes next year",
+                "why": "Signs of more hikes would indicate prolonged pressure on emerging-market currencies and on foreign investment in India.",
+                "when": "next year",
+                "where": "US Federal Reserve"
+              },
+              {
+                "what": "Movement of the rupee against the US dollar after the decision",
+                "why": "A sharp fall would show that the hike is feeding through to India's import costs and foreign investment flows.",
+                "when": "",
+                "where": "Reserve Bank of India"
+              }
+            ],
+            "context": [
+              "When US interest rates rise, global investors often shift money from emerging markets such as India towards US assets, which tends to weaken those markets' currencies and share prices.",
+              "India imports most of its crude oil and pays for it in dollars, so a weaker rupee raises import bills and can push up domestic fuel and goods prices.",
+              "The Federal Reserve sets US interest rates independently of the White House, so it can raise rates even when the president publicly calls for cuts."
+            ],
+            "terms": [
+              {
+                "term": "Federal Reserve",
+                "meaning": "The central bank of the United States, which sets US interest rates and whose decisions influence global capital flows and currencies."
+              },
+              {
+                "term": "quarter point",
+                "meaning": "An increase of one-quarter of one percentage point in the central bank's benchmark interest rate."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "decision",
+                "headline": {
+                  "label": "Expected increase in Fed policy rate",
+                  "value": null,
+                  "unit": "percentage point",
+                  "period": "Fed meeting, December 2026",
+                  "previous": null,
+                  "previousLabel": "",
+                  "from": "MercoPress"
+                },
+                "comparisons": [
+                  {
+                    "label": "Fed annual inflation target",
+                    "value": 2,
+                    "unit": "%",
+                    "from": "CBS News"
+                  }
+                ],
+                "drivers": [
+                  {
+                    "name": "Inflation above target",
+                    "direction": "up",
+                    "how": "Economists quoted by CBS News say that US inflation remains well above the Fed's 2% annual target, which supports raising rates rather than cutting them."
+                  },
+                  {
+                    "name": "Presidential pressure for cuts",
+                    "direction": "down",
+                    "how": "President Trump has demanded steep rate cuts, but MercoPress reports that the Fed is set to raise rates despite this pressure."
+                  }
+                ],
+                "decision": {
+                  "action": "hike",
+                  "size": "a quarter point (expected)",
+                  "stance": "The Federal Reserve has not yet stated its reasoning. Economists say that inflation remaining well above the 2% target could justify this hike and further hikes next year."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77
+          },
+          "reports": [
+            {
+              "source": "mercopress",
+              "headline": "Federal Reserve set to raise rates despite Trump's pressure for cuts",
+              "url": "https://en.mercopress.com/2026/12/08/federal-reserve-set-to-raise-rates-despite-trump-s-pressure-for-cuts",
+              "date": "2026-12-08T16:35:00.000Z",
+              "kind": "hard",
+              "summary": "The US Federal Reserve is set to raise interest rates by a quarter point on Wednesday despite President Trump's demands for steep cuts.",
+              "summaryV": 3,
+              "image": "https://en.mercopress.com/data/cache/noticias/112360/100x80/federal-reserve.jpg"
+            },
+            {
+              "source": "cbs",
+              "headline": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+              "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+              "date": "2026-12-08T16:47:26.000Z",
+              "kind": "hard",
+              "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+              "summaryV": 3
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T18:52:05.250Z",
+            "series": [
+              {
+                "title": "Net FPI investment in India, monthly",
+                "unit": "US$ million",
+                "publisher": "Reserve Bank of India",
+                "points": [
+                  {
+                    "period": "Jun 2025",
+                    "value": 2726,
+                    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24416",
+                    "source": "RBI Bulletin | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": -4485,
+                    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24416",
+                    "source": "RBI Bulletin | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 2691,
+                    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24416",
+                    "source": "RBI Bulletin | Official Website of Reserve Bank of India"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24416",
+                    "title": "RBI Bulletin | Official Website of Reserve Bank of India",
+                    "domain": "rbi.org.in"
+                  }
+                ],
+                "domains": [
+                  "rbi.org.in"
+                ],
+                "dropped": 0,
+                "why": "Monthly net foreign portfolio investment into India captures the capital flows the story says US rate moves can affect, and the rupee-per-dollar rate shows the currency channel it highlights.",
+                "reused": true,
+                "checkedAt": "2026-11-06T19:48:42.760Z"
+              },
+              {
+                "title": "Rupee per US dollar, calendar-year annual average",
+                "unit": "₹ per US dollar",
+                "publisher": "Reserve Bank of India",
+                "points": [
+                  {
+                    "period": "2019",
+                    "value": 70.4203,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22612",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2020",
+                    "value": 74.0996,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22612",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2021",
+                    "value": 73.918,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22612",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2022",
+                    "value": 78.6045,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22612",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  },
+                  {
+                    "period": "2023",
+                    "value": 82.5993,
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22612",
+                    "source": "Publications | Official Website of Reserve Bank of India"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22612",
+                    "title": "Publications | Official Website of Reserve Bank of India",
+                    "domain": "rbi.org.in"
+                  }
+                ],
+                "domains": [
+                  "rbi.org.in"
+                ],
+                "dropped": 0,
+                "why": "Monthly net foreign portfolio investment into India captures the capital flows the story says US rate moves can affect, and the rupee-per-dollar rate shows the currency channel it highlights.",
+                "reused": true,
+                "checkedAt": "2026-12-01T06:09:53.757Z"
+              }
+            ]
+          },
+          "thread": "tpnacn3"
+        },
+        {
           "id": "s1fb5jqa",
           "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
           "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
@@ -91797,6 +92583,218 @@
       "id": "technology",
       "name": "Technology",
       "items": [
+        {
+          "id": "s910l4f",
+          "headline": "US Justice Department indicts CEO over alleged Nvidia chip smuggling",
+          "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716",
+          "source": "abc",
+          "date": "2026-12-08T16:40:38.000Z",
+          "relevance": "medium",
+          "image": "https://live-production.wcms.abc-cdn.net.au/2d22ecce11fc1fdb6ce2477f335f7120?impolicy=wcms_crop_resize&cropH=2812&cropW=5000&xPos=0&yPos=400&width=862&height=485",
+          "why": "The US Justice Department has charged three people, including a Chinese executive working for Singaporean firm Megaspeed, with diverting Nvidia AI chip servers to China. Tougher policing of chip export controls could bring more scrutiny to AI hardware buyers across Asia, including India.",
+          "implications": [
+            "The case, brought in the Southern District of New York, is the first known prosecution over diverting Nvidia graphics processors to China, so it sets a precedent for how Washington pursues intermediaries.",
+            "Because the alleged route ran through a Singaporean firm, US authorities may look harder at resellers and data-centre buyers in third countries, and that could include Indian companies importing AI servers.",
+            "Indian firms building AI computing capacity could face more paperwork, end-use checks or slower deliveries if chip suppliers tighten their own compliance in response to the prosecution.",
+            "The charges come amid a wider scandal surrounding Nvidia, which may keep American export policy on AI chips under close political attention in Washington."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:54:59.751Z",
+            "tier": "deep",
+            "primary": "impact_chain",
+            "complement": "winners_losers",
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The channel is indirect. Tougher US enforcement against chip diversion could add compliance checks for Indian importers of AI hardware, but the case itself does not involve India."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect on Indian buyers would come through gradual changes in supplier compliance or US rules, not through the court case itself."
+            },
+            "confidence": {
+              "level": "high",
+              "reason": "Seven outlets, including the BBC and The New York Times, report the Justice Department's unsealed indictment, although the charges remain allegations yet to be tested in court."
+            },
+            "outlets": 7,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "AI server import checks",
+                "effect": "Indian companies importing AI servers could face closer end-use checks from suppliers wary of US enforcement against diversion through third countries.",
+                "basis": "inferred"
+              },
+              {
+                "group": "IT & services workers",
+                "direction": "unclear",
+                "what": "access to AI computing",
+                "effect": "Indian technology firms relying on imported AI hardware could see slower or costlier access if compliance requirements on chip sales tighten.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further court filings against the three defendants in the Southern District of New York",
+                "why": "New filings could show which countries and intermediaries were used in the alleged diversion scheme.",
+                "when": "",
+                "where": "US Department of Justice"
+              },
+              {
+                "what": "Any new US rules on AI chip sales to buyers in third countries",
+                "why": "New rules would show whether enforcement is widening from individual prosecutions to stricter conditions for buyers such as Indian firms.",
+                "when": "",
+                "where": "US Bureau of Industry and Security"
+              }
+            ],
+            "context": [
+              "The United States restricts sales of its most advanced AI chips to China through export controls, and routing chips through companies in third countries is a known way of trying to get around those rules.",
+              "India depends on imported advanced chips, largely designed by US companies, for its data centres and for its government-backed effort to build national AI computing capacity.",
+              "US export rules can require foreign buyers to state where and how advanced chips will be used, so tighter enforcement often appears as extra compliance checks for importers."
+            ],
+            "terms": [
+              {
+                "term": "export controls",
+                "meaning": "Government rules that restrict or require licences for selling certain sensitive goods, such as advanced chips, to particular countries or buyers."
+              },
+              {
+                "term": "GPUs",
+                "meaning": "Graphics processing units, the specialised chips used to train and run artificial intelligence systems in data centres."
+              },
+              {
+                "term": "indictment",
+                "meaning": "A formal criminal charge filed by prosecutors, setting out allegations that must still be proved in court."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Justice Department charges three people",
+                    "detail": "The US Justice Department unsealed an indictment accusing three people, including a Chinese executive working for Megaspeed, of conspiring to divert servers with Nvidia AI chips to China.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Third-country routes come under focus",
+                    "detail": "Prosecutors allege the scheme sought to get around US export controls, and Megaspeed is a Singaporean firm, which puts intermediaries outside China at the centre of enforcement.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Suppliers may tighten Asian sales checks",
+                    "detail": "Chip makers and resellers could respond by demanding more proof of end use from buyers across Asia, to avoid being linked to diversion cases.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Indian AI buyers may face friction",
+                    "detail": "Indian companies and data-centre operators importing AI servers could face extra paperwork or delays as a result of those tighter checks.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if enforcement stays focused on individual smugglers and suppliers do not change how they vet legitimate buyers in other countries."
+              },
+              "winners_losers": {
+                "groups": [
+                  {
+                    "group": "Importers & traders",
+                    "direction": "lose",
+                    "directness": "indirect",
+                    "mechanism": "Prosecutors allege a third-country firm was used to divert chips to China. Suppliers may therefore apply stricter checks to all buyers in the region, which could raise compliance costs for Indian importers."
+                  },
+                  {
+                    "group": "IT & services workers",
+                    "direction": "unclear",
+                    "directness": "indirect",
+                    "mechanism": "Indian technology firms depend on imported AI hardware. If tighter export-control enforcement slows deliveries, their AI projects could be delayed, but the scale of any effect is not known."
+                  }
+                ],
+                "not_affected": "Indian consumers buying phones or laptops are not affected, because the case concerns high-end AI servers covered by US export controls, not everyday electronics."
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "abc",
+              "headline": "US Justice Department indicts CEO over alleged Nvidia chip smuggling",
+              "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716",
+              "date": "2026-12-08T16:40:38.000Z",
+              "kind": "hard",
+              "summary": "The US Justice Department indicts a Chinese electronics executive working on behalf of Megaspeed, alleging they conspired with other businessmen to divert computer servers containing Nvidia's AI chips to China.",
+              "summaryV": 3,
+              "image": "https://live-production.wcms.abc-cdn.net.au/2d22ecce11fc1fdb6ce2477f335f7120?impolicy=wcms_crop_resize&cropH=2812&cropW=5000&xPos=0&yPos=400&width=862&height=485"
+            },
+            {
+              "source": "scmp",
+              "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
+              "date": "2026-12-08T17:02:34.000Z",
+              "kind": "hard",
+              "summary": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia’s high-powered artificial intelligence chips to China, the US Justice Department alleged in an indictment unsealed on Tuesday.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/aa0c9865-d4b2-48c5-9b94-e349022cb956_8d7c6511.jpg?itok=-NtrlQsf&v=1796749342"
+            },
+            {
+              "source": "bbc",
+              "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+              "date": "2026-12-08T17:54:28.000Z",
+              "kind": "hard",
+              "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+            },
+            {
+              "source": "nyt",
+              "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+              "date": "2026-12-08T18:10:40.000Z",
+              "kind": "hard",
+              "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "US government accuses executive of diverting Nvidia AI chips to China",
+              "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
+              "date": "2026-12-08T18:20:45.000Z",
+              "kind": "hard",
+              "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China.",
+              "summaryV": 3
+            },
+            {
+              "source": "guardian",
+              "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+              "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+              "date": "2026-12-08T18:22:05.000Z",
+              "kind": "hard",
+              "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China",
+              "summaryV": 3,
+              "lede": "The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured Nvidia’s technology.",
+              "image": "https://i.guim.co.uk/img/media/e718a76c451fb03d2d9e6908cbfd96dda063fa1a/847_0_4972_3976/master/4972.jpg?width=700&quality=85&auto=format&fit=max&s=798e17f310ace6e295d7296c4842645d"
+            },
+            {
+              "source": "cnbc",
+              "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+              "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+              "date": "2026-12-08T18:44:42.000Z",
+              "kind": "hard",
+              "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+              "summaryV": 3
+            }
+          ],
+          "thread": "tjdsk7n"
+        },
         {
           "id": "ssk99f7",
           "headline": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
@@ -114650,74 +115648,81 @@
           "relevance": "medium",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
           "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-          "why": "US President Donald Trump and Defense Secretary Pete Hegseth have prepared to halt US military aid to Ukraine and redeploy troops if Congress misses the 11 December budget deadline. This could reshape a war that affects India's oil supplies and prices.",
+          "why": "The Pentagon has drafted an order to halt US military aid to Ukraine and pull troops from Europe if the US government shuts down on 11 December. A cut in support could alter the war and the energy markets India relies on.",
           "implications": [
-            "The threat is aimed at Democrats and Republicans in Congress, so Ukraine's military support has become a bargaining chip in a domestic US budget dispute.",
-            "If US support stopped, the balance on the battlefield could shift, which may change how hard Russia and Ukraine target each other's oil and power facilities.",
-            "Any change in strikes on Russian oil depots could move global crude prices, and those prices feed into India's oil import bill and domestic fuel costs.",
-            "A pullback of US troops from Europe would signal weaker American commitment there, and European capitals may respond with their own measures toward Russia."
+            "Trump and Defense Secretary Pete Hegseth are using the threat to press Democrats and Republicans into a budget deal, so the outcome depends on Congress rather than on events on the battlefield.",
+            "A halt to US military support could weaken Ukraine's ability to keep striking Russian oil depots, which may alter Russian fuel exports and the world oil prices that shape India's import bill.",
+            "Zelenskyy has urged unity between the United States and Europe, which suggests Kyiv may have to lean more heavily on European support if US aid stops.",
+            "A US government shutdown could also unsettle global financial markets, which can affect foreign investment flows into Indian shares and the value of the rupee."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-08T13:37:07.905Z",
-            "tier": "standard",
+            "at": "2026-12-08T18:54:59.753Z",
+            "tier": "deep",
             "primary": "escalation",
-            "complement": null,
+            "complement": "scenarios",
             "features": [
               "armed_conflict",
               "pending_outcome"
             ],
             "exposure": {
               "level": "low",
-              "reason": "Any effect on India would come indirectly through the war's influence on oil markets. The aid halt itself is conditional on a shutdown that has not happened."
+              "reason": "The channel is indirect, because any effect on India would run through changes in the war's course and energy prices, and the aid halt is only a contingency plan."
             },
             "horizon": {
               "value": "months",
-              "reason": "The shutdown deadline falls within days, but any change in battlefield conditions and oil markets would take longer to reach Indian consumers."
+              "reason": "India would feel an effect only if a shutdown triggers the order and the war or energy markets then shift, which would take time."
             },
             "confidence": {
               "level": "high",
-              "reason": "BBC News, CBS News and CNBC agree, and Trump made the threat on record. Whether a shutdown will occur is not yet known."
+              "reason": "BBC News, CBS News, CNBC, ABC News and MercoPress all report the drafted order and Trump's on-record threat, while whether a shutdown happens remains open."
             },
-            "outlets": 3,
+            "outlets": 5,
             "affected": [
               {
                 "group": "Fuel & LPG users",
                 "direction": "unclear",
-                "what": "fuel prices",
-                "effect": "A shift in the war's course could change strikes on Russian oil facilities, which may move crude prices and, in turn, petrol and diesel costs in India.",
+                "what": "fuel import costs",
+                "effect": "If ending US aid changes the course of the war and Russian energy exports, global oil prices could move and feed into Indian fuel costs.",
                 "basis": "inferred"
               },
               {
-                "group": "Government finances",
+                "group": "Equity & mutual fund investors",
                 "direction": "unclear",
-                "what": "oil import bill",
-                "effect": "Changes in global crude prices linked to the war could raise or lower what India spends on oil imports.",
+                "what": "market volatility",
+                "effect": "A US shutdown and a sudden change in US policy towards Ukraine could unsettle global markets, which can affect foreign investment flows into Indian shares.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Whether Congress agrees a budget before the government funding deadline",
-                "why": "A deal would remove the trigger for halting Ukraine aid and pulling US troops from Europe.",
+                "what": "Congress agreeing a federal funding deal before the deadline",
+                "why": "A deal would keep the government open and leave the drafted order unused.",
                 "when": "2026-12-11",
                 "where": "US Congress"
               },
               {
-                "what": "Whether the Pentagon issues Hegseth's drafted order to halt support for Ukraine",
-                "why": "Issuing the order would turn a threat into an actual cut in US military support for Ukraine.",
+                "what": "The Pentagon issuing its drafted order to halt Ukraine aid and redeploy troops",
+                "why": "Issuing the order would turn the threat into an actual cut in US support for Ukraine.",
                 "when": "",
                 "where": "US Department of Defense"
+              },
+              {
+                "what": "European governments announcing additional military support for Ukraine",
+                "why": "New European pledges would show whether Europe could fill a gap left by any US aid halt.",
+                "when": "",
+                "where": ""
               }
             ],
             "context": [
-              "A US government shutdown happens when Congress fails to pass funding legislation, forcing many federal operations to stop until a deal is reached.",
-              "India imports most of the crude oil it uses and has bought large volumes of discounted Russian crude since the war began, so events affecting Russian energy matter to Indian refiners."
+              "A US government shutdown happens when Congress fails to pass funding legislation in time, forcing federal agencies to pause non-essential work until a budget deal is reached.",
+              "India imports most of its crude oil, so events that affect Russian energy exports or global oil prices can feed into the cost of fuel in India.",
+              "Past US shutdown threats have often been resolved by last-minute funding deals, although some have led to federal closures lasting days or weeks."
             ],
             "terms": [
               {
                 "term": "government shuts down",
-                "meaning": "A pause in many US federal government operations that occurs when Congress does not approve funding by a set deadline."
+                "meaning": "A pause in non-essential US federal government operations that occurs when Congress fails to approve funding before a deadline."
               }
             ],
             "frameworks": {
@@ -114726,16 +115731,16 @@
                 "rung": 6,
                 "current_rung": 6,
                 "previous_rung": null,
-                "development": "The United States threatened to halt military aid to Ukraine and redeploy troops from Europe if a government shutdown occurs, which makes US support conditional on a domestic budget deal.",
-                "evidence": "Only threats and a drafted order are reported. No new military action has been reported, so the war remains at the level of strikes on critical infrastructure.",
+                "development": "The United States has drafted a contingency order to halt military support for Ukraine and redeploy troops from Europe if its federal government shuts down.",
+                "evidence": "The order is a conditional threat rather than an action on the battlefield, so the war stays at the level set by continuing Russian and Ukrainian strikes on each other's energy infrastructure.",
                 "next_signals": [
                   {
                     "rung": 7,
-                    "signal": "Russia or Ukraine launches a broad offensive across multiple fronts, with large-scale ground advances alongside continued infrastructure strikes."
+                    "signal": "Russia or Ukraine launches a full-scale offensive or general mobilisation that widens the war beyond the current strikes on infrastructure."
                   },
                   {
                     "rung": 5,
-                    "signal": "Both sides stop targeting power plants and oil depots while continuing regular military strikes on each other."
+                    "signal": "Russia and Ukraine stop striking each other's power and oil infrastructure while other fighting continues."
                   }
                 ],
                 "india_channels": [
@@ -114745,6 +115750,23 @@
                 "conflict": "wzti51f",
                 "applied": "none",
                 "from": 6
+              },
+              "scenarios": {
+                "question": "Will Congress agree a budget by 11 December, or will a shutdown trigger the Pentagon's order to halt Ukraine aid and withdraw troops?",
+                "scenarios": [
+                  {
+                    "name": "Budget deal reached",
+                    "what": "Congress agrees a budget before the 11 December deadline, the government stays open and the drafted order to halt Ukraine aid and pull troops is never triggered.",
+                    "signal": "Congress passes funding legislation and it is signed into law before the deadline.",
+                    "india_effect": "US support for Ukraine would continue as before, so this episode would add little new pressure on the energy markets that affect India's fuel import costs."
+                  },
+                  {
+                    "name": "Shutdown and aid halt",
+                    "what": "The government shuts down and the Pentagon suspends all aid to Ukraine and withdraws troops from Europe and other regions, as the drafted order sets out.",
+                    "signal": "The federal government shuts down and the Department of Defense formally issues the drafted order.",
+                    "india_effect": "A change in the war's course could affect Russian energy exports and global oil prices, which may in turn affect India's fuel import bill, though the direction is uncertain."
+                  }
+                ]
               }
             }
           },
@@ -114787,10 +115809,254 @@
               "kind": "hard",
               "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
               "summaryV": 3
+            },
+            {
+              "source": "abc",
+              "headline": "Zelenskyy urges US-Europe unity as Trump threatens troop pullout and Kyiv aid cuts",
+              "url": "https://www.abc.net.au/news/2026-12-09/us-threatens-to-withdraw-ukraine-aid-russia-government-shutdown/107477618",
+              "date": "2026-12-08T15:25:32.000Z",
+              "kind": "hard",
+              "summary": "A looming budget fight in US Congress could shut down the federal government, with Defense Secretary Pete Hegseth indicating he could withdraw troops from Europe and end aid to Ukraine.",
+              "summaryV": 3,
+              "image": "https://live-production.wcms.abc-cdn.net.au/86d8c80cbc290b3614377e594d98d6a6?impolicy=wcms_crop_resize&cropH=1853&cropW=3295&xPos=375&yPos=100&width=862&height=485"
+            },
+            {
+              "source": "mercopress",
+              "headline": "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down",
+              "url": "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down",
+              "date": "2026-12-08T17:02:00.000Z",
+              "kind": "hard",
+              "summary": "The US Department of Defense has drafted an order to suspend all aid to Ukraine and withdraw troops from Europe and other regions if the federal government shuts down on Friday.",
+              "summaryV": 3,
+              "image": "https://en.mercopress.com/data/cache/noticias/112366/100x80/zelensky.jpg"
             }
           ],
           "finChecked": true,
           "thread": "tptuuhq"
+        },
+        {
+          "id": "s8y8wr9",
+          "headline": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
+          "source": "aljazeera",
+          "date": "2026-12-08T14:33:38.000Z",
+          "relevance": "medium",
+          "why": "Iran has said it remains committed to its civilian nuclear programme while repeating that it is open to diplomacy. Any breakdown or breakthrough in talks could affect Gulf stability, which matters to India's energy supplies and diaspora.",
+          "implications": [
+            "Because Iran combines firm limits with openness to talks, the outcome is still undecided, so the effect on Gulf stability and on oil markets that India depends on stays uncertain.",
+            "Indian policymakers may have to balance ties with Iran and with Western partners if the dispute hardens, which could complicate India's own diplomatic and energy choices."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:49:50.117Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The material describes only statements by Iran and calls for diplomacy, with no sanctions, supply disruption or military action. Any effect on India would be indirect, through Gulf stability and oil prices."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "No negotiation date or deadline is reported, so any effect on India would depend on how diplomacy develops over a longer period."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, Al Jazeera, summarising Iran's own statements; no independent confirmation or response from other governments is reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "possible oil price risk",
+                "effect": "If tension involving Iran escalated, oil prices could rise, which could in turn raise fuel costs in India, a large importer of crude. Nothing in the material shows this yet.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "unclear",
+                "what": "regional stability risk",
+                "effect": "Millions of Indians live and work in Gulf countries, so a worsening regional climate could affect their security and employment, although the material reports no such change.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any announcement of formal talks or a deadline involving Iran over its nuclear programme",
+                "why": "It would show whether the diplomacy Iran says it is open to is turning into negotiations that could ease Gulf tension.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share of its oil and gas comes from or through the Gulf region, so tension involving Iran is closely watched in New Delhi.",
+              "Iran's nuclear programme has long been the subject of international negotiations and sanctions, and the statements of each side are often positioning ahead of talks."
+            ],
+            "terms": [
+              {
+                "term": "red lines",
+                "meaning": "Limits that a government says it will not cross or accept being crossed in negotiations, such as restrictions on its nuclear activities."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Iran restates its nuclear red lines",
+                    "detail": "Iran says it remains committed to its civilian nuclear programme, signalling that it does not intend to give up what it regards as its core position.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Iran also says it is open to diplomacy",
+                    "detail": "Iran repeats its openness to diplomacy while calls for talks continue, so the dispute remains unresolved rather than escalating or settling.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Gulf uncertainty may reach India",
+                    "detail": "If talks fail and tension rises, Gulf risk could push up oil prices and unsettle Indian workers and trade in the region, since India relies on Gulf energy supplies.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Diplomacy produces an understanding, or tension stays at the level of statements without disrupting oil supplies or Gulf shipping, so no price or security effect reaches India."
+              }
+            }
+          },
+          "place": {
+            "name": "Tehran",
+            "country": "Iran",
+            "lat": 35.69,
+            "lon": 51.39,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+              "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
+              "date": "2026-12-08T14:33:38.000Z",
+              "kind": "hard",
+              "summary": "Iran says it is still committed to its civilian nuclear programme while reiterating openness to diplomacy.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
+          "thread": "t3t3ac2"
+        },
+        {
+          "id": "sfujm86",
+          "headline": "India says birds, not drones, flew into Bangladesh airspace amid border row",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row",
+          "source": "scmp",
+          "date": "2026-12-08T13:42:12.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/c8e6a6eb-6b3e-43dd-ae50-14b93a8eee2b_3931b95b.jpg?itok=Ru0soJ8m&v=1796737319",
+          "why": "India has denied an accusation that it sent nine drones into Bangladesh's airspace, calling it \"erroneous\" and saying the objects were more likely migratory birds. The dispute adds strain to India's relations with a neighbouring country.",
+          "implications": [
+            "A public dispute over airspace can harden official positions on both sides and make routine border management, such as coordination between security forces, harder to carry out.",
+            "Residents of Indian states bordering Bangladesh could be affected if the row leads to tighter border controls, although no such steps have been reported."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:49:01.426Z",
+            "tier": "quick",
+            "primary": "timeline",
+            "complement": null,
+            "features": [
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is India's bilateral relationship with Bangladesh and the management of their shared border. No direct effect on prices, trade flows or travel has been reported, so the exposure is not higher."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Any effect depends on how quickly the two governments respond through diplomatic channels, which usually takes some weeks rather than days."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The account rests on a single outlet, and the central claims are the competing positions of the parties: the drone accusation and India's denial. Neither has been independently verified."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "border area security tensions",
+                "effect": "Indian districts along the Bangladesh border could see heightened security attention or tighter movement controls if the row escalates, though nothing of the kind has been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further official statements from India or Bangladesh on the alleged drone incursion and the migratory bird explanation",
+                "why": "Further statements would show whether the dispute is being settled quietly or is turning into a wider diplomatic dispute.",
+                "when": "",
+                "where": "Ministry of External Affairs, India"
+              }
+            ],
+            "context": [
+              "India shares a long land border with Bangladesh, and the two governments cooperate on trade, transit and border security. Public accusations of airspace violations can therefore quickly become a diplomatic issue."
+            ],
+            "terms": [],
+            "frameworks": {
+              "timeline": {
+                "entries": [
+                  {
+                    "when": "Before 8 Dec 2026",
+                    "what": "An accusation was made that India had sent a fleet of nine drones into Bangladesh's airspace. Who made the accusation has not been specified.",
+                    "actor": "Accuser not specified",
+                    "outlet": "South China Morning Post",
+                    "type": "claim",
+                    "verification": "claimed"
+                  },
+                  {
+                    "when": "Tuesday, 8 Dec 2026",
+                    "what": "India denied sending the drones, called the accusation \"erroneous\" and said the objects were more likely migratory birds.",
+                    "actor": "Government of India",
+                    "outlet": "South China Morning Post",
+                    "type": "denial",
+                    "verification": "contested"
+                  }
+                ],
+                "current_status": "India has publicly rejected the accusation and offered migratory birds as the likelier explanation. The competing accounts remain unresolved, and no independent verification has been reported.",
+                "open_questions": [
+                  "Who made the drone accusation, and what evidence was offered to support it?",
+                  "Will either government give further evidence, or open a joint inquiry into what entered the airspace?"
+                ]
+              }
+            }
+          },
+          "place": {
+            "name": "Bangladesh-India border airspace",
+            "country": "Bangladesh",
+            "lat": 23.8,
+            "lon": 90.4,
+            "involves": [
+              "India"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "India says birds, not drones, flew into Bangladesh airspace amid border row",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row",
+              "date": "2026-12-08T13:42:12.000Z",
+              "kind": "hard",
+              "summary": "India denied on Tuesday that it sent a fleet of nine drones into Bangladesh’s airspace, calling the accusation “erroneous” and saying the objects were more likely migratory birds.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/c8e6a6eb-6b3e-43dd-ae50-14b93a8eee2b_3931b95b.jpg?itok=Ru0soJ8m&v=1796737319"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1wm1rse"
         },
         {
           "id": "s1xgji6g",
@@ -136841,14 +138107,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 300,
-      "kept": 29,
+      "judged": 121,
+      "kept": 22,
       "guarded": 0
     },
     "health": {
       "day": "2026-12-08",
-      "newStories24h": 17,
-      "keepRate2d": 0.087
+      "newStories24h": 29,
+      "keepRate2d": 0.102
     },
     "wars": {
       "linked": 0,
@@ -136857,55 +138123,46 @@
     },
     "places": {
       "labelled": 0,
-      "none": 3,
+      "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-07T13:59:16.138Z",
+      "since": "2026-12-08T13:38:03.955Z",
       "counts": {
-        "section": 50,
-        "live_blog": 10,
-        "podcast_quiz_gallery": 2,
-        "stock_tips_tickers": 1
+        "section": 34,
+        "live_blog": 7
       },
       "examples": {
         "section": [
-          "Snubs and surprises from this year's Golden Globe nominations",
-          "Moment French billionaire is slapped in the face as he arrives at court",
-          "Donald Trump given NBA championship ring",
-          "What does Bezos investment mean for Liverpool?",
-          "AI told the BBC how to build and detonate a bomb"
+          "Drones, commandos and goats: The hunt for a tiger on the loose in India",
+          "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
+          "UK supersizes social media ban for under-16s: will it work? - The Latest",
+          "Germany’s far-right AfD takes power in a state, a first since WWII",
+          "Pakistan’s desert communities face a deepening climate crisis"
         ],
         "live_blog": [
-          "AfD to lead Germany’s first far-right state government since second world war – Europe live",
-          "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-          "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-          "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics l",
-          "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live"
-        ],
-        "podcast_quiz_gallery": [
-          "Will Andy Burnham hand Thames Water over to customers? – podcast",
-          "Israel’s anti-Netanyahu government takes shape – podcast"
-        ],
-        "stock_tips_tickers": [
-          "Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter"
+          "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – ",
+          "Tories say Palace of Westminster restoration should focus on ‘essential works’ ahead of vote – UK politics live",
+          "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+          "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live",
+          "Barcelona vs Manchester City LIVE: UEFA Champions League"
         ]
       }
     },
     "finance": {
-      "moved": 1,
-      "checked": 11
+      "moved": 0,
+      "checked": 6
     },
-    "analysed": 300,
-    "added": 17,
-    "merged": 9,
-    "rejected": 274,
+    "analysed": 121,
+    "added": 12,
+    "merged": 10,
+    "rejected": 99,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 157
+        "items": 161
       },
       "guardian": {
         "feedsOk": 7,
@@ -136920,7 +138177,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 14
+        "items": 11
       },
       "mercopress": {
         "feedsOk": 3,
@@ -136935,7 +138192,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 183
+        "items": 181
       },
       "cnbc": {
         "feedsOk": 3,
@@ -136945,17 +138202,17 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 44
+        "items": 45
       },
       "dw": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 31
+        "items": 32
       },
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 70
+        "items": 69
       },
       "africanews": {
         "feedsOk": 1,
@@ -136969,18 +138226,18 @@
       }
     },
     "shareImages": {
-      "tried": 8,
-      "found": 8,
+      "tried": 6,
+      "found": 5,
       "summaries": 0
     },
     "threads": {
-      "assigned": 17,
-      "created": 6,
+      "assigned": 12,
+      "created": 3,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 11,
-      "due": 11
+      "written": 7,
+      "due": 7
     },
     "kinds": {
       "labelled": 0,
@@ -136988,90 +138245,86 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 6,
+      "done": 4,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 5,
-      "found": 1,
-      "reused": 3,
-      "none": 1,
+      "searched": 4,
+      "found": 0,
+      "reused": 2,
+      "none": 2,
       "failed": 0,
-      "proposed": 10,
-      "droppedPoints": 5,
+      "proposed": 16,
+      "droppedPoints": 14,
       "pagesFetched": 1,
       "samples": [
         {
-          "headline": "Fed survey: After a December hike, inflation worries point to another one by spr",
+          "headline": "Federal Reserve set to raise rates despite Trump's pressure for cuts",
           "result": "reused saved series"
         },
         {
-          "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operat",
-          "result": "reused saved series"
+          "headline": "China a ‘very good partner’ in US campaign to isolate Iran, Bessent says",
+          "result": "no figure found on an official page",
+          "proposed": 14,
+          "checked": 0,
+          "pagesFetched": 0
         },
         {
-          "headline": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tel",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "China’s November import growth hit five-year high, outpacing exports for second ",
-          "result": "chart",
-          "proposed": 5,
-          "checked": 5,
+          "headline": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+          "result": "too few checked figures",
+          "proposed": 2,
+          "checked": 2,
           "pagesFetched": 1
         },
         {
-          "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-          "result": "no figure found on an official page",
-          "proposed": 5,
-          "checked": 0,
-          "pagesFetched": 0
+          "headline": "Auditors of India’s Spicejet raise doubts over airline’s survival",
+          "result": "reused saved series"
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 33,
-        "inputTokens": 115124,
-        "outputTokens": 51456,
-        "cost": 0.0376
+        "calls": 18,
+        "inputTokens": 61450,
+        "outputTokens": 22704,
+        "cost": 0.0176
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 11,
-        "inputTokens": 34618,
-        "outputTokens": 28922,
-        "cost": 0.3585
+        "calls": 5,
+        "inputTokens": 16154,
+        "outputTokens": 17428,
+        "cost": 0.2067
       },
       "stats": {
         "model": "claude-sonnet-5-5",
         "calls": 2,
-        "inputTokens": 280596,
-        "outputTokens": 3573,
-        "searches": 6,
-        "fetches": 6,
-        "cost": 0.6569
+        "inputTokens": 194627,
+        "outputTokens": 1573,
+        "searches": 3,
+        "fetches": 3,
+        "cost": 0.435
       },
       "analysis": {
         "model": "claude-opus-5-5",
         "calls": 2,
-        "inputTokens": 10418,
-        "outputTokens": 19674,
-        "cost": 0.4352
+        "inputTokens": 9762,
+        "outputTokens": 16359,
+        "cost": 0.3662
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 12,
-        "inputTokens": 28763,
-        "outputTokens": 7224,
-        "cost": 0.13
+        "calls": 8,
+        "inputTokens": 26073,
+        "outputTokens": 5127,
+        "cost": 0.1034
       }
     },
     "spend": {
-      "thisDesk": 1.6175,
-      "today": 1.6175,
+      "thisDesk": 1.1287,
+      "today": 1.1287,
       "cap": 6
     }
   },

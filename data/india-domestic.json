@@ -2,7 +2,7 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-08T13:49:12.444Z",
+  "updatedAt": "2026-12-08T19:00:41.756Z",
   "sectors": [
     {
       "id": "energy",
@@ -16,79 +16,102 @@
           "date": "2026-12-08T07:15:42.000Z",
           "relevance": "medium",
           "image": "https://th-i.thgim.com/public/news/national/zc9l6a/article71788375.ece/alternates/LANDSCAPE_1200/IMG-20261207-WA0005_20261207194729_6dc2d0.jpg",
-          "why": "India and Canada held a virtual ministerial energy dialogue and discussed opportunities in liquefied natural gas (LNG), liquefied petroleum gas (LPG) and crude oil. No agreement or deal has been reported so far.",
+          "why": "India and Canada agreed in a renewed ministerial energy dialogue to deepen trade in crude oil, liquefied natural gas (LNG), liquefied petroleum gas (LPG) and refined products. Petroleum Minister Hardeep Puri also invited Canadian companies into India's offshore exploration programme.",
           "implications": [
-            "The talks cover fuels India imports heavily, so Canada could become one more potential supplier if commercial deals follow. The discussion alone does not change supply or prices.",
-            "A renewed standing dialogue gives both governments a regular channel to raise trade, investment and supply questions in oil and gas."
+            "Additional supply options from Canada could help Indian refiners and gas importers spread their purchases across more countries, though no volumes or contracts have been announced.",
+            "Puri's invitation is aimed at bringing Canadian investment and expertise into offshore exploration, which India hopes will raise domestic oil and gas production.",
+            "The dialogue was conducted virtually as part of a process launched at India Energy Week in Goa, indicating structured, continuing government-level engagement rather than a single meeting."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-08T13:43:39.875Z",
-            "tier": "quick",
-            "primary": "impact_chain",
+            "at": "2026-12-08T19:00:16.296Z",
+            "tier": "standard",
+            "primary": "trade_flow",
             "complement": null,
             "features": [
-              "pending_outcome"
+              "trade_flow"
             ],
             "exposure": {
-              "level": "low",
-              "reason": "No supply deal, price or volume has been reported, so there is no direct channel to household fuel costs yet. The link is indirect, through possible future import sourcing."
+              "level": "medium",
+              "reason": "The development concerns one bilateral energy relationship; although crude oil and gas are major Indian imports, no supply contracts or volumes have been announced."
             },
             "horizon": {
               "value": "years",
-              "reason": "Ministerial dialogues usually lead to commercial contracts and new shipping arrangements slowly, and no agreement has yet been announced."
+              "reason": "Agreements to deepen trade must turn into contracts, and offshore exploration typically takes years before producing oil or gas."
             },
             "confidence": {
               "level": "medium",
-              "reason": "This rests on a single report from The Hindu describing the dialogue; details of what was agreed, if anything, have not been reported."
+              "reason": "The Hindu and Mint both report the dialogue and Puri's invitation, but specific deals, volumes and company commitments remain unconfirmed."
             },
-            "outlets": 1,
+            "outlets": 2,
             "affected": [
               {
                 "group": "Fuel & LPG users",
                 "direction": "unclear",
-                "what": "future import source options",
-                "effect": "If the talks lead to Canadian supply contracts, India could gain another source of LPG, LNG or crude, which may help supply security over time.",
+                "what": "Supply diversification",
+                "effect": "Wider sourcing of crude, LNG and LPG from Canada could make India's fuel supply somewhat more resilient, though any effect on consumer prices is uncertain.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "Exploration investment",
+                "effect": "Canadian participation in offshore exploration could bring investment into India's upstream sector, which might eventually raise domestic production and related government revenue.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Any announcement of supply agreements or investment plans in LNG, LPG or crude between India and Canada",
-                "why": "It would show whether the dialogue is turning into actual trade in energy.",
+                "what": "Announcement of crude, LNG or LPG supply contracts between Indian and Canadian companies",
+                "why": "Contracts would show whether the dialogue is producing actual energy flows to India rather than statements of intent.",
+                "when": "",
+                "where": "Ministry of Petroleum and Natural Gas"
+              },
+              {
+                "what": "Canadian companies bidding for blocks in India's offshore exploration programme",
+                "why": "Bids would indicate whether Puri's invitation is attracting foreign investment into domestic oil and gas production.",
                 "when": "",
                 "where": "Ministry of Petroleum and Natural Gas"
               }
             ],
             "context": [
-              "India imports most of its crude oil and a large share of its LPG and natural gas, so the government regularly seeks additional supplier countries to reduce reliance on any single region."
+              "India imports most of the crude oil it refines and a large share of its LNG and LPG, so new supplier relationships can reduce reliance on a few regions such as West Asia.",
+              "Offshore oil and gas exploration usually takes several years to move from awarding blocks to actual production, so any output gains from foreign participation tend to arrive slowly."
             ],
             "terms": [
               {
                 "term": "LNG",
-                "meaning": "Liquefied natural gas is natural gas cooled into liquid form so it can be shipped by sea and later turned back into gas for power, industry and cooking."
+                "meaning": "Liquefied natural gas, natural gas cooled into liquid form so it can be shipped by sea in tankers."
+              },
+              {
+                "term": "India Energy Week",
+                "meaning": "An annual government-backed energy conference held in India where ministers and companies discuss oil, gas and energy cooperation."
               }
             ],
             "frameworks": {
-              "impact_chain": {
-                "chain": [
+              "trade_flow": {
+                "good": "Crude oil, LNG, LPG and refined petroleum products",
+                "actors": [
                   {
-                    "step": "Virtual ministerial dialogue held",
-                    "detail": "India and Canada discussed opportunities in LNG, LPG and crude oil in a virtual meeting of their ministerial energy dialogue.",
-                    "basis": "reported"
+                    "country": "Canada",
+                    "role": "exporter",
+                    "is_india": false
                   },
                   {
-                    "step": "Standing channel renewed",
-                    "detail": "The dialogue was relaunched at India Energy Week in Goa this year, giving both governments a regular forum to follow up on energy cooperation.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Possible wider import sourcing",
-                    "detail": "If the discussions lead to commercial contracts, Indian buyers could gain an additional source of imported fuels, which may support supply security.",
-                    "basis": "inferred"
+                    "country": "India",
+                    "role": "importer",
+                    "is_india": true
                   }
                 ],
-                "breaks_if": "The effect would not reach India if the discussions do not result in commercial contracts between Indian and Canadian companies or governments."
+                "change": {
+                  "type": "other",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "competing_buyer",
+                  "note": "India is a major buyer of imported crude oil, LNG and LPG and is seeking more suppliers. Deeper trade with Canada could add sourcing options for Indian refiners and gas importers, though no volumes have been agreed."
+                },
+                "volumes": []
               }
             }
           },
@@ -111,9 +134,148 @@
               "summary": "The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.",
               "summaryV": 3,
               "image": "https://th-i.thgim.com/public/news/national/zc9l6a/article71788375.ece/alternates/LANDSCAPE_1200/IMG-20261207-WA0005_20261207194729_6dc2d0.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "Petroleum minister invites Canadian oil and gas companies for offshore exploration in India",
+              "url": "https://www.livemint.com/news/petroleum-minister-hardeep-singh-puri-invites-canadian-oil-gas-companies-offshore-exploration-india-11796740263493.html",
+              "date": "2026-12-08T17:39:35.000Z",
+              "kind": "hard",
+              "summary": "India and Canada agreed to deepen energy cooperation, including trade in crude oil, LNG, LPG and refined products. Puri invited Canadian companies to join India’s offshore exploration programme, which aims to boost domestic production and expand hydrocarbon resources.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/ANI-20261205515-0_1796747035842_disD_1796747055004_G4Ts_23e8980b-f217-43ae-b7a1-927c4653d2fe_JU95.jpg"
             }
           ],
           "thread": "t1x1t1e8"
+        },
+        {
+          "id": "sby1sdy",
+          "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+          "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+          "source": "thehindu",
+          "date": "2026-12-08T17:18:49.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/iqr9hp/article71792833.ece/alternates/LANDSCAPE_1200/iStock-1449627094.jpg",
+          "why": "India has temporarily allowed refiners to use Chinese ships to import oil and gas from the Gulf, relaxing 2020 rules that required special permission for imports of goods and services from countries sharing a land border with India.",
+          "implications": [
+            "Refiners may be able to hire a wider pool of vessels for Gulf cargoes without waiting for special approval, which could ease shipping arrangements for crude oil and gas imports.",
+            "Because the relaxation is described as temporary, refiners that rely on Chinese ships could face the earlier permission requirement again once it ends. Its duration has not been reported."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:57:28.278Z",
+            "tier": "quick",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The change affects the shipping arrangements of Indian refiners importing Gulf oil and gas, one industry. Any effect on fuel availability or prices has not been reported."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The relaxation is temporary and its start date, end date and scope have not been reported, so the effect on shipments would show over coming weeks."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, The Hindu; the issuing authority, duration, scope and reason for the relaxation are not reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "shipping options for imports",
+                "effect": "Refiners importing Gulf oil and gas may be able to charter Chinese ships without seeking special permission, which could widen their choice of vessels.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "supply and price effect",
+                "effect": "Any effect on fuel or gas supply and prices would depend on whether wider ship choice changes freight costs or availability. This has not been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Official notice setting out how long the relaxation lasts and which cargoes it covers",
+                "why": "It would show how long refiners can use Chinese ships without special permission.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil and a large share of its gas, and much of it arrives by sea from the Gulf, so the availability of ships matters for supply.",
+              "The 2020 restrictions require Indian companies to seek government permission before buying goods and services from countries that share a land border with India."
+            ],
+            "terms": [
+              {
+                "term": "restrictions imposed in 2020",
+                "meaning": "Rules that require Indian companies to obtain special government permission before importing goods and services from countries sharing a land border with India."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Shipping services for crude oil and gas imported from the Gulf",
+                "actors": [
+                  {
+                    "country": "India",
+                    "role": "importer",
+                    "is_india": true
+                  },
+                  {
+                    "country": "China",
+                    "role": "third_party",
+                    "is_india": false
+                  },
+                  {
+                    "country": "Gulf oil and gas exporting countries",
+                    "role": "exporter",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "other",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "competing_buyer",
+                  "note": "Indian refiners are buyers of Gulf oil and gas and may now hire Chinese ships to carry it. This could widen vessel choice for them, but the effect on costs and supply has not been reported."
+                },
+                "volumes": []
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+              "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+              "date": "2026-12-08T17:18:49.000Z",
+              "kind": "hard",
+              "summary": "The move temporarily ‌relaxes restrictions imposed in 2020 that required ‌Indian ⁠companies to seek special permission ⁠before importing goods and services from countries sharing a land border with India",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/iqr9hp/article71792833.ece/alternates/LANDSCAPE_1200/iStock-1449627094.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T18:58:53.202Z",
+            "series": []
+          },
+          "thread": "t8nzveu"
         },
         {
           "id": "s1xvz2tv",
@@ -27131,35 +27293,6 @@
             }
           },
           "priority": 60
-        },
-        {
-          "id": "s19bgbyu",
-          "headline": "Iran claims strike on LPG tanker taking ‘illegal route’ through Hormuz",
-          "url": "https://www.livemint.com/news/world/iran-says-it-hit-lpg-tanker-taking-illegal-route-through-hormuz-what-we-know-about-nv-sunshine-and-ship-fire-off-uae-11791561482963.html",
-          "source": "mint",
-          "date": "2026-10-09T16:46:52.000Z",
-          "relevance": "high",
-          "image": "https://www.livemint.com/lm-img/img/2026/10/09/1600x900/logo/irgc_1791564356707_JAlC_1791564363471_lIvd_348cd469-567c-4939-a145-15d070690aea_9Ppl.png",
-          "why": "Iran asserting control over Hormuz shipping and reportedly hitting an LPG tanker threatens a key route for India's energy and cargo imports.",
-          "implications": [
-            "LPG and crude cargoes through Hormuz may face delays, rerouting or higher freight and insurance costs.",
-            "Cooking gas supply and prices could come under pressure if disruptions persist.",
-            "Shipping lines and importers may need costlier alternative routes, which could raise import costs."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Iran claims strike on LPG tanker taking ‘illegal route’ through Hormuz",
-              "url": "https://www.livemint.com/news/world/iran-says-it-hit-lpg-tanker-taking-illegal-route-through-hormuz-what-we-know-about-nv-sunshine-and-ship-fire-off-uae-11791561482963.html",
-              "date": "2026-10-09T16:46:52.000Z",
-              "summary": "In a statement carried by Iranian state media, the Revolutionary Guards said Iranian forces had “taken control of the administration of the strait”, reiterating Tehran's efforts to regulate shipping through the strategic waterway amid the ongoing Middle East war.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/09/1600x900/logo/irgc_1791564356707_JAlC_1791564363471_lIvd_348cd469-567c-4939-a145-15d070690aea_9Ppl.png",
-              "kind": "breaking"
-            }
-          ],
-          "thread": "t5diw6y",
-          "priority": 25
         }
       ]
     },
@@ -27167,6 +27300,266 @@
       "id": "economy",
       "name": "Economy & Trade",
       "items": [
+        {
+          "id": "s1gbvop2",
+          "headline": "Goyal sees early first tranche of India-US trade deal",
+          "url": "https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html",
+          "source": "mint",
+          "date": "2026-12-06T15:29:25.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Piyush-Goel-PC-5_1771574282929_1771574301436_1796570844732_6cRi_9008c5bd-e7dd-4893-b7e9-4eed2fb1a36c_FfuX.jpg",
+          "why": "Commerce Minister Piyush Goyal says a first tranche of the India-US trade deal could be concluded within days. It would set the tariffs Indian exporters face in the US, while farm unions warn it could open India to agricultural imports.",
+          "implications": [
+            "Goyal says the tariff Indian goods face in the US matters mainly in comparison with rates on competing countries, so the deal's value depends on relative, not absolute, duties.",
+            "The Samyukt Kisan Morcha (SKM) warns that cutting or removing import tariffs on farm products could push Indian farmers out of their own market.",
+            "Goyal says sensitive farm sectors will be protected, but the text has not been made public, so farmers cannot yet judge which products are covered.",
+            "Negotiations with Canada on a separate trade pact are also progressing, which could widen the set of markets where Indian exporters gain improved access."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T19:00:16.296Z",
+            "tier": "standard",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The deal would change tariffs on trade with the United States, a top destination for Indian exports, and could alter import duties on farm products that affect many farmers' incomes."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The deal may be concluded within days, but tariff changes typically take effect and reshape orders and farm prices only over the following months."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Mint and The Hindu carry on-record remarks from Goyal, but the deal's terms, tariff rates and signing date remain unconfirmed."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "up",
+                "what": "US market competitiveness",
+                "effect": "Goyal says the agreement would improve the competitiveness of Indian exporters in the US market by setting tariffs relative to competing countries.",
+                "basis": "reported"
+              },
+              {
+                "group": "MSME exporters",
+                "direction": "unclear",
+                "what": "US tariff terms",
+                "effect": "Small exporters selling to US buyers could see orders change depending on how India's tariff rate compares with rival exporting countries, which is not yet known.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Farmers",
+                "direction": "mixed",
+                "what": "Farm import competition",
+                "effect": "Farm unions warn that lower import tariffs on agricultural products could undercut Indian farmers, while Goyal says sensitive farm sectors will be protected.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Formal conclusion and announcement of the first tranche of the India-US trade deal",
+                "why": "The announcement would show the tariff rate on Indian goods and which farm products, if any, face lower Indian import duties.",
+                "when": "coming days",
+                "where": "Ministry of Commerce and Industry"
+              },
+              {
+                "what": "Whether the deal is signed during the G20 meeting in Miami",
+                "why": "Signing there would mean the farm unions' demand for prior consultation with Parliament and the public was not met.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Progress announcements in India-Canada trade pact negotiations",
+                "why": "These would show whether Indian exporters gain improved access to another market alongside the United States.",
+                "when": "",
+                "where": "Ministry of Commerce and Industry"
+              }
+            ],
+            "context": [
+              "The United States is one of India's largest export markets, taking goods such as textiles, engineering products, pharmaceuticals and gems and jewellery, so its tariff levels shape many Indian exporters' orders.",
+              "Indian governments have traditionally kept high tariffs on many farm imports to protect small farmers, which makes agricultural market access one of the most politically sensitive parts of any trade negotiation.",
+              "Under a China-plus-one approach, many global firms are adding factories outside China, and countries such as India and Vietnam compete for that business partly on the tariffs their exports face."
+            ],
+            "terms": [
+              {
+                "term": "first tranche",
+                "meaning": "An initial part of a larger trade agreement that is concluded and implemented first, with remaining issues negotiated later."
+              },
+              {
+                "term": "SKM",
+                "meaning": "The Samyukt Kisan Morcha, an umbrella coalition of Indian farmers' unions that campaigns on agricultural policy."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Goods traded between India and the United States, including Indian exports and US agricultural products",
+                "actors": [
+                  {
+                    "country": "India",
+                    "role": "exporter",
+                    "is_india": true
+                  },
+                  {
+                    "country": "United States",
+                    "role": "importer",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "deal",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "supplier",
+                  "note": "India sells a wide range of goods to the United States, and the deal could set a tariff that compares favourably with competing countries. It could also lower Indian duties on some US farm goods, which farm unions fear."
+                },
+                "volumes": []
+              }
+            },
+            "reading": [
+              {
+                "headline": "US tariffs: India gets an edge over China, Vietnam, Bangladesh—but what must New Delhi do to secure it?",
+                "url": "https://www.livemint.com/economy/us-tariffs-india-gets-an-edge-over-china-vietnam-bangladesh-but-what-must-new-delhi-do-to-secure-it-11795754423053.html",
+                "source": "mint",
+                "date": "2026-11-27T04:48:30.000Z"
+              },
+              {
+                "headline": "What is China+1 strategy? How Trump’s tariffs threaten US push to reduce dependence on Beijing | Explained",
+                "url": "https://www.livemint.com/news/world/what-is-china-1-strategy-how-trump-s-tariffs-threaten-us-push-to-reduce-dependence-on-beijing-explained-11795712712859.html",
+                "source": "mint",
+                "date": "2026-11-26T17:37:23.000Z"
+              }
+            ]
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Goyal sees early first tranche of India-US trade deal",
+              "url": "https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html",
+              "date": "2026-12-06T15:29:25.000Z",
+              "kind": "hard",
+              "summary": "The commerce minister said discussions with the US advanced during a recent visit by an American delegation to New Delhi, and that negotiations with Canada on a proposed trade pact are also progressing.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Piyush-Goel-PC-5_1771574282929_1771574301436_1796570844732_6cRi_9008c5bd-e7dd-4893-b7e9-4eed2fb1a36c_FfuX.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "India-US trade deal likely to be concluded in coming days: Goyal",
+              "url": "https://www.thehindu.com/news/national/india-us-trade-deal-likely-to-be-concluded-in-coming-days-goyal/article71791003.ece",
+              "date": "2026-12-08T12:33:47.000Z",
+              "kind": "hard",
+              "summary": "The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/wra50b/article71791015.ece/alternates/LANDSCAPE_1200/20261207642L.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal likely to be concluded in coming days: Goyal",
+              "url": "https://www.livemint.com/news/indiaus-trade-deal-likely-to-be-concluded-in-coming-days-goyal-11796749078660.html",
+              "date": "2026-12-08T17:15:06.000Z",
+              "kind": "hard",
+              "summary": "Goyal said discussions on the finer details of the agreement are nearing completion, adding that it would protect sensitive farm sectors and improve the competitiveness of Indian exporters in the US market.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/Piyush-Goel-PC-5_1771574282929_1771574301436_1796749999694_Wuwe_bc5c1616-3534-40e1-a6c2-73c89e7fd09c_M4PM.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Do not sign bilateral treaty with U.S. during G20 meet in Miami, farm unions urge PM",
+              "url": "https://www.thehindu.com/news/national/do-not-sign-bilateral-treaty-with-us-during-g20-meet-in-miami-farm-unions-urge-pm/article71792699.ece",
+              "date": "2026-12-08T17:42:06.000Z",
+              "kind": "hard",
+              "summary": "SKM demands that Parliament, farmers, public be shown the trade treaty to allow for consultations before it is signed; warns that reducing or removing import tariffs on a range of agri products will drive the Indian farmer out of the market",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/uucheb/article71792949.ece/alternates/LANDSCAPE_1200/20261208560L.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t9rlf50",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T18:58:21.093Z",
+            "series": [
+              {
+                "title": "US goods imports from India, by year",
+                "unit": "US$ million",
+                "publisher": "U.S. Census Bureau",
+                "points": [
+                  {
+                    "period": "2019",
+                    "value": 57879,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2020",
+                    "value": 51254.6,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2021",
+                    "value": 73308.2,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2022",
+                    "value": 85517.4,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2023",
+                    "value": 83543.6,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2024",
+                    "value": 87284.8,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  },
+                  {
+                    "period": "2025",
+                    "value": 103776.3,
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "source": "International Trade"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.census.gov/foreign-trade/balance/c5330.html",
+                    "title": "International Trade",
+                    "domain": "census.gov"
+                  }
+                ],
+                "domains": [
+                  "census.gov"
+                ],
+                "dropped": 0,
+                "why": "US goods imports from India directly measure India's exports to the US market, the flow whose competitiveness the tariff outcome of the trade deal would affect.",
+                "reused": true,
+                "checkedAt": "2026-11-26T03:41:39.663Z"
+              }
+            ]
+          }
+        },
         {
           "id": "s17zqox4",
           "headline": "PM Modi to visit Canada on December 11-12 to seal trade deal",
@@ -27399,165 +27792,6 @@
             "series": []
           },
           "thread": "tyy3z5r"
-        },
-        {
-          "id": "s1gbvop2",
-          "headline": "Goyal sees early first tranche of India-US trade deal",
-          "url": "https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html",
-          "source": "mint",
-          "date": "2026-12-06T15:29:25.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Piyush-Goel-PC-5_1771574282929_1771574301436_1796570844732_6cRi_9008c5bd-e7dd-4893-b7e9-4eed2fb1a36c_FfuX.jpg",
-          "why": "Commerce Minister Piyush Goyal says the first tranche of an India-US trade deal could be concluded in the coming days. The tariff India secures will shape how competitive its exports are in the US market.",
-          "implications": [
-            "Goyal says what matters most is how India's US tariff compares with rates on competing countries, because buyers shift orders towards the cheaper supplier.",
-            "Talks advanced during a recent visit by an American delegation to New Delhi, but the specific terms of the first tranche have not been reported.",
-            "Labour-intensive export industries could see orders change depending on the tariff gap with rivals, which may affect factory employment in those sectors.",
-            "Goyal also says negotiations with Canada are progressing, suggesting India is pursuing several trade pacts in parallel to widen its export markets."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-08T13:48:07.200Z",
-            "tier": "standard",
-            "primary": "trade_flow",
-            "complement": null,
-            "features": [
-              "trade_flow",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "The deal sets tariffs on goods sold to the US, which is India's largest export market, so it reaches a top export channel and many exporting industries."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The minister expects the first tranche within days, but its tariff terms would reach exporters only once announced and put into effect."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Mint and The Hindu both quote Goyal on record, but the timing is his expectation and the deal's terms remain unannounced."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "up",
-                "what": "competitiveness in US market",
-                "effect": "Large exporters could win more US orders if the deal gives India a lower tariff than competing countries.",
-                "basis": "inferred"
-              },
-              {
-                "group": "MSME exporters",
-                "direction": "up",
-                "what": "US tariff costs",
-                "effect": "Smaller exporters selling to American buyers could see their price disadvantage against rivals narrow if India's relative tariff improves.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Manufacturing workers",
-                "direction": "mixed",
-                "what": "export-linked factory jobs",
-                "effect": "Workers in export factories could see hiring change as US orders shift with the tariff gap between India and its competitors.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Announcement of the first tranche of the India-US trade deal",
-                "why": "It would reveal the tariff India secures and how it compares with competing countries.",
-                "when": "coming days",
-                "where": "Ministry of Commerce and Industry"
-              },
-              {
-                "what": "US publication of revised tariff rates applying to Indian goods",
-                "why": "The published rates would show when and how lower duties take effect for exporters.",
-                "when": "",
-                "where": "Office of the United States Trade Representative"
-              }
-            ],
-            "context": [
-              "The United States is India's largest single export destination, so changes in American tariffs affect a wide range of Indian goods, from textiles to engineering products."
-            ],
-            "terms": [
-              {
-                "term": "first tranche",
-                "meaning": "An initial part of a trade agreement concluded before the full deal, usually covering a limited set of tariff and market-access commitments."
-              }
-            ],
-            "frameworks": {
-              "trade_flow": {
-                "good": "Goods exported from India to the United States",
-                "actors": [
-                  {
-                    "country": "India",
-                    "role": "exporter",
-                    "is_india": true
-                  },
-                  {
-                    "country": "United States",
-                    "role": "importer",
-                    "is_india": false
-                  }
-                ],
-                "change": {
-                  "type": "deal",
-                  "effective": ""
-                },
-                "india_position": {
-                  "role": "supplier",
-                  "note": "India supplies a wide range of goods to the US and competes with other Asian exporters for those buyers. A deal giving India a lower tariff than rivals could help its exporters, but the terms are not yet known."
-                },
-                "volumes": []
-              }
-            },
-            "reading": [
-              {
-                "headline": "US tariffs: India gets an edge over China, Vietnam, Bangladesh—but what must New Delhi do to secure it?",
-                "url": "https://www.livemint.com/economy/us-tariffs-india-gets-an-edge-over-china-vietnam-bangladesh-but-what-must-new-delhi-do-to-secure-it-11795754423053.html",
-                "source": "mint",
-                "date": "2026-11-27T04:48:30.000Z"
-              },
-              {
-                "headline": "What is China+1 strategy? How Trump’s tariffs threaten US push to reduce dependence on Beijing | Explained",
-                "url": "https://www.livemint.com/news/world/what-is-china-1-strategy-how-trump-s-tariffs-threaten-us-push-to-reduce-dependence-on-beijing-explained-11795712712859.html",
-                "source": "mint",
-                "date": "2026-11-26T17:37:23.000Z"
-              }
-            ]
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21,
-            "involves": [
-              "United States"
-            ]
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Goyal sees early first tranche of India-US trade deal",
-              "url": "https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html",
-              "date": "2026-12-06T15:29:25.000Z",
-              "kind": "hard",
-              "summary": "The commerce minister said discussions with the US advanced during a recent visit by an American delegation to New Delhi, and that negotiations with Canada on a proposed trade pact are also progressing.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Piyush-Goel-PC-5_1771574282929_1771574301436_1796570844732_6cRi_9008c5bd-e7dd-4893-b7e9-4eed2fb1a36c_FfuX.jpg"
-            },
-            {
-              "source": "thehindu",
-              "headline": "India-US trade deal likely to be concluded in coming days: Goyal",
-              "url": "https://www.thehindu.com/news/national/india-us-trade-deal-likely-to-be-concluded-in-coming-days-goyal/article71791003.ece",
-              "date": "2026-12-08T12:33:47.000Z",
-              "kind": "hard",
-              "summary": "The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/wra50b/article71791015.ece/alternates/LANDSCAPE_1200/20261207642L.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t9rlf50"
         },
         {
           "id": "s1bl0srq",
@@ -56058,36 +56292,6 @@
           "thread": "t3xowag",
           "finChecked": true,
           "priority": 25
-        },
-        {
-          "id": "s1wrjyxc",
-          "headline": "5% GST on Ola, Uber, Swiggy, Zomato, Amazon and Flipkart regardless of business model: Report",
-          "url": "https://www.livemint.com/companies/news/5-gst-on-ola-uber-swiggy-zomato-amazon-and-flipkart-regardless-of-business-model-report-11791567413508.html",
-          "source": "mint",
-          "date": "2026-10-09T18:32:45.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/10/09/1600x900/logo/ola_1791569585402_konI_1791569637277_soSl_9bbf85ae-a741-43eb-8bec-6eb13c990c4d_bNJS.jpg",
-          "why": "A uniform 5% GST treatment for ride-hailing, food delivery and e-commerce operators could settle tax ambiguity across India's fast-growing platform economy.",
-          "implications": [
-            "Consumers may see more predictable prices on rides, food delivery and online orders.",
-            "Platform operators could face fewer tax disputes and clearer compliance rules.",
-            "Gig workers' earnings may be affected if platforms pass on or absorb the tax."
-          ],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "5% GST on Ola, Uber, Swiggy, Zomato, Amazon and Flipkart regardless of business model: Report",
-              "url": "https://www.livemint.com/companies/news/5-gst-on-ola-uber-swiggy-zomato-amazon-and-flipkart-regardless-of-business-model-report-11791567413508.html",
-              "date": "2026-10-09T18:32:45.000Z",
-              "summary": "The GST Council had endorsed a uniform tax treatment for operators, regardless of how their businesses are structured, CBIC member for GST Sanjay Mangal says",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/09/1600x900/logo/ola_1791569585402_konI_1791569637277_soSl_9bbf85ae-a741-43eb-8bec-6eb13c990c4d_bNJS.jpg",
-              "kind": "hard"
-            }
-          ],
-          "thread": "t11tvf36",
-          "finChecked": true,
-          "priority": 25
         }
       ]
     },
@@ -56095,6 +56299,359 @@
       "id": "finance",
       "name": "Finance",
       "items": [
+        {
+          "id": "smogazy",
+          "headline": "State government employees call Parliament march to restore old pension scheme",
+          "url": "https://www.thehindu.com/news/national/state-govt-employees-call-parliament-march-to-restore-old-pension-scheme/article71792812.ece",
+          "source": "thehindu",
+          "date": "2026-12-08T18:27:57.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/gv44zk/article71793045.ece/alternates/LANDSCAPE_1200/STATE%20GOVT%20EMOP%20PC%206.JPG",
+          "why": "Leaders of state government employees have called a march to Parliament demanding the old pension scheme be restored. They want the Pension Fund Regulatory and Development Authority Act repealed and the National Pension System and Unified Pension Scheme abolished.",
+          "implications": [
+            "Government employees' retirement income depends on which scheme applies, so the demand for the old scheme goes to the heart of how secure their pensions will be.",
+            "Restoring the old scheme would require changing the law that governs the National Pension System, so the demand is directed at Parliament and the Union government."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:58:16.120Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is retirement benefits for one group, government employees, and the finances of governments that pay pensions. It does not touch a household essential for the wider public, so the level is medium."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "No march date is reported, and any change to pension schemes would need legislation and decisions by governments, which take months at least."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The report comes from a single outlet, The Hindu, and the demands are claims by employee leaders; no government response is reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Salaried workers",
+                "direction": "unclear",
+                "what": "retirement benefit design",
+                "effect": "State government employees are demanding the old scheme, so their retirement income could depend on whether that scheme returns or the current contributory schemes stay.",
+                "basis": "reported"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "future pension obligations",
+                "effect": "If a defined pension paid from budgets were restored, governments could face higher long-term pension obligations, though no cost estimate has been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "A response from the Union government to the demand to repeal the Pension Fund Regulatory and Development Authority Act",
+                "why": "It would show whether the demand is likely to lead to any change in pension rules.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The old pension scheme paid retired government employees a defined pension from government budgets, while the National Pension System is built on contributions invested in markets. Pension design has long been a contested issue for employee unions."
+            ],
+            "terms": [
+              {
+                "term": "Pension Fund Regulatory and Development Authority Act",
+                "meaning": "The law that set up the regulator overseeing the National Pension System and similar contributory pension schemes."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Employees call Parliament march",
+                    "detail": "Leaders of state government employees have called a march to Parliament to press for restoring the old pension scheme.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Demand to repeal and abolish",
+                    "detail": "The leaders say the Pension Fund Regulatory and Development Authority Act should be repealed and the National Pension System and Unified Pension Scheme abolished.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Pension obligations could rise",
+                    "detail": "If accepted, employees' retirement income would rest on a pension paid from budgets, which could raise governments' long-term pension obligations.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach employees or government budgets if the Union government keeps the current law and the National Pension System and Unified Pension Scheme in place."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "State government employees call Parliament march to restore old pension scheme",
+              "url": "https://www.thehindu.com/news/national/state-govt-employees-call-parliament-march-to-restore-old-pension-scheme/article71792812.ece",
+              "date": "2026-12-08T18:27:57.000Z",
+              "kind": "hard",
+              "summary": "The leaders said the Pension Fund Regulatory and Development Authority Act should be repealed and the National Pension System and the Unified Pension Scheme should be abolished.",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/gv44zk/article71793045.ece/alternates/LANDSCAPE_1200/STATE%20GOVT%20EMOP%20PC%206.JPG"
+            }
+          ],
+          "thread": "t2bomip"
+        },
+        {
+          "id": "sz5go0g",
+          "headline": "SEBI partners with WhatsApp to flag investment scams in India; here's how the new alert feature works",
+          "url": "https://www.livemint.com/technology/apps/sebi-partners-with-whatsapp-to-flag-investment-scams-in-india-heres-how-the-new-alert-feature-works-11796714258246.html",
+          "source": "mint",
+          "date": "2026-12-08T07:21:48.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/wh_1796714425946_e1uv_1796714430701_mwtm_a2434d75-f432-4094-ad37-54a8a5aa703b_FIGP.png",
+          "why": "The Securities and Exchange Board of India (SEBI) has partnered with WhatsApp owner Meta on an optional Scam Alert feature that helps flag investment scams. It aims to protect Indian users from fraudulent investment offers circulating on the messaging platform.",
+          "implications": [
+            "The feature is optional, so its protective effect depends on how many users switch it on, and investors who do not enable it remain unprotected.",
+            "The initiative forms part of SEBI's Project Jaagrook investor awareness campaign, showing the regulator is relying on technology platforms to reach retail investors directly.",
+            "It follows SEBI's March partnership with Google, which introduced verification badges for trading and investment apps on the Google Play Store."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T19:00:16.296Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The measure reaches retail investors through WhatsApp warnings; it is a protective step for one group rather than a change to prices, rates or essentials."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The Scam Alert feature has already been rolled out and is available to users who choose to enable it."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Mint and The Hindu both report the partnership, but how the feature detects scams and its uptake have not been detailed."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "up",
+                "what": "Protection from investment scams",
+                "effect": "Retail investors who enable WhatsApp's Scam Alert feature receive help identifying fraudulent investment offers on the platform, which SEBI says aims to protect them.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "SEBI or Meta disclosure of how many users have enabled the Scam Alert feature",
+                "why": "Uptake figures would show whether the optional feature is reaching enough investors to make a difference.",
+                "when": "",
+                "where": "SEBI"
+              },
+              {
+                "what": "New SEBI partnerships with other technology platforms under Project Jaagrook",
+                "why": "Further partnerships would show whether the regulator is extending platform-based fraud warnings beyond Google and WhatsApp.",
+                "when": "",
+                "where": "SEBI"
+              }
+            ],
+            "context": [
+              "Investment fraud in India often spreads through messaging groups that promise high returns or share fake stock tips, sometimes impersonating registered brokers or advisers.",
+              "SEBI regulates India's securities markets, and its investor protection work includes awareness campaigns as well as action against unregistered advisers and fraudulent schemes."
+            ],
+            "terms": [
+              {
+                "term": "SEBI",
+                "meaning": "The Securities and Exchange Board of India, the regulator responsible for India's stock and securities markets."
+              },
+              {
+                "term": "Project Jaagrook",
+                "meaning": "SEBI's investor awareness campaign aimed at helping people recognise and avoid investment fraud."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "SEBI and Meta launch WhatsApp alert",
+                    "detail": "SEBI has partnered with Meta to roll out an optional Scam Alert feature on WhatsApp that helps identify investment scams aimed at Indian users.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Part of wider SEBI campaign",
+                    "detail": "The feature belongs to Project Jaagrook and follows Google Play verification badges for trading apps, extending SEBI's anti-fraud efforts across major platforms.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Users see warnings on suspect messages",
+                    "detail": "Investors who enable the feature may be warned about suspicious investment offers before responding, which could interrupt common fraud attempts made through messaging groups.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Fewer retail investor losses",
+                    "detail": "If enough users switch it on, fewer retail investors could lose savings to fraudulent tips and fake schemes.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach investors if few users enable the optional feature or if scammers move to channels the alert does not cover."
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "SEBI partners with WhatsApp to flag investment scams in India; here's how the new alert feature works",
+              "url": "https://www.livemint.com/technology/apps/sebi-partners-with-whatsapp-to-flag-investment-scams-in-india-heres-how-the-new-alert-feature-works-11796714258246.html",
+              "date": "2026-12-08T07:21:48.000Z",
+              "kind": "hard",
+              "summary": "SEBI has partnered with WhatsApp to help identify investment scams and protect Indian users through the platform's optional Scam Alert feature.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/wh_1796714425946_e1uv_1796714430701_mwtm_a2434d75-f432-4094-ad37-54a8a5aa703b_FIGP.png"
+            },
+            {
+              "source": "thehindu",
+              "headline": "SEBI, Meta roll out WhatsApp scam alert to shield investors",
+              "url": "https://www.thehindu.com/business/markets/sebi-meta-roll-out-whatsapp-scam-alert-to-shield-investors/article71792384.ece",
+              "date": "2026-12-08T16:31:11.000Z",
+              "kind": "hard",
+              "summary": "The initiative is part of SEBI’s broader investor awareness campaign, Project Jaagrook. In March, the regulator partnered with Google to introduce verification badges for trading and investment apps on the Google Play Store.",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/dt8qpn/article71792488.ece/alternates/LANDSCAPE_1200/20261208407L.jpg"
+            }
+          ],
+          "thread": "t1j0efl"
+        },
+        {
+          "id": "sca769b",
+          "headline": "RBI proposes a common disclosure framework for loan interest rates",
+          "url": "https://www.livemint.com/industry/banking/rbi-proposes-a-common-disclosure-framework-for-loan-interest-rates-11796734825772.html",
+          "source": "mint",
+          "date": "2026-12-08T14:52:44.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/PTI08-_1796741414631_z3dg_1796741414800_vpP9_01eb1a7c-eedb-45b5-af4d-ef4ff1696b4b_e8Qy.jpg",
+          "why": "The Reserve Bank of India (RBI) has proposed a common framework requiring banks to disclose loan interest rates, benchmarks, reset frequency and spreads. If adopted, borrowers could compare loan terms more easily.",
+          "implications": [
+            "If adopted, borrowers with floating-rate loans could see in one standard format which benchmark their rate follows and how often it changes, which may make loan offers easier to compare.",
+            "Banks would have to align their loan documents and customer communications with a single format, which could mean changes to systems and paperwork."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:56:22.812Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The proposal concerns how banks disclose loan pricing, so it reaches borrowers through the clarity of their loan terms. It does not itself change interest rates or EMIs."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The measure is a proposal, so the RBI must first finalise it, and banks would then need time to adapt their disclosures."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single outlet, Mint, reporting an RBI proposal; the final design and any start date have not been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Borrowers",
+                "direction": "up",
+                "what": "clarity of loan terms",
+                "effect": "Borrowers could get standard disclosure of rates, benchmarks, reset frequency and spreads, which may help them understand and compare what they pay on loans.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The RBI finalising the common disclosure framework after considering feedback on the proposal",
+                "why": "It would show the final disclosure requirements and when banks must begin following them.",
+                "when": "",
+                "where": "Reserve Bank of India"
+              }
+            ],
+            "context": [
+              "The RBI regulates banks in India, and many floating-rate loans are linked to an external benchmark, with a spread added by the lender. Disclosure rules aim to make those terms clear to customers."
+            ],
+            "terms": [
+              {
+                "term": "reset frequency",
+                "meaning": "The interval at which the interest rate on a floating-rate loan is revised to reflect changes in its benchmark."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Common disclosure framework for loan interest rates",
+                  "issuer": "Reserve Bank of India",
+                  "jurisdiction": "India"
+                },
+                "stages": [
+                  {
+                    "stage": "draft",
+                    "date": "2026-12-08",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [
+                  {
+                    "who": "Banks",
+                    "what": "Banks would have to disclose loan interest rates, the benchmarks they are linked to, how often rates reset and the spreads charged.",
+                    "from": ""
+                  }
+                ],
+                "applies_to_india": "yes",
+                "india_note": "The proposal would apply to loans from banks in India, so borrowers could get consistent information on how their rates are set. Banks would need to adjust disclosures if it is adopted."
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "RBI proposes a common disclosure framework for loan interest rates",
+              "url": "https://www.livemint.com/industry/banking/rbi-proposes-a-common-disclosure-framework-for-loan-interest-rates-11796734825772.html",
+              "date": "2026-12-08T14:52:44.000Z",
+              "kind": "hard",
+              "summary": "RBI proposal seeks greater transparency on loan interest rates, requiring banks to disclose rates, benchmarks, reset frequency and spreads.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/PTI08-_1796741414631_z3dg_1796741414800_vpP9_01eb1a7c-eedb-45b5-af4d-ef4ff1696b4b_e8Qy.jpg"
+            }
+          ],
+          "thread": "t1mz831g"
+        },
         {
           "id": "spr8cwn",
           "headline": "UPI merchant fee risks wiping out ₹2,000 crore subsidy saving, says report",
@@ -56484,108 +57041,6 @@
             }
           ],
           "thread": "t8exxt5"
-        },
-        {
-          "id": "sz5go0g",
-          "headline": "SEBI partners with WhatsApp to flag investment scams in India; here's how the new alert feature works",
-          "url": "https://www.livemint.com/technology/apps/sebi-partners-with-whatsapp-to-flag-investment-scams-in-india-heres-how-the-new-alert-feature-works-11796714258246.html",
-          "source": "mint",
-          "date": "2026-12-08T07:21:48.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/wh_1796714425946_e1uv_1796714430701_mwtm_a2434d75-f432-4094-ad37-54a8a5aa703b_FIGP.png",
-          "why": "The Securities and Exchange Board of India (SEBI) has partnered with WhatsApp to help identify investment scams, using the platform's optional Scam Alert feature to protect Indian users.",
-          "implications": [
-            "Because the feature is optional, its protection depends on how many users switch it on and how they respond to the alerts they receive.",
-            "Messaging apps are a common route for investment scam pitches, so alerts at the point of contact could reach retail investors before they transfer money."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-08T13:43:39.875Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [],
-            "exposure": {
-              "level": "medium",
-              "reason": "The feature reaches retail investors who receive investment pitches on WhatsApp, which concerns one segment of savers rather than a household essential. How effective it is has not been reported."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Users would feel any effect once they enable the optional feature and begin receiving alerts, and the rollout timeline has not been reported."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single Mint report; how the feature works, its rollout and any official statement are not detailed in the available summary."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Equity & mutual fund investors",
-                "direction": "down",
-                "what": "exposure to investment scams",
-                "effect": "Users who enable the alerts may be warned about suspected investment scams on WhatsApp, which could lower the chance of losing money to fraudulent schemes.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "SEBI or WhatsApp publishing details of how the Scam Alert feature identifies and flags suspected investment scams",
-                "why": "It would show how widely the feature works and what kinds of messages it covers.",
-                "when": "",
-                "where": "SEBI website"
-              }
-            ],
-            "context": [
-              "SEBI is India's securities market regulator and regularly warns retail investors about unregistered advisers and fraudulent schemes. Scammers often use messaging apps and social media because they can reach many people cheaply."
-            ],
-            "terms": [
-              {
-                "term": "SEBI",
-                "meaning": "The Securities and Exchange Board of India is the regulator of the country's stock markets, mutual funds and other securities."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "SEBI and WhatsApp partner",
-                    "detail": "SEBI has partnered with WhatsApp to help identify investment scams among Indian users through the platform's optional Scam Alert feature.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Users opt in to alerts",
-                    "detail": "Because the feature is optional, only users who enable it would receive warnings about suspected scam messages or contacts.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "step": "Fewer scam losses possible",
-                    "detail": "Warnings received before a transfer of money could make some investors stop and verify, which may reduce losses to fraudulent investment schemes.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The protection would not reach investors if few users enable the feature or if scammers move to channels and messages the alerts do not cover."
-              }
-            }
-          },
-          "place": {
-            "name": "Mumbai",
-            "country": "India",
-            "lat": 19.08,
-            "lon": 72.88
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "SEBI partners with WhatsApp to flag investment scams in India; here's how the new alert feature works",
-              "url": "https://www.livemint.com/technology/apps/sebi-partners-with-whatsapp-to-flag-investment-scams-in-india-heres-how-the-new-alert-feature-works-11796714258246.html",
-              "date": "2026-12-08T07:21:48.000Z",
-              "kind": "hard",
-              "summary": "SEBI has partnered with WhatsApp to help identify investment scams and protect Indian users through the platform's optional Scam Alert feature.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/wh_1796714425946_e1uv_1796714430701_mwtm_a2434d75-f432-4094-ad37-54a8a5aa703b_FIGP.png"
-            }
-          ],
-          "thread": "t1j0efl"
         },
         {
           "id": "svblbw4",
@@ -82614,6 +83069,110 @@
       "id": "technology",
       "name": "Technology",
       "items": [
+        {
+          "id": "s1hy2khv",
+          "headline": "GCC’s annual export value projected to reach up to $260 bn by FY2031:BCG",
+          "url": "https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+          "source": "thehindu",
+          "date": "2026-12-08T17:11:22.000Z",
+          "relevance": "medium",
+          "why": "Boston Consulting Group (BCG) projects that the annual export value of India's global capability centres (GCCs) could reach up to $260 billion by FY2031, and that the AI-build workforce in them could more than triple to about 300,000.",
+          "implications": [
+            "Growth on this scale would make GCCs a much larger source of India's services exports, since these centres sell their work to their own parent companies abroad.",
+            "A tripling of the AI-build workforce points to strong demand for specialised AI skills, which could raise competition among employers for experienced engineers."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:57:28.277Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect runs through one industry, the services and technology workforce, via hiring demand in global capability centres. It does not reach household essentials directly."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "The projections are set for FY2031, so any large change in exports and hiring would build up over several years."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, The Hindu, reporting a consultancy projection; the assumptions behind the BCG estimate are not given."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "IT & services workers",
+                "direction": "up",
+                "what": "demand for AI skills",
+                "effect": "Demand for specialised talent is expected to increase, with the AI-build workforce in these centres projected to more than triple by FY2031.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Later estimates of GCC headcount, AI-related hiring and export value in India",
+                "why": "They would show whether the projected growth to FY2031 is on track.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Global capability centres are in-house units that multinational companies set up in India to run technology, engineering and business functions for their parent firms. Their growth is closely tied to how much work global companies choose to base in India."
+            ],
+            "terms": [
+              {
+                "term": "GCC",
+                "meaning": "A global capability centre is an in-house unit of a multinational company, based in India, that performs technology or business work for the parent firm abroad."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "BCG projects higher GCC exports",
+                    "detail": "BCG projects that the annual export value of global capability centres in India could reach up to $260 billion by FY2031. This implies a much larger base of work being done in India for overseas parents.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "AI-build workforce expected to triple",
+                    "detail": "The AI-build workforce in these centres is projected to more than triple to about 300,000 by FY2031. Demand for specialised talent is also expected to increase.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Competition for skilled workers",
+                    "detail": "Strong demand for specialised AI skills could increase competition among employers and may improve job and pay prospects for qualified technology workers in India.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Multinational companies slow or relocate their offshore technology spending, or skilled talent cannot be trained fast enough, so that the projected growth does not materialise."
+              }
+            }
+          },
+          "place": {
+            "name": "India",
+            "country": "India",
+            "lat": 20.6,
+            "lon": 78.9
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "GCC’s annual export value projected to reach up to $260 bn by FY2031:BCG",
+              "url": "https://www.thehindu.com/business/gccs-annual-export-value-projected-to-reach-up-to-260-bn-by-fy2031bcg/article71792690.ece",
+              "date": "2026-12-08T17:11:22.000Z",
+              "kind": "hard",
+              "summary": "The demand for specialised talent is also expected to increase, with the AI-build workforce projected to more than triple to about 3,00,000 by FY2031",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.thehindu.com/theme/images/og-image.png"
+            }
+          ],
+          "image": "https://www.thehindu.com/theme/images/og-image.png",
+          "thread": "tgkmkg4"
+        },
         {
           "id": "s1e6dxed",
           "headline": "‘SIM-binding’ rules: How does it impact WhatsApp, other messaging apps",
@@ -128483,6 +129042,435 @@
       "name": "Policy & Governance",
       "items": [
         {
+          "id": "s1yohymt",
+          "headline": "What changes does delimitation package propose? | Explained",
+          "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+          "source": "thehindu",
+          "date": "2026-12-04T20:21:01.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/r1na4p/article71778774.ece/alternates/LANDSCAPE_1200/20261203501L.jpg",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "What changes does delimitation package propose? | Explained",
+              "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+              "date": "2026-12-04T20:21:01.000Z",
+              "kind": "feature",
+              "summary": "The Bill allows the maximum permissible strength of the Lok Sabha to go up from 550 to 850; the figure for Legislative Assemblies is raised from 500 to 650",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/r1na4p/article71778774.ece/alternates/LANDSCAPE_1200/20261203501L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Will delimitation affect representation of Scheduled communities?",
+              "url": "https://www.thehindu.com/news/national/will-delimitation-affect-representation-of-scheduled-communities/article71778174.ece",
+              "date": "2026-12-05T02:23:26.000Z",
+              "kind": "feature",
+              "summary": "The use of Census 2011 figures can affect the number of constituencies reserved for them in proportion to the current population figures and the identification of such seats",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/qvwiuf/article71778469.ece/alternates/LANDSCAPE_1200/20260418097L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Tamil Nadu may have 70 Scheduled Caste, four ST Assembly seats if delimitation is done with 2011 Census data",
+              "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seats-if-delimitation-is-done-with-2011-census-data/article71780665.ece",
+              "date": "2026-12-05T18:57:23.000Z",
+              "kind": "feature",
+              "summary": "While the Bill does not specify a particular census for the exercise, it provides for the use of the ‘latest published Census figures available’ when it comes into force; since the SC population is more in the northern and central zones, more constituencies may be reserved for them in these areas",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/lwwip4/article71781989.ece/alternates/LANDSCAPE_1200/9868_29_3_2021_17_26_48_1_KOLLIHILLS.JPG"
+            },
+            {
+              "source": "thehindu",
+              "headline": "VCK to launch legal battle, protests against passing of delimitation Bill",
+              "url": "https://www.thehindu.com/news/national/tamil-nadu/vck-to-launch-legal-battle-protests-against-passing-of-delimitation-bill/article71793063.ece",
+              "date": "2026-12-08T18:45:15.000Z",
+              "kind": "hard",
+              "image": "https://th-i.thgim.com/public/incoming/7x5uw4/article71793065.ece/alternates/LANDSCAPE_1200/IMG_9712_17_9_2024_19_6__2_1_4RDEU013.jpg",
+              "ogTried": true,
+              "descTried": true,
+              "summary": "VCK plans legal challenges and statewide protests against the delimitation and 132nd Amendment Bills, alleging anti-democratic moves and political polarization.",
+              "summaryV": 3
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1mkbsmz"
+        },
+        {
+          "id": "s1iz3s6u",
+          "headline": "India signals Ganga Water Treaty will have to be renegotiated",
+          "url": "https://www.thehindu.com/news/national/india-signals-ganga-water-treaty-will-have-to-be-renegotiated/article71792736.ece",
+          "source": "thehindu",
+          "date": "2026-12-08T17:48:45.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/ok3fr7/article71792967.ece/alternates/LANDSCAPE_1200/AFP_D4NC2NQ.jpg",
+          "why": "India has signalled that the Ganga Water Treaty with Bangladesh will have to be renegotiated. The Union government says the needs of Ganga basin states, infrastructure projects and power stations must be considered, a harder line towards the BNP government in Dhaka.",
+          "implications": [
+            "Reopening the treaty could change how river water is divided between India and Bangladesh, which matters most to the Ganga basin states that depend on that water.",
+            "Naming infrastructure projects and power stations suggests India wants its own water needs weighed more heavily, and this could make talks with Dhaka more difficult.",
+            "The stance is described as a hardening of India's position, so the outcome may shape wider relations with Bangladesh as well as water sharing."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:58:16.119Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is one bilateral relationship, with Bangladesh, and water use in the Ganga basin states. It does not directly touch a household essential within the near term, so the level is medium."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Treaty renegotiation requires formal talks between two governments, and the reports mention no date for talks to begin."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "The report comes from a single outlet, The Hindu, citing the Union government's position; no second outlet or named official is quoted and the talks themselves are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "Ganga basin water allocation",
+                "effect": "Ganga basin states have their water requirements cited by the Union government, so any revised sharing arrangement could change how much river water they can use.",
+                "basis": "reported"
+              },
+              {
+                "group": "Power consumers",
+                "direction": "unclear",
+                "what": "water for power stations",
+                "effect": "Power stations are named among the needs to be considered, so the outcome could affect water available to them, though no effect on supply or tariffs has been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any formal announcement of talks between India and Bangladesh on revising the Ganga Water Treaty",
+                "why": "It would show whether the stated position is turning into a negotiating process and what terms India seeks.",
+                "when": "",
+                "where": "Ministry of External Affairs"
+              }
+            ],
+            "context": [
+              "The Ganga Water Treaty is a long-standing agreement between India and Bangladesh on sharing Ganga river water, which matters most in the dry season when flows are low.",
+              "Renegotiating river treaties usually needs technical data on flows and long political talks, so changes rarely happen quickly."
+            ],
+            "terms": [
+              {
+                "term": "Ganga Water Treaty",
+                "meaning": "The bilateral agreement between India and Bangladesh that sets how Ganga river water is shared between the two countries."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "India signals renegotiation",
+                    "detail": "The Union government says the Ganga Water Treaty will have to be renegotiated, hardening its position on ties with the BNP government in Dhaka.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Indian needs cited as conditions",
+                    "detail": "The government says the requirements of Ganga basin states, infrastructure projects and power stations must be taken into account in any new arrangement.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Water sharing terms may shift",
+                    "detail": "If talks go ahead, the division of dry-season river water could change, which may affect water available to basin states and projects, and relations with Bangladesh.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India's basin states if talks do not begin or end with the existing sharing arrangement left unchanged."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21,
+            "involves": [
+              "Bangladesh"
+            ]
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "India signals Ganga Water Treaty will have to be renegotiated",
+              "url": "https://www.thehindu.com/news/national/india-signals-ganga-water-treaty-will-have-to-be-renegotiated/article71792736.ece",
+              "date": "2026-12-08T17:48:45.000Z",
+              "kind": "hard",
+              "summary": "Hardening its position on ties with the BNP government in Dhaka, the Union government says the requirements of the Ganga basin States, infra projects, and power stations will have to be taken into account",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/ok3fr7/article71792967.ece/alternates/LANDSCAPE_1200/AFP_D4NC2NQ.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1bjk78"
+        },
+        {
+          "id": "spd7sc6",
+          "headline": "Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify Constitution (132nd Amendment) Bill, 2026",
+          "url": "https://www.thehindu.com/news/national/special-sessions-of-manipur-goa-and-sikkim-assemblies-called-to-ratify-womens-quota-linked-delimitation-bill/article71781319.ece",
+          "source": "thehindu",
+          "date": "2026-12-05T16:43:15.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/pswgvf/article68323361.ece/alternates/LANDSCAPE_1200/IMG_PM_Narendra_Modi_at__2_1_MFCUGJK9.jpg",
+          "why": "State assemblies are ratifying the Constitution (132nd Amendment) Bill, 2026, which the Opposition links to delimitation. Maharashtra has ratified it, and Manipur, Goa and Sikkim have been called to special sessions. The Opposition is exploring a legal challenge.",
+          "implications": [
+            "Because the BJP-led National Democratic Alliance (NDA) governs 20 of the 28 states, the ratification threshold is likely to be met easily, which leaves a court challenge as the Opposition's main remaining route.",
+            "The Opposition is divided. The DMK and the NCP (SP) broke ranks to support the Bill, and the TMC has ruled out an immediate meeting of the INDIA bloc."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T19:00:16.296Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage",
+              "fast_moving",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The reports describe no direct channel to household costs, jobs or trade. The Bill affects political representation, and its practical effect on people depends on later steps that have not been reported."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Special sessions are being called now, so the ratification count should advance within weeks, while any practical effect of the Bill has not been reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "All three reports come from The Hindu and quote on-record political leaders, but the Bill's detailed provisions and the legal grounds of any challenge are not reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "political representation",
+                "effect": "Because the Bill is linked to delimitation, it could eventually change how constituencies and seats are distributed among states, though the reports do not say how.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Manipur, Goa and Sikkim assemblies vote in their special sessions on whether to ratify the Bill",
+                "why": "Each vote adds to the count of states that have ratified the amendment.",
+                "when": "",
+                "where": "State Legislative Assemblies of Manipur, Goa and Sikkim"
+              },
+              {
+                "what": "The INDIA bloc files a legal challenge to the Constitution Amendment Bill",
+                "why": "A filing would show whether the Opposition can turn its stated intention into a court test of the amendment.",
+                "when": "",
+                "where": "Supreme Court of India"
+              }
+            ],
+            "context": [
+              "Constitutional amendments that affect the federal structure must be ratified by at least half of the state legislatures after Parliament passes them. Delimitation is the redrawing of constituency boundaries, which determines how political representation is distributed."
+            ],
+            "terms": [
+              {
+                "term": "delimitation",
+                "meaning": "Delimitation is the redrawing of the boundaries of legislative constituencies, which can change how seats are distributed among regions."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Constitution (132nd Amendment) Bill, 2026",
+                  "issuer": "Parliament of India",
+                  "jurisdiction": "India"
+                },
+                "stages": [
+                  {
+                    "stage": "adopted",
+                    "date": "2026-12-08",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "notified",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [
+                  {
+                    "who": "State legislative assemblies",
+                    "what": "Assemblies must vote on ratifying the amendment. Maharashtra has done so, and Manipur, Goa and Sikkim have been called to special sessions for the purpose.",
+                    "from": ""
+                  }
+                ],
+                "applies_to_india": "yes",
+                "india_note": "The amendment is a national constitutional measure that the Opposition links to delimitation, so it may shape political representation across states. Its direct effect on households or firms is not described."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify Constitution (132nd Amendment) Bill, 2026",
+              "url": "https://www.thehindu.com/news/national/special-sessions-of-manipur-goa-and-sikkim-assemblies-called-to-ratify-womens-quota-linked-delimitation-bill/article71781319.ece",
+              "date": "2026-12-05T16:43:15.000Z",
+              "kind": "hard",
+              "summary": "With the ruling BJP-led NDA in power in 20 of the 28 States, the mandatory ratification will be a smooth affair for the ruling alliance",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/pswgvf/article68323361.ece/alternates/LANDSCAPE_1200/IMG_PM_Narendra_Modi_at__2_1_MFCUGJK9.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Maharashtra Assembly ratifies Constitution (132nd Amendment) Bill",
+              "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-ratifies-constitution-132nd-amendment-bill/article71791314.ece",
+              "date": "2026-12-08T13:22:33.000Z",
+              "kind": "hard",
+              "summary": "Maharashtra CM Devendra Fadnavis thanks NDA partners and other parties like the NCP (SP) for supporting the Bill; says new legislation will make democracy mature and strong",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/1qqt68/article71791410.ece/alternates/LANDSCAPE_1200/20261208043L.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "INDIA bloc exploring legal challenge to Constitution Amendment Bill: Derek O’Brien",
+              "url": "https://www.thehindu.com/news/national/india-bloc-exploring-legal-challenge-to-constitution-amendment-bill-derek-obrien/article71792094.ece",
+              "date": "2026-12-08T17:07:02.000Z",
+              "kind": "hard",
+              "summary": "TMC leader rules out any immediate meeting of Opposition alliance; slams DMK and NCP(SP)’s decision to break ranks over delimitation legislation, identifying prior red flags in their behaviour",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/go9hbz/article71792620.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000129B.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1mkbsmz"
+        },
+        {
+          "id": "s1r5ky15",
+          "headline": "No rush on cross-border, group insolvency frameworks; goal is to get them right: MCA secretary",
+          "url": "https://www.livemint.com/news/india/crossborder-group-insolvency-frameworks-aim-get-right-corporate-affairs-secretary-pallavi-jain-govil-ibc-11796737076112.html",
+          "source": "mint",
+          "date": "2026-12-08T15:57:24.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/Insolvency-and-Bankruptcy-Board-of-India--IBBI--re_1694107995259_1796743437623_KG37_be54cd90-b8d5-4c18-bce0-73e6ae3f0e34_ZIxQ.jpg",
+          "why": "The corporate affairs secretary says the government is in no rush to finalise rules for cross-border and group insolvency under the Insolvency and Bankruptcy Code (IBC), and is consulting stakeholders first.",
+          "implications": [
+            "Companies and creditors with operations or debts across borders, or within corporate groups, will have to wait for clear rules on how such insolvencies are handled.",
+            "The consultation suggests the final rules may reflect stakeholder concerns, but their content and timing have not been reported."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T18:56:22.812Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The rules would matter mainly to companies, lenders and insolvency professionals handling complex cases, so the channel is a compliance and legal framework for one area of business."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The secretary has said there is no rush and stakeholder meetings are continuing, so finalisation is unlikely to be immediate."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, Mint, quoting the corporate affairs secretary on the record; no timeline or rule text has been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "unclear",
+                "what": "handling of group insolvencies",
+                "effect": "Clearer rules for cross-border and group insolvencies could eventually affect recoveries and outcomes in large corporate failures, which may matter to lenders and shareholders of those companies.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Ministry of Corporate Affairs publishing the finalised rules on cross-border and group insolvency under the IBC",
+                "why": "It would show how such cases will be handled and what companies and creditors must do.",
+                "when": "",
+                "where": "Ministry of Corporate Affairs"
+              }
+            ],
+            "context": [
+              "The IBC is India's main law for resolving insolvency of companies. Cross-border and group cases are complex because assets, creditors and related companies may lie in different countries or legal entities."
+            ],
+            "terms": [
+              {
+                "term": "group insolvency",
+                "meaning": "A framework for handling the insolvency of several related companies in a corporate group together, rather than each one separately."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Cross-border and group insolvency frameworks under the Insolvency and Bankruptcy Code",
+                  "issuer": "Ministry of Corporate Affairs",
+                  "jurisdiction": "India"
+                },
+                "stages": [
+                  {
+                    "stage": "announced",
+                    "date": "2026-12-08",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [],
+                "applies_to_india": "yes",
+                "india_note": "The frameworks would govern how insolvencies involving foreign assets or related group companies are handled in India. Companies and creditors face continued uncertainty until the rules are finalised."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "No rush on cross-border, group insolvency frameworks; goal is to get them right: MCA secretary",
+              "url": "https://www.livemint.com/news/india/crossborder-group-insolvency-frameworks-aim-get-right-corporate-affairs-secretary-pallavi-jain-govil-ibc-11796737076112.html",
+              "date": "2026-12-08T15:57:24.000Z",
+              "kind": "hard",
+              "summary": "Corporate affairs secretary Pallavi Jain Govil says she has been meeting key stakeholders to understand their pain points before the rules under the Insolvency and Bankruptcy Code (IBC) are finalized",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/Insolvency-and-Bankruptcy-Board-of-India--IBBI--re_1694107995259_1796743437623_KG37_be54cd90-b8d5-4c18-bce0-73e6ae3f0e34_ZIxQ.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1956g7q"
+        },
+        {
           "id": "s1y0scld",
           "headline": "Drug regulator asks blood banks to complete registrations on govt portals by 15 Dec",
           "url": "https://www.livemint.com/industry/drugs-controller-general-15-december-deadline-blood-banks-record-verification-regulatory-action-hiv-thalassemia-11796728591951.html",
@@ -128689,135 +129677,6 @@
           ],
           "finChecked": true,
           "thread": "tqvg239"
-        },
-        {
-          "id": "spd7sc6",
-          "headline": "Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify Constitution (132nd Amendment) Bill, 2026",
-          "url": "https://www.thehindu.com/news/national/special-sessions-of-manipur-goa-and-sikkim-assemblies-called-to-ratify-womens-quota-linked-delimitation-bill/article71781319.ece",
-          "source": "thehindu",
-          "date": "2026-12-05T16:43:15.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/pswgvf/article68323361.ece/alternates/LANDSCAPE_1200/IMG_PM_Narendra_Modi_at__2_1_MFCUGJK9.jpg",
-          "why": "Manipur, Goa and Sikkim have called special Assembly sessions to ratify the Constitution (132nd Amendment) Bill, 2026. The ruling NDA governs 20 of 28 states, so ratification is expected to be smooth.",
-          "implications": [
-            "State ratification is a required step before an amendment of this kind can take effect, so the votes in these three Assemblies form part of the legal process rather than a courtesy.",
-            "With the NDA in power in 20 of 28 states, the bill is unlikely to meet serious resistance in state legislatures, which suggests the process could move quickly."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-05T18:17:22.151Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports do not describe what the amendment changes, so no direct channel to households, trade or travel is identified; the story concerns the legislative process."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The special sessions have been called, but their dates and the timing of final assent have not been reported."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, The Hindu, with no on-record official quoted, and the bill's contents and session dates are unreported."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "A named state or region",
-                "direction": "unclear",
-                "what": "state Assembly ratification votes",
-                "effect": "Legislators in Manipur, Goa and Sikkim must vote in special sessions on the amendment, which is part of the approval needed from states.",
-                "basis": "reported"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Votes in the special sessions of the Manipur, Goa and Sikkim Assemblies on the amendment bill",
-                "why": "These votes would show how far the ratification process has progressed.",
-                "when": "",
-                "where": "Manipur, Goa and Sikkim Legislative Assemblies"
-              }
-            ],
-            "context": [
-              "Under the Constitution, amendments that touch the federal structure need approval from a specified share of state legislatures after Parliament passes them. Presidential assent follows before the change takes effect."
-            ],
-            "terms": [
-              {
-                "term": "ratification",
-                "meaning": "Ratification is the formal approval that state legislatures must give to certain constitutional amendments after Parliament has passed them."
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "Constitution (132nd Amendment) Bill, 2026",
-                  "issuer": "Parliament of India",
-                  "jurisdiction": "India (all states)"
-                },
-                "stages": [
-                  {
-                    "stage": "adopted",
-                    "date": "",
-                    "status": "done"
-                  },
-                  {
-                    "stage": "under_review",
-                    "date": "",
-                    "status": "current"
-                  },
-                  {
-                    "stage": "notified",
-                    "date": "",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "Legislative Assemblies of Manipur, Goa and Sikkim",
-                    "what": "They have been called into special sessions to vote on ratifying the Constitution (132nd Amendment) Bill, 2026.",
-                    "from": ""
-                  }
-                ],
-                "applies_to_india": "yes",
-                "india_note": "A constitutional amendment applies across the country once it is ratified and enacted. It is not yet known what this one changes, so its effect on Indian people or firms cannot yet be described."
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify Constitution (132nd Amendment) Bill, 2026",
-              "url": "https://www.thehindu.com/news/national/special-sessions-of-manipur-goa-and-sikkim-assemblies-called-to-ratify-womens-quota-linked-delimitation-bill/article71781319.ece",
-              "date": "2026-12-05T16:43:15.000Z",
-              "kind": "hard",
-              "summary": "With the ruling BJP-led NDA in power in 20 of the 28 States, the mandatory ratification will be a smooth affair for the ruling alliance",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/pswgvf/article68323361.ece/alternates/LANDSCAPE_1200/IMG_PM_Narendra_Modi_at__2_1_MFCUGJK9.jpg"
-            },
-            {
-              "source": "thehindu",
-              "headline": "Maharashtra Assembly ratifies Constitution (132nd Amendment) Bill",
-              "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-assembly-ratifies-constitution-132nd-amendment-bill/article71791314.ece",
-              "date": "2026-12-08T13:22:33.000Z",
-              "kind": "hard",
-              "summary": "Maharashtra CM Devendra Fadnavis thanks NDA partners and other parties like the NCP (SP) for supporting the Bill; says new legislation will make democracy mature and strong",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/1qqt68/article71791410.ece/alternates/LANDSCAPE_1200/20261208043L.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1mkbsmz"
         },
         {
           "id": "soiad8p",
@@ -129945,57 +130804,6 @@
           ],
           "finChecked": true,
           "thread": "tkssqm9"
-        },
-        {
-          "id": "s1yohymt",
-          "headline": "What changes does delimitation package propose? | Explained",
-          "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
-          "source": "thehindu",
-          "date": "2026-12-04T20:21:01.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/r1na4p/article71778774.ece/alternates/LANDSCAPE_1200/20261203501L.jpg",
-          "why": "",
-          "implications": [],
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "What changes does delimitation package propose? | Explained",
-              "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
-              "date": "2026-12-04T20:21:01.000Z",
-              "kind": "feature",
-              "summary": "The Bill allows the maximum permissible strength of the Lok Sabha to go up from 550 to 850; the figure for Legislative Assemblies is raised from 500 to 650",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/r1na4p/article71778774.ece/alternates/LANDSCAPE_1200/20261203501L.jpg"
-            },
-            {
-              "source": "thehindu",
-              "headline": "Will delimitation affect representation of Scheduled communities?",
-              "url": "https://www.thehindu.com/news/national/will-delimitation-affect-representation-of-scheduled-communities/article71778174.ece",
-              "date": "2026-12-05T02:23:26.000Z",
-              "kind": "feature",
-              "summary": "The use of Census 2011 figures can affect the number of constituencies reserved for them in proportion to the current population figures and the identification of such seats",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/qvwiuf/article71778469.ece/alternates/LANDSCAPE_1200/20260418097L.jpg"
-            },
-            {
-              "source": "thehindu",
-              "headline": "Tamil Nadu may have 70 Scheduled Caste, four ST Assembly seats if delimitation is done with 2011 Census data",
-              "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seats-if-delimitation-is-done-with-2011-census-data/article71780665.ece",
-              "date": "2026-12-05T18:57:23.000Z",
-              "kind": "feature",
-              "summary": "While the Bill does not specify a particular census for the exercise, it provides for the use of the ‘latest published Census figures available’ when it comes into force; since the SC population is more in the northern and central zones, more constituencies may be reserved for them in these areas",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/lwwip4/article71781989.ece/alternates/LANDSCAPE_1200/9868_29_3_2021_17_26_48_1_KOLLIHILLS.JPG"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1mkbsmz"
         },
         {
           "id": "s15tmzdn",
@@ -161740,36 +162548,6 @@
           "priority": 30
         },
         {
-          "id": "soq7q8o",
-          "headline": "Amid bulk filing, ECI sets limit on Form 7 submissions",
-          "url": "https://www.thehindu.com/news/national/amid-bulk-filing-eci-sets-limit-on-form-7-submissions/article71565344.ece",
-          "source": "thehindu",
-          "date": "2026-10-09T17:24:06.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/g2ggr4/article71565634.ece/alternates/LANDSCAPE_1200/9911_25_7_2026_18_43_25_2_SIR08.JPG",
-          "why": "The Election Commission's caps on Form 7 filings change how voter-roll deletion objections are handled nationwide and aim to curb bulk filings.",
-          "implications": [
-            "Individuals may now file only 10 objections during claims periods and five per month otherwise.",
-            "Bulk or politically motivated attempts to delete voters from rolls may become harder.",
-            "Genuine voters may face fewer wrongful deletion challenges, though enforcement details remain to be seen."
-          ],
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Amid bulk filing, ECI sets limit on Form 7 submissions",
-              "url": "https://www.thehindu.com/news/national/amid-bulk-filing-eci-sets-limit-on-form-7-submissions/article71565344.ece",
-              "date": "2026-10-09T17:24:06.000Z",
-              "summary": "Applications during claims and objections that an individual elector can file are capped at 10, while those during continuous updation of rolls by a voter have been fixed at five per month",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/g2ggr4/article71565634.ece/alternates/LANDSCAPE_1200/9911_25_7_2026_18_43_25_2_SIR08.JPG",
-              "kind": "hard"
-            }
-          ],
-          "thread": "t1iy3j15",
-          "finChecked": true,
-          "priority": 25
-        },
-        {
           "id": "s540geo",
           "headline": "Govt plans model digitalized hospitals across districts for ease, efficiency",
           "url": "https://www.livemint.com/news/digitalized-hospitals-cut-patient-tripura-model-healthcare-ai-qr-based-registration-patient-records-diagnostics-nha-11793954679847.html",
@@ -161896,14 +162674,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 177,
-      "kept": 40,
+      "judged": 101,
+      "kept": 12,
       "guarded": 0
     },
     "health": {
       "day": "2026-12-08",
-      "newStories24h": 34,
-      "keepRate2d": 0.171
+      "newStories24h": 32,
+      "keepRate2d": 0.159
     },
     "wars": {
       "linked": 0,
@@ -161912,34 +162690,28 @@
     },
     "places": {
       "labelled": 0,
-      "none": 1,
+      "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-07T14:03:32.163Z",
-      "counts": {
-        "briefing_newsletter": 1
-      },
-      "examples": {
-        "briefing_newsletter": [
-          "Here are the big stories from Karnataka today"
-        ]
-      }
+      "since": "2026-12-08T13:49:12.444Z",
+      "counts": {},
+      "examples": {}
     },
     "finance": {
       "moved": 0,
-      "checked": 9
+      "checked": 2
     },
-    "analysed": 177,
-    "added": 34,
+    "analysed": 101,
+    "added": 6,
     "merged": 6,
-    "rejected": 137,
+    "rejected": 89,
     "failedBatches": 0,
     "feeds": {
       "thehindu": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 351
+        "items": 352
       },
       "mint": {
         "feedsOk": 6,
@@ -161953,18 +162725,18 @@
       }
     },
     "shareImages": {
-      "tried": 0,
-      "found": 0,
-      "summaries": 0
+      "tried": 2,
+      "found": 1,
+      "summaries": 1
     },
     "threads": {
-      "assigned": 34,
-      "created": 22,
+      "assigned": 6,
+      "created": 5,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 10,
-      "due": 11
+      "written": 2,
+      "due": 2
     },
     "kinds": {
       "labelled": 0,
@@ -161972,86 +162744,75 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 3,
+      "done": 4,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 4,
+      "searched": 2,
       "found": 0,
-      "reused": 2,
-      "none": 2,
+      "reused": 1,
+      "none": 1,
       "failed": 0,
-      "proposed": 0,
-      "droppedPoints": 0,
-      "pagesFetched": 1,
+      "proposed": 5,
+      "droppedPoints": 5,
+      "pagesFetched": 0,
       "samples": [
         {
-          "headline": "UK urges India to resolve Scotch whisky tariff dispute as bulk shipments remain ",
-          "result": "none",
-          "proposed": 0,
+          "headline": "Goyal sees early first tranche of India-US trade deal",
+          "result": "reused saved series"
+        },
+        {
+          "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+          "result": "no figure found on an official page",
+          "proposed": 5,
           "checked": 0,
           "pagesFetched": 0
-        },
-        {
-          "headline": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude",
-          "result": "nothing",
-          "proposed": 0,
-          "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Rupee rises 24 paise to 92.48 against U.S. dollar in opening trade",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "Petrol, diesel prices today, December 8: Check rates in Delhi, Mumbai, Bengaluru",
-          "result": "reused saved series"
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 22,
-        "inputTokens": 92576,
-        "outputTokens": 32630,
-        "cost": 0.0257
+        "calls": 12,
+        "inputTokens": 53023,
+        "outputTokens": 17368,
+        "cost": 0.014
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 11,
-        "inputTokens": 35950,
-        "outputTokens": 48590,
-        "cost": 0.5578
+        "calls": 4,
+        "inputTokens": 12606,
+        "outputTokens": 15175,
+        "cost": 0.177
       },
       "stats": {
         "model": "claude-sonnet-5-5",
-        "calls": 2,
-        "inputTokens": 205274,
-        "outputTokens": 2189,
-        "searches": 5,
-        "fetches": 5,
-        "cost": 0.4825
+        "calls": 1,
+        "inputTokens": 177909,
+        "outputTokens": 2025,
+        "searches": 3,
+        "fetches": 4,
+        "cost": 0.4061
       },
       "analysis": {
         "model": "claude-opus-5-5",
         "calls": 1,
-        "inputTokens": 4763,
-        "outputTokens": 8123,
-        "cost": 0.1815
+        "inputTokens": 4430,
+        "outputTokens": 6405,
+        "cost": 0.1458
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 13,
-        "inputTokens": 35232,
-        "outputTokens": 10000,
-        "cost": 0.1704
+        "calls": 3,
+        "inputTokens": 16508,
+        "outputTokens": 2353,
+        "cost": 0.0566
       }
     },
     "spend": {
-      "thisDesk": 1.4178,
-      "today": 3.0353,
+      "thisDesk": 0.7994,
+      "today": 1.9281,
       "cap": 6
     }
   },
