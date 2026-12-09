@@ -2,12 +2,272 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-08T18:55:38.673Z",
+  "updatedAt": "2026-12-09T06:03:15.001Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s1h0vjkw",
+          "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "source": "nyt",
+          "date": "2026-12-06T23:01:32.000Z",
+          "relevance": "medium",
+          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+          "why": "A Houthi missile attack damaged Riyadh's Kingdom Tower and injured 13 people, including six foreign nationals. The attack raises safety concerns for the large Indian community living and working in Saudi Arabia.",
+          "implications": [
+            "The Houthis publicly warned people to evacuate Kingdom Tower before the strike, which shows the group is naming civilian landmarks in Riyadh as targets in advance.",
+            "This was the third strike on a major Riyadh skyscraper in a week, and the New York Times counts five attacks damaging office towers in the past month.",
+            "A strike on a power plant on Saudi Arabia's Farasan Island shows that energy infrastructure, not only buildings, remains within the group's reach.",
+            "The nationalities of the six injured foreign nationals have not been reported, so it is not yet known whether any Indians were among them."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T06:02:41.728Z",
+            "tier": "deep",
+            "primary": "disruption_map",
+            "complement": "escalation",
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The attacks hit the Saudi capital, where many Indian workers live and work, directly touching the safety of Indians abroad and the jobs that support remittances home."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The strikes are happening repeatedly within days of each other, so safety risks for residents of Riyadh are immediate."
+            },
+            "confidence": {
+              "level": "high",
+              "reason": "Six outlets, including the New York Times, Guardian and DW, report the attack, and Saudi civil defence confirmed the injuries on record. Victims' nationalities remain unreported."
+            },
+            "outlets": 6,
+            "affected": [
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "up",
+                "what": "safety risk in Riyadh",
+                "effect": "Repeated missile strikes on Riyadh office towers could endanger Indian workers in the city and cause anxiety for their families in India.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "travel to Saudi Arabia",
+                "effect": "Continued attacks on Saudi cities may lead travellers and pilgrims from India to reconsider or postpone trips if airports or security conditions are affected.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "oil supply risk",
+                "effect": "If attacks on Saudi energy facilities widen, they could raise global oil prices, which may eventually feed into fuel costs in India.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Identification of the nationalities of the six foreign nationals injured in the Kingdom Tower attack",
+                "why": "It would show whether Indian citizens were directly harmed and whether consular assistance is needed.",
+                "when": "",
+                "where": "Saudi civil defence"
+              },
+              {
+                "what": "Further Houthi evacuation warnings naming specific Saudi buildings or facilities as targets",
+                "why": "New warnings would signal which sites face imminent strikes and whether the campaign is widening.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Any safety advisory issued by India for its nationals in Saudi Arabia",
+                "why": "An advisory would indicate how New Delhi assesses the risk to Indian residents and travellers.",
+                "when": "",
+                "where": "Embassy of India, Riyadh"
+              }
+            ],
+            "context": [
+              "Saudi Arabia hosts one of the largest communities of Indian workers abroad, and money they send home supports many families, especially in states such as Kerala.",
+              "Saudi Arabia is one of India's main suppliers of crude oil, so sustained attacks on Saudi infrastructure are closely watched by Indian refiners and policymakers.",
+              "The Houthis are an armed movement controlling much of northern Yemen and have fought a Saudi-led coalition for years, periodically firing missiles and drones into Saudi territory."
+            ],
+            "terms": [
+              {
+                "term": "Houthis",
+                "meaning": "An Iran-aligned armed movement based in Yemen that controls much of the country's north and has repeatedly attacked Saudi Arabia."
+              },
+              {
+                "term": "Farasan Island",
+                "meaning": "A Saudi island in the Red Sea, off the kingdom's south-western coast, where a power plant was struck."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Kingdom Tower, Riyadh",
+                  "type": "other",
+                  "status": "unknown",
+                  "as_of": "9 Dec 2026"
+                },
+                "cause": {
+                  "text": "A Houthi missile attack in the early hours of Wednesday damaged the tower after the group warned people to evacuate it as a legitimate target.",
+                  "status": "confirmed"
+                },
+                "flows": [
+                  {
+                    "flow": "workers",
+                    "india_link": "Riyadh employs large numbers of Indian workers, whose safety and earnings could be affected by repeated strikes on the city's commercial landmarks.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              },
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "The Houthis struck Riyadh's Kingdom Tower, injuring 13, after earlier hitting Al Faisaliah Tower and a power plant on Farasan Island.",
+                "evidence": "These strikes on Saudi cities and a power plant continue the attacks on critical infrastructure and third countries that set the war at rung 6, without reaching full-scale war.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "Saudi Arabia or its coalition launches a full-scale ground and air campaign into Yemen, or other states openly join the fighting."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Houthi strikes on Saudi infrastructure and cities stop, while exchanges of fire continue only against military targets."
+                  }
+                ],
+                "india_channels": [
+                  "diaspora safety",
+                  "remittances",
+                  "oil",
+                  "flights"
+                ],
+                "conflict": "w1f5pudc",
+                "applied": "none",
+                "from": 6
+              }
+            },
+            "reading": [
+              {
+                "headline": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+                "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+                "source": "nyt",
+                "date": "2026-12-03T17:00:23.000Z"
+              },
+              {
+                "headline": "Are Houthis using Russian satellites as Saudi Arabia fends off strikes?",
+                "url": "https://www.aljazeera.com/news/2026/10/31/are-houthis-using-russian-satellites-as-saudi-arabia-faces-hits",
+                "source": "aljazeera",
+                "date": "2026-10-31T08:08:30.000Z"
+              }
+            ]
+          },
+          "conflict": "w1f5pudc",
+          "place": {
+            "name": "Riyadh",
+            "country": "Saudi Arabia",
+            "lat": 24.7,
+            "lon": 46.7,
+            "involves": [
+              "Yemen"
+            ]
+          },
+          "reports": [
+            {
+              "source": "nyt",
+              "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+              "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+              "date": "2026-12-06T23:01:32.000Z",
+              "kind": "hard",
+              "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "guardian",
+              "headline": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+              "date": "2026-12-07T01:05:11.000Z",
+              "kind": "hard",
+              "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security",
+              "summaryV": 3,
+              "lede": "Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.",
+              "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=700&quality=85&auto=format&fit=max&s=17a5904de00a2602012d5662e0524acc"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+              "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+              "date": "2026-12-09T02:02:32.000Z",
+              "kind": "breaking",
+              "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+              "summaryV": 3
+            },
+            {
+              "source": "scmp",
+              "headline": "Riyadh’s iconic Kingdom Tower damaged as Houthi attacks on Saudi capital escalate",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377363/saudi-kingdom-tower-damaged-latest-houthi-strike-riyadh-landmarks",
+              "date": "2026-12-09T02:11:49.000Z",
+              "kind": "hard",
+              "summary": "Saudi Arabia’s Kingdom ⁠Tower, a skyscraper famous for its ⁠bottle-opener-shaped inverted arch, was damaged in a Houthi missile ⁠attack in the early hours of Wednesday in yet another strike by the Iran-aligned group on a Saudi landmark.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/b8132396-fb07-4325-9a64-dcc4a4fd924d_914511d2.jpg?itok=a3EZTId_&v=1796791396"
+            },
+            {
+              "source": "nyt",
+              "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+              "date": "2026-12-09T02:32:45.000Z",
+              "kind": "hard",
+              "summary": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "cbs",
+              "headline": "Houthi attack on Riyadh's Kingdom Tower wounds 13",
+              "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+              "date": "2026-12-09T02:59:00.000Z",
+              "kind": "breaking",
+              "summary": "Saudi civil defense said the Houthi strike wounded 13 people, including six foreign nationals, in an X post.",
+              "summaryV": 3
+            },
+            {
+              "source": "guardian",
+              "headline": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+              "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+              "date": "2026-12-09T03:08:29.000Z",
+              "kind": "hard",
+              "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week",
+              "summaryV": 3,
+              "lede": "Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark.",
+              "image": "https://i.guim.co.uk/img/media/45d7539c1271b4c48ed03fb3d38000077c30eaca/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=e7c54a55e4b99c75116d2b3b19e3bb3f"
+            },
+            {
+              "source": "dw",
+              "headline": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+              "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459",
+              "date": "2026-12-09T04:21:00.000Z",
+              "kind": "breaking",
+              "summary": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
+              "summaryV": 3
+            }
+          ],
+          "thread": "tq5ix5r",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-08T13:33:56.378Z",
+            "series": []
+          }
+        },
         {
           "id": "s1p487qp",
           "headline": "Iran war has cost the typical household $2,340, economist estimates",
@@ -1767,187 +2027,6 @@
             ]
           },
           "thread": "t1j3j8p1"
-        },
-        {
-          "id": "s1h0vjkw",
-          "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-          "source": "nyt",
-          "date": "2026-12-06T23:01:32.000Z",
-          "relevance": "medium",
-          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
-          "why": "Yemen's Houthis struck Riyadh's Al Faisaliah Tower and a power plant on Saudi Arabia's Farasan Island in the Red Sea. The escalation threatens the security of a key oil supplier to India that also hosts many Indian workers.",
-          "implications": [
-            "This was the Houthis' fifth attack in a month to damage an office tower in Riyadh, which suggests the Saudi capital is now under sustained threat.",
-            "Indian workers in Saudi cities and their families in India may face heightened safety worries as attacks on civilian landmarks continue.",
-            "Repeated strikes on Saudi infrastructure could raise risk premiums on Gulf oil, which may in turn feed into India's crude import costs.",
-            "The strike on a Red Sea island could add to concerns over shipping through the Red Sea, a route that carries much of India's trade with Europe."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-07T13:58:48.885Z",
-            "tier": "standard",
-            "primary": "disruption_map",
-            "complement": null,
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "fast_moving"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Attacks on Saudi cities touch the safety of the large Indian workforce there, and Saudi Arabia is a major source of India's crude oil imports."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The pattern of repeated attacks over the past month means effects on worker safety and oil risk could build over the coming weeks."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "The New York Times and The Guardian, citing officials, agree on the attacks; the extent of damage to the Farasan power plant is unreported."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "down",
-                "what": "personal safety in Saudi Arabia",
-                "effect": "Indian workers in Riyadh and other Saudi cities may face greater risk from repeated strikes on landmarks, adding to anxiety among their families in India.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "crude oil import costs",
-                "effect": "If attacks spread to Saudi oil infrastructure, higher crude prices could raise India's import bill and eventually petrol, diesel and cooking gas costs.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Red Sea shipping risk",
-                "effect": "Attacks near the Red Sea could raise insurance and freight costs for cargo moving between India and Europe.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further Houthi attacks on Saudi cities or energy installations",
-                "why": "Further attacks would show whether the campaign is widening to targets that could disrupt oil supplies to India.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Safety advisories for Indian nationals in Saudi Arabia",
-                "why": "Advisories would show whether Indian authorities judge the risk to the Indian community to be rising.",
-                "when": "",
-                "where": "Embassy of India, Riyadh"
-              },
-              {
-                "what": "Saudi assessment of damage to the Farasan Island power plant",
-                "why": "The assessment would show whether the strike caused lasting damage to infrastructure on the Red Sea coast.",
-                "when": "",
-                "where": "Saudi authorities"
-              }
-            ],
-            "context": [
-              "Saudi Arabia is one of India's largest suppliers of crude oil and hosts one of the largest Indian expatriate communities, whose remittances support many households in India.",
-              "The Houthis are an Iran-backed armed movement controlling much of northern Yemen and have previously targeted Saudi territory and Red Sea shipping with missiles and drones.",
-              "Shipping between India and Europe commonly passes through the Red Sea and the Suez Canal, so instability there can lengthen routes and raise freight costs."
-            ],
-            "terms": [
-              {
-                "term": "Houthis",
-                "meaning": "An Iran-backed Yemeni armed movement that controls much of northern Yemen and has launched missile and drone attacks on Saudi Arabia."
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Power plant on Farasan Island",
-                  "type": "power plant",
-                  "status": "unknown",
-                  "as_of": "6 Dec 2026"
-                },
-                "cause": {
-                  "text": "Officials said Yemen's Houthis struck the power plant on Farasan Island and Riyadh's Al Faisaliah Tower on Sunday.",
-                  "status": "confirmed"
-                },
-                "flows": [
-                  {
-                    "flow": "workers",
-                    "india_link": "Saudi Arabia employs a large Indian workforce whose earnings support families in India, so attacks on Saudi cities could affect their safety and livelihoods.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "crude",
-                    "india_link": "Saudi Arabia is a major supplier of crude oil to Indian refiners, so wider attacks on the kingdom could raise supply risk and prices for India.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "containers",
-                    "india_link": "Container traffic between India and Europe often passes through the Red Sea, so instability near Farasan Island could raise shipping risk for Indian exporters and importers.",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              }
-            },
-            "reading": [
-              {
-                "headline": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-                "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-                "source": "nyt",
-                "date": "2026-12-03T17:00:23.000Z"
-              },
-              {
-                "headline": "Are Houthis using Russian satellites as Saudi Arabia fends off strikes?",
-                "url": "https://www.aljazeera.com/news/2026/10/31/are-houthis-using-russian-satellites-as-saudi-arabia-faces-hits",
-                "source": "aljazeera",
-                "date": "2026-10-31T08:08:30.000Z"
-              }
-            ]
-          },
-          "conflict": "w1f5pudc",
-          "place": {
-            "name": "Riyadh",
-            "country": "Saudi Arabia",
-            "lat": 24.7,
-            "lon": 46.7,
-            "involves": [
-              "Yemen"
-            ]
-          },
-          "reports": [
-            {
-              "source": "nyt",
-              "headline": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-              "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-              "date": "2026-12-06T23:01:32.000Z",
-              "kind": "hard",
-              "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg"
-            },
-            {
-              "source": "guardian",
-              "headline": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-              "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-              "date": "2026-12-07T01:05:11.000Z",
-              "kind": "hard",
-              "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security",
-              "summaryV": 3,
-              "lede": "Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war.",
-              "image": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=700&quality=85&auto=format&fit=max&s=17a5904de00a2602012d5662e0524acc"
-            }
-          ],
-          "thread": "tq5ix5r",
-          "stats": {
-            "v": 2,
-            "at": "2026-12-08T13:33:56.378Z",
-            "series": []
-          }
         },
         {
           "id": "s19mumcz",
@@ -44740,377 +44819,6 @@
           },
           "conflict": "w1ye2krf",
           "priority": 85
-        },
-        {
-          "id": "s1x50pyc",
-          "headline": "Putin tells Trump peace talks are unlikely, cites Ukraine drone attacks",
-          "url": "https://www.aljazeera.com/news/2026/10/10/putin-tells-trump-peace-talks-are-unlikely-cites-ukraine-drone-attacks",
-          "source": "aljazeera",
-          "date": "2026-10-10T01:40:51.000Z",
-          "relevance": "medium",
-          "why": "The course of Russia-Ukraine peace talks could affect sanctions on Russian oil, a major source of India's crude.",
-          "implications": [
-            "A peace deal may change sanctions and Russian oil pricing.",
-            "Stalled talks could keep current trade conditions in place."
-          ],
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Putin tells Trump peace talks are unlikely, cites Ukraine drone attacks",
-              "url": "https://www.aljazeera.com/news/2026/10/10/putin-tells-trump-peace-talks-are-unlikely-cites-ukraine-drone-attacks",
-              "date": "2026-10-10T01:40:51.000Z",
-              "summary": "Drone attacks on Moscow during last month's election undermined trilateral peace negotiations, the Kremlin says.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ac9882d-1791592493.jpg?resize=1920%2C1440",
-              "kind": "hard"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "US hosts ‘productive’ trilateral talks to end Russia-Ukraine war",
-              "url": "https://www.aljazeera.com/news/2026/10/10/us-hosts-productive-trilateral-talks-to-end-russia-ukraine-war",
-              "date": "2026-10-10T05:43:33.000Z",
-              "summary": "US envoy Steve Witkoff says renewed negotiations aim to ensure lasting peace before winter approaches.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ac9882d-1791592493.jpg?resize=1920%2C1440",
-          "thread": "tq9ru94",
-          "analysis": {
-            "v": 2,
-            "at": "2026-10-13T23:07:13.260Z",
-            "tier": "quick",
-            "primary": "conflicting",
-            "complement": null,
-            "features": [
-              "conflict",
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "Indirect link to Russian crude supply; the mechanism is inferred."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Talks are ongoing with no deal."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "Conflicting party claims; one outlet."
-            },
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Russian oil terms",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Next round of trilateral talks",
-                "when": "",
-                "where": "Kremlin"
-              }
-            ],
-            "frameworks": {
-              "conflicting": {
-                "disputed": {
-                  "item": "Prospects of trilateral peace talks",
-                  "unit": "assessment"
-                },
-                "accounts": [
-                  {
-                    "outlet": "Al Jazeera",
-                    "value": "peace talks are unlikely",
-                    "origin": "Kremlin (Putin to Trump), citing drone attacks on Moscow",
-                    "time": "2026-10-10T01:40"
-                  },
-                  {
-                    "outlet": "Al Jazeera",
-                    "value": "productive",
-                    "origin": "US envoy Steve Witkoff",
-                    "time": "2026-10-10T05:43"
-                  }
-                ],
-                "agreed": [
-                  "Trilateral US-Russia-Ukraine negotiations are under way."
-                ],
-                "explanations": [
-                  {
-                    "type": "different source",
-                    "note": "Kremlin and US envoy describe the talks differently."
-                  }
-                ],
-                "status": "unresolved"
-              }
-            }
-          },
-          "priority": 60
-        },
-        {
-          "id": "sctwrbx",
-          "headline": "Saudi Arabia says three wounded in attacks on airports near Yemen border",
-          "url": "https://www.aljazeera.com/news/2026/10/6/saudi-arabia-says-three-wounded-in-attacks-on-airports-near-yemen-border",
-          "source": "aljazeera",
-          "date": "2026-10-06T10:47:54.000Z",
-          "relevance": "medium",
-          "why": "Houthi missile strikes on Saudi airports, including Riyadh, killed three and briefly halted some flights. This could affect Indians living in or flying to Saudi Arabia.",
-          "implications": [
-            "Some airlines suspended flights to Riyadh after the Houthis claimed a missile hit the airport and damaged a plane.",
-            "Riyadh airport has since reopened, but airports appear to be the Houthis' primary target in recent attacks.",
-            "The UN envoy warns Yemen has returned to full-scale war, so travel disruption to Saudi Arabia could recur."
-          ],
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Saudi Arabia says three wounded in attacks on airports near Yemen border",
-              "url": "https://www.aljazeera.com/news/2026/10/6/saudi-arabia-says-three-wounded-in-attacks-on-airports-near-yemen-border",
-              "date": "2026-10-06T10:47:54.000Z",
-              "ogTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-09-13T080915Z_261669411_RC27INAUFFBL_RTRMADP_3_IRAN-CRISIS-SAUDI-HOUTHIS-1791275673.jpg?resize=1200%2C675",
-              "descTried": true,
-              "summary": "Saudi aviation authority reports severe injuries and damage following Houthi strikes on Jazan and Najran airports.",
-              "summaryV": 3,
-              "kind": "breaking"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Yemen’s Houthis attack Aden airport; Saudi forces down missile near Riyadh",
-              "url": "https://www.aljazeera.com/news/2026/10/7/yemens-houthis-attack-aden-airport-saudi-forces-down-missile-near-riyadh",
-              "date": "2026-10-07T06:41:11.000Z",
-              "ogTried": true,
-              "descTried": true,
-              "summary": "Yemeni government says one of the missiles hit Aden airport’s runway minutes before a flight from Cairo was due to land.",
-              "summaryV": 3,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ac5c8d4937f3-1791346900.jpg?resize=1920%2C1424",
-              "kind": "breaking"
-            },
-            {
-              "source": "abc",
-              "headline": "Tensions escalate in Middle East as Houthis target airports",
-              "url": "https://www.abc.net.au/news/2026-10-07/houthis-attack-airports-as-yemen-conflict-intensifies/107239298",
-              "date": "2026-10-07T06:42:58.000Z",
-              "ogTried": true,
-              "image": "https://live-production.wcms.abc-cdn.net.au/ae30053f33cb21a1e96de45d2c485d5e?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
-              "summary": "The attacks came as fighting intensified on several fronts in Yemen after Saudi-backed government forces launched a counteroffensive against the Houthis.",
-              "summaryV": 3,
-              "kind": "hard"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Saudi Arabia says Houthi attacks on airports killed three foreign nationals",
-              "url": "https://www.aljazeera.com/news/2026/10/7/saudi-arabia-says-three-foreign-nationals-killed-in-attacks-on-airports",
-              "date": "2026-10-07T18:29:34.000Z",
-              "ogTried": true,
-              "summary": "Moroccan, Algerian women killed in Abha, Sudanese national killed in Riyadh.",
-              "summaryV": 3,
-              "kind": "hard"
-            },
-            {
-              "source": "bbc",
-              "headline": "Three people killed in Houthi attacks on Saudi Arabia airports, officials say",
-              "url": "https://www.bbc.co.uk/news/articles/cwn8d5rx22rdo",
-              "date": "2026-10-08T03:32:35.000Z",
-              "summary": "The Houthis have claimed responsibility for the attacks, which mark an escalation in the conflict.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb7a/live/b062fdf0-c2b6-11f1-babe-4199b0e7ccea.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bb7a/live/b062fdf0-c2b6-11f1-babe-4199b0e7ccea.jpg",
-              "kind": "hard"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Saudi-led coalition says it intercepts three Houthi ballistic missiles",
-              "url": "https://www.aljazeera.com/news/2026/10/8/saudi-led-coalition-says-it-intercepts-three-houthi-ballistic-missiles",
-              "date": "2026-10-08T14:43:19.000Z",
-              "summary": "Saudi Arabia says two of the missiles intercepted were headed towards the capital, Riyadh.",
-              "summaryV": 3,
-              "kind": "breaking"
-            },
-            {
-              "source": "guardian",
-              "headline": "Houthis claim attack on Riyadh airport as airlines suspend flights to Saudi capital",
-              "url": "https://www.theguardian.com/world/2026/oct/09/riyadh-airport-flights-suspended-houthis-claim-attack",
-              "date": "2026-10-09T02:28:58.000Z",
-              "summary": "Saudi Arabia has not commented on claims, but confirmed three killed in airport strikes earlier this week",
-              "summaryV": 3,
-              "lede": "Yemen’s Iran-aligned Houthis say they have struck Saudi Arabia’s Riyadh ⁠airport with a ballistic missile, badly damaging a plane and leading some airlines to suspend flights to the capital.",
-              "image": "https://i.guim.co.uk/img/media/2cbce45dc97ef52eb8b8297b6c20899aeadce0a5/0_478_794_634/master/794.jpg?width=700&quality=85&auto=format&fit=max&s=a3819a9dd90d793886d2d88fd582b473",
-              "kind": "breaking"
-            },
-            {
-              "source": "bbc",
-              "headline": "Three Saudi nationals killed in Houthi attacks on Riyadh airport",
-              "url": "https://www.bbc.co.uk/news/articles/cmz7xe37g5wro",
-              "date": "2026-10-09T10:07:04.000Z",
-              "summary": "The missile attacks come amid an escalation in fighting between the Iran-backed group and Saudi Arabia, which backs Yemen's government.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ac9/live/3ddaf120-c3e2-11f1-a64c-550be9e3c66b.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1ac9/live/3ddaf120-c3e2-11f1-a64c-550be9e3c66b.jpg",
-              "kind": "hard"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Saudi Arabia reopens Riyadh airport after Houthi attack kills three",
-              "url": "https://www.aljazeera.com/news/2026/10/9/saudi-arabia-reopens-riyadh-airport-after-houthi-attack-kills-three",
-              "date": "2026-10-09T11:46:39.000Z",
-              "summary": "Saudi Arabia has seen several attacks by the Houthis in recent days, with airports appearing to be the primary target.",
-              "summaryV": 3,
-              "kind": "hard"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "UN envoy warns Yemen has returned to ‘full-scale war’, urges dialogue",
-              "url": "https://www.aljazeera.com/news/2026/10/9/un-envoy-warns-yemen-has-returned-to-full-scale-war-urges-dialogue",
-              "date": "2026-10-09T20:56:01.000Z",
-              "summary": "Saudi Arabia and Yemen's internationally recognised gov't urge UN Security Council action amid Houthi escalation.",
-              "summaryV": 3,
-              "kind": "hard"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-09-13T080915Z_261669411_RC27INAUFFBL_RTRMADP_3_IRAN-CRISIS-SAUDI-HOUTHIS-1791275673.jpg?resize=1200%2C675",
-          "thread": "t1j5n1me",
-          "analysis": {
-            "v": 2,
-            "at": "2026-10-13T23:08:27.646Z",
-            "tier": "deep",
-            "primary": "conflicting",
-            "complement": "impact_chain",
-            "features": [
-              "conflict",
-              "disruption",
-              "armed_conflict",
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Could affect the safety and travel of Indians in or flying to Saudi Arabia."
-            },
-            "horizon": {
-              "value": "now",
-              "reason": "Attacks and flight suspensions are happening this week."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Several outlets report it, but accounts of the victims conflict and the story is breaking."
-            },
-            "affected": [
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "safety and flight access",
-                "basis": "inferred"
-              },
-              {
-                "group": "Travellers & pilgrims",
-                "direction": "down",
-                "what": "flight availability to Riyadh",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further airline suspensions or resumptions of flights to Riyadh",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "UN Security Council response to Saudi and Yemeni government calls",
-                "when": "",
-                "where": "UN Security Council"
-              },
-              {
-                "what": "Saudi statements on further Houthi attacks on airports",
-                "when": "",
-                "where": "Saudi-led coalition"
-              }
-            ],
-            "frameworks": {
-              "conflicting": {
-                "disputed": {
-                  "item": "Nationality and location of those killed in Houthi airport attacks",
-                  "unit": "people killed"
-                },
-                "accounts": [
-                  {
-                    "outlet": "Al Jazeera",
-                    "value": "Three foreign nationals: Moroccan and Algerian women in Abha, a Sudanese nationa",
-                    "origin": "Saudi Arabia",
-                    "time": "2026-10-07T18:29"
-                  },
-                  {
-                    "outlet": "BBC News",
-                    "value": "Three people killed in attacks on Saudi airports",
-                    "origin": "Officials",
-                    "time": "2026-10-08T03:32"
-                  },
-                  {
-                    "outlet": "BBC News",
-                    "value": "Three Saudi nationals killed in attacks on Riyadh airport",
-                    "origin": "Not specified",
-                    "time": "2026-10-09T10:07"
-                  },
-                  {
-                    "outlet": "Al Jazeera",
-                    "value": "Houthi attack kills three; Riyadh airport reopened",
-                    "origin": "Not specified",
-                    "time": "2026-10-09T11:46"
-                  }
-                ],
-                "agreed": [
-                  "Three people were killed in Houthi attacks on Saudi airports.",
-                  "The Houthis claimed responsibility for the attacks.",
-                  "Airports appear to be the primary target."
-                ],
-                "explanations": [
-                  {
-                    "type": "different time",
-                    "note": "Later reports may describe a separate Riyadh attack rather than earlier strikes."
-                  },
-                  {
-                    "type": "unexplained",
-                    "note": "Reports do not reconcile foreign versus Saudi nationality of victims."
-                  }
-                ],
-                "status": "unresolved"
-              },
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Houthis strike Saudi airports",
-                    "detail": "Houthis claim a ballistic missile hit Riyadh airport, badly damaging a plane.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Airlines suspend Riyadh flights",
-                    "detail": "Some airlines suspended flights to the Saudi capital; the airport later reopened.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Indian travel could be disrupted",
-                    "detail": "Indians flying to or from Riyadh may face cancellations or rerouting.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "step": "Worker families could face uncertainty",
-                    "detail": "Families of Indians in Saudi Arabia may face safety and travel concerns.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "Attacks on Saudi airports stop and flights to Riyadh operate normally."
-              }
-            }
-          },
-          "stats": {
-            "v": 2,
-            "at": "2026-10-17T04:43:08.281Z",
-            "series": []
-          },
-          "priority": 95
         }
       ]
     },
@@ -45118,6 +44826,114 @@
       "id": "logistics",
       "name": "Logistics & Shipping",
       "items": [
+        {
+          "id": "s13zxd3l",
+          "headline": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+          "source": "aljazeera",
+          "date": "2026-12-09T02:02:52.000Z",
+          "relevance": "medium",
+          "why": "The US Treasury, led by Secretary Scott Bessent, has announced new Iran sanctions on shipping companies, individuals and two tankers. Indian traders and shippers dealing in Iran-linked cargo could face added compliance risk.",
+          "implications": [
+            "Sanctions aimed at shipping companies and tankers target the vessels and firms that carry cargo, not only the buyers, so they can change which ships are available for Iran-linked trade.",
+            "Indian shipping agents, insurers and traders may need to check that no vessel or counterparty in their dealings appears on the new sanctions list."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T05:58:08.758Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is compliance and tanker availability for Indian shippers and traders dealing in Iran-linked cargo. It is medium because the reports do not name any Indian entity or cargo."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Sanctions apply once announced, but shippers and traders in India need some weeks to check their vessels and counterparties against the new list."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, Al Jazeera, citing an on-record announcement by the Treasury; the names of the sanctioned firms and tankers are not given."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "shipping compliance risk",
+                "effect": "Indian traders and shipping agents using vessels or firms linked to Iran could face sanctions exposure and may need to change carriers or routes.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Publication of the names of the sanctioned shipping companies, individuals and tankers by the US Treasury",
+                "why": "It would show whether any vessel or firm that serves Indian ports or traders is affected.",
+                "when": "",
+                "where": "US Treasury Department"
+              }
+            ],
+            "context": [
+              "US sanctions bar American firms from dealing with listed entities and can lead to penalties for foreign firms that deal with them, which is why banks and shippers elsewhere tend to avoid listed parties.",
+              "India imports most of its crude oil, so changes in tanker availability and shipping rules matter to its energy and trade planning."
+            ],
+            "terms": [
+              {
+                "term": "Operation Economic Outcast",
+                "meaning": "The name the US Treasury has given to this set of sanctions on Iran-linked shipping companies, individuals and tankers."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Treasury announces new Iran sanctions",
+                    "detail": "Treasury Secretary Scott Bessent announced sanctions on shipping companies, individuals and two tankers, which means those parties are cut off from dealings involving the US financial system.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Campaign targets Iran's shipping network",
+                    "detail": "The measures form part of a Treasury effort called Operation Economic Outcast, which aims to squeeze Iran economically by going after the firms and vessels that move its cargo.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Indian shippers and traders face compliance checks",
+                    "detail": "Indian traders, agents and insurers that use affected firms or tankers could have to reroute cargo or end contracts to avoid sanctions risk, which may raise costs.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "None of the sanctioned firms or tankers is used by Indian traders, refiners or shipping agents, in which case no Indian compliance or cost effect arises."
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Iran"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+              "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+              "date": "2026-12-09T02:02:52.000Z",
+              "kind": "hard",
+              "summary": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b181caad81b-1796742314.jpg?resize=1920%2C1440"
+            }
+          ],
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b181caad81b-1796742314.jpg?resize=1920%2C1440",
+          "thread": "t16cvpel"
+        },
         {
           "id": "sow4ovn",
           "headline": "Auditors of India’s Spicejet raise doubts over airline’s survival",
@@ -55290,6 +55106,342 @@
       "name": "Economy & Trade",
       "items": [
         {
+          "id": "s1dq68fm",
+          "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+          "source": "cnbc",
+          "date": "2026-12-09T04:59:38.000Z",
+          "relevance": "medium",
+          "why": "CNBC reports that China's recent inflation pickup is fading, with factory activity contracting and exports missing expectations, and that economists warn of a return to producer deflation next year. This could change the price and volume of Chinese goods reaching India.",
+          "implications": [
+            "If Chinese factories keep cutting prices to win sales, Indian importers could find Chinese inputs and finished goods cheaper, which may lower costs for some Indian buyers.",
+            "Cheaper Chinese goods could also intensify competition for Indian manufacturers, especially smaller producers that sell similar products in the domestic market."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T05:58:44.611Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is trade in Chinese goods and inputs, which affects importers and manufacturers in specific industries. The reports describe no direct effect on household essentials, so the exposure is medium rather than high."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Economists expect producer deflation to return next year, and any change in Chinese prices takes months to reach Indian import costs."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single CNBC report that relies on economists' forecasts, with no official data or on-record official source quoted."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "down",
+                "what": "import costs from China",
+                "effect": "Falling Chinese factory prices could lower the landed cost of Chinese goods and components that Indian traders bring in, although the reports do not say by how much.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Manufacturing workers",
+                "direction": "mixed",
+                "what": "competition from cheaper imports",
+                "effect": "Cheaper Chinese inputs could help Indian factories that use them, but cheaper finished goods could squeeze producers competing with imports and put pressure on jobs and wages.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "China's monthly producer price inflation figures turning negative again",
+                "why": "It would confirm the return of producer deflation that economists warn about and signal falling Chinese export prices.",
+                "when": "",
+                "where": "National Bureau of Statistics of China"
+              },
+              {
+                "what": "Further monthly readings on Chinese factory activity and export growth",
+                "why": "They would show whether the broadening slowdown described in the report is deepening or easing.",
+                "when": "",
+                "where": "National Bureau of Statistics of China"
+              }
+            ],
+            "context": [
+              "India imports a large volume of manufactured goods and industrial inputs from China, so changes in Chinese factory prices tend to reach Indian importers and domestic producers with a delay."
+            ],
+            "terms": [
+              {
+                "term": "producer deflation",
+                "meaning": "A sustained fall in the prices factories receive for their output, which often signals weak demand or excess production capacity."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "China's producer prices (factory-gate prices)",
+                  "direction": "down",
+                  "size": ""
+                },
+                "product": "other",
+                "rungs": [
+                  {
+                    "stage": "Chinese factory prices → Chinese export prices",
+                    "pass": "likely",
+                    "damper": "Chinese exporters may absorb part of the fall in their margins, and the price of each product depends on its own costs and demand.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Chinese export prices → Indian import costs",
+                    "pass": "partial",
+                    "damper": "Rupee exchange rates, import duties and existing supply contracts can reduce or delay how much of the lower price reaches Indian importers.",
+                    "lag": "months"
+                  },
+                  {
+                    "stage": "Indian import costs → prices charged by Indian sellers",
+                    "pass": "unclear",
+                    "damper": "Traders and manufacturers may keep part of the saving as margin, and prices depend on the product and on competition in India.",
+                    "lag": "months"
+                  }
+                ],
+                "end_user": {
+                  "group": "Importers & traders",
+                  "effect": "Importers of Chinese goods and components may see lower purchase costs over the coming months if Chinese prices fall. How far this reaches Indian shoppers is uncertain."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "Beijing",
+            "country": "China",
+            "lat": 39.9,
+            "lon": 116.4
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+              "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+              "date": "2026-12-09T04:59:38.000Z",
+              "kind": "hard",
+              "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108462472-1792990298190-gettyimages-2256488877-AFP_937K69G.jpeg?v=1792991381&w=1920&h=1080"
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-12-09T05:59:41.167Z",
+            "series": [
+              {
+                "title": "China PMI: manufacturing producer price index",
+                "unit": "% (diffusion index, 50 = no change)",
+                "publisher": "National Bureau of Statistics of China",
+                "points": [
+                  {
+                    "period": "Oct 2025",
+                    "value": 47.5,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 48.2,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 48.9,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 50.6,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 50.6,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 55.4,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 55.1,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 51.9,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 48.2,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 47.8,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 50.4,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 54,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 51.7,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "title": "Purchasing Managers’ Index for October 2026",
+                    "domain": "stats.gov.cn"
+                  }
+                ],
+                "domains": [
+                  "stats.gov.cn"
+                ],
+                "dropped": 0,
+                "why": "China's official PMI price indices track factory-gate output prices and raw material purchase costs, which directly capture the fading inflation pickup and the risk of producer deflation described in ",
+                "reused": true,
+                "checkedAt": "2026-11-09T11:54:08.005Z"
+              },
+              {
+                "title": "China PMI: main raw materials purchase price index",
+                "unit": "% (diffusion index, 50 = no change)",
+                "publisher": "National Bureau of Statistics of China",
+                "points": [
+                  {
+                    "period": "Oct 2025",
+                    "value": 52.5,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 53.6,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 53.1,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 56.1,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 54.8,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 63.9,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 63.7,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 60.5,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 54.2,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 53.2,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 56.6,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 60.8,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 56.8,
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "source": "Purchasing Managers’ Index for October 2026"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.stats.gov.cn/english/PressRelease/202611/t20261103_1965735.html",
+                    "title": "Purchasing Managers’ Index for October 2026",
+                    "domain": "stats.gov.cn"
+                  }
+                ],
+                "domains": [
+                  "stats.gov.cn"
+                ],
+                "dropped": 0,
+                "why": "China's official PMI price indices track factory-gate output prices and raw material purchase costs, which directly capture the fading inflation pickup and the risk of producer deflation described in ",
+                "reused": true,
+                "checkedAt": "2026-11-09T11:54:08.005Z"
+              }
+            ]
+          },
+          "image": "https://image.cnbcfm.com/api/v1/image/108462472-1792990298190-gettyimages-2256488877-AFP_937K69G.jpeg?v=1792991381&w=1920&h=1080",
+          "thread": "tiqxbxc"
+        },
+        {
           "id": "s118l88j",
           "headline": "EU reaches for economic heavy artillery as China trade fears mount",
           "url": "https://www.scmp.com/news/china/article/3377349/eu-reaches-economic-heavy-artillery-china-trade-fears-mount",
@@ -55297,93 +55449,106 @@
           "date": "2026-12-08T18:16:22.000Z",
           "relevance": "medium",
           "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/1d706580-a374-4298-bb6d-2a531c0cc6a6_74dc99d1.jpg?itok=7bKOinNo&v=1796753770",
-          "why": "The European Commission is due to propose an overhaul of EU economic defences that would make it easier to impose tariffs on Chinese goods. India could feel indirect effects through shifting trade flows and its own trade with the EU.",
+          "why": "The European Commission is set to propose new powers that would make it easier to impose tariffs and import bans on Chinese goods. This could reshape where Chinese and Indian products compete in Europe and beyond.",
           "implications": [
-            "If Chinese goods find it harder to enter the EU, Chinese exporters may look for other markets. India, as a large and open consumer market, could see more competition in some product categories.",
-            "Indian exporters to Europe could face either a gap left by restricted Chinese goods or tougher scrutiny, depending on how the final EU tools are written and applied."
+            "If the EU makes it harder to sell Chinese goods in Europe, Indian manufacturers making similar products could face less competition from China when they sell to European buyers.",
+            "Chinese goods shut out of Europe could be redirected to other large markets, including India, where they may put pressure on prices and on domestic producers.",
+            "The planned supply-chain rules aim to cut European reliance on China, so European firms may look for alternative suppliers in countries such as India.",
+            "Any Chinese retaliation against the EU could disrupt global supply chains that Indian firms also depend on for components and raw materials."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-08T18:52:01.488Z",
-            "tier": "quick",
-            "primary": "impact_chain",
+            "at": "2026-12-09T06:02:41.728Z",
+            "tier": "standard",
+            "primary": "policy_tracker",
             "complement": null,
             "features": [
+              "policy_stage",
               "pending_outcome"
             ],
             "exposure": {
-              "level": "low",
-              "reason": "The measures target China, not India, so any effect would be indirect, through diverted Chinese exports or changed EU trade rules. The reports describe no direct mechanism reaching Indian households or industries."
+              "level": "medium",
+              "reason": "The measure reaches India indirectly, through competition with Chinese goods in the European market and through possible redirection of Chinese exports. It does not directly target Indian goods or households."
             },
             "horizon": {
               "value": "months",
-              "reason": "The proposal has to pass through the EU's approval process before it can be used, so any change in trade flows affecting India would come well after the announcement."
+              "reason": "The package is only a proposal, and it must pass through the EU's legislative process before any tariffs or bans can apply."
             },
             "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, the South China Morning Post, and the detailed contents of the proposal and any Chinese response are not yet confirmed."
+              "level": "medium",
+              "reason": "Two outlets, the South China Morning Post and Al Jazeera, agree on the plan, but the detailed content of the proposal has not yet been published."
             },
-            "outlets": 1,
+            "outlets": 2,
             "affected": [
               {
-                "group": "Manufacturing workers",
-                "direction": "unclear",
-                "what": "competition from diverted Chinese goods",
-                "effect": "If Chinese exporters redirect goods away from the EU, Indian factories making similar products could face more import competition at home.",
+                "group": "Large exporters",
+                "direction": "mixed",
+                "what": "competitiveness in EU market",
+                "effect": "Indian exporters may gain ground in Europe if Chinese rivals face tariffs, but they could also face tougher competition from diverted Chinese goods in other markets.",
                 "basis": "inferred"
               },
               {
-                "group": "Large exporters",
+                "group": "Manufacturing workers",
                 "direction": "unclear",
-                "what": "access to the EU market",
-                "effect": "Indian exporters selling to Europe could gain room if Chinese goods face tariffs, or face stricter checks, depending on how the new tools are designed.",
+                "what": "import competition at home",
+                "effect": "Chinese goods redirected away from Europe could enter India more cheaply, which may squeeze domestic producers and the factory jobs that depend on them.",
+                "basis": "inferred"
+              },
+              {
+                "group": "MSME exporters",
+                "direction": "unclear",
+                "what": "EU supply-chain sourcing",
+                "effect": "Smaller Indian suppliers could find new European buyers seeking to reduce reliance on China, depending on what the final supply-chain rules require.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "The European Commission publishing its proposed overhaul of EU economic defences against Chinese goods",
-                "why": "The text will show which tools are proposed and whether they are aimed only at China or could affect other exporters, including India.",
+                "what": "The European Commission publishes its proposed package of economic defence measures",
+                "why": "The text will show which tools, tariffs and supply-chain rules are planned, and whether they could affect non-Chinese suppliers.",
                 "when": "2026-12-09",
                 "where": "European Commission"
               },
               {
-                "what": "Any retaliation or official response from Beijing to the EU proposal",
-                "why": "A Chinese response would show whether the dispute is escalating, which affects how far trade is diverted to other markets.",
+                "what": "China's official response to the EU proposals",
+                "why": "A Chinese retaliation threat would signal a wider trade conflict that could disrupt supply chains used by Indian firms.",
                 "when": "",
                 "where": ""
               }
             ],
             "context": [
-              "EU trade proposals normally have to be negotiated and approved by member states and the European Parliament before they become law, so a Commission announcement is a first step rather than a final rule.",
-              "The EU is one of India's largest trading partners, so changes in EU trade rules can affect Indian exporters even when the measures are aimed at another country."
+              "The European Union is one of India's largest trading partners and a major market for Indian textiles, engineering goods, chemicals and pharmaceuticals.",
+              "A Commission proposal is not yet law. EU trade measures generally need the backing of member governments, and often the European Parliament, before they take effect, which can take many months.",
+              "Indian manufacturing relies heavily on Chinese inputs, including electronic components and pharmaceutical ingredients, so trade friction involving China can affect Indian supply chains indirectly."
             ],
             "terms": [
               {
-                "term": "economic defences",
-                "meaning": "The set of tools, such as tariffs and countermeasures, that a trading bloc uses to protect its industries and to respond to economic pressure from other countries."
+                "term": "kill switch",
+                "meaning": "An informal name for proposed EU powers that would let Brussels quickly ban or restrict imports if a trade war with China breaks out."
               }
             ],
             "frameworks": {
-              "impact_chain": {
-                "chain": [
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Overhaul of EU economic defences",
+                  "issuer": "European Commission",
+                  "jurisdiction": "European Union"
+                },
+                "stages": [
                   {
-                    "step": "EU proposes tougher trade tools",
-                    "detail": "The European Commission will propose an overhaul of EU economic defences that would make it easier to impose tariffs on Chinese goods and to respond to economic retaliation by Beijing.",
-                    "basis": "reported"
+                    "stage": "draft",
+                    "date": "9 Dec 2026",
+                    "status": "current"
                   },
                   {
-                    "step": "EU-China trade tensions rise",
-                    "detail": "Fears about trade with China are mounting in the EU, and the new tools are designed to answer any retaliation from Beijing, so the dispute could deepen.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Chinese goods may seek other markets",
-                    "detail": "Chinese exporters facing EU tariffs may redirect goods to other markets, including India, which could increase competition for Indian manufacturers while also changing Indian exporters' position in Europe.",
-                    "basis": "inferred"
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
                   }
                 ],
-                "breaks_if": "The EU proposal is diluted or not adopted, or Chinese exporters absorb the tariffs and keep selling to Europe rather than redirecting goods to markets such as India."
+                "obligations": [],
+                "applies_to_india": "partly",
+                "india_note": "The measures target China, but Indian firms selling to Europe could gain or lose depending on how tariffs and supply-chain rules are designed. India could also face diverted Chinese exports."
               }
             }
           },
@@ -55406,10 +55571,198 @@
               "summary": "The European Commission will launch a sweeping overhaul of EU economic defences on Wednesday, proposing a muscular new arsenal that would make it easier to impose tariffs on Chinese goods and respond to economic retaliation by Beijing.",
               "summaryV": 3,
               "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/1d706580-a374-4298-bb6d-2a531c0cc6a6_74dc99d1.jpg?itok=7bKOinNo&v=1796753770"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "EU set to unveil ‘kill switch’ in case of trade war with China",
+              "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+              "date": "2026-12-09T04:45:03.000Z",
+              "kind": "hard",
+              "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+              "summaryV": 3
             }
           ],
           "finChecked": true,
           "thread": "t44j8ta"
+        },
+        {
+          "id": "s1g1nm5e",
+          "headline": "Competition between Singapore and Hong Kong drives progress, trade veteran says",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377336/competition-between-singapore-and-hong-kong-drives-progress-trade-veteran-says",
+          "source": "scmp",
+          "date": "2026-12-09T00:00:14.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/bc13930f-f04e-40db-afe7-f01752a72e09_24fa6634.jpg?itok=mNv9afhD&v=1796739915",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Singapore"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Competition between Singapore and Hong Kong drives progress, trade veteran says",
+              "url": "https://www.scmp.com/week-asia/economics/article/3377336/competition-between-singapore-and-hong-kong-drives-progress-trade-veteran-says",
+              "date": "2026-12-09T00:00:14.000Z",
+              "kind": "feature",
+              "summary": "Singapore and the wider region should expect the US tariff regime and Washington’s protectionist policies to outlast the Donald Trump administration, a veteran trade observer has warned.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/bc13930f-f04e-40db-afe7-f01752a72e09_24fa6634.jpg?itok=mNv9afhD&v=1796739915"
+            }
+          ],
+          "finChecked": true,
+          "thread": "topaoh5"
+        },
+        {
+          "id": "supr3pz",
+          "headline": "India to release bulk whisky held in trade tariff row",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
+          "source": "bbc",
+          "date": "2026-12-08T11:13:22.000Z",
+          "relevance": "medium",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+          "why": "India has agreed to release bulk Scotch whisky seized at customs but is refusing to cut its tariff on it, in a row that threatens the flagship India–UK trade deal. John Healey is visiting India to try to resolve the dispute.",
+          "implications": [
+            "Releasing the seized consignments allows Indian importers and bottlers to use whisky that had been held at customs. The higher tax on bulk imports nevertheless remains in place.",
+            "The dispute turns on whether whisky shipped in bulk should be taxed more heavily than bottled whisky. This choice affects whether bottling and blending happen in India or in Scotland.",
+            "If the row derails the wider trade deal, Indian exporters hoping for better access to the UK market could see the expected gains delayed."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T06:02:41.729Z",
+            "tier": "standard",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The dispute directly affects one industry, imported whisky and domestic bottling. It also tests a major bilateral trade relationship, but it does not touch household essentials."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The released stock can move to market within weeks, while the tariff question depends on the outcome of the current diplomatic talks."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Two outlets agree that India will release the seized whisky without cutting tariffs. Neither cites an on-record official statement, and the outcome of the talks is unknown."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "mixed",
+                "what": "release of seized whisky",
+                "effect": "Importers regain whisky held at customs, but they still face a higher tax on bulk imports than on bottled whisky.",
+                "basis": "reported"
+              },
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "UK trade deal prospects",
+                "effect": "Indian exporters counting on the India–UK trade deal could see its benefits delayed if the whisky dispute derails the agreement.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "customs revenue on whisky",
+                "effect": "Keeping the higher bulk tariff may sustain customs revenue on whisky imports, but any settlement in the talks could change it.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The outcome of John Healey's talks in India on the whisky dispute",
+                "why": "An agreement would show whether the dispute can be settled without endangering the wider trade deal.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Any change to India's tariff on bulk whisky imports",
+                "why": "A change would settle whether bulk and bottled whisky are taxed alike under the trade deal.",
+                "when": "",
+                "where": "Central Board of Indirect Taxes and Customs"
+              }
+            ],
+            "context": [
+              "Indian companies commonly import bulk Scotch whisky to blend with domestically made spirits and bottle locally. Bulk imports are therefore an input for India's own alcohol industry, not only a finished consumer product.",
+              "In India, alcohol is also heavily taxed by state governments through excise duties. National customs tariffs are therefore only one part of the final retail price."
+            ],
+            "terms": [
+              {
+                "term": "bulk whisky",
+                "meaning": "Whisky shipped in large containers rather than bottles, usually for blending or bottling in the destination country."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Bulk Scotch whisky",
+                "actors": [
+                  {
+                    "country": "United Kingdom",
+                    "role": "exporter",
+                    "is_india": false
+                  },
+                  {
+                    "country": "India",
+                    "role": "importer",
+                    "is_india": true
+                  }
+                ],
+                "change": {
+                  "type": "tariff",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "competing_buyer",
+                  "note": "India is the importing market for bulk Scotch, which local firms may blend or bottle domestically. Keeping a higher bulk tariff could raise costs for Indian bottlers, while releasing seized stock eases immediate supply."
+                },
+                "volumes": []
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2
+          },
+          "reports": [
+            {
+              "source": "bbc",
+              "headline": "India to release bulk whisky held in trade tariff row",
+              "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
+              "date": "2026-12-08T11:13:22.000Z",
+              "kind": "hard",
+              "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
+            },
+            {
+              "source": "guardian",
+              "headline": "John Healey on mission to resolve scotch whisky tariff row on visit to India",
+              "url": "https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india",
+              "date": "2026-12-08T19:54:20.000Z",
+              "kind": "hard",
+              "summary": "Dispute threatens to derail flagship trade deal between both nations, with Delhi refusing to lower tariffs on spirit",
+              "summaryV": 3,
+              "lede": "John Healey is heading to India amid a furious row over how scotch whisky is treated in the flagship trade deal between the two countries, with Delhi agreeing to release seized alcohol held at customs but not reducing tariffs.",
+              "image": "https://i.guim.co.uk/img/media/4fb2518097f5b7b947f7a2db12aaafb93981c403/167_0_1667_1334/master/1667.jpg?width=700&quality=85&auto=format&fit=max&s=2c0d52b91f007eaf07d27c5e5b2f98d7"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1wdv6qv"
         },
         {
           "id": "s1ovvs80",
@@ -55726,118 +56079,6 @@
           "finChecked": true,
           "placeTried": true,
           "thread": "tj04u39"
-        },
-        {
-          "id": "supr3pz",
-          "headline": "India to release bulk whisky held in trade tariff row",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
-          "source": "bbc",
-          "date": "2026-12-08T11:13:22.000Z",
-          "relevance": "medium",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
-          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
-          "why": "India has said it will release bulk whisky imports that were held up in a dispute over whether bulk whisky should be taxed at a higher rate than bottled whisky. The decision mainly affects importers and the bottling trade.",
-          "implications": [
-            "Importers whose consignments were held could be able to clear them once the release takes effect, easing the stock and cash-flow pressure that a prolonged hold normally creates.",
-            "How the tax gap between bulk and bottled whisky is finally settled could shape whether importing in bulk and bottling in India remains worthwhile for the trade."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-08T13:31:34.488Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [],
-            "exposure": {
-              "level": "medium",
-              "reason": "The effect reaches one industry, alcoholic drinks importers and bottlers, through customs clearance and the duty rate on bulk whisky. It is not a household essential, so the exposure is not high."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The date of release has not been reported, and clearing held consignments through customs and then bottling them would take some time."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single BBC News report with no named official source, and the terms of the release and the final duty treatment are unconfirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "up",
-                "what": "clearance of held whisky",
-                "effect": "Importers with bulk whisky held at the border could get it released, ending the delay that has kept the stock from reaching the market.",
-                "basis": "reported"
-              },
-              {
-                "group": "Government finances",
-                "direction": "unclear",
-                "what": "duty revenue on whisky",
-                "effect": "The tax rate applied to bulk compared with bottled whisky determines how much customs revenue the government collects on these imports, and the outcome has not been reported.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "An official notification confirming the release and stating which duty rate applies to bulk whisky",
-                "why": "It would show whether the dispute over bulk and bottled whisky tax rates has been resolved or only paused.",
-                "when": "",
-                "where": "Central Board of Indirect Taxes and Customs notifications"
-              }
-            ],
-            "context": [
-              "Bulk spirits are shipped in large containers and bottled after arrival, which is usually cheaper than shipping finished bottles. The import duty applied to each form therefore strongly influences which route importers choose."
-            ],
-            "terms": [
-              {
-                "term": "bulk whisky",
-                "meaning": "Whisky imported in large containers rather than in individual bottles, to be bottled after it reaches the importing country."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Dispute holds bulk whisky",
-                    "detail": "A row over whether bulk whisky imports should be taxed at a higher rate than bottled whisky left bulk consignments held up in India.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "India agrees to release stock",
-                    "detail": "India has said it will release the bulk whisky that was held. This removes the immediate obstacle for the importers whose goods were stuck.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Importers may resume supplies",
-                    "detail": "Once the stock is cleared, importers and bottlers could resume bottling and sales, although the duty rate to be paid has not been reported.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The release is delayed or made conditional on a higher duty rate that importers do not accept, in which case the held stock would stay unavailable."
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.6,
-            "lon": 77.2
-          },
-          "reports": [
-            {
-              "source": "bbc",
-              "headline": "India to release bulk whisky held in trade tariff row",
-              "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
-              "date": "2026-12-08T11:13:22.000Z",
-              "kind": "hard",
-              "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1wdv6qv"
         },
         {
           "id": "smb73cb",
@@ -78494,6 +78735,148 @@
       "name": "Finance",
       "items": [
         {
+          "id": "s1dnzf5r",
+          "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+          "source": "cnbc",
+          "date": "2026-12-09T03:01:08.000Z",
+          "relevance": "medium",
+          "why": "President Trump, through aide Natalie Harp, emailed Federal Reserve governors demanding interest-rate cuts. Pressure on the US central bank matters for India because US interest rates influence the rupee and foreign investment flows.",
+          "implications": [
+            "Direct presidential contact with Fed governors could raise doubts among investors about the central bank's independence, which can unsettle US bond and currency markets.",
+            "If markets come to expect lower US interest rates, the dollar could weaken, which may ease pressure on the rupee and encourage foreign investment into Indian assets.",
+            "The Reserve Bank of India (RBI) could gain or lose room to adjust its own rates depending on how the Fed responds and how the rupee moves."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T06:02:41.728Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The story reaches India only indirectly, through possible shifts in US interest rates, the dollar and investment flows. No change in US policy has yet occurred."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect depends on whether the Fed actually changes rates at future meetings and how markets react over time."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "CNBC and the New York Times both report the contact, though the Times relies on people familiar with the matter. Responses from the Fed have not been reported."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "unclear",
+                "what": "foreign investment flows",
+                "effect": "Expectations of lower US rates could draw foreign money into Indian markets, while doubts about Fed independence could cause volatility that affects Indian share prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "rupee-dollar exchange rate",
+                "effect": "Movements in the dollar triggered by changing US rate expectations could alter the rupee cost of imports for Indian businesses.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Students abroad",
+                "direction": "unclear",
+                "what": "cost of dollar fees",
+                "effect": "A change in the rupee's value against the dollar could raise or lower the rupee cost of tuition and living expenses for Indian students in the United States.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Federal Reserve's next interest-rate decision",
+                "why": "It will show whether the Fed moves towards the cuts the president is demanding or holds its position.",
+                "when": "",
+                "where": "Federal Reserve"
+              },
+              {
+                "what": "Public statements by Fed governors responding to the president's email",
+                "why": "Their response would indicate whether the Fed is resisting political pressure or accommodating it.",
+                "when": "",
+                "where": "Federal Reserve"
+              }
+            ],
+            "context": [
+              "The Federal Reserve sets US interest rates and is designed to operate independently of the White House, so open political pressure on it is unusual.",
+              "Changes in US interest rates shift global investment flows, affecting the rupee, Indian share and bond markets, and the cost of dollar borrowing for Indian firms.",
+              "The RBI watches the Fed closely, because a wide gap between Indian and US rates can influence capital flows and the rupee's value."
+            ],
+            "terms": [
+              {
+                "term": "Federal Reserve’s Board of Governors",
+                "meaning": "The seven-member body that leads the US central bank and votes on American interest-rate policy."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Presidential email reaches Fed governors",
+                    "detail": "Trump aide Natalie Harp emailed members of the Federal Reserve's Board of Governors on Saturday evening, conveying the president's demand for interest-rate cuts.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Pressure on Fed escalates",
+                    "detail": "The email shows the president escalating efforts to influence the central bank, which puts its independence in rate-setting under closer public scrutiny.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Markets reassess US rates and dollar",
+                    "detail": "Investors could raise expectations of US rate cuts or worry about Fed independence, either of which may move the dollar and US bond yields.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Rupee and Indian markets respond",
+                    "detail": "Shifts in the dollar and US yields could change foreign investment into India, which may move the rupee, Indian share prices and the RBI's room to act.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if the Fed keeps its rate path unchanged and markets treat the email as having no influence on US policy."
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+              "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+              "date": "2026-12-09T03:01:08.000Z",
+              "kind": "hard",
+              "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108566148-1796717024483-gettyimages-2307616792-AFP_D9JG4PW.jpeg?v=1796782495&w=1920&h=1080"
+            },
+            {
+              "source": "nyt",
+              "headline": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+              "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+              "date": "2026-12-09T03:57:22.000Z",
+              "kind": "hard",
+              "summary": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg"
+            }
+          ],
+          "image": "https://image.cnbcfm.com/api/v1/image/108566148-1796717024483-gettyimages-2307616792-AFP_D9JG4PW.jpeg?v=1796782495&w=1920&h=1080",
+          "thread": "tpnacn3"
+        },
+        {
           "id": "s1cisirf",
           "headline": "Federal Reserve set to raise rates despite Trump's pressure for cuts",
           "url": "https://en.mercopress.com/2026/12/08/federal-reserve-set-to-raise-rates-despite-trump-s-pressure-for-cuts",
@@ -78661,6 +79044,15 @@
               "date": "2026-12-08T16:47:26.000Z",
               "kind": "hard",
               "summary": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+              "summaryV": 3
+            },
+            {
+              "source": "cnbc",
+              "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+              "date": "2026-12-09T03:15:59.000Z",
+              "kind": "hard",
+              "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
               "summaryV": 3
             }
           ],
@@ -92584,6 +92976,170 @@
       "name": "Technology",
       "items": [
         {
+          "id": "s1w7dt3r",
+          "headline": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+          "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+          "source": "scmp",
+          "date": "2026-12-09T05:12:35.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/e962fc4f-9244-4697-9046-3aa2168eee73_16334a92.jpg?itok=rj5OgYUY&v=1796792500",
+          "why": "The US Congress is set to weigh a 2027 defence bill that would block Nvidia's top AI processors from reaching China and press allies to stop maintaining chip-making tools in Chinese factories. India is affected indirectly, through global technology supply chains.",
+          "implications": [
+            "If allied governments agree to restrict maintenance of chipmaking equipment, Chinese factories could find it harder to keep production lines running, which may tighten supply of some chips used in electronics sold worldwide.",
+            "Tighter controls could push Chinese firms to build their own chips and tools, and may leave other countries, including India, facing more fragmented technology markets and stricter compliance expectations from US suppliers."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T05:59:09.722Z",
+            "tier": "quick",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow",
+              "policy_stage",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect would reach India mainly through the technology and electronics industry, via chip supply chains and AI hardware availability, rather than through a household essential or a major direct trade flow."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The measure is a bill that Congress has yet to pass, and any effect on chip supply would follow only after it becomes law and allies respond."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, the South China Morning Post, with no named official source, and the bill's final content and passage are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "IT & services workers",
+                "direction": "unclear",
+                "what": "AI hardware access",
+                "effect": "Stricter global controls on AI chips could change the cost and availability of computing hardware that Indian technology firms rely on, although the reports do not describe any direct link.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "electronics supply chains",
+                "effect": "If Chinese chip production is constrained, Indian electronics manufacturers that source components from Chinese supply chains could face supply or price changes, though this is not stated in the reports.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Congress voting on the 2027 defence bill and whether the AI chip export provisions stay in the final text",
+                "why": "It would show whether the proposed restrictions become law or are weakened during negotiation.",
+                "when": "",
+                "where": "US Congress (congress.gov)"
+              },
+              {
+                "what": "Statements from allied governments on whether they will stop maintenance of chipmaking tools for Chinese foundries",
+                "why": "Allied agreement would determine how far the restrictions could affect Chinese chip production and global supply.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The US restricts sales of advanced chips and chipmaking equipment to China on national security grounds, and companies and governments often find ways around such rules, which is why lawmakers keep revisiting them.",
+              "India imports most of its electronics and chips and is trying to build a domestic semiconductor industry, so it depends on a global supply chain shaped by US policy."
+            ],
+            "terms": [
+              {
+                "term": "foundries",
+                "meaning": "Foundries are factories that manufacture semiconductor chips designed by other companies, using highly specialised and costly equipment that needs regular servicing."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Top-tier Nvidia AI processors and maintenance services for chipmaking tools",
+                "actors": [
+                  {
+                    "country": "United States",
+                    "role": "exporter",
+                    "is_india": false
+                  },
+                  {
+                    "country": "China",
+                    "role": "importer",
+                    "is_india": false
+                  },
+                  {
+                    "country": "US allies (not named in the report)",
+                    "role": "third_party",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "ban",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "not_involved",
+                  "note": "India is not a party to the proposed restrictions on China. Indian technology and electronics firms could still be affected indirectly if the curbs alter global chip supply, pricing or compliance requirements."
+                },
+                "volumes": []
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+              "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+              "date": "2026-12-09T05:12:35.000Z",
+              "kind": "hard",
+              "summary": "Washington is moving to slam shut the remaining loopholes in its chip export regime under a sweeping defence bill that seeks to block top-tier Nvidia AI processors from entering China and presses allies to cut off chip tool maintenance for Chinese foundries.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/e962fc4f-9244-4697-9046-3aa2168eee73_16334a92.jpg?itok=rj5OgYUY&v=1796792500"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-09T05:59:38.716Z",
+            "series": []
+          },
+          "thread": "t1eqvcqr"
+        },
+        {
+          "id": "sjlberk",
+          "headline": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+          "source": "cnbc",
+          "date": "2026-12-09T02:19:47.000Z",
+          "relevance": "medium",
+          "why": "",
+          "implications": [],
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+              "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+              "date": "2026-12-09T02:19:47.000Z",
+              "kind": "feature",
+              "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108564924-1796423639637-108564924-1796413952895-108564924-1796413037347-gettyimages-2308180081-vcg111686792037.jpg?v=1796697640&w=1920&h=1080"
+            }
+          ],
+          "placeTried": true,
+          "image": "https://image.cnbcfm.com/api/v1/image/108564924-1796423639637-108564924-1796413952895-108564924-1796413037347-gettyimages-2308180081-vcg111686792037.jpg?v=1796697640&w=1920&h=1080",
+          "thread": "tj04u39"
+        },
+        {
           "id": "s910l4f",
           "headline": "US Justice Department indicts CEO over alleged Nvidia chip smuggling",
           "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716",
@@ -92591,107 +93147,113 @@
           "date": "2026-12-08T16:40:38.000Z",
           "relevance": "medium",
           "image": "https://live-production.wcms.abc-cdn.net.au/2d22ecce11fc1fdb6ce2477f335f7120?impolicy=wcms_crop_resize&cropH=2812&cropW=5000&xPos=0&yPos=400&width=862&height=485",
-          "why": "The US Justice Department has charged three people, including a Chinese executive working for Singaporean firm Megaspeed, with diverting Nvidia AI chip servers to China. Tougher policing of chip export controls could bring more scrutiny to AI hardware buyers across Asia, including India.",
+          "why": "The US Justice Department has charged three people with conspiring to divert servers containing Nvidia chips to China through a Singapore firm. This may tighten scrutiny of Asian buyers and intermediaries, including Indian importers of advanced chips.",
           "implications": [
-            "The case, brought in the Southern District of New York, is the first known prosecution over diverting Nvidia graphics processors to China, so it sets a precedent for how Washington pursues intermediaries.",
-            "Because the alleged route ran through a Singaporean firm, US authorities may look harder at resellers and data-centre buyers in third countries, and that could include Indian companies importing AI servers.",
-            "Indian firms building AI computing capacity could face more paperwork, end-use checks or slower deliveries if chip suppliers tighten their own compliance in response to the prosecution.",
-            "The charges come amid a wider scandal surrounding Nvidia, which may keep American export policy on AI chips under close political attention in Washington."
+            "The case is the first known prosecution over diverting Nvidia graphics processors to China. It shows that US authorities are now criminally pursuing intermediaries in third countries, not only direct sellers to China.",
+            "Because the alleged route ran through a Singaporean firm, US exporters may apply stricter end-use checks to customers elsewhere in Asia. That could include Indian data-centre operators and technology importers.",
+            "Indian companies that buy high-end servers could face more paperwork and longer delivery times if Nvidia and its distributors tighten customer verification after the charges.",
+            "The charges follow revelations that Nvidia's chief executive had an affair with a suspected Chinese intelligence asset. This could keep political pressure in Washington focused on chip export controls for some time."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-08T18:54:59.751Z",
+            "at": "2026-12-09T06:02:41.729Z",
             "tier": "deep",
             "primary": "impact_chain",
             "complement": "winners_losers",
             "features": [],
             "exposure": {
               "level": "low",
-              "reason": "The channel is indirect. Tougher US enforcement against chip diversion could add compliance checks for Indian importers of AI hardware, but the case itself does not involve India."
+              "reason": "India is not named in the case. Any effect would come indirectly, through stricter US checks on chip buyers and intermediaries outside China, which Indian importers of advanced servers rely on."
             },
             "horizon": {
               "value": "months",
-              "reason": "Any effect on Indian buyers would come through gradual changes in supplier compliance or US rules, not through the court case itself."
+              "reason": "Criminal cases and any resulting changes to export-licensing or verification practice usually take months to develop."
             },
             "confidence": {
               "level": "high",
-              "reason": "Seven outlets, including the BBC and The New York Times, report the Justice Department's unsealed indictment, although the charges remain allegations yet to be tested in court."
+              "reason": "The charges rest on an on-record Justice Department announcement reported by at least seven outlets. Outlets differ on whether one or three people are charged, and the allegations remain unproven."
             },
-            "outlets": 7,
+            "outlets": 9,
             "affected": [
               {
                 "group": "Importers & traders",
                 "direction": "unclear",
-                "what": "AI server import checks",
-                "effect": "Indian companies importing AI servers could face closer end-use checks from suppliers wary of US enforcement against diversion through third countries.",
+                "what": "chip import compliance checks",
+                "effect": "Indian importers of high-end servers could face stricter end-use verification if US suppliers respond to the prosecution by scrutinising Asian intermediaries more closely.",
                 "basis": "inferred"
               },
               {
                 "group": "IT & services workers",
                 "direction": "unclear",
-                "what": "access to AI computing",
-                "effect": "Indian technology firms relying on imported AI hardware could see slower or costlier access if compliance requirements on chip sales tighten.",
+                "what": "AI computing access",
+                "effect": "Indian technology firms building artificial intelligence services could see slower or costlier access to advanced chips if US enforcement tightens supply to third countries.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Further court filings against the three defendants in the Southern District of New York",
-                "why": "New filings could show which countries and intermediaries were used in the alleged diversion scheme.",
+                "what": "Court proceedings against the accused in the Southern District of New York",
+                "why": "Further filings could show how widely the alleged diversion network operated and which countries it used.",
                 "when": "",
                 "where": "US Department of Justice"
               },
               {
-                "what": "Any new US rules on AI chip sales to buyers in third countries",
-                "why": "New rules would show whether enforcement is widening from individual prosecutions to stricter conditions for buyers such as Indian firms.",
+                "what": "Any new US rules on verifying buyers of advanced AI chips in third countries",
+                "why": "New rules would show whether Indian buyers face added compliance requirements when importing advanced chips.",
                 "when": "",
-                "where": "US Bureau of Industry and Security"
+                "where": "US Department of Commerce"
+              },
+              {
+                "what": "Further charges linked to Megaspeed or the wider Nvidia investigation",
+                "why": "More cases would signal a broader enforcement push that could reach distributors across Asia.",
+                "when": "",
+                "where": "US Department of Justice"
               }
             ],
             "context": [
-              "The United States restricts sales of its most advanced AI chips to China through export controls, and routing chips through companies in third countries is a known way of trying to get around those rules.",
-              "India depends on imported advanced chips, largely designed by US companies, for its data centres and for its government-backed effort to build national AI computing capacity.",
-              "US export rules can require foreign buyers to state where and how advanced chips will be used, so tighter enforcement often appears as extra compliance checks for importers."
+              "The United States restricts sales of its most advanced artificial intelligence chips to China through export controls. Firms that try to evade them often route goods through companies in third countries.",
+              "India has no domestic production of leading-edge artificial intelligence chips. Its government programmes and private data centres therefore rely on imported processors, largely from US designers such as Nvidia.",
+              "Washington views its lead over China in artificial intelligence as narrow. That view has made controls on chip access a central part of US technology and security policy."
             ],
             "terms": [
               {
                 "term": "export controls",
-                "meaning": "Government rules that restrict or require licences for selling certain sensitive goods, such as advanced chips, to particular countries or buyers."
+                "meaning": "Government rules that restrict or require licences for selling sensitive goods or technology to particular countries or buyers."
               },
               {
                 "term": "GPUs",
-                "meaning": "Graphics processing units, the specialised chips used to train and run artificial intelligence systems in data centres."
+                "meaning": "Graphics processing units, specialised chips used to train and run artificial intelligence systems in data centres."
               },
               {
-                "term": "indictment",
-                "meaning": "A formal criminal charge filed by prosecutors, setting out allegations that must still be proved in court."
+                "term": "Southern District of New York",
+                "meaning": "A US federal court district whose prosecutors handle many major financial and national-security criminal cases."
               }
             ],
             "frameworks": {
               "impact_chain": {
                 "chain": [
                   {
-                    "step": "Justice Department charges three people",
-                    "detail": "The US Justice Department unsealed an indictment accusing three people, including a Chinese executive working for Megaspeed, of conspiring to divert servers with Nvidia AI chips to China.",
+                    "step": "US charges alleged chip diverters",
+                    "detail": "The US Justice Department charged three people with conspiring to divert servers featuring Nvidia technology to China, in what is the first known prosecution of its kind.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Third-country routes come under focus",
-                    "detail": "Prosecutors allege the scheme sought to get around US export controls, and Megaspeed is a Singaporean firm, which puts intermediaries outside China at the centre of enforcement.",
+                    "step": "Third-country route exposed",
+                    "detail": "The alleged scheme ran through Megaspeed, a Singaporean data firm. This shows how chips can move to China through companies based elsewhere in Asia.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Suppliers may tighten Asian sales checks",
-                    "detail": "Chip makers and resellers could respond by demanding more proof of end use from buyers across Asia, to avoid being linked to diversion cases.",
+                    "step": "Scrutiny of intermediaries may tighten",
+                    "detail": "US authorities and chip suppliers may respond by checking buyers outside China more strictly. They could demand more proof of where servers end up.",
                     "basis": "inferred"
                   },
                   {
-                    "step": "Indian AI buyers may face friction",
-                    "detail": "Indian companies and data-centre operators importing AI servers could face extra paperwork or delays as a result of those tighter checks.",
+                    "step": "Indian buyers could face more checks",
+                    "detail": "Indian data-centre operators and technology importers that buy advanced servers could face extra paperwork or delays as a result.",
                     "basis": "inferred"
                   }
                 ],
-                "breaks_if": "The effect would not reach India if enforcement stays focused on individual smugglers and suppliers do not change how they vet legitimate buyers in other countries."
+                "breaks_if": "If the US treats the case as isolated and does not change licensing or verification practice for third countries, Indian buyers of advanced chips would see no change."
               },
               "winners_losers": {
                 "groups": [
@@ -92699,18 +93261,32 @@
                     "group": "Importers & traders",
                     "direction": "lose",
                     "directness": "indirect",
-                    "mechanism": "Prosecutors allege a third-country firm was used to divert chips to China. Suppliers may therefore apply stricter checks to all buyers in the region, which could raise compliance costs for Indian importers."
+                    "mechanism": "The prosecution targets diversion through a firm in Asia. Indian importers of advanced servers could therefore face tighter end-use checks from suppliers wary of similar schemes."
                   },
                   {
                     "group": "IT & services workers",
                     "direction": "unclear",
                     "directness": "indirect",
-                    "mechanism": "Indian technology firms depend on imported AI hardware. If tighter export-control enforcement slows deliveries, their AI projects could be delayed, but the scale of any effect is not known."
+                    "mechanism": "Indian firms developing artificial intelligence services depend on imported Nvidia-based servers. Stricter enforcement could slow their access, although any effect would depend on future US policy."
                   }
                 ],
-                "not_affected": "Indian consumers buying phones or laptops are not affected, because the case concerns high-end AI servers covered by US export controls, not everyday electronics."
+                "not_affected": "Ordinary Indian buyers of phones and laptops are not affected, because the case concerns high-end servers with advanced AI chips, not consumer devices."
               }
-            }
+            },
+            "reading": [
+              {
+                "headline": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+                "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+                "source": "nyt",
+                "date": "2026-12-03T14:53:40.000Z"
+              },
+              {
+                "headline": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+                "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+                "source": "cnbc",
+                "date": "2026-11-29T23:03:44.000Z"
+              }
+            ]
           },
           "place": {
             "name": "Washington",
@@ -92791,9 +93367,42 @@
               "kind": "hard",
               "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
               "summaryV": 3
+            },
+            {
+              "source": "france24",
+              "headline": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+              "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+              "date": "2026-12-08T21:59:17.000Z",
+              "kind": "hard",
+              "summary": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporian data firm previously run by Alice Huang, a suspected Chinese spy with whom Nvidia CEO Jensen Huang had an affair.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/4c3f6540-f351-11f1-a5ec-bb901a9e300d/w:1024/p:16x9/EN-NW-IVS-ECO-PHOTOS-OF-THREE-MEN-CHARGED-ROYER-Yuka-transfer.png"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+              "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china",
+              "date": "2026-12-08T22:18:21.000Z",
+              "kind": "feature",
+              "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
+              "summaryV": 3
+            },
+            {
+              "source": "cbs",
+              "headline": "Executive charged with diverting Nvidia tech to China",
+              "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+              "date": "2026-12-09T02:07:56.000Z",
+              "kind": "hard",
+              "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+              "summaryV": 3
             }
           ],
-          "thread": "tjdsk7n"
+          "thread": "tjdsk7n",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-09T06:00:05.668Z",
+            "series": []
+          }
         },
         {
           "id": "ssk99f7",
@@ -115601,37 +116210,6 @@
           ],
           "thread": "thfkij7",
           "priority": 25
-        },
-        {
-          "id": "s1juxil",
-          "headline": "The world needs Ukraine’s grain. Its farmers are running out of reasons to plant",
-          "url": "https://www.cnbc.com/2026/10/10/ukraine-grain-exports-russia-harvest.html",
-          "source": "cnbc",
-          "date": "2026-10-10T05:00:01.000Z",
-          "relevance": "medium",
-          "why": "If Ukrainian farmers cut sowing for 2027 because exports are trapped, global grain supply could tighten and raise world food commodity prices that India trades in.",
-          "implications": [
-            "Global grain prices could rise quickly if Ukrainian planting falls, as analysts say markets could flip fast.",
-            "India may see higher costs for imported food commodities sourced from the Black Sea region.",
-            "Tighter world supply could increase demand for Indian grain exports, which may affect domestic export policy decisions."
-          ],
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "The world needs Ukraine’s grain. Its farmers are running out of reasons to plant",
-              "url": "https://www.cnbc.com/2026/10/10/ukraine-grain-exports-russia-harvest.html",
-              "date": "2026-10-10T05:00:01.000Z",
-              "summary": "Cash-strapped farmers have no incentive to sow for 2027 with exports remaining trapped, as analysts say commodity markets could \"flip fast.\"",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108381500-1791550795652-gettyimages-2292138896-70979.jpeg?v=1791550866&w=1920&h=1080",
-              "kind": "feature"
-            }
-          ],
-          "image": "https://image.cnbcfm.com/api/v1/image/108381500-1791550795652-gettyimages-2292138896-70979.jpeg?v=1791550866&w=1920&h=1080",
-          "thread": "t4mmwx1",
-          "priority": 25
         }
       ]
     },
@@ -115639,6 +116217,310 @@
       "id": "governance",
       "name": "Policy & Governance",
       "items": [
+        {
+          "id": "stmz5o0",
+          "headline": "Eisenkot’s Israel: a break with Netanyahu, or more of the same?",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377381/eisenkots-israel-break-netanyahu-or-more-same",
+          "source": "scmp",
+          "date": "2026-12-09T04:34:35.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/267c50b7-c1c6-4b50-a945-74e9d61a78c5_a2d8229e.jpg?itok=vSdCp-Fp&v=1796789995",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Jerusalem",
+            "country": "Israel",
+            "lat": 31.8,
+            "lon": 35.2,
+            "involves": [
+              "United States",
+              "Iran"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Eisenkot’s Israel: a break with Netanyahu, or more of the same?",
+              "url": "https://www.scmp.com/week-asia/politics/article/3377381/eisenkots-israel-break-netanyahu-or-more-same",
+              "date": "2026-12-09T04:34:35.000Z",
+              "kind": "feature",
+              "summary": "Israel is on the cusp of getting a new prime minister who is widely expected to defer to the United States on the issue of what to do next about Iran.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/267c50b7-c1c6-4b50-a945-74e9d61a78c5_a2d8229e.jpg?itok=vSdCp-Fp&v=1796789995"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1am6o6d"
+        },
+        {
+          "id": "s1clltb6",
+          "headline": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+          "source": "guardian",
+          "date": "2026-12-09T00:07:34.000Z",
+          "relevance": "medium",
+          "image": "https://i.guim.co.uk/img/media/05db27ca64676952868baacd405b7c5d5715f4db/125_0_1250_1000/master/1250.jpg?width=700&quality=85&auto=format&fit=max&s=0eb9888478ed6661d1772c8255cc1fed",
+          "why": "The US Senate on Tuesday failed to block President Donald Trump from sharing nuclear technology with Saudi Arabia. The Gulf kingdom is a major oil supplier to India and home to many Indian workers, so regional stability matters here.",
+          "implications": [
+            "Saudi Arabia's de facto ruler has said the kingdom would match any Iranian bomb, so the vote could deepen concern about a nuclear arms race among Gulf rivals.",
+            "Any rise in Gulf tension would matter to India, which relies on the region for energy supplies and for the jobs of many of its citizens."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-09T05:57:06.892Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The reports describe a US decision on nuclear technology, with no direct mechanism reaching India. Any effect would be indirect, through Gulf stability, which bears on oil supplies and Indian workers there."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "Nuclear cooperation takes years to build, and any change in regional security would emerge slowly rather than within weeks."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single outlet, The Guardian, reporting a public Senate vote; the terms of any deal with Saudi Arabia are not detailed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "unclear",
+                "what": "regional security for workers",
+                "effect": "If the decision raised tension between Saudi Arabia and Iran, Indian workers and families in the Gulf could face greater security and job uncertainty.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "Gulf energy supply risk",
+                "effect": "Heightened Gulf rivalry could unsettle oil markets, which could eventually feed through to the fuel prices Indian households pay.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether the United States and Saudi Arabia formally conclude a nuclear technology-sharing agreement",
+                "why": "It would show how far the cooperation goes and whether safeguards against weapons use are included.",
+                "when": "",
+                "where": "US Senate"
+              }
+            ],
+            "context": [
+              "Civil nuclear cooperation between the United States and another country is usually set out in a formal agreement that Congress can review, and critics often worry that such technology could be misused.",
+              "India imports most of its crude oil, much of it from Gulf producers, and millions of Indians live and work across the Gulf."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Senate fails to block the deal",
+                    "detail": "The US Senate on Tuesday rejected a motion to stop Donald Trump sharing nuclear technology with Saudi Arabia, which all but clears the way for an agreement.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Saudi stance on an Iranian bomb",
+                    "detail": "Saudi Arabia's de facto ruler, Mohammed bin Salman, has said the kingdom would match any Iranian bomb, which raises concern that the technology could feed a regional arms race.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Gulf tension may reach India",
+                    "detail": "A more tense Gulf could unsettle oil markets and the security of Indian workers there, which are the main ways Gulf events reach India.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Safeguards keep the technology to civilian use and Saudi-Iranian relations stay calm, so that Gulf oil supply and the safety of Indian workers are unaffected."
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Saudi Arabia"
+            ]
+          },
+          "reports": [
+            {
+              "source": "guardian",
+              "headline": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+              "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+              "date": "2026-12-09T00:07:34.000Z",
+              "kind": "hard",
+              "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb",
+              "summaryV": 3,
+              "lede": "The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb.",
+              "image": "https://i.guim.co.uk/img/media/05db27ca64676952868baacd405b7c5d5715f4db/125_0_1250_1000/master/1250.jpg?width=700&quality=85&auto=format&fit=max&s=0eb9888478ed6661d1772c8255cc1fed"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t6cac7a"
+        },
+        {
+          "id": "s1vxb5if",
+          "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+          "source": "aljazeera",
+          "date": "2026-12-08T23:49:34.000Z",
+          "relevance": "medium",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Saudi Arabia"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+              "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal",
+              "date": "2026-12-08T23:49:34.000Z",
+              "kind": "feature",
+              "summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg?resize=1920%2C1440"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg?resize=1920%2C1440",
+          "thread": "t6cac7a"
+        },
+        {
+          "id": "s3lw1sw",
+          "headline": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+          "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+          "source": "france24",
+          "date": "2026-12-08T03:12:40.000Z",
+          "relevance": "medium",
+          "image": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
+          "why": "Ukrainian President Volodymyr Zelensky urged the US to pressure Russia to end the war, while US President Donald Trump threatened to cut aid to Kyiv. The war affects India through energy markets and trade.",
+          "implications": [
+            "A cut in US aid could weaken Ukraine's ability to defend itself, which may prolong the war and keep energy and shipping markets unsettled.",
+            "Continued strikes on oil depots and power infrastructure could affect global oil supply and prices, which matter to India as a large oil importer."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-08T13:27:56.833Z",
+            "tier": "quick",
+            "primary": "escalation",
+            "complement": null,
+            "features": [
+              "armed_conflict",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is oil and trade, because the war and any change in Western policy towards Russia can move global crude prices. This story adds a threat and an appeal, not a new attack."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "An aid threat and a diplomatic appeal take time to change events on the ground, so any effect on oil markets would build slowly."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, France 24, but the statements are on the record from Zelensky and Trump; whether aid will actually be cut is unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "fuel prices",
+                "effect": "Continued strikes on energy facilities could raise global crude prices, which can feed through to petrol and diesel costs in India, though this story reports no such move.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether the US formally reduces or suspends aid to Ukraine",
+                "why": "It would show whether Trump's threat has become policy and could change Ukraine's capacity to fight.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil and has been a significant buyer of Russian crude, so developments in the war and in Western pressure on Russia can affect its energy costs and trade."
+            ],
+            "terms": [],
+            "frameworks": {
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "Zelensky appealed to Washington to press Moscow to end the war, and Trump threatened to cut aid to Kyiv.",
+                "evidence": "The appeal and the aid threat are rhetoric and diplomacy, and no new attack was reported. The war therefore stays at rung 6, set on 18 October after the energy ceasefire broke down.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "Either side announces a general mobilisation or launches a large coordinated offensive that goes beyond strikes on infrastructure."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Strikes on power and oil infrastructure stop while attacks on military targets continue."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "trade"
+                ],
+                "conflict": "wzti51f",
+                "applied": "none",
+                "from": 6
+              }
+            }
+          },
+          "conflict": "wzti51f",
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Ukraine",
+              "Russia"
+            ]
+          },
+          "reports": [
+            {
+              "source": "france24",
+              "headline": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+              "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+              "date": "2026-12-08T03:12:40.000Z",
+              "kind": "hard",
+              "summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg"
+            },
+            {
+              "source": "france24",
+              "headline": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+              "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+              "date": "2026-12-08T20:40:47.000Z",
+              "kind": "hard",
+              "summary": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders. FRANCE 24's Gulliver Cragg reports from Kyiv.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/3ac32c84-f347-11f1-8def-bb901a9e300d/w:1024/p:16x9/EN-20261208-210601-210919-CS.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "tq9ru94"
+        },
         {
           "id": "s19puxyc",
           "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -115829,10 +116711,26 @@
               "summary": "The US Department of Defense has drafted an order to suspend all aid to Ukraine and withdraw troops from Europe and other regions if the federal government shuts down on Friday.",
               "summaryV": 3,
               "image": "https://en.mercopress.com/data/cache/noticias/112366/100x80/zelensky.jpg"
+            },
+            {
+              "source": "guardian",
+              "headline": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+              "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+              "date": "2026-12-08T20:24:44.000Z",
+              "kind": "hard",
+              "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out",
+              "summaryV": 3,
+              "lede": "The Ukrainian president, Volodymyr Zelenskyy , has urged the US not to withdraw its troops from Europe , arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe.",
+              "image": "https://i.guim.co.uk/img/media/aa0799c01bbc1a4db48b445f52600b836fbb63fc/507_0_6192_4955/master/6192.jpg?width=700&quality=85&auto=format&fit=max&s=dde866f080120ceb014738e23634a028"
             }
           ],
           "finChecked": true,
-          "thread": "tptuuhq"
+          "thread": "tptuuhq",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-09T06:00:20.408Z",
+            "series": []
+          }
         },
         {
           "id": "s8y8wr9",
@@ -116381,117 +117279,6 @@
           ],
           "finChecked": true,
           "thread": "t8mqb1r"
-        },
-        {
-          "id": "s3lw1sw",
-          "headline": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-          "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
-          "source": "france24",
-          "date": "2026-12-08T03:12:40.000Z",
-          "relevance": "medium",
-          "image": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
-          "why": "Ukrainian President Volodymyr Zelensky urged the US to pressure Russia to end the war, while US President Donald Trump threatened to cut aid to Kyiv. The war affects India through energy markets and trade.",
-          "implications": [
-            "A cut in US aid could weaken Ukraine's ability to defend itself, which may prolong the war and keep energy and shipping markets unsettled.",
-            "Continued strikes on oil depots and power infrastructure could affect global oil supply and prices, which matter to India as a large oil importer."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-08T13:27:56.833Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is oil and trade, because the war and any change in Western policy towards Russia can move global crude prices. This story adds a threat and an appeal, not a new attack."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "An aid threat and a diplomatic appeal take time to change events on the ground, so any effect on oil markets would build slowly."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on one outlet, France 24, but the statements are on the record from Zelensky and Trump; whether aid will actually be cut is unconfirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel prices",
-                "effect": "Continued strikes on energy facilities could raise global crude prices, which can feed through to petrol and diesel costs in India, though this story reports no such move.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether the US formally reduces or suspends aid to Ukraine",
-                "why": "It would show whether Trump's threat has become policy and could change Ukraine's capacity to fight.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil and has been a significant buyer of Russian crude, so developments in the war and in Western pressure on Russia can affect its energy costs and trade."
-            ],
-            "terms": [],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "Zelensky appealed to Washington to press Moscow to end the war, and Trump threatened to cut aid to Kyiv.",
-                "evidence": "The appeal and the aid threat are rhetoric and diplomacy, and no new attack was reported. The war therefore stays at rung 6, set on 18 October after the energy ceasefire broke down.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "Either side announces a general mobilisation or launches a large coordinated offensive that goes beyond strikes on infrastructure."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "Strikes on power and oil infrastructure stop while attacks on military targets continue."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "trade"
-                ],
-                "conflict": "wzti51f",
-                "applied": "none",
-                "from": 6
-              }
-            }
-          },
-          "conflict": "wzti51f",
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.9,
-            "lon": -77,
-            "involves": [
-              "Ukraine",
-              "Russia"
-            ]
-          },
-          "reports": [
-            {
-              "source": "france24",
-              "headline": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-              "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
-              "date": "2026-12-08T03:12:40.000Z",
-              "kind": "hard",
-              "summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv.",
-              "summaryV": 3,
-              "image": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "tq9ru94"
         },
         {
           "id": "s162wfvw",
@@ -138107,14 +138894,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 121,
-      "kept": 22,
+      "judged": 161,
+      "kept": 24,
       "guarded": 0
     },
     "health": {
-      "day": "2026-12-08",
-      "newStories24h": 29,
-      "keepRate2d": 0.102
+      "day": "2026-12-09",
+      "newStories24h": 32,
+      "keepRate2d": 0.129
     },
     "wars": {
       "linked": 0,
@@ -138123,51 +138910,53 @@
     },
     "places": {
       "labelled": 0,
-      "none": 0,
+      "none": 1,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-08T13:38:03.955Z",
+      "since": "2026-12-08T18:55:38.673Z",
       "counts": {
-        "section": 34,
-        "live_blog": 7
+        "live_blog": 3,
+        "podcast_quiz_gallery": 1,
+        "section": 18
       },
       "examples": {
-        "section": [
-          "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-          "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69",
-          "UK supersizes social media ban for under-16s: will it work? - The Latest",
-          "Germany’s far-right AfD takes power in a state, a first since WWII",
-          "Pakistan’s desert communities face a deepening climate crisis"
-        ],
         "live_blog": [
-          "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – ",
-          "Tories say Palace of Westminster restoration should focus on ‘essential works’ ahead of vote – UK politics live",
-          "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
-          "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live",
-          "Barcelona vs Manchester City LIVE: UEFA Champions League"
+          "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened",
+          "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+          "Far-Right Party to Govern Part of Germany for 1st Time Since 1945"
+        ],
+        "podcast_quiz_gallery": [
+          "Will a UAE diplomat who denied war crimes become the next UN chief? – podcast"
+        ],
+        "section": [
+          "The Guardian view on Gadi Eisenkot: ending Netanyahu’s rule is only a start | Editorial",
+          "Nancy Pelosi bids farewell to the House",
+          "Brazilian crime boss expelled by Bolivia after hospital shootout",
+          "US says Iran’s economic collapse in ‘acceleration phase’",
+          "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 6
+      "checked": 5
     },
-    "analysed": 121,
-    "added": 12,
-    "merged": 10,
-    "rejected": 99,
+    "analysed": 161,
+    "added": 9,
+    "merged": 15,
+    "rejected": 137,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 161
+        "items": 167
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 192
+        "items": 196
       },
       "npr": {
         "feedsOk": 4,
@@ -138177,7 +138966,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 11
+        "items": 13
       },
       "mercopress": {
         "feedsOk": 3,
@@ -138192,7 +138981,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 181
+        "items": 179
       },
       "cnbc": {
         "feedsOk": 3,
@@ -138202,17 +138991,17 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 45
+        "items": 47
       },
       "dw": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 32
+        "items": 33
       },
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 69
+        "items": 73
       },
       "africanews": {
         "feedsOk": 1,
@@ -138226,18 +139015,18 @@
       }
     },
     "shareImages": {
-      "tried": 6,
+      "tried": 5,
       "found": 5,
       "summaries": 0
     },
     "threads": {
-      "assigned": 12,
-      "created": 3,
+      "assigned": 9,
+      "created": 1,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 7,
-      "due": 7
+      "written": 8,
+      "due": 8
     },
     "kinds": {
       "labelled": 0,
@@ -138245,41 +139034,44 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 4,
+      "done": 5,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
       "searched": 4,
       "found": 0,
-      "reused": 2,
-      "none": 2,
+      "reused": 1,
+      "none": 3,
       "failed": 0,
-      "proposed": 16,
-      "droppedPoints": 14,
-      "pagesFetched": 1,
+      "proposed": 0,
+      "droppedPoints": 0,
+      "pagesFetched": 2,
       "samples": [
         {
-          "headline": "Federal Reserve set to raise rates despite Trump's pressure for cuts",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "China a ‘very good partner’ in US campaign to isolate Iran, Bessent says",
-          "result": "no figure found on an official page",
-          "proposed": 14,
+          "headline": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+          "result": "none",
+          "proposed": 0,
           "checked": 0,
-          "pagesFetched": 0
-        },
-        {
-          "headline": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-          "result": "too few checked figures",
-          "proposed": 2,
-          "checked": 2,
           "pagesFetched": 1
         },
         {
-          "headline": "Auditors of India’s Spicejet raise doubts over airline’s survival",
+          "headline": "China's inflation boost is losing steam as economists warn of return to producer",
           "result": "reused saved series"
+        },
+        {
+          "headline": "US Justice Department indicts CEO over alleged Nvidia chip smuggling",
+          "result": "none",
+          "proposed": 0,
+          "checked": 0,
+          "pagesFetched": 1
+        },
+        {
+          "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US governme",
+          "result": "none",
+          "proposed": 0,
+          "checked": 0,
+          "pagesFetched": 0
         }
       ]
     },
@@ -138287,44 +139079,44 @@
       "filter": {
         "model": "claude-haiku-5-5",
         "calls": 18,
-        "inputTokens": 61450,
-        "outputTokens": 22704,
-        "cost": 0.0176
+        "inputTokens": 73571,
+        "outputTokens": 28647,
+        "cost": 0.0216
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 5,
-        "inputTokens": 16154,
-        "outputTokens": 17428,
-        "cost": 0.2067
+        "calls": 4,
+        "inputTokens": 11833,
+        "outputTokens": 11093,
+        "cost": 0.1346
       },
       "stats": {
         "model": "claude-sonnet-5-5",
-        "calls": 2,
-        "inputTokens": 194627,
-        "outputTokens": 1573,
-        "searches": 3,
-        "fetches": 3,
-        "cost": 0.435
+        "calls": 3,
+        "inputTokens": 320238,
+        "outputTokens": 5341,
+        "searches": 8,
+        "fetches": 7,
+        "cost": 0.7739
       },
       "analysis": {
         "model": "claude-opus-5-5",
         "calls": 2,
-        "inputTokens": 9762,
-        "outputTokens": 16359,
-        "cost": 0.3662
+        "inputTokens": 10884,
+        "outputTokens": 14667,
+        "cost": 0.3369
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 8,
-        "inputTokens": 26073,
-        "outputTokens": 5127,
-        "cost": 0.1034
+        "calls": 9,
+        "inputTokens": 19677,
+        "outputTokens": 4343,
+        "cost": 0.083
       }
     },
     "spend": {
-      "thisDesk": 1.1287,
-      "today": 1.1287,
+      "thisDesk": 1.3498,
+      "today": 3.2779,
       "cap": 6
     }
   },
