@@ -2,12 +2,157 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-12T18:38:20.617Z",
+  "updatedAt": "2026-12-13T09:16:42.624Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s1pfhnwu",
+          "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+          "source": "france24",
+          "date": "2026-12-12T21:59:37.000Z",
+          "relevance": "medium",
+          "image": "https://s.france24.com/media/display/9b08c240-c7f8-11f1-84e5-638c1c1f5fd6/w:1024/p:16x9/AP26287636645499.jpg",
+          "why": "Yemen's Houthis say they struck Saudi Arabia, including Riyadh, the port of Jeddah and a Saudi pipeline. The claims are unconfirmed, but they raise risk for Gulf energy supplies and Indians living in Saudi Arabia.",
+          "implications": [
+            "Any damage to Saudi oil pipelines or ports could disrupt crude and cargo flows, which would matter to Indian refiners and traders that depend on Gulf supplies.",
+            "The reports give no confirmed damage or supply interruption, so the effect on India depends on whether the strikes continue and whether they hit export infrastructure."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:11:48.994Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is possible disruption to Saudi crude exports and to the safety of Indians working in Saudi Arabia. No damage or supply interruption has been confirmed in the reports."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Any effect on fuel supply or shipping would depend on whether the strikes continue and cause confirmed damage."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single France 24 report of claims by the Houthis, an interested party; Saudi confirmation and any damage are unreported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "crude supply and fuel prices",
+                "effect": "If Saudi pipeline or port capacity were damaged, crude supplies to Indian refiners could tighten and raise costs that may feed into fuel prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "unclear",
+                "what": "safety of Indians in Saudi Arabia",
+                "effect": "Strikes on Saudi cities such as Riyadh and Jeddah could raise safety concerns for Indian workers and their families in the kingdom.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "cargo handling at Jeddah",
+                "effect": "Strikes on a major Red Sea port could delay or reroute cargo that Indian traders send to or through Saudi Arabia.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Saudi confirmation or denial of the strikes and any damage to Jeddah port or the pipeline",
+                "why": "It would show whether energy and cargo flows are actually disrupted or the claims are overstated.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Further Houthi strikes on Saudi infrastructure",
+                "why": "Repeated attacks would raise the chance of lasting disruption to Gulf supplies and shipping.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share comes from the Gulf region. Saudi Arabia also hosts a very large Indian workforce, so conflict there raises both supply and safety concerns."
+            ],
+            "terms": [
+              {
+                "term": "Houthis",
+                "meaning": "An Iran-backed armed group in Yemen that says it carried out the strikes on Saudi Arabia."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Port of Jeddah",
+                  "type": "port",
+                  "status": "unknown",
+                  "as_of": "12 Dec 2026"
+                },
+                "cause": {
+                  "text": "The Houthis claim they carried out several strikes on Saudi Arabia, including Riyadh, Jeddah port and a Saudi pipeline; damage has not been confirmed.",
+                  "status": "claimed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "India imports most of its crude oil, and Gulf producers including Saudi Arabia are long-standing suppliers, so damage to Saudi pipelines could affect Indian refiners.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "cargo",
+                    "india_link": "Jeddah is a major Red Sea port, so disruption there could delay goods that Indian exporters and traders ship to Saudi Arabia.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "workers",
+                    "india_link": "Many Indians work in Saudi Arabia and send money home, so attacks on its cities raise safety concerns for their families in India.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Riyadh",
+            "country": "Saudi Arabia",
+            "lat": 24.71,
+            "lon": 46.68,
+            "involves": [
+              "Yemen"
+            ]
+          },
+          "reports": [
+            {
+              "source": "france24",
+              "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+              "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+              "date": "2026-12-12T21:59:37.000Z",
+              "kind": "breaking",
+              "summary": "Yemen's Houthis said Saturday that they had carried out several strikes on Saudi Arabia, targeting the capital Riyadh, the port of Jeddah, and a Saudi pipeline. Yemeni authorities reported four deaths in an attack from the Iran-backed group on coastguards in Aden, in the south of the country.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/9b08c240-c7f8-11f1-84e5-638c1c1f5fd6/w:1024/p:16x9/AP26287636645499.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-13T09:14:22.861Z",
+            "series": []
+          },
+          "thread": "tq5ix5r"
+        },
         {
           "id": "svkoh2t",
           "headline": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
@@ -42265,373 +42410,6 @@
           "thread": "t2ogxay",
           "conflict": "w1ye2krf",
           "priority": 80
-        },
-        {
-          "id": "s4wk2ue",
-          "headline": "Saudi Arabia strikes strategic oil depots near Yemen capital",
-          "url": "https://www.theguardian.com/world/2026/oct/13/saudi-arabia-strikes-strategic-oil-depots-near-yemen-capital",
-          "source": "guardian",
-          "date": "2026-10-13T17:26:08.000Z",
-          "relevance": "medium",
-          "image": "https://i.guim.co.uk/img/media/a0e9bef078e7fc1f0f1d0a49f0349b500081ee4b/505_0_3581_2864/master/3581.jpg?width=700&quality=85&auto=format&fit=max&s=0a8ef923e4952bc782d333db4e192a3b",
-          "why": "Saudi strikes on Houthi fuel depots, Houthi threats against Aramco and missiles near Riyadh could, if escalation spreads, affect Gulf oil supply and Indians living in Saudi Arabia.",
-          "implications": [
-            "Saudi Arabia struck a strategic oil depot near Sana'a in its biggest attack so far on Houthi energy infrastructure.",
-            "The Houthis threatened to attack Aramco, which could unsettle Saudi oil supply if carried out.",
-            "BBC reports missiles intercepted near Riyadh, which may raise safety concerns for Indians living there."
-          ],
-          "reports": [
-            {
-              "source": "guardian",
-              "headline": "Saudi Arabia strikes strategic oil depots near Yemen capital",
-              "url": "https://www.theguardian.com/world/2026/oct/13/saudi-arabia-strikes-strategic-oil-depots-near-yemen-capital",
-              "date": "2026-10-13T17:26:08.000Z",
-              "kind": "hard",
-              "summary": "Civilians warned to evacuate outskirts of Sana’a ahead of biggest attack so far on Houthi energy infrastructure",
-              "summaryV": 3,
-              "lede": "Saudi Arabia has launched a series of strikes on a strategic oil depot on the outskirts of Yemen’s capital Sana’a, in a fresh escalation of the conflict between Riyadh and the Iran-backed Houthi forces.",
-              "image": "https://i.guim.co.uk/img/media/a0e9bef078e7fc1f0f1d0a49f0349b500081ee4b/505_0_3581_2864/master/3581.jpg?width=700&quality=85&auto=format&fit=max&s=0a8ef923e4952bc782d333db4e192a3b"
-            },
-            {
-              "source": "nyt",
-              "headline": "Saudi Arabia and Yemen’s Houthis Trade Threats to Hit Oil Facilities",
-              "url": "https://www.nytimes.com/2026/10/13/world/middleeast/saudi-arabia-yemen-houthis-aramco-threat.html",
-              "date": "2026-10-13T17:34:57.000Z",
-              "kind": "hard",
-              "summary": "The Iran-backed militia threatened to attack the Saudi energy giant Aramco after the Saudi authorities issued an evacuation notice for an oil facility in the Yemeni capital.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/10/13/multimedia/13int-saudi-yemen-photo-qfph/13int-saudi-yemen-photo-qfph-mediumSquareAt3X.jpg"
-            },
-            {
-              "source": "bbc",
-              "headline": "Missiles intercepted near Riyadh after Saudi coalition hits Yemen fuel depot",
-              "url": "https://www.bbc.co.uk/news/articles/crx2d60y1py3o",
-              "date": "2026-10-13T20:02:15.000Z",
-              "kind": "breaking",
-              "summary": "The Saudi-led coalition fighting in Yemen struck a fuel depot near the Houthi-controlled capital, Sanaa.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eff9/live/16b445b0-c720-11f1-a64c-550be9e3c66b.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/eff9/live/16b445b0-c720-11f1-a64c-550be9e3c66b.jpg"
-            },
-            {
-              "source": "abc",
-              "headline": "Blasts rock Yemen's capital as Houthis vow to retaliate",
-              "url": "https://www.abc.net.au/news/2026-10-14/blasts-heard-in-yemen-s-capital/107262860",
-              "date": "2026-10-13T19:46:06.000Z",
-              "kind": "breaking",
-              "summary": "The strikes mark a fresh escalation in the widening Middle East crisis, with Yemen's Houthis vowing to retaliate with attacks on Saudi Arabia's airports and oil refineries.",
-              "summaryV": 3,
-              "image": "https://live-production.wcms.abc-cdn.net.au/1f8e3877d5a28629bde6ce687de09a44?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=378&width=862&height=485"
-            }
-          ],
-          "thread": "t1j5n1me",
-          "analysis": {
-            "v": 2,
-            "at": "2026-10-13T20:18:28.566Z",
-            "tier": "standard",
-            "primary": "disruption_map",
-            "complement": null,
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Threats to Aramco could touch fuel supply; missiles near Riyadh may affect Indians' safety."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Escalation is underway; any supply effect depends on Houthi retaliation."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Three outlets confirm strikes; the Aramco threat is a party claim; BBC early report."
-            },
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel prices",
-                "basis": "inferred"
-              },
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "safety in Riyadh",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any Houthi attack on Aramco oil facilities",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Further missile interceptions near Riyadh",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Strategic oil/fuel depot, outskirts of Sana'a",
-                  "type": "other",
-                  "status": "unknown",
-                  "as_of": "13 Oct 2026"
-                },
-                "cause": {
-                  "text": "Saudi-led coalition strikes on Houthi energy infrastructure",
-                  "status": "confirmed"
-                },
-                "flows": [
-                  {
-                    "flow": "crude",
-                    "india_link": "Houthi threat to Aramco could affect Saudi oil reaching India",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              }
-            }
-          },
-          "stats": {
-            "v": 2,
-            "at": "2026-10-13T23:09:56.821Z",
-            "series": []
-          },
-          "priority": 95
-        },
-        {
-          "id": "s1g4aeg6",
-          "headline": "Trump says Houthis trying to increase oil prices before US elections",
-          "url": "https://www.aljazeera.com/news/2026/10/13/trump-says-houthis-trying-to-increase-oil-prices-before-us-elections",
-          "source": "aljazeera",
-          "date": "2026-10-13T19:33:11.000Z",
-          "relevance": "medium",
-          "why": "Trump claims the Houthis are deliberately pushing up oil prices before the US vote; any real price rise could raise India's crude import costs.",
-          "implications": [
-            "This is a claim by the US president, not a confirmed price move.",
-            "If Houthi actions did lift crude prices, India's oil import bill could rise."
-          ],
-          "analysis": {
-            "v": 2,
-            "at": "2026-10-13T20:16:49.046Z",
-            "tier": "quick",
-            "primary": "pass_through",
-            "complement": null,
-            "features": [
-              "price_move"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "Possible crude price effect; reports show only a claim, no actual price move."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Claim tied to the US vote in November."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "Single outlet reporting a claim by one party."
-            },
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel prices",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "unclear",
-                "what": "oil import bill",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Houthi actions affecting oil supply or shipping before the US vote",
-                "when": "November",
-                "where": ""
-              }
-            ],
-            "frameworks": {
-              "pass_through": {
-                "driver": {
-                  "variable": "Global crude price",
-                  "direction": "up",
-                  "size": ""
-                },
-                "product": "petrol & diesel",
-                "rungs": [
-                  {
-                    "stage": "Global crude price → Import cost",
-                    "pass": "unclear",
-                    "damper": "Price move is only claimed, not reported",
-                    "lag": "days"
-                  },
-                  {
-                    "stage": "Import cost → Refiners' cost",
-                    "pass": "partial",
-                    "damper": "Contracts and inventory",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Refiners' cost → Pump price",
-                    "pass": "blocked",
-                    "damper": "Taxes and pricing decisions by fuel retailers",
-                    "lag": "months"
-                  }
-                ],
-                "end_user": {
-                  "group": "Fuel & LPG users",
-                  "effect": "Pump prices could rise only if a sustained crude increase occurs and is passed on."
-                }
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Trump says Houthis trying to increase oil prices before US elections",
-              "url": "https://www.aljazeera.com/news/2026/10/13/trump-says-houthis-trying-to-increase-oil-prices-before-us-elections",
-              "date": "2026-10-13T19:33:11.000Z",
-              "kind": "hard",
-              "summary": "US president suggests that Yemen-based group are 'purposefully trying to drive up oil prices' before November vote.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ace82fda7f7-1791918845.jpg?resize=1920%2C1440"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ace82fda7f7-1791918845.jpg?resize=1920%2C1440",
-          "thread": "t1j5n1me",
-          "priority": 60,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-04T19:58:45.826Z",
-            "series": [
-              {
-                "title": "Brent crude spot price, daily",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "29 Sep 2026",
-                    "value": 113.96,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "30 Sep 2026",
-                    "value": 115.91,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "1 Oct 2026",
-                    "value": 114.82,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "2 Oct 2026",
-                    "value": 135.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "5 Oct 2026",
-                    "value": 125.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "6 Oct 2026",
-                    "value": 125.44,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "title": "Spot Prices for Crude Oil and Petroleum Products",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The Brent crude spot price is the benchmark oil price the story says the Houthis are trying to push up, and it is the price that determines India's crude import costs.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:11:10.422Z"
-              },
-              {
-                "title": "Brent crude oil spot price, daily",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "13 Oct 2026",
-                    "value": 125.78,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "14 Oct 2026",
-                    "value": 126.55,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "15 Oct 2026",
-                    "value": 126.35,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "16 Oct 2026",
-                    "value": 119.33,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "19 Oct 2026",
-                    "value": 118.82,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "20 Oct 2026",
-                    "value": 115.22,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "title": "Spot Prices for Crude Oil and Petroleum Products",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The Brent crude spot price is the benchmark oil price the story says the Houthis are trying to push up, and it is the price that determines India's crude import costs.",
-                "reused": true,
-                "checkedAt": "2026-10-23T05:07:39.435Z"
-              }
-            ]
-          }
         }
       ]
     },
@@ -51821,6 +51599,582 @@
       "id": "economy",
       "name": "Economy & Trade",
       "items": [
+        {
+          "id": "s15cekj8",
+          "headline": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20",
+          "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+          "source": "scmp",
+          "date": "2026-12-13T01:55:43.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/9a7eedd7-ca45-48c2-891a-1124346397d4_a1c791b3.jpg?itok=6G7tCJeW&v=1797126938",
+          "why": "US Vice-President J.D. Vance said on Saturday that 'the era of globalism is over', setting an assertive tone before the US-hosted G20 summit in Miami. A harder US line on trade could reach India, a G20 member that exports heavily to America.",
+          "implications": [
+            "Vance's remarks signal that Washington may put domestic economic priorities ahead of open trade when it negotiates with the major economies gathering in Miami.",
+            "Vance urged chief executives to share prosperity with their workers and warned that inequality leads to socialism, which suggests a policy focus on American jobs over cross-border business.",
+            "If this stance shapes US trade or outsourcing policy, Indian goods exporters and IT services firms that depend on American clients could face tougher conditions."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:16:18.519Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The speech sets a tone but announces no specific trade measure. It could reach India only indirectly, through future US trade and outsourcing policy affecting Indian exporters."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect depends on whether the speech turns into concrete US trade or industrial policy, which would take months to design and apply."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Two outlets, the South China Morning Post and Al Jazeera, report Vance's on-record remarks. No specific policy that follows from them has been reported."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "access to US market",
+                "effect": "Indian exporters selling to the United States could face tougher trade terms if Washington acts on Vance's rejection of globalism.",
+                "basis": "inferred"
+              },
+              {
+                "group": "IT & services workers",
+                "direction": "unclear",
+                "what": "demand from US clients",
+                "effect": "A stronger US focus on domestic workers could put pressure on outsourcing, which may affect Indian IT firms and their employees serving American clients.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The final leaders' statement from the G20 summit in Miami on trade",
+                "why": "It would show whether other members, including India, accepted language reflecting Washington's rejection of globalism.",
+                "when": "",
+                "where": "United States G20 presidency"
+              },
+              {
+                "what": "Any new US tariff or trade measure announced around the summit",
+                "why": "It would show whether Vance's rhetoric is turning into policy that affects Indian exports.",
+                "when": "",
+                "where": "Office of the United States Trade Representative"
+              }
+            ],
+            "context": [
+              "The United States is one of India's largest export markets, and Indian information technology firms earn much of their revenue from American clients.",
+              "The G20 brings together the world's largest economies, including India. Its summit statements are agreed by consensus and are not legally binding, so their effect depends on later national policy."
+            ],
+            "terms": [
+              {
+                "term": "G20",
+                "meaning": "The Group of 20, a forum of the world's largest economies, including India, whose leaders meet each year to discuss economic and global issues."
+              },
+              {
+                "term": "globalism",
+                "meaning": "An approach to policy that favours open trade, investment and cooperation across national borders."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Vance declares globalism over",
+                    "detail": "US Vice-President J.D. Vance said on Saturday that the era of globalism is over. He also urged chief executives to share prosperity with workers.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Assertive US tone for G20",
+                    "detail": "The remarks set an assertive tone for Washington's economic priorities as leaders of the largest economies prepared to meet in Miami for the G20 summit hosted by the US.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "US positions on trade may harden",
+                    "detail": "Washington could press summit partners, including India, to accept arrangements that favour American production and jobs over open trade.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Indian exporters may face pressure",
+                    "detail": "If US trade or outsourcing policy tightens, Indian goods exporters and IT services firms that rely on American demand could see weaker access or higher costs.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if the speech remains rhetoric and Washington announces no new trade, tariff or outsourcing measures affecting Indian goods or services."
+              }
+            }
+          },
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20",
+              "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+              "date": "2026-12-13T01:55:43.000Z",
+              "kind": "hard",
+              "summary": "US Vice-President J.D. Vance declared on Saturday that “the era of globalism is over”, setting an assertive tone for Washington’s economic priorities as leaders of the world’s largest economies and partner nations prepared to gather in Miami for the Group of 20 (G20) summit.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/9a7eedd7-ca45-48c2-891a-1124346397d4_a1c791b3.jpg?itok=6G7tCJeW&v=1797126938"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "US’s Vance tells CEOs that ‘era of globalism is over’",
+              "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over",
+              "date": "2026-12-13T08:24:53.000Z",
+              "kind": "hard",
+              "summary": "US vice president urges CEOs to share prosperity with workers, warns that economic inequality will lead to socialism.",
+              "summaryV": 3
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1kt4hm2"
+        },
+        {
+          "id": "s3kae8d",
+          "headline": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "source": "nyt",
+          "date": "2026-12-12T23:22:38.000Z",
+          "relevance": "medium",
+          "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+          "why": "Canada and India have concluded negotiations on a trade deal that will reduce or remove tariffs on 95 percent of trade between them. This could lower costs for Indian exporters selling to Canada and for Indian buyers of Canadian goods.",
+          "implications": [
+            "The deal marks a political reset: two years ago Canada and India expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
+            "Both governments want closer economic partners while their trade talks with the United States under Donald Trump remain tense and unresolved, so the deal could give Indian firms an alternative North American market.",
+            "Because the cuts cover nearly all bilateral trade, Indian producers that compete with Canadian imports may face more price competition once duties fall.",
+            "The timetable for the tariff cuts and the products covered have not been reported, so the gains for individual Indian industries remain unclear."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:16:18.520Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The deal reaches India through a single bilateral trade relationship, changing import duties for exporters and importers that trade with Canada. It does not directly affect a household essential."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The effects depend on when the agreement is signed and enters into force, and that timetable has not been reported."
+            },
+            "confidence": {
+              "level": "high",
+              "reason": "The New York Times, CBS News, the South China Morning Post and BBC News all report the deal, citing Prime Minister Mark Carney on record. The tariff schedules and start dates remain unreported."
+            },
+            "outlets": 4,
+            "affected": [
+              {
+                "group": "MSME exporters",
+                "direction": "up",
+                "what": "access to Canadian market",
+                "effect": "Smaller Indian exporters could find their goods more price-competitive in Canada if Canadian duties on them are reduced or removed.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Large exporters",
+                "direction": "up",
+                "what": "tariff costs in Canada",
+                "effect": "Large Indian exporters may pay less in Canadian import duties, which could improve their margins or help them win more orders.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "cost of Canadian goods",
+                "effect": "Indian importers of Canadian products could face lower Indian customs duties, which may reduce their landed costs.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Farmers",
+                "direction": "unclear",
+                "what": "competition from Canadian produce",
+                "effect": "If duties fall on Canadian farm goods, Indian growers of competing crops may face cheaper imports. The covered products have not been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Formal signing of the Canada–India trade agreement and publication of its full text",
+                "why": "The signed text would show which products get tariff cuts and when those cuts begin.",
+                "when": "",
+                "where": "Ministry of Commerce and Industry, Government of India"
+              },
+              {
+                "what": "Publication of India's and Canada's tariff reduction schedules under the deal",
+                "why": "The schedules would show which Indian exporters and domestic producers gain or face new competition.",
+                "when": "",
+                "where": "Global Affairs Canada"
+              },
+              {
+                "what": "Progress in United States trade negotiations with Canada and India",
+                "why": "Continued tension with Washington would make the Canada–India deal more important to both countries' trade strategies.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Trade agreements usually take effect only after the legal text is finalised, signed and ratified, and tariff cuts are often phased in over several years rather than applied at once.",
+              "Canada has long been an important supplier of pulses such as lentils and of fertiliser inputs such as potash to India. These goods matter to Indian food prices and to farm costs.",
+              "Canada is home to a large Indian diaspora and is a major destination for Indian students, so the state of relations between the two countries affects many Indian families."
+            ],
+            "terms": [
+              {
+                "term": "bilateral tariffs",
+                "meaning": "Import taxes that two countries charge on each other's goods, as distinct from duties applied to all trading partners."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Negotiations concluded on sweeping deal",
+                    "detail": "Canada and India announced that they have concluded negotiations on an agreement to reduce or remove tariffs on 95 percent of their mutual trade. Prime Minister Mark Carney called it historic.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Both sides diversify amid US tension",
+                    "detail": "The deal follows Canada's outreach to China and comes while both countries' trade talks with the United States under Donald Trump remain tense. This gives both governments a reason to deepen their ties with each other.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Duties fall on traded goods",
+                    "detail": "Once the agreement takes effect, lower duties could make Indian goods cheaper for Canadian buyers and Canadian goods cheaper for Indian buyers.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Indian firms see new orders and competition",
+                    "detail": "Indian exporters may gain orders in Canada, while Indian importers may benefit from lower costs. Domestic producers that compete with Canadian goods could face added price pressure.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would stall if the agreement is not signed or ratified, if renewed diplomatic tensions derail it, or if the tariff cuts are phased in over a very long period."
+              }
+            }
+          },
+          "place": {
+            "name": "Ottawa",
+            "country": "Canada",
+            "lat": 45.42,
+            "lon": -75.7,
+            "involves": [
+              "India"
+            ]
+          },
+          "reports": [
+            {
+              "source": "nyt",
+              "headline": "Canada and India Reach Sweeping Trade Deal",
+              "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+              "date": "2026-12-12T23:22:38.000Z",
+              "kind": "hard",
+              "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "cbs",
+              "headline": "Canada, India announce deal to reduce or eliminate nearly all tariffs",
+              "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/",
+              "date": "2026-12-13T00:12:32.000Z",
+              "kind": "hard",
+              "summary": "The deal comes just two years after the two countries expelled each other's diplomats over allegations of killings and intimidation on Canadian soil.",
+              "summaryV": 3
+            },
+            {
+              "source": "scmp",
+              "headline": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
+              "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
+              "date": "2026-12-13T01:53:10.000Z",
+              "kind": "hard",
+              "summary": "Canada and India have announced a major trade deal as both countries seek closer economic ties while trade negotiations with the United States under Donald Trump remain tense and unresolved.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/3cc23c6d-01d4-4cbb-bd09-188ddca6e5fc_9d20232c.jpg?itok=tIUK4Si1&v=1797126776"
+            },
+            {
+              "source": "bbc",
+              "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+              "date": "2026-12-13T03:36:30.000Z",
+              "kind": "hard",
+              "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg"
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-12-13T09:14:09.546Z",
+            "series": []
+          },
+          "thread": "tsr03kn"
+        },
+        {
+          "id": "s14e8gbl",
+          "headline": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+          "source": "scmp",
+          "date": "2026-12-12T22:00:09.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/dfa887da-f6b7-4b5c-a9f4-5fc9f51cf2a5_c54ee5de.jpg?itok=8_pvZySd&v=1797114012",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.77,
+            "lon": -80.19,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+              "date": "2026-12-12T22:00:09.000Z",
+              "kind": "feature",
+              "summary": "Framed by palm trees, ocean views and manicured fairways, Miami is preparing to host a gathering of the world’s most powerful economies at a golf resort bearing US President Donald Trump’s name in a state he now calls home.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/dfa887da-f6b7-4b5c-a9f4-5fc9f51cf2a5_c54ee5de.jpg?itok=8_pvZySd&v=1797114012"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1tc0guw"
+        },
+        {
+          "id": "s1rw7oiw",
+          "headline": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "source": "guardian",
+          "date": "2026-12-12T21:48:48.000Z",
+          "relevance": "medium",
+          "image": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6",
+          "why": "Leaders from about 35 countries are arriving in Miami for a G20 summit hosted by Donald Trump. Trade and tariffs are on the agenda, but few concrete trade deals are in prospect.",
+          "implications": [
+            "Without concrete trade deals, tariff uncertainty persists for exporting countries, which makes it harder for Indian exporters to plan orders and pricing for the US market.",
+            "The prospect of a Democrat-controlled Congress could change how US trade policy is made, although the reports do not say when or how."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:11:48.993Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is continuing uncertainty over US tariffs and global trade rules, which affects export-oriented industries. The reports name no direct measure aimed at India."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Trade policy changes from summit talks and US political shifts usually take months to reach orders, prices and hiring."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Guardian report describing the summit's arrival stage; no agreements or official statements have yet been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "tariff and trade uncertainty",
+                "effect": "Continued uncertainty over US tariffs and the absence of new trade deals could complicate order planning for Indian exporters selling to global markets.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any trade agreements or tariff announcements made on the sidelines of the G20 summit",
+                "why": "They would show whether the uncertainty over tariffs is easing or continuing for exporting countries.",
+                "when": "during the summit",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The G20 brings together the world's largest economies, and India is a member. Its summits usually produce joint statements rather than binding trade agreements, so side deals between countries often matter more."
+            ],
+            "terms": [
+              {
+                "term": "G20",
+                "meaning": "A forum of the world's major economies, including India, whose leaders meet to discuss trade, finance and other global issues."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Leaders gather for the G20 in Miami",
+                    "detail": "Representatives from about 35 countries are meeting to discuss wars in Iran and Ukraine, trade, AI governance and tariffs, with the summit overshadowed by a lack of concrete trade deals.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Tariff questions remain unresolved",
+                    "detail": "Without agreed trade deals, the tariffs that govern exports to the United States may stay uncertain for trading partners, including India.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "US politics adds uncertainty",
+                    "detail": "The prospect of a Democrat-controlled Congress is also reported, which could alter the direction of US trade policy and prolong uncertainty for exporters.",
+                    "basis": "reported"
+                  }
+                ],
+                "breaks_if": "Leaders announce concrete trade deals or clear tariff terms during the summit, which would reduce the uncertainty facing exporters."
+              }
+            }
+          },
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19
+          },
+          "reports": [
+            {
+              "source": "guardian",
+              "headline": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+              "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+              "date": "2026-12-12T21:48:48.000Z",
+              "kind": "hard",
+              "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs",
+              "summaryV": 3,
+              "lede": "World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress .",
+              "image": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=700&quality=85&auto=format&fit=max&s=b8ad52648466423030ddda6a65a324e6"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1kt4hm2"
+        },
+        {
+          "id": "s1l9xvba",
+          "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+          "source": "cnbc",
+          "date": "2026-12-12T20:28:14.000Z",
+          "relevance": "medium",
+          "why": "President Donald Trump is expected to sign a trade deal with Vietnam at the G20 summit in Florida on Monday. Because Vietnam competes with India for US buyers, the terms could shift Indian exporters' position.",
+          "implications": [
+            "The terms of the Vietnam deal have not been reported, so its effect on tariffs for Vietnamese goods entering the United States is unknown.",
+            "Indian exporters selling similar goods in the US market could gain or lose relative price advantage, depending on the tariff treatment Vietnam receives."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:11:48.990Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is competition between Indian and Vietnamese exporters in the US market, which affects specific export industries rather than a household essential. Deal terms are not yet known."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any change in export orders would follow once the deal's tariff terms take effect and buyers adjust their sourcing."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single CNBC report that the signing is expected; no official confirmation or deal terms have been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "competitiveness in US market",
+                "effect": "Indian exporters competing with Vietnam for US buyers could see their relative tariff position change once the terms of the Vietnam deal are known.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Signing of the US-Vietnam trade deal at the G20 summit and publication of its tariff terms",
+                "why": "The terms would show whether Vietnamese goods gain an advantage over Indian goods in the US market.",
+                "when": "2026-12-14",
+                "where": "White House"
+              },
+              {
+                "what": "Outcome of the expected meeting between Trump and China's Xi Jinping at the summit",
+                "why": "It would indicate whether US tariff pressure on another large Asian exporter is easing or continuing.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The United States is a major export market for India, and Indian exporters often compete with Vietnam and other Asian producers. A tariff deal with one competitor can change how buyers weigh suppliers."
+            ],
+            "terms": [
+              {
+                "term": "G20",
+                "meaning": "A forum of the world's major economies, including India, whose leaders meet to discuss trade, finance and other global issues."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Trump expected to sign Vietnam deal",
+                    "detail": "President Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida. The terms of the deal have not been reported.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Trump also expected to meet Xi",
+                    "detail": "The same summit is expected to include a meeting between Trump and China's Xi Jinping, so US trade arrangements with several Asian exporters may be reshaped together.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Indian exporters face changed competition",
+                    "detail": "If Vietnam receives favourable tariff terms, Indian exporters of similar goods could lose relative price advantage in the US market, which may affect their orders over time.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The Vietnam deal leaves US tariffs on Vietnamese goods at levels no more favourable than those faced by Indian goods, so the relative competitive position does not change."
+              }
+            }
+          },
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19,
+            "involves": [
+              "Vietnam",
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+              "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+              "date": "2026-12-12T20:28:14.000Z",
+              "kind": "hard",
+              "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080",
+          "thread": "t1tc0guw"
+        },
         {
           "id": "shg910q",
           "headline": "Why Indian men and women migrate to different places",
@@ -108430,67 +108784,71 @@
           "relevance": "medium",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
           "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
-          "why": "A male tiger that escaped from a zoo enclosure in Tamil Nadu has been at large near Chennai since Saturday. It evaded capture even after being hit by a tranquilliser dart, posing a local public safety concern.",
+          "why": "A male tiger that broke out of a zoo enclosure near Chennai in Tamil Nadu was recaptured alive after more than a week on the loose. The search raised safety concerns for local residents and questions about zoo security.",
           "implications": [
-            "Authorities have deployed hundreds of officials, commandos and wildlife trackers, along with elephants. This shows the scale of public resources a single escape can absorb.",
-            "The tiger fled into thick forest after being darted. Dense cover could make it harder to locate, which may prolong the risk to people and livestock nearby.",
-            "The escape could prompt scrutiny of how zoo enclosures in India are built and inspected, since the cause of the breakout has not been reported."
+            "Residents near the search area faced risk and disruption while hundreds of officials, commandos and wildlife trackers combed the forest, so the recapture removes an immediate safety concern.",
+            "The tiger fled into thick forest even after a tranquilliser dart hit it, which shows how difficult and resource-heavy it is to recover a large cat once it escapes.",
+            "The search used elephants, armed commandos, thermal drones and live goats as bait, and it drew heavy public attention across India.",
+            "How the tiger broke out of its enclosure has not been reported, so it is not yet clear whether the zoo's security arrangements will be reviewed."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-12T02:46:34.011Z",
-            "tier": "standard",
+            "at": "2026-12-13T09:16:18.519Z",
+            "tier": "deep",
             "primary": "timeline",
-            "complement": null,
+            "complement": "scenarios",
             "features": [
-              "fast_moving",
-              "pending_outcome"
+              "fast_moving"
             ],
             "exposure": {
-              "level": "medium",
-              "reason": "The channel is direct public safety risk, but it is confined to residents in one area near Chennai, with no wider economic mechanism."
+              "level": "low",
+              "reason": "The risk was to the safety of people near the search area in Tamil Nadu. It has ended with the tiger's recapture, and no wider mechanism affecting India has been reported."
             },
             "horizon": {
               "value": "now",
-              "reason": "The search is under way and the risk to local residents lasts only until the tiger is captured."
+              "reason": "The tiger has already been recaptured, so the local safety effect has ended. Any review of zoo security would come later."
             },
             "confidence": {
               "level": "high",
-              "reason": "BBC News, The New York Times and The Guardian agree on the escape and search, and Tamil Nadu authorities are on record about the darting."
+              "reason": "BBC News, The New York Times, The Guardian and Al Jazeera agree on the escape and recapture, with Tamil Nadu authorities quoted. The cause of the escape remains unreported."
             },
-            "outlets": 3,
+            "outlets": 4,
             "affected": [
               {
                 "group": "Government finances",
-                "direction": "down",
+                "direction": "up",
                 "what": "search operation costs",
-                "effect": "Deploying hundreds of officials, commandos, trackers and elephants for days could draw on state budgets for wildlife and policing.",
+                "effect": "Deploying hundreds of officials, commandos, elephants and drones for more than a week may have imposed significant costs on state authorities.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Announcement by Tamil Nadu authorities that the tiger has been captured",
-                "why": "It would mark the end of the immediate safety risk to people near Chennai.",
+                "what": "An official explanation of how the tiger broke out of its zoo enclosure",
+                "why": "It would show whether the escape resulted from a security failure that could prompt changes at zoos.",
                 "when": "",
                 "where": "Tamil Nadu Forest Department"
               },
               {
-                "what": "An official explanation of how the tiger broke out of its zoo enclosure",
-                "why": "It would show whether failures in zoo security need wider correction.",
+                "what": "An update on the recaptured tiger's health after it was tranquillised",
+                "why": "It would show whether the animal was harmed by the darts or by its time in the forest.",
                 "when": "",
-                "where": "Central Zoo Authority"
+                "where": "Tamil Nadu Forest Department"
               }
             ],
             "context": [
-              "India has the world's largest population of wild tigers, and conflict between big cats and people is a recurring public safety issue in several states.",
-              "Tranquilliser drugs take time to act on large animals, so a darted tiger can still run some distance into cover before it becomes sedated.",
-              "Zoos in India are regulated by the Central Zoo Authority, which sets standards for enclosures and animal management."
+              "Zoos in India operate under national wildlife law and are overseen by a central regulator that sets standards for enclosures and animal care.",
+              "A tranquilliser drug takes time to work, so a darted animal can still run a long way before it is sedated. This often prolongs searches for large cats.",
+              "Encounters between people and big cats are a recurring concern in parts of India, and escapes or straying animals often prompt large operations led by state forest departments."
             ],
             "terms": [
               {
                 "term": "tranquilliser dart",
-                "meaning": "A dart fired from a special gun that injects a sedative, used to make a dangerous animal unconscious so it can be captured safely."
+                "meaning": "A projectile fired from a dart gun that injects a sedative drug to make an animal unconscious so it can be captured safely."
+              },
+              {
+                "term": "thermal drones",
+                "meaning": "Unmanned aircraft carrying heat-sensing cameras that can detect warm-bodied animals in dense vegetation or darkness."
               }
             ],
             "frameworks": {
@@ -108498,7 +108856,7 @@
                 "entries": [
                   {
                     "when": "Saturday",
-                    "what": "A male tiger escaped from its zoo enclosure near Chennai, and a sweeping operation to find it began.",
+                    "what": "A male tiger broke out of its zoo enclosure near Chennai in Tamil Nadu, prompting a large search operation.",
                     "actor": "Tamil Nadu authorities",
                     "outlet": "The New York Times",
                     "type": "action",
@@ -108506,7 +108864,7 @@
                   },
                   {
                     "when": "10 Dec 2026",
-                    "what": "Elephants joined the search, in which hundreds of officials, commandos and wildlife trackers were already looking for the tiger, which had been loose for six days.",
+                    "what": "Elephants joined hundreds of officials, commandos and wildlife trackers searching for the tiger, which had been loose for six days.",
                     "actor": "Tamil Nadu authorities",
                     "outlet": "BBC News",
                     "type": "action",
@@ -108514,18 +108872,43 @@
                   },
                   {
                     "when": "11 Dec 2026",
-                    "what": "Officials said the tiger was hit by a tranquilliser dart but dodged its pursuers and fled into thick forest, and the search was intensified.",
+                    "what": "Authorities said the tiger evaded capture and fled into thick forest despite being hit by a tranquilliser dart.",
                     "actor": "Tamil Nadu authorities",
                     "outlet": "The Guardian",
+                    "type": "claim",
+                    "verification": "confirmed"
+                  },
+                  {
+                    "when": "13 Dec 2026",
+                    "what": "The tiger was recaptured alive after rescuers tranquillised it with a dart gun, following a search using drones, elephants and live bait.",
+                    "actor": "Rescuers",
+                    "outlet": "BBC News, Al Jazeera",
                     "type": "confirmation",
                     "verification": "confirmed"
                   }
                 ],
-                "current_status": "The tiger remains at large in thick forest in Tamil Nadu despite being darted, and officials have intensified the search operation.",
+                "current_status": "The tiger has been recaptured alive, ending the search. BBC News describes it as a week on the loose, while Al Jazeera describes an eight-day search.",
                 "open_questions": [
                   "How did the tiger break out of its zoo enclosure?",
-                  "Has the tranquilliser dart weakened the tiger enough to make capture easier?",
-                  "Has anyone, or any livestock, been harmed since the escape?"
+                  "What is the tiger's condition after being hit by tranquilliser darts?",
+                  "Will authorities review security at the zoo after the escape?"
+                ]
+              },
+              "scenarios": {
+                "question": "Will the tiger's escape from its zoo enclosure lead to changes in how the zoo is secured?",
+                "scenarios": [
+                  {
+                    "name": "Enclosure security reviewed",
+                    "what": "Tamil Nadu authorities could investigate how the male tiger broke out and announce changes to the zoo's enclosure security.",
+                    "signal": "The Tamil Nadu Forest Department publishes an explanation of the escape or announces an inquiry into the zoo.",
+                    "india_effect": "Stronger enclosure standards could reduce the risk of similar escapes that endanger residents near zoos, though any changes may take time to put in place."
+                  },
+                  {
+                    "name": "No changes announced",
+                    "what": "Authorities could treat the matter as closed after the recapture and announce no inquiry or changes to the zoo.",
+                    "signal": "No official explanation of the cause of the escape is published in the weeks after the recapture.",
+                    "india_effect": "Questions about how the escape happened would remain unanswered, and residents near the zoo could stay uncertain about their safety."
+                  }
                 ]
               }
             }
@@ -108562,6 +108945,26 @@
               "summaryV": 3,
               "lede": "A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation.",
               "image": "https://i.guim.co.uk/img/media/3a78ff6978665b6b387517cd0941dce782365d3c/68_0_6000_4800/master/6000.jpg?width=700&quality=85&auto=format&fit=max&s=64eb61626fdaf4a2bfdbf5dbe7933d3b"
+            },
+            {
+              "source": "bbc",
+              "headline": "Escaped tiger recaptured alive in India after a week on loose",
+              "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+              "date": "2026-12-13T02:25:54.000Z",
+              "kind": "hard",
+              "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Escaped tiger captured in India after eight-day search",
+              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search",
+              "date": "2026-12-13T06:59:45.000Z",
+              "kind": "hard",
+              "summary": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+              "summaryV": 3
             }
           ],
           "place": {
@@ -115648,6 +116051,174 @@
       "id": "governance",
       "name": "Policy & Governance",
       "items": [
+        {
+          "id": "s11wsbeg",
+          "headline": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+          "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+          "source": "scmp",
+          "date": "2026-12-13T04:49:09.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/3360ff53-863e-41b2-b21f-4ce9e631b03d_5db8a939.jpg?itok=NGmC7Y4U&v=1797137347",
+          "why": "Chinese President Xi Jinping left for the G20 summit in Miami. President Trump says Russia's Vladimir Putin will join by video, and Ukraine was not invited. The summit's handling of China and Russia matters to India as a G20 member.",
+          "implications": [
+            "Xi is travelling with Foreign Minister Wang Yi, Vice-Premier He Lifeng and senior aide Cai Qi, which suggests Beijing expects substantive talks with Washington at the summit.",
+            "Putin declined Trump's invitation to attend in person, so any discussion involving Russia will take place by video, which may limit direct diplomacy.",
+            "Ukrainian President Volodymyr Zelenskyy criticised Ukraine's exclusion. This suggests the Ukraine war could be discussed without Kyiv present, and India may have to balance its positions carefully."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:16:18.519Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The story concerns summit attendance rather than a measure affecting India. It could reach India only indirectly, through outcomes on trade or Russia that shape India's ties with these powers."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect on India depends on agreements reached at the summit and their follow-up, which would take months to appear in trade or diplomacy."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Xi's departure comes from Xinhua via the South China Morning Post. Putin's video participation rests on Trump's statement reported by Al Jazeera and has not been separately confirmed by Moscow."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "US-China trade conditions",
+                "effect": "If Xi and US officials reach trade understandings in Miami, the prices and supply of Chinese goods imported by Indian traders could change.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "diplomatic balancing costs",
+                "effect": "New Delhi may need to adjust its positions on Russia and Ukraine if the summit produces pressure for a common stance.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Putin's participation in the G20 summit by video link",
+                "why": "It would confirm Trump's account and show how far Russia is engaging with the US-hosted summit.",
+                "when": "",
+                "where": "Kremlin"
+              },
+              {
+                "what": "Any meeting between Xi Jinping and US officials on trade in Miami",
+                "why": "It would show whether US-China trade tensions, which affect global prices and supply chains, are easing or hardening.",
+                "when": "",
+                "where": "Xinhua"
+              },
+              {
+                "what": "Any reference to the Ukraine war in the final G20 leaders' statement",
+                "why": "It would show whether members, including India, agreed a common position despite Ukraine's exclusion.",
+                "when": "",
+                "where": "United States G20 presidency"
+              }
+            ],
+            "context": [
+              "India has long-standing defence and energy ties with Russia, and China is one of India's largest sources of imported goods. Understandings among the US, China and Russia can therefore shape India's diplomatic and trade options.",
+              "The G20 reaches decisions by consensus, so India, as a member, takes part in negotiating any joint statement on trade or the Ukraine war."
+            ],
+            "terms": [
+              {
+                "term": "Xinhua",
+                "meaning": "China's official state news agency, which often gives the first formal account of Chinese leaders' travel and delegations."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Xi departs for Miami summit",
+                    "detail": "Chinese President Xi Jinping left Beijing on Sunday for the G20 summit in Miami with Foreign Minister Wang Yi, Vice-Premier He Lifeng and Cai Qi, according to Xinhua.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Putin joins remotely, Ukraine excluded",
+                    "detail": "Trump says Putin will join by video after declining to attend in person. Ukraine was not invited, and Zelenskyy has criticised the exclusion.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Major-power talks may shape outcomes",
+                    "detail": "Discussions among the US, China and Russia at the summit could produce understandings on trade or the Ukraine war that other members are asked to support.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "India may adjust its positions",
+                    "detail": "India could face pressure to align on summit language and may see changes in trade conditions with China or in its relationship with Russia.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if the summit produces no significant agreement on trade or the Ukraine war involving China or Russia."
+              }
+            }
+          },
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19,
+            "involves": [
+              "China",
+              "Russia"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+              "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+              "date": "2026-12-13T04:49:09.000Z",
+              "kind": "hard",
+              "summary": "Chinese President Xi Jinping left Beijing on Sunday for Miami, where he will take part in the G20 summit. Xi’s entourage for the Group of 20 gathering includes Foreign Minister Wang Yi, Vice-Premier He Lifeng, and Cai Qi, often referred to as Xi’s chief of staff, according to state news agency Xinhua.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/3360ff53-863e-41b2-b21f-4ce9e631b03d_5db8a939.jpg?itok=NGmC7Y4U&v=1797137347"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+              "date": "2026-12-13T08:07:36.000Z",
+              "kind": "hard",
+              "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.",
+              "summaryV": 3
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1kt4hm2"
+        },
+        {
+          "id": "s19yda5n",
+          "headline": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
+          "source": "scmp",
+          "date": "2026-12-13T05:00:09.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/cc26e3cb-4d89-440e-b733-ca26a405662a_a0ed8102.jpg?itok=-cwlwoZD&v=1797058921",
+          "why": "",
+          "implications": [],
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
+              "url": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
+              "date": "2026-12-13T05:00:09.000Z",
+              "kind": "feature",
+              "summary": "The Quad’s first official maritime patrol aircraft exercise next year signals its push towards closer security cooperation after a lull in meetings between its top leaders, although analysts say the grouping remains wary of appearing to be a military alliance.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/cc26e3cb-4d89-440e-b733-ca26a405662a_a0ed8102.jpg?itok=-cwlwoZD&v=1797058921"
+            }
+          ],
+          "finChecked": true,
+          "placeTried": true,
+          "thread": "t1lnxg3l"
+        },
         {
           "id": "sy5rarc",
           "headline": "G20 Summit: Trump excludes South Africa from Florida gathering",
@@ -138360,108 +138931,6 @@
           "thread": "t1ln0ukk",
           "finChecked": true,
           "priority": 25
-        },
-        {
-          "id": "szgo2nb",
-          "headline": "Public comments flood US government websites over proposed H-1B, OPT fee hikes",
-          "url": "https://www.scmp.com/news/us/article/3370790/public-comments-flood-us-government-websites-over-proposed-h-1b-opt-fee-hikes",
-          "source": "scmp",
-          "date": "2026-10-13T22:17:08.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/14/e68a75b5-fdf6-4391-af46-71f9e5ba27fc_31850602.jpg?itok=HqVi4oFb&v=1791929819",
-          "why": "The US has proposed higher H-1B and OPT fees, now drawing public comments; if adopted, this could raise costs for Indian students and workers using these routes.",
-          "implications": [
-            "The fee hikes are only proposed, and public comments are flooding US government websites.",
-            "Indian graduates on OPT and professionals on H-1B may face higher costs if the proposal is adopted."
-          ],
-          "analysis": {
-            "v": 2,
-            "at": "2026-10-13T23:04:16.236Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "Proposed visa fee changes could affect Indians working or studying in the US."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Proposal is still at the public comment stage."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "Single outlet report; no fee details or official source quoted."
-            },
-            "affected": [
-              {
-                "group": "Students abroad",
-                "direction": "up",
-                "what": "OPT fee costs",
-                "basis": "inferred"
-              },
-              {
-                "group": "IT & services workers",
-                "direction": "up",
-                "what": "H-1B fee costs",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "US government finalises or revises proposed H-1B and OPT fee hikes",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "Proposed H-1B and OPT fee hikes",
-                  "issuer": "US government",
-                  "jurisdiction": "United States"
-                },
-                "stages": [
-                  {
-                    "stage": "draft",
-                    "date": "",
-                    "status": "current"
-                  },
-                  {
-                    "stage": "adopted",
-                    "date": "",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "H-1B and OPT applicants",
-                    "what": "Could pay higher fees if the proposal is adopted",
-                    "from": ""
-                  }
-                ],
-                "applies_to_india": "partly"
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "Public comments flood US government websites over proposed H-1B, OPT fee hikes",
-              "url": "https://www.scmp.com/news/us/article/3370790/public-comments-flood-us-government-websites-over-proposed-h-1b-opt-fee-hikes",
-              "date": "2026-10-13T22:17:08.000Z",
-              "kind": "hard",
-              "summary": "Kana Liu, a Chinese Canadian living in the US on a work visa, felt compelled to speak up.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/14/e68a75b5-fdf6-4391-af46-71f9e5ba27fc_31850602.jpg?itok=HqVi4oFb&v=1791929819"
-            }
-          ],
-          "thread": "t1glzf0p",
-          "finChecked": true,
-          "priority": 60
         }
       ]
     }
@@ -138538,14 +139007,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 173,
-      "kept": 12,
-      "guarded": 0
+      "judged": 137,
+      "kept": 17,
+      "guarded": 3
     },
     "health": {
-      "day": "2026-12-12",
-      "newStories24h": 16,
-      "keepRate2d": 0.101
+      "day": "2026-12-13",
+      "newStories24h": 15,
+      "keepRate2d": 0.102
     },
     "wars": {
       "linked": 0,
@@ -138554,55 +139023,51 @@
     },
     "places": {
       "labelled": 0,
-      "none": 2,
+      "none": 1,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-12T02:47:16.527Z",
+      "since": "2026-12-12T18:38:20.617Z",
       "counts": {
-        "section": 25,
-        "live_blog": 5,
-        "podcast_quiz_gallery": 1
+        "section": 19,
+        "podcast_quiz_gallery": 1,
+        "live_blog": 1
       },
       "examples": {
         "section": [
-          "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-          "Manchester City may have avoided paying up to £58m tax, analysis suggests",
-          "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-          "Want to read the next big thing? The indie trailblazers publishing the most exciting new writers"
-        ],
-        "live_blog": [
-          "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
-          "Manchester City vs Chelsea LIVE: Premier League",
-          "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
-          "Residents described scenes ‘straight out of an American movie.’",
-          "Here’s the latest."
+          "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "Baby delivered by C-section in Gaza after mother killed in Israeli strike – video",
+          "US Senator displays bomb casing decorated for Christmas",
+          "What the Houthis really want"
         ],
         "podcast_quiz_gallery": [
-          "Bins, beers and Burnham: on the road with the PM – podcast"
+          "2026: The year in pictures"
+        ],
+        "live_blog": [
+          "Iran war live: More tankers hit mines; Houthi drone downed near Riyadh"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 5
+      "checked": 7
     },
-    "analysed": 173,
-    "added": 7,
-    "merged": 5,
-    "rejected": 161,
+    "analysed": 137,
+    "added": 8,
+    "merged": 7,
+    "rejected": 122,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 170
+        "items": 172
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 198
+        "items": 201
       },
       "npr": {
         "feedsOk": 4,
@@ -138612,7 +139077,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 12
+        "items": 10
       },
       "mercopress": {
         "feedsOk": 3,
@@ -138627,7 +139092,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 170
+        "items": 171
       },
       "cnbc": {
         "feedsOk": 3,
@@ -138637,7 +139102,7 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 46
+        "items": 48
       },
       "dw": {
         "feedsOk": 3,
@@ -138647,7 +139112,7 @@
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 79
+        "items": 80
       },
       "africanews": {
         "feedsOk": 1,
@@ -138657,22 +139122,22 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 141
+        "items": 139
       }
     },
     "shareImages": {
-      "tried": 4,
-      "found": 4,
+      "tried": 1,
+      "found": 1,
       "summaries": 0
     },
     "threads": {
-      "assigned": 7,
-      "created": 4,
+      "assigned": 8,
+      "created": 1,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 3,
-      "due": 3
+      "written": 4,
+      "due": 4
     },
     "kinds": {
       "labelled": 0,
@@ -138680,25 +139145,32 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 1,
+      "done": 4,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 1,
+      "searched": 2,
       "found": 0,
       "reused": 0,
-      "none": 1,
+      "none": 2,
       "failed": 0,
-      "proposed": 3,
+      "proposed": 4,
       "droppedPoints": 3,
       "pagesFetched": 1,
       "samples": [
         {
-          "headline": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+          "headline": "Canada and India Reach Sweeping Trade Deal",
           "result": "no figure found on an official page",
-          "proposed": 3,
+          "proposed": 2,
           "checked": 0,
+          "pagesFetched": 0
+        },
+        {
+          "headline": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "result": "too few checked figures",
+          "proposed": 2,
+          "checked": 1,
           "pagesFetched": 1
         }
       ]
@@ -138707,44 +139179,44 @@
       "filter": {
         "model": "claude-haiku-5-5",
         "calls": 15,
-        "inputTokens": 62586,
-        "outputTokens": 25169,
-        "cost": 0.0188
+        "inputTokens": 60150,
+        "outputTokens": 23688,
+        "cost": 0.018
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
         "calls": 4,
-        "inputTokens": 11476,
-        "outputTokens": 8644,
-        "cost": 0.1094
+        "inputTokens": 12734,
+        "outputTokens": 12835,
+        "cost": 0.1538
       },
       "stats": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 171537,
-        "outputTokens": 1841,
-        "searches": 3,
-        "fetches": 3,
-        "cost": 0.3915
+        "calls": 2,
+        "inputTokens": 224888,
+        "outputTokens": 2484,
+        "searches": 5,
+        "fetches": 4,
+        "cost": 0.5247
       },
       "analysis": {
         "model": "claude-opus-5-5",
-        "calls": 1,
-        "inputTokens": 3192,
-        "outputTokens": 2662,
-        "cost": 0.066
+        "calls": 2,
+        "inputTokens": 7518,
+        "outputTokens": 12175,
+        "cost": 0.2736
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 4,
-        "inputTokens": 12062,
-        "outputTokens": 1323,
-        "cost": 0.0374
+        "calls": 5,
+        "inputTokens": 18789,
+        "outputTokens": 3534,
+        "cost": 0.073
       }
     },
     "spend": {
-      "thisDesk": 0.6231,
-      "today": 0.6231,
+      "thisDesk": 1.0428,
+      "today": 2.0451,
       "cap": 6
     }
   },
