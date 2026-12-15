@@ -2,12 +2,285 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-14T20:01:34.749Z",
+  "updatedAt": "2026-12-15T15:40:54.474Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s45m5z2",
+          "headline": "New domestic LPG connection release resumes, at a higher cost",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/new-domestic-lpg-connection-release-resumes-at-a-higher-cost/article71818990.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T15:28:58.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/kq0he4/article71819203.ece/alternates/LANDSCAPE_1200/PNGRB-authoriseGQLGE6J2U.6.jpg.jpg",
+          "why": "The central government has resumed issuing new household LPG connections, but through 10-kg composite cylinders at market-determined prices, offered to households waiting for subsidised 14.2 kg connections. These households will therefore pay more.",
+          "implications": [
+            "Households that were waiting for a subsidised 14.2 kg connection may now receive a smaller cylinder at an unsubsidised price, so their cost per refill could be higher than that of existing subsidised users.",
+            "Because the price is market-determined, it can move with fuel costs rather than being held steady by the government."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:40:35.262Z",
+            "tier": "quick",
+            "primary": "pass_through",
+            "complement": null,
+            "features": [
+              "price_move"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "LPG is a household cooking essential, and the new connections carry market-determined prices, so the cost reaches households directly through what they pay for cylinders."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Connections are issued through distributors as waiting households are processed, so higher outgo will be felt as cylinders are delivered over the coming weeks."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet reporting a central government decision; the actual price, the start date and the reason for the earlier pause have not been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "cost of new connections",
+                "effect": "Households waiting for new connections face market-determined prices for the 10-kg cylinder instead of the subsidised 14.2 kg cylinder, raising their outgo.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The market-determined price notified for the 10-kg composite cylinder",
+                "why": "It would show how much more new households pay compared with subsidised users.",
+                "when": "",
+                "where": "Ministry of Petroleum and Natural Gas"
+              }
+            ],
+            "context": [
+              "India imports a large share of the LPG it consumes, and the price of subsidised domestic cylinders is administered by the government, which is why market-priced supply behaves differently."
+            ],
+            "terms": [
+              {
+                "term": "10-kg composite cylinders",
+                "meaning": "Lighter LPG cylinders made of composite materials rather than steel, which hold less gas than the standard 14.2 kg domestic cylinder."
+              }
+            ],
+            "frameworks": {
+              "pass_through": {
+                "driver": {
+                  "variable": "LPG price for new household connections",
+                  "direction": "up",
+                  "size": ""
+                },
+                "product": "LPG",
+                "rungs": [
+                  {
+                    "stage": "International LPG prices → Supplier's cost",
+                    "pass": "unclear",
+                    "damper": "Oil marketing companies may smooth short-term swings, but how they do so for the new cylinders has not been reported.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Market-determined pricing → Price of 10-kg cylinder",
+                    "pass": "likely",
+                    "damper": "Unlike the subsidised 14.2 kg cylinder, no government subsidy is reported to cap the price of these cylinders.",
+                    "lag": "weeks"
+                  },
+                  {
+                    "stage": "Cylinder price → Household outgo",
+                    "pass": "likely",
+                    "damper": "Waiting households are offered this cylinder as the route to a connection, leaving little room to avoid the market price.",
+                    "lag": "days"
+                  }
+                ],
+                "end_user": {
+                  "group": "Fuel & LPG users",
+                  "effect": "Households waiting for new connections may notice a higher cost for their first cylinder and refills than subsidised users pay, starting when the new connections are delivered."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "New domestic LPG connection release resumes, at a higher cost",
+              "url": "https://www.thehindu.com/news/cities/Hyderabad/new-domestic-lpg-connection-release-resumes-at-a-higher-cost/article71818990.ece",
+              "date": "2026-12-15T15:28:58.000Z",
+              "kind": "hard",
+              "summary": "Central govt. permitting issue of 10-kg composite cylinders at market-determined prices to households waiting for new 14.2 kg subsidised connections translates into higher outgo for users",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/kq0he4/article71819203.ece/alternates/LANDSCAPE_1200/PNGRB-authoriseGQLGE6J2U.6.jpg.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-15T15:40:51.424Z",
+            "series": [
+              {
+                "title": "Distributor commission on 14.2 kg domestic LPG cylinder",
+                "unit": "Rs. per cylinder",
+                "publisher": "Petroleum Planning & Analysis Cell (PPAC), Ministry of Petroleum & Natural Gas",
+                "why": "",
+                "points": [
+                  {
+                    "period": "1-Jul-19",
+                    "value": 50.58,
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "source": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go"
+                  },
+                  {
+                    "period": "1-Aug-19",
+                    "value": 56.2,
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "source": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go"
+                  },
+                  {
+                    "period": "1-Sep-19",
+                    "value": 59.02,
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "source": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go"
+                  },
+                  {
+                    "period": "1-Oct-19",
+                    "value": 61.84,
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "source": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go"
+                  },
+                  {
+                    "period": "19-May-22",
+                    "value": 64.84,
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "source": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go"
+                  },
+                  {
+                    "period": "04-Oct-23",
+                    "value": 73.08,
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "source": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go"
+                  }
+                ],
+                "dropped": 0,
+                "sources": [
+                  {
+                    "url": "https://ppac.gov.in/dealers-distributors-commission-on-petrol-diesel-pds-kerosene-domestic-lpg/dealers-commission-on-petrol-and-diesel",
+                    "title": "Dealers/Distributors Commission on Petrol, Diesel, PDS Kerosene & Domestic LPG | Petroleum Planning & Analysis Cell | Go",
+                    "domain": "ppac.gov.in"
+                  }
+                ],
+                "domains": [
+                  "ppac.gov.in"
+                ]
+              }
+            ]
+          },
+          "thread": "t2hyd82"
+        },
+        {
+          "id": "snkj7tk",
+          "headline": "NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants",
+          "url": "https://www.livemint.com/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html",
+          "source": "mint",
+          "date": "2026-12-15T01:00:54.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/PTI09-19-2025-000312B-0_1760353560521_1760353570702_1797161082215_yrVK_9668322a-01bd-47b1-b839-11ba49dcbb77_TiRp.jpg",
+          "why": "Mint reports that NTPC is in talks with the State Bank of India, Power Finance Corporation and the World Bank for loans of more than 40 years to build nuclear power plants. The government wants such long loans so that projects and tariffs become viable.",
+          "implications": [
+            "Nuclear plants cost a great deal to build and earn revenue over decades. A longer repayment period spreads the debt over more years, which can reduce the financing cost each unit of electricity must cover.",
+            "If the loans are agreed, electricity from future nuclear plants could be priced lower than under shorter loans. No tariff has been reported, so the size of any difference is not known."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:36:31.801Z",
+            "tier": "quick",
+            "primary": "winners_losers",
+            "complement": null,
+            "features": [
+              "allocation",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is the financing of one industry, nuclear power generation, and through it the future price of electricity from those plants. It is not a household essential in the near term, so exposure is medium."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "The talks are still at an early stage and nuclear plants take many years to build, so any effect on electricity supply or tariffs lies well ahead."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The account rests on a single outlet, Mint, with no named official source, and the talks and their terms remain unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Power consumers",
+                "direction": "unclear",
+                "what": "future electricity tariffs",
+                "effect": "Cheaper long-term finance could lower the tariff that nuclear plants need to charge, which may eventually reach electricity bills, though no tariff or timetable has been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "A formal announcement of loan agreements for nuclear plants, with the lenders and tenures confirmed",
+                "why": "It would confirm whether the talks have produced financing long enough to make nuclear tariffs workable.",
+                "when": "",
+                "where": "NTPC announcements"
+              }
+            ],
+            "context": [
+              "Nuclear plants take years to build and cost heavily upfront, so loan tenure and interest cost strongly shape the tariff at which their power can be sold. Ordinary commercial loans are often shorter than a plant's working life."
+            ],
+            "terms": [
+              {
+                "term": "tariff",
+                "meaning": "The per-unit price at which a power generator sells electricity, set to recover its costs, including the cost of financing, and to allow a return."
+              }
+            ],
+            "frameworks": {
+              "winners_losers": {
+                "groups": [
+                  {
+                    "group": "Power consumers",
+                    "direction": "unclear",
+                    "directness": "indirect",
+                    "mechanism": "Longer loans can lower the financing cost built into nuclear tariffs, which may eventually ease the price of electricity from these plants. Nothing on actual tariffs has been reported."
+                  }
+                ],
+                "not_affected": "Fuel and LPG users are not directly affected, because the loans concern financing of nuclear power generation and not petroleum or cooking gas supply."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants",
+              "url": "https://www.livemint.com/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html",
+              "date": "2026-12-15T01:00:54.000Z",
+              "kind": "hard",
+              "summary": "The government is pushing for long-term loans to make nuclear power projects and their tariffs viable.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/PTI09-19-2025-000312B-0_1760353560521_1760353570702_1797161082215_yrVK_9668322a-01bd-47b1-b839-11ba49dcbb77_TiRp.jpg"
+            }
+          ],
+          "thread": "tq6prq2"
+        },
         {
           "id": "s1ugw8f2",
           "headline": "QatarEnergy to slash LNG supplies to Petronet by a third in 2027",
@@ -19076,236 +19349,6 @@
             "at": "2026-11-06T01:42:38.272Z",
             "series": []
           }
-        },
-        {
-          "id": "sijjajo",
-          "headline": "Export levy on petrol hiked, diesel lowered",
-          "url": "https://www.thehindu.com/business/india-raises-windfall-tax-on-petrol-cuts-duty-on-diesel/article71590967.ece",
-          "source": "thehindu",
-          "date": "2026-10-16T06:32:56.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/news/national/tg0lia/article71590969.ece/alternates/LANDSCAPE_1200/iStock-1387607077.jpg",
-          "why": "The government raised the export levy on petrol and lowered it on diesel, while leaving unchanged the duty on the retail fuels sold for domestic consumption. The change mainly affects fuel exporters, not pump prices.",
-          "implications": [
-            "Because the domestic duty is unchanged, the change does not directly alter the taxes included in the petrol and diesel prices paid at Indian pumps.",
-            "A higher levy on petrol exports and a lower one on diesel exports change the relative returns from selling each fuel abroad, which could affect refiners' export decisions."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T22:01:35.035Z",
-            "tier": "quick",
-            "primary": "pass_through",
-            "complement": null,
-            "features": [
-              "price_move"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The change applies to fuel exports, and the report says there is no change in duty on fuels meant for domestic consumption. No direct channel to pump prices is reported."
-            },
-            "horizon": {
-              "value": "now",
-              "reason": "The levy change is reported as already announced, and the domestic duty that sets pump prices is unchanged, so any effect is limited to exporters."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single brief report from The Hindu that gives no figures, no effective date and no named official source."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "domestic pump prices",
-                "effect": "The report says duty on retail fuels for domestic use is unchanged, so this decision does not directly change what motorists pay.",
-                "basis": "reported"
-              },
-              {
-                "group": "Large exporters",
-                "direction": "mixed",
-                "what": "fuel export returns",
-                "effect": "Fuel exporters may find petrol exports less attractive and diesel exports more attractive, because the levy rose on one and fell on the other.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "mixed",
-                "what": "export levy revenue",
-                "effect": "Revenue from the levy could rise on petrol exports and fall on diesel exports, depending on the volumes shipped.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any further revision of the export levy on petrol, diesel or other fuels",
-                "why": "It would show whether the government is continuing to adjust the balance between exports and domestic supply.",
-                "when": "",
-                "where": "Union finance ministry notifications"
-              }
-            ],
-            "context": [
-              "An export levy is a charge on fuel sold abroad, and governments use it to influence whether refiners sell at home or overseas. It is separate from the duties and taxes on fuel sold in India."
-            ],
-            "terms": [
-              {
-                "term": "export levy",
-                "meaning": "An export levy is a government charge on goods shipped out of the country, here applied to petrol and diesel sold abroad."
-              }
-            ],
-            "frameworks": {
-              "pass_through": {
-                "driver": {
-                  "variable": "Export levy on petrol and diesel",
-                  "direction": "up",
-                  "size": ""
-                },
-                "product": "petrol & diesel",
-                "rungs": [
-                  {
-                    "stage": "Export levy change → refiners' export returns",
-                    "pass": "likely",
-                    "damper": "The levy applies only to fuel sold abroad, and it rose for petrol while falling for diesel, so the effect on exporters differs by fuel.",
-                    "lag": "days"
-                  },
-                  {
-                    "stage": "Refiners' export returns → domestic supply choices",
-                    "pass": "unclear",
-                    "damper": "It is not yet known whether refiners would change how much fuel they sell at home, so any effect on domestic supply is not established.",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Domestic duty → retail petrol and diesel prices",
-                    "pass": "blocked",
-                    "damper": "The report states there is no change in duty on the retail fuels meant for domestic consumption, so this tax channel to pump prices is not triggered.",
-                    "lag": "days"
-                  }
-                ],
-                "end_user": {
-                  "group": "Fuel & LPG users",
-                  "effect": "Motorists may notice no direct change at the pump from this decision, because the duty on domestic retail fuel was left unchanged."
-                }
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Export levy on petrol hiked, diesel lowered",
-              "url": "https://www.thehindu.com/business/india-raises-windfall-tax-on-petrol-cuts-duty-on-diesel/article71590967.ece",
-              "date": "2026-10-16T06:32:56.000Z",
-              "kind": "hard",
-              "summary": "There is no change in the duty of either of the retail fuels meant for domestic consumption",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/news/national/tg0lia/article71590969.ece/alternates/LANDSCAPE_1200/iStock-1387607077.jpg"
-            }
-          ],
-          "thread": "tiz5ywt",
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "priority": 60,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-06T01:42:40.079Z",
-            "series": [
-              {
-                "title": "India export duty on diesel, total, per litre (2022 episode)",
-                "unit": "Rs per litre",
-                "publisher": "Petroleum Planning & Analysis Cell (Ministry of Petroleum & Natural Gas)",
-                "points": [
-                  {
-                    "period": "01.07.2022",
-                    "value": 13,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "20.07.2022",
-                    "value": 11,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "03.08.2022",
-                    "value": 5,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "19.08.2022",
-                    "value": 7,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "01.09.2022",
-                    "value": 13.5,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "17.09.2022",
-                    "value": 10,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "02.10.2022",
-                    "value": 5,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "16.10.2022",
-                    "value": 12,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "02.11.2022",
-                    "value": 13,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "17.11.2022",
-                    "value": 10.5,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "02.12.2022",
-                    "value": 8,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  },
-                  {
-                    "period": "16.12.2022",
-                    "value": 5,
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "source": "ppac.gov.in"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://ppac.gov.in/prices/excise-duty-on-export-of-petrol-diesel-atf-and-special-additional-excise-duty-saed-on-domestic-crude-oil-production",
-                    "title": "ppac.gov.in",
-                    "domain": "ppac.gov.in"
-                  }
-                ],
-                "domains": [
-                  "ppac.gov.in"
-                ],
-                "dropped": 0,
-                "why": "",
-                "reused": true,
-                "checkedAt": "2026-10-31T19:31:14.326Z"
-              }
-            ]
-          }
         }
       ]
     },
@@ -19313,6 +19356,121 @@
       "id": "logistics",
       "name": "Logistics & Shipping",
       "items": [
+        {
+          "id": "s164zjq6",
+          "headline": "Railways to prioritize capacity, safety, freight corridors in 2027",
+          "url": "https://www.livemint.com/industry/indian-railways-capacity-safety-freight-corridors-capex-kavach-2027-11796627893902.html",
+          "source": "mint",
+          "date": "2026-12-15T03:30:58.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Railway_cargo_2_1797262571269_MZBn_1797262577610_8m5J_bb3316a9-1959-4966-812a-279a5faddb7c_1J87.jpg",
+          "why": "Indian Railways plans to prioritise capacity, safety and freight corridors in 2027 because passenger traffic is expected to pass 8 billion in FY27, up from 7.41 billion in FY26. This affects rail passengers and goods movers across India.",
+          "implications": [
+            "Adding capacity while protecting safety and punctuality means the Railways must grow its network without slowing trains or raising accident risk, a trade-off that matters most on the busiest routes.",
+            "Freight corridors can matter to businesses because moving goods trains onto separate tracks may leave more room for passenger services on shared lines."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:37:04.879Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is rail travel and rail freight, which reach many people and businesses. The plan is a statement of priorities, and no specific fare, schedule or project change has been reported."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "New track, corridors and safety upgrades take a long time to build, and no completion dates have been reported."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Mint report that names no official source and gives no project details, so the scale and timing of the plans are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "mixed",
+                "what": "train capacity and punctuality",
+                "effect": "Rising passenger numbers strain existing services, while added capacity and safety work could ease crowding and delays over time if it keeps pace with demand.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "freight movement by rail",
+                "effect": "Greater focus on freight corridors could improve the speed and reliability of moving goods by rail, though no specific change has been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Railway Ministry announcements of specific capacity additions, safety measures or freight corridor projects for 2027",
+                "why": "Named projects and deadlines would show how far the stated priorities become concrete changes for passengers and shippers.",
+                "when": "",
+                "where": "Ministry of Railways"
+              },
+              {
+                "what": "Actual passenger traffic in FY27 compared with the expected figure of more than 8 billion",
+                "why": "It would show whether demand is outpacing the capacity being created.",
+                "when": "FY27",
+                "where": "Ministry of Railways"
+              }
+            ],
+            "context": [
+              "Indian Railways is the country's main long-distance passenger carrier and a major mover of bulk goods such as coal, cement and foodgrain. Expanding track capacity usually takes years of planning and construction."
+            ],
+            "terms": [
+              {
+                "term": "freight corridors",
+                "meaning": "Freight corridors are dedicated rail routes built for goods trains, so that cargo moves separately from passenger services on shared tracks."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Railways set priorities for 2027",
+                    "detail": "Indian Railways plans to focus on capacity, safety and freight corridors in 2027, aiming to add capacity without compromising safety or punctuality.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Passenger demand keeps rising",
+                    "detail": "Passenger traffic was 7.41 billion in FY26 and is expected to cross 8 billion in FY27, which increases pressure on tracks, trains and operations.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Passengers and shippers may notice changes",
+                    "detail": "If new capacity and safety measures are delivered, train travel could become less crowded and more punctual, and goods movement by rail could become smoother for businesses.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach travellers and shippers if capacity additions and safety measures fall behind the growth in traffic or are delayed."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Railways to prioritize capacity, safety, freight corridors in 2027",
+              "url": "https://www.livemint.com/industry/indian-railways-capacity-safety-freight-corridors-capex-kavach-2027-11796627893902.html",
+              "date": "2026-12-15T03:30:58.000Z",
+              "kind": "hard",
+              "summary": "The push comes amid expectations that passenger traffic will cross 8 billion in FY27, intensifying the need to create additional capacity without compromising safety or punctuality. Passenger traffic stood at 7.41 billion in FY26.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Railway_cargo_2_1797262571269_MZBn_1797262577610_8m5J_bb3316a9-1959-4966-812a-279a5faddb7c_1J87.jpg"
+            }
+          ],
+          "thread": "tvo6web"
+        },
         {
           "id": "s1dn5x93",
           "headline": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’",
@@ -26939,6 +27097,1077 @@
       "name": "Economy & Trade",
       "items": [
         {
+          "id": "s1dz1hj3",
+          "headline": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+          "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T15:26:56.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG",
+          "why": "The European Union's Ambassador to India says the free trade agreement between the two sides is about to be signed and that a Bilateral Investment Treaty should be concluded soon. If it takes effect, it could change trade conditions with a major partner.",
+          "implications": [
+            "If the agreement takes effect, it could change the tariffs and rules governing trade with the European Union, which would matter first to Indian firms that export to or import from Europe.",
+            "The Ambassador also said a Bilateral Investment Treaty must follow soon, which would address protection for investors rather than trade in goods."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:40:35.262Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is trade with one major partner, the European Union, which affects firms that export to or import from Europe. It is not a household essential, so the level is medium."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "The agreement still has to be signed and then approved and phased in, so changes in trade conditions are likely to come gradually."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet quoting the European Union's Ambassador on record; the signing date and the terms of the agreement have not been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "up",
+                "what": "market access to Europe",
+                "effect": "Lower European tariffs, if the agreement provides for them, could make Indian goods more competitive in European markets.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "cost and rules of imports",
+                "effect": "Changes in Indian tariffs on European goods, if any, could alter import costs, but the terms have not been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The formal signing of the free trade agreement between India and the European Union",
+                "why": "Signing would show that the agreement has moved from negotiation to the approval and implementation stage.",
+                "when": "about to be signed",
+                "where": "Ministry of Commerce and Industry"
+              },
+              {
+                "what": "Conclusion of the Bilateral Investment Treaty between India and the European Union",
+                "why": "It would show whether investment protection is agreed alongside the trade deal.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Free trade agreements usually cut or remove tariffs on many traded goods, and they normally need approval and phased implementation after signing, so effects on trade and prices arrive gradually."
+            ],
+            "terms": [
+              {
+                "term": "Bilateral Investment Treaty",
+                "meaning": "An agreement between two countries that sets rules to protect and encourage investments made by each side's investors in the other's territory."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Ambassador says signing is near",
+                    "detail": "The European Union's Ambassador to India says the free trade agreement is about to be signed. He describes it as covering more than 20% of world GDP and two billion people.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Investment treaty still pending",
+                    "detail": "The Ambassador says the two sides must also conclude a Bilateral Investment Treaty soon. This means the economic partnership is being built in more than one stage.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Trade conditions could change",
+                    "detail": "Once the agreement is approved and in force, it could change tariffs and market access for Indian firms trading with Europe.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if signing is delayed, or if the agreement is not approved and brought into force by both sides."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2,
+            "involves": [
+              "European Union"
+            ]
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+              "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+              "date": "2026-12-15T15:26:56.000Z",
+              "kind": "hard",
+              "summary": "“The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe” said the Ambassador of the European Union to India Jean Eric Pacquet",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t19w28p8"
+        },
+        {
+          "id": "s1ogqrn6",
+          "headline": "India, EU fail to conclude investment pact to coincide with trade deal, Reuters says",
+          "url": "https://www.livemint.com/economy/india-eu-trade-deal-fta-11797347207418.html",
+          "source": "mint",
+          "date": "2026-12-15T15:13:06.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/India-EU-FTA_1797347475617_hSRL_1797347475840_JN4y_7ac28bfa-fe5b-47dd-bceb-88f811c143d7_4zoF.jpg",
+          "why": "Reuters, as relayed by Mint, reports that India and the European Union did not conclude an investment pact in time for the signing of their trade deal in Brussels on Wednesday. Negotiators could not settle their differences.",
+          "implications": [
+            "The trade deal is still due to be signed on Wednesday, so the failure affects only the investment pact, which the EU had wanted to announce at the same time.",
+            "Until the pact is concluded, rules on how European firms invest in India, and Indian firms in Europe, may remain less settled than the trade terms."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:39:34.105Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is the India–EU bilateral economic relationship, where investment rules sit alongside the trade deal. It touches one bilateral relationship and investors rather than a household essential, so exposure is medium."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "No new date for concluding the investment pact has been reported, so any effect on investors would follow a later agreement."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, Mint relaying Reuters, with no named official source, and the unresolved differences between the negotiators have not been described."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "investment rules timing",
+                "effect": "Companies with European operations or plans may face uncertainty over investment protections until the pact is concluded, even though the trade deal is due to be signed.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Signing of the India–EU trade deal in Brussels, and whether the investment pact is mentioned",
+                "why": "It would confirm that the trade deal proceeds without the investment pact and show whether talks are expected to resume.",
+                "when": "2026-12-16",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Trade deals mainly cover tariffs and market access for goods and services, while investment pacts usually set how foreign investors are treated and how disputes with host governments are handled."
+            ],
+            "terms": [
+              {
+                "term": "investment pact",
+                "meaning": "A separate agreement between two economies that sets the rules for how companies from one side may invest in the other, and how disputes are resolved."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Negotiators fail to settle differences",
+                    "detail": "The EU wanted to announce the investment pact's conclusion on Wednesday, but the negotiators could not resolve their differences in time.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Trade deal signed without the pact",
+                    "detail": "The two sides are still due to sign their trade deal in Brussels on Wednesday, so the trade terms move ahead while the investment pact stays unfinished.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Investment rules remain unsettled",
+                    "detail": "Firms planning cross-border investment between India and the EU may have to wait for clearer rules, which could delay some investment decisions.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The remaining differences are resolved quickly and the investment pact is concluded soon after the trade deal is signed, leaving little gap in the rules."
+              }
+            }
+          },
+          "place": {
+            "name": "Brussels",
+            "country": "Belgium",
+            "lat": 50.85,
+            "lon": 4.35,
+            "involves": [
+              "India"
+            ]
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "India, EU fail to conclude investment pact to coincide with trade deal, Reuters says",
+              "url": "https://www.livemint.com/economy/india-eu-trade-deal-fta-11797347207418.html",
+              "date": "2026-12-15T15:13:06.000Z",
+              "kind": "hard",
+              "summary": "EU had wanted to announce the pact's conclusion on Wednesday, when the two sides sign their trade deal in Brussels, but negotiators could not settle their differences in time.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/India-EU-FTA_1797347475617_hSRL_1797347475840_JN4y_7ac28bfa-fe5b-47dd-bceb-88f811c143d7_4zoF.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t19w28p8"
+        },
+        {
+          "id": "sj5jupt",
+          "headline": "India-US trade deal: What we know and what to expect as Trump meets PM Modi at Miami G20?",
+          "url": "https://www.livemint.com/news/india/indiaus-trade-deal-what-we-know-and-what-to-expect-as-trump-meets-pm-modi-at-miami-g20-11797129171505.html",
+          "source": "mint",
+          "date": "2026-12-13T02:51:53.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/New-Delhi--Nov-06--ANI----File-Photo--Prime-Minist_1730961119051_1797129356506_jgVL_5e7c87e9-8a9e-4fdd-b0b4-84318a488a22_7L4S.jpg",
+          "why": "US Ambassador Sergio Gor said the India-US trade deal is as close as it has ever been and that announcements may come when Prime Minister Narendra Modi meets Donald Trump at the G20 Summit in Miami.",
+          "implications": [
+            "Any agreement would set the tariff and market-access terms for Indian goods sold in the United States, which matters to exporters whose orders depend on those terms.",
+            "The ambassador spoke of possible announcements, not a signed agreement, so the terms and the timing remain open until the two governments publish them."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-13T09:18:18.339Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is Indian exports to the United States, so the effect falls on one bilateral trade relationship and the exporters who depend on it, not on household essentials."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Even if a deal is announced at the summit, tariff changes and their effect on export orders would follow only after the terms are published and take effect."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, Mint, quoting the US Ambassador on the record; no agreement or terms have been announced."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "tariff terms on US sales",
+                "effect": "A deal could change the tariffs and market access that large Indian exporters face in the United States, though the terms are not yet known.",
+                "basis": "inferred"
+              },
+              {
+                "group": "MSME exporters",
+                "direction": "unclear",
+                "what": "access to US buyers",
+                "effect": "Smaller exporters could gain or lose depending on which products the agreement covers and how tariffs on them change.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any announcement on the trade deal during the meeting between Modi and Trump at the Miami G20 Summit",
+                "why": "It would show whether the deal has been concluded and what terms apply to Indian exports.",
+                "when": "During the Miami G20 Summit",
+                "where": "Ministry of Commerce and Industry"
+              }
+            ],
+            "context": [
+              "Trade deals usually lower or fix tariffs on selected goods and services between two countries, and the United States is among the largest markets for Indian exports."
+            ],
+            "terms": [
+              {
+                "term": "G20 Summit",
+                "meaning": "A meeting of leaders from the world's major economies, where bilateral talks on the sidelines often produce trade and diplomatic announcements."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Ambassador signals a deal is close",
+                    "detail": "US Ambassador Sergio Gor said the trade deal is as close as it has ever been and that there might be some announcements.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Leaders meet at the Miami G20",
+                    "detail": "Modi and Trump are due to meet at the G20 Summit in Miami, which is where any announcement could be made.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Terms could change for exporters",
+                    "detail": "If a deal is concluded, it could change the tariffs and market access for Indian goods sold in the United States, which would reach exporters through their order books.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The two leaders announce nothing concrete, or the agreement leaves tariffs on the goods Indian exporters sell to the United States unchanged."
+              }
+            }
+          },
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19,
+            "involves": [
+              "India"
+            ]
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "India-US trade deal: What we know and what to expect as Trump meets PM Modi at Miami G20?",
+              "url": "https://www.livemint.com/news/india/indiaus-trade-deal-what-we-know-and-what-to-expect-as-trump-meets-pm-modi-at-miami-g20-11797129171505.html",
+              "date": "2026-12-13T02:51:53.000Z",
+              "kind": "hard",
+              "summary": "Ahead of PM Modi's visit to Miami for the G20 Summit, the US Ambassador to India, Sergio Gor, said, “There might even be some announcements. I think the trade deal is as close as it's ever been.”",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/New-Delhi--Nov-06--ANI----File-Photo--Prime-Minist_1730961119051_1797129356506_jgVL_5e7c87e9-8a9e-4fdd-b0b4-84318a488a22_7L4S.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal nears finish line as legal negotiations continue",
+              "url": "https://www.livemint.com/news/india/indiaus-trade-deal-nears-finish-line-as-legal-negotiations-continue-11797261520508.html",
+              "date": "2026-12-14T17:09:06.000Z",
+              "kind": "hard",
+              "summary": "India and the US are nearing agreement on a bilateral trade deal, with an announcement expected soon. Formal signing may take two to three months while legal checks are completed. The pact aims to expand market access and support a goal of raising bilateral trade to $500 billion by 2030.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/India_Us_trade__1797266536949_hiPm_1797266537286_cLsi_89f105e5-ae71-4c14-b016-4142f2316371_tv52.png"
+            },
+            {
+              "source": "thehindu",
+              "headline": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
+              "url": "https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece",
+              "date": "2026-12-14T17:16:39.000Z",
+              "kind": "hard",
+              "summary": "While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/rq48y3/article71814099.ece/alternates/LANDSCAPE_1200/20261214129L.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India, US sign trade deal",
+              "url": "https://www.livemint.com/news/world/india-us-trade-deal-donald-trump-g20-summit-11797278175285.html",
+              "date": "2026-12-14T19:59:16.000Z",
+              "kind": "hard",
+              "summary": "Trump and PM Modi are scheduled to hold a bilateral meeting on the sidelines of the G20 Summit, where details of the India-US trade deal are likely to be announced.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Donald_Trump_1797278249030_KTpX_1797278249158_WsoO_1002a305-5c4a-49a7-8b84-0defede24a1c_sR21.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India, US sign interim trade deal at Miami G20 Summit",
+              "url": "https://www.livemint.com/news/india/india-us-interim-trade-deal-details-11797284818941.html",
+              "date": "2026-12-14T21:54:19.000Z",
+              "kind": "hard",
+              "summary": "The India-US trade deal was announced in Miami in Florida in the presence of Prime Minister Narendra Modi and US President Donald Trump.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Modi-Trump_1797286705870_p0pP_1797286706007_xktf_f7af760a-6c7e-4555-8693-27b494fe9d91_iNkC.JPG"
+            },
+            {
+              "source": "mint",
+              "headline": "India, US sign historic trade deal: Trump calls it ‘one of the biggest ever’, targets $500 billion by 2030",
+              "url": "https://www.livemint.com/news/india/indiaus-sign-trade-deal-on-the-sidelines-of-g20-weeks-after-washington-offered-discounted-tariff-rate-what-we-know-11797294810790.html",
+              "date": "2026-12-15T00:42:44.000Z",
+              "kind": "hard",
+              "summary": "The US and India signed a trade deal on Monday on the sidelines of the G20 Summit in Miami, Florida. The agreement will boost bilateral trade.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/G20-SUMMIT--284_1797295284735_zWtT_1797295300602_3UAY_583f1299-382c-49e0-8ea2-2a76375ac2cd_fOZ2.JPG"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal: Which sectors will benefit from historic $500 billion interim pact? - Explained",
+              "url": "https://www.livemint.com/economy/indiaus-trade-deal-which-sectors-will-benefit-from-the-historic-500-billion-interim-pact-explained-11797299578303.html",
+              "date": "2026-12-15T02:09:13.000Z",
+              "kind": "feature",
+              "summary": "India and United States signed a long-awaited trade deal at the G20 summit, with Donald Trump valuing it at about $500 billion. It will expand trade, investment and technology cooperation, create jobs and boost exports across sectors including pharmaceuticals, textiles, gems, leather and machinery.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/IndiaUS_Trade_Partnership_1797300238724_toDJ_1797300262012_F9yl_e4272654-d7fc-458c-8952-a7d5e300453d_GgWC.png"
+            },
+            {
+              "source": "mint",
+              "headline": "India's proposed 17% US tariff could give exporters an edge over Bangladesh, Vietnam and China",
+              "url": "https://www.livemint.com/news/india/indias-proposed-17-us-tariff-could-give-exporters-an-edge-over-bangladesh-vietnam-and-china-11797302030197.html",
+              "date": "2026-12-15T02:55:15.000Z",
+              "kind": "feature",
+              "summary": "Indian exporters are set to gain a competitive advantage in the US market under the proposed interim bilateral trade agreement, with eligible goods attracting a predictable 17% tariff.&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/G20-Summit-Trump-66_1797302460497_KeeU_1797302476377_UZlR_0ba8c90b-8911-47a8-bb80-36d4d3292464_scEK.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal protects farm sector, keeps GM foods out: Goyal",
+              "url": "https://www.livemint.com/economy/indiaus-trade-deal-safeguards-farmers-gm-food-products-offers-tariff-gains-for-30-billion-exports-goyal-11797304258548.html",
+              "date": "2026-12-15T03:17:29.000Z",
+              "kind": "hard",
+              "summary": "India and the US have signed the interim trade agreement after months of hard bargaining, agreeing to preferential market access in key segments, including automobiles, farm produce, textiles and garments, and energy, with safeguards where required",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/G20-SUMMIT--284_1797295284735_zWtT_1797295300602_3_1797304587242_v81h_1797304587401_rWJ1_e83b5ffb-a9cc-4027-b0b5-5bf75865652c_mPpb.JPG"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal: From 17% tariffs to $500 billion purchases, 10 key things to know",
+              "url": "https://www.livemint.com/economy/indiaus-trade-deal-from-17-tariffs-to-500-billion-purchases-10-key-things-to-know-11797315562163.html",
+              "date": "2026-12-15T06:40:32.000Z",
+              "kind": "feature",
+              "summary": "India and the US have substantially concluded negotiations for an interim trade deal. From proposed 17% tariffs and $500 billion in intended purchases to sector-wise benefits and agricultural safeguards, here are 10 key things to know.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Trade_deal_India_US_1797316714844_zQAv_1797316719145_W9Ao_e3f1c495-1bd4-4311-ba57-77571353bb7b_5kE3.png"
+            },
+            {
+              "source": "mint",
+              "headline": "US trade deal creates openings for Indian farm exports, but hurdles remain",
+              "url": "https://www.livemint.com/economy/india-us-trade-deal-lower-tariffs-boost-agricultural-exports-seafood-rice-11797307599089.html",
+              "date": "2026-12-15T06:59:00.000Z",
+              "kind": "feature",
+              "summary": "Lower duties could improve the competitiveness of Indian seafood, basmati rice and other farm products in the US market, but the scale of gains will hinge on product-level concessions and exporters’ ability to meet US standards.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/ANI-20261215002-0_1797317696992_R1th_1797317709101_6abR_c35003d8-b90f-46f8-9a7c-090dbf390e7e_38R4.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal: Energy ties offer India a hedge against West Asia turmoil",
+              "url": "https://www.livemint.com/industry/energy/indiaus-trade-deal-energy-ties-offer-india-a-hedge-against-west-asia-turmoil-11792394613829.html",
+              "date": "2026-12-15T07:16:57.000Z",
+              "kind": "feature",
+              "summary": "A proposed $500 billion purchase of US goods over five years could expand India's access to American energy supplies, strengthen diversification and help cushion the economy against volatile oil prices.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/10/19/1600x900/logo/CROATIA-ENERGY--1_1762970746271_1762970756127_1792402261938_pt9p_e4b8972f-f9e7-415d-b457-1f3d722d6740_2whb.JPG"
+            },
+            {
+              "source": "mint",
+              "headline": "India–US interim trade deal prescribes duty-free access for generic drugs",
+              "url": "https://www.livemint.com/industry/india-us-trade-deal-indian-generic-drugs-retain-zero-duty-access-11797318275226.html",
+              "date": "2026-12-15T08:54:58.000Z",
+              "kind": "hard",
+              "summary": "The interim agreement preserves zero-duty access for Indian generic drugs and pharmaceutical ingredients in the US, but medical device exporters are seeking similar relief amid concerns over higher duties and market access.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/pexels-photo-5994630_1797319710525_3vxb_1797319740198_BDWs_45905f44-592c-49fd-8b2c-304ec6a46e95_BJW0.jpeg"
+            },
+            {
+              "source": "mint",
+              "headline": "India's trade deal with US may lift exports, bolster growth outlook",
+              "url": "https://www.livemint.com/economy/india-us-trade-deal-lift-exports-growth-outlook-export-competitiveness-job-creation-investment-final-terms-11797317559338.html",
+              "date": "2026-12-15T09:38:21.000Z",
+              "kind": "feature",
+              "summary": "The interim US trade deal could improve Indian exporters’ competitiveness through lower tariffs and greater certainty, potentially encouraging investment and job creation. However, the agreement is not yet in force, and its impact will depend on final terms and implementation&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Modi-Trump_1797286705870_p0pP_1797286706007_xktf_c_1797328588751_zk5K_1797328588922_RUv0_42f1289b-6b0a-4494-be40-abf16b66a709_3I93.JPG"
+            },
+            {
+              "source": "thehindu",
+              "headline": "U.S. interim deal: extension of tariff free access a positive for Indian pharma",
+              "url": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
+              "date": "2026-12-15T10:07:09.000Z",
+              "kind": "hard",
+              "summary": "India’s pharma exports to the U.S. stood at $9.46 billion in FY26, accounting for more than 30% of the total pharma exports",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/dg8165/article71817477.ece/alternates/LANDSCAPE_1200/20260608401L.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "Textiles, apparel, gems and jewellery eye gains from US trade deal",
+              "url": "https://www.livemint.com/economy/india-us-trade-deal-textiles-apparel-gems-jewellery-gains-china-vietnam-bangladesh-lower-tariffs-11797320546002.html",
+              "date": "2026-12-15T10:15:21.000Z",
+              "kind": "hard",
+              "summary": "Lower tariffs could help Indian exporters regain lost ground in the US market and compete with suppliers such as China, Vietnam, Bangladesh, Thailand, Italy, Belgium and Israel, but the extent of the gains will depend on product-specific concessions and implementation.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/3-0-32949110-RTX175UZ-0_1679818835772_1797329393627_4vML_e9f28288-bcc7-4c79-8ac8-f0191561e11c_XYts.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India’s MSMEs gain better US market access for labour-intensive goods, auto components",
+              "url": "https://www.livemint.com/industry/manufacturing/india-us-trade-deal-how-msmes-stand-to-gain-from-lower-tariffs-11792393083789.html",
+              "date": "2026-12-15T10:16:32.000Z",
+              "kind": "hard",
+              "summary": "The India-US interim trade deal provides increased market access and preferential tariffs for India’s 97.4 MSMEs, a sector that contributes 31.1% of the country’s GDP and accounts for more than 50% of its exports.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/10/19/1600x900/logo/2-0-370999999-Welspun2-0_1680523401213_1792402776556_2Mlp_b2221afb-0edc-4e4b-ad58-74e0ff07368f_GRT6.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Indian and U.S. industry bodies hail trade deal, point to sectoral, State-wise benefits",
+              "url": "https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece",
+              "date": "2026-12-15T10:51:23.000Z",
+              "kind": "hard",
+              "summary": "The India-U.S. trade deal, once finalised, is expected to benefit businesses on both sides through tariff advantages, greater certainty, market access, and the reduction of non-tariff barriers",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/6pcejy/article71817730.ece/alternates/LANDSCAPE_1200/AP12_15_2026_RPT012A.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "US trade deal gives India strategic GPU, electronics fillip",
+              "url": "https://www.livemint.com/companies/news/us-trade-deal-india-strategic-gpu-electronics-fillip-11797329105689.html",
+              "date": "2026-12-15T10:57:18.000Z",
+              "kind": "hard",
+              "summary": "Up to $150 billion-200 billion of the trade deal’s goal of India buying $500 billion worth of goods from the US in five years could come from the import of chips and associated networking equipment for data centres",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/IndiaUS_Trade_1797332063384_z5dE_1797332063510_OjdP_6e945a6f-dd15-4be5-91d6-9e7bc254d394_9U4u.png"
+            },
+            {
+              "source": "mint",
+              "headline": "India’s 17% US tariff may give exporters an edge over Asian rivals",
+              "url": "https://www.livemint.com/news/indias-17-us-tariff-may-give-exporters-an-edge-over-asian-rivals-11797320761725.html",
+              "date": "2026-12-15T10:59:25.000Z",
+              "kind": "feature",
+              "summary": "The lower tariff may help Indian companies win orders from US buyers looking to diversify sourcing and reduce dependence on existing manufacturing hubs.&nbsp;",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/2-0-569864390-Point5-DSC-4676-0_1680240009431_1797332325921_CFGH_f7c71163-49cf-4c45-9136-bf5bc90f97e9_c4iu.JPG"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal: Which dairy, farm products are protected and which Indian exports get better US market access?",
+              "url": "https://www.livemint.com/news/india/indiaus-trade-deal-which-farm-products-are-protected-and-which-indian-exports-get-better-us-market-access-11797330911355.html",
+              "date": "2026-12-15T11:15:12.000Z",
+              "kind": "feature",
+              "summary": "India's relatively lower tariff rate compared with several competing economies would offer exporters a competitive advantage and support sustained growth over the coming years.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/AP12-15-2026-RPT029B-0_1797332948398_uSsi_1797332962093_gdOy_ed5c9b16-4dbc-46dc-9f27-81ae9ca9f9ff_4Tfw.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February",
+              "url": "https://www.thehindu.com/business/Economy/india-us-deal-moves-forward-but-tariffs-not-set-and-other-terms-largely-the-same-as-in-february/article71816993.ece",
+              "date": "2026-12-15T11:19:55.000Z",
+              "kind": "hard",
+              "summary": "The new joint statement on the deal and supporting documents by the Commerce Ministry show the latest version of the interim trade deal does not differ in substance from what was agreed in February 2026",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/wlcaj2/article71817004.ece/alternates/LANDSCAPE_1200/20261215009L.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "India-US trade deal: $500 bn purchase plan an intent, not binding commitment, says Piyush Goyal | What it means",
+              "url": "https://www.livemint.com/news/world/indiaus-trade-deal-500-bn-purchase-plan-an-intent-not-binding-commitment-says-piyush-goyal-what-it-means-11797331192466.html",
+              "date": "2026-12-15T11:39:44.000Z",
+              "kind": "hard",
+              "summary": "India’s $500 billion US purchase plan is an intention, not a binding commitment, Commerce Minister Piyush Goyal clarified. Actual imports will depend on commercial terms, availability and demand, unlike Washington’s claim that India had committed to the purchases.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/IndiaUS_Trade_Partnership_1797300238724_toDJ_1797300262012_F9yl_b2608ca4-65e1-40b2-aa04-5f0e14240dba_XTHj_1797331640893_gNYP_2af17564-64ae-4c65-b08b-5bd35be80a5a_pIYB.png"
+            },
+            {
+              "source": "mint",
+              "headline": "From toys to medicines: What Indian MSMEs, auto and pharma companies stand to gain from US trade deal- Govt explains",
+              "url": "https://www.livemint.com/economy/from-toys-to-medicines-what-indian-msmes-auto-and-pharma-companies-stand-to-gain-from-us-trade-deal-govt-explains-11797338870253.html",
+              "date": "2026-12-15T13:20:51.000Z",
+              "kind": "feature",
+              "summary": "From Indian toys and textiles to auto parts and generic medicines, here's what the India-US interim trade agreement means for domestic businesses and exporters.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/trade_deal_1797339362466_LxQX_1797339362876_hsSn_f88dc2db-7c14-4c5d-8a1a-03da708ae886_aivV.png"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Left parties demand parliamentary scrutiny of India-U.S. trade deal",
+              "url": "https://www.thehindu.com/news/national/left-parties-demand-parliamentary-scrutiny-of-india-us-trade-deal/article71818601.ece",
+              "date": "2026-12-15T14:25:21.000Z",
+              "kind": "hard",
+              "summary": "Left parties say the agreement will hurt Indian farmers and domestic industry; CPI(M) wants all documents and commitments to the U.S. placed in the public domain",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/news/national/ptfhl6/article71818772.ece/alternates/LANDSCAPE_1200/AP12_15_2026_RPT012A.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t9rlf50"
+        },
+        {
+          "id": "sp3jfyo",
+          "headline": "India’s “sustained comparative advantage” to remain even if U.S. changes base tariffs: Commerce Secretary",
+          "url": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T13:36:49.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/1ruhxc/article71818484.ece/alternates/LANDSCAPE_1200/RajeshAgarwal.jpg",
+          "why": "Commerce Secretary Rajesh Agrawal said India's comparative advantage in trade with the United States will endure even if Washington changes its base tariffs. He said the US is still finalising its tariff structure and is applying executive tariffs on top of standard ones.",
+          "implications": [
+            "Indian exporters selling to the US face uncertainty because the tariff structure is not final, and the extra executive tariffs sit above the standard rates that apply to all trading countries.",
+            "The government's message is that India's price position against rival exporters would hold even if base tariffs change, but this is an official assessment, not a settled outcome."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:39:05.631Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is exports of Indian goods to the US, which concerns one bilateral trade relationship and the exporting industries that depend on it, rather than a household essential."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The US has not finished setting its tariff structure, so the effect on Indian exporters will depend on when final rates are announced and take effect."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single outlet, The Hindu, quoting an on-record official, the Commerce Secretary; the US tariff structure itself is still unsettled and unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "US market competitiveness",
+                "effect": "Their competitiveness in the US depends on how final tariffs on India compare with those on rival exporters, which the US has not yet settled.",
+                "basis": "inferred"
+              },
+              {
+                "group": "MSME exporters",
+                "direction": "unclear",
+                "what": "export pricing certainty",
+                "effect": "Smaller exporters have thinner margins and may find it harder to absorb extra tariffs while the US structure remains unsettled.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The United States announcing its finalised tariff structure, including the executive tariffs applied above standard rates",
+                "why": "It would show whether India's stated comparative advantage holds once the final rates are known.",
+                "when": "",
+                "where": "Ministry of Commerce and Industry"
+              }
+            ],
+            "context": [
+              "The United States is one of India's largest export markets, so changes in its import duties directly affect the order books and pricing of Indian exporters.",
+              "Executive tariffs are imposed by presidential action rather than by legislation, which is why they can be added, changed or removed relatively quickly."
+            ],
+            "terms": [
+              {
+                "term": "most-favoured nation (MFN) tariffs",
+                "meaning": "The standard import duty a country applies to goods from fellow World Trade Organization members, unless a special trade agreement sets a different rate."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "US tariff structure not yet final",
+                    "detail": "Agrawal said the US is still finalising its tariff structure and is applying executive tariffs on top of the standard most-favoured nation rates that all trading countries apply.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Government asserts India's edge will hold",
+                    "detail": "The Commerce Secretary said India's sustained comparative advantage would remain even if the US changes its base tariffs, which signals confidence in India's relative position.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Exporters' US sales depend on final rates",
+                    "detail": "Indian exporters could keep their position in the US market if India is treated no worse than competing suppliers, though the final tariff rates are not yet known.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The advantage would narrow if the US finally sets higher tariffs on Indian goods than on those of competing exporters."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "India’s “sustained comparative advantage” to remain even if U.S. changes base tariffs: Commerce Secretary",
+              "url": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece",
+              "date": "2026-12-15T13:36:49.000Z",
+              "kind": "hard",
+              "summary": "Commerce Secretary Rajesh Agrawal said that the U.S. is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/1ruhxc/article71818484.ece/alternates/LANDSCAPE_1200/RajeshAgarwal.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t9rlf50"
+        },
+        {
+          "id": "s15hp2a2",
+          "headline": "India must accord gold strategic mineral status to unlock mining potential: WGC",
+          "url": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T13:09:08.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/kaf1l2/article71818279.ece/alternates/LANDSCAPE_1200/IMG_Despite-price-s_G8RD_2_1_4RE2Q9VL.jpg",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "India",
+            "country": "India",
+            "lat": 20.59,
+            "lon": 78.96
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "India must accord gold strategic mineral status to unlock mining potential: WGC",
+              "url": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
+              "date": "2026-12-15T13:09:08.000Z",
+              "kind": "feature",
+              "summary": "India imports about 650-800 tonnes of gold annually, with its import bill touching an estimated $71.98 billion in FY26. Domestic mine production remains a meagre 1.6 tonnes annually, accounting for less than 1% of global exploration spending.",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/kaf1l2/article71818279.ece/alternates/LANDSCAPE_1200/IMG_Despite-price-s_G8RD_2_1_4RE2Q9VL.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t9cubrg"
+        },
+        {
+          "id": "s19kvfbz",
+          "headline": "Jobless rate falls second month in a row, 4.7% in Nov from 4.9% of Oct",
+          "url": "https://www.livemint.com/economy/unemployment-rate-plfs-rural-urban-nso-mospi-economy-data-11797333752215.html",
+          "source": "mint",
+          "date": "2026-12-15T13:00:56.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/im-936260_1712137803747_1797339362013_NZ7h_ff63b106-b303-42e2-b6c8-b11d43dce532_nvWD.jpg",
+          "why": "India's unemployment rate fell to 4.7% in November from 4.9% in October, the second monthly fall in a row. Joblessness eased in both rural and urban areas, though it was flat compared with a year earlier.",
+          "implications": [
+            "Because joblessness was flat year-on-year, the two-month improvement has brought the rate back to the level of a year earlier rather than clearly below it.",
+            "Labour force participation is rising, particularly among women, so a falling unemployment rate means more people are finding work, not simply that fewer are looking for it."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:38:37.495Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The figure describes conditions in the job market across the country, which shape household incomes, but it does not directly change a household essential such as fuel, food or loan instalments."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The figure describes November conditions and has already been published, so it reflects the current state of the job market."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, Mint, and the agency that published the figures is not named in the report."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Salaried workers",
+                "direction": "up",
+                "what": "job availability",
+                "effect": "A lower unemployment rate alongside higher participation suggests that more people, including more women, are finding work in both rural and urban areas.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The unemployment rate for December and whether the year-on-year comparison stays flat",
+                "why": "It would show whether the two-month fall continues and whether it moves below the level of a year earlier.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The unemployment rate is the share of people in the labour force who are without work and looking for it. The labour force counts both those who are employed and those who are seeking jobs."
+            ],
+            "terms": [
+              {
+                "term": "labour force participation",
+                "meaning": "Labour force participation is the share of the working-age population that is either employed or actively looking for work."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "Unemployment rate",
+                  "value": 4.7,
+                  "unit": "%",
+                  "period": "November 2026",
+                  "previous": 4.9,
+                  "previousLabel": "October 2026",
+                  "from": "Mint"
+                },
+                "comparisons": [],
+                "drivers": [
+                  {
+                    "name": "Rising labour force participation",
+                    "direction": "up",
+                    "how": "Mint reports that rising participation, particularly among women, points to improving employment conditions."
+                  },
+                  {
+                    "name": "Easing in rural and urban areas",
+                    "direction": "down",
+                    "how": "Mint reports that joblessness eased across both rural and urban areas in November."
+                  }
+                ],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "India",
+            "country": "India",
+            "lat": 20.59,
+            "lon": 78.96
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Jobless rate falls second month in a row, 4.7% in Nov from 4.9% of Oct",
+              "url": "https://www.livemint.com/economy/unemployment-rate-plfs-rural-urban-nso-mospi-economy-data-11797333752215.html",
+              "date": "2026-12-15T13:00:56.000Z",
+              "kind": "hard",
+              "summary": "India’s unemployment rate fell to 4.7% in November from 4.9% in October, with joblessness easing across rural and urban areas. Rising labour force participation, particularly among women, points to improving employment conditions, though joblessness was flat year-on-year.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/im-936260_1712137803747_1797339362013_NZ7h_ff63b106-b303-42e2-b6c8-b11d43dce532_nvWD.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1c0q9ds"
+        },
+        {
+          "id": "sr9kxs9",
+          "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+          "source": "thehindu",
+          "date": "2026-12-14T17:56:33.000Z",
+          "relevance": "high",
+          "image": "https://th-i.thgim.com/public/incoming/xpwrxa/article71813786.ece/alternates/LANDSCAPE_1200/TH01-STANDALONEG3HGSB5AD.3.jpg.jpg",
+          "why": "Retail inflation, measured by the Consumer Price Index, rose to 6.2% in November 2026, a 25-month high, as price rises spread across categories. Wholesale inflation eased slightly on lower oil prices but stayed in double digits.",
+          "implications": [
+            "Because the price rises are spreading across categories rather than sitting in one item, more households are likely to feel the squeeze on everyday spending, not only those who buy one affected product.",
+            "Persistently high retail inflation could make the Reserve Bank of India more cautious about cutting interest rates, which would affect how quickly loan EMIs and deposit rates change."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-14T19:59:42.228Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled",
+              "price_move"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The Consumer Price Index tracks what households spend on daily needs, and rising inflation can also shape the interest-rate path that determines loan EMIs and deposit returns."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The figure reflects prices households already paid in November 2026, so the pressure on budgets is already being felt."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on a single outlet, The Hindu, reporting official data; the wholesale inflation level and the previous month's retail figure are not given."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Salaried workers",
+                "direction": "down",
+                "what": "purchasing power",
+                "effect": "If incomes do not rise as fast as prices, salaried households can buy less with the same pay as retail inflation spreads across categories.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Borrowers",
+                "direction": "unclear",
+                "what": "loan EMI outlook",
+                "effect": "Higher inflation could make the central bank slower to lower interest rates, which may delay any easing in loan EMIs.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Depositors & savers",
+                "direction": "down",
+                "what": "real deposit returns",
+                "effect": "When inflation rises faster than deposit interest rates, the real value of savings held in bank deposits could erode.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The next monthly retail inflation release, to see whether price rises continue to spread across categories",
+                "why": "It would show whether the 25-month high was a peak or part of a continuing rise.",
+                "when": "",
+                "where": "Ministry of Statistics and Programme Implementation"
+              },
+              {
+                "what": "The Reserve Bank of India's next interest-rate decision and its comments on inflation",
+                "why": "It would show how the central bank weighs the rise in retail inflation against growth.",
+                "when": "",
+                "where": "Reserve Bank of India"
+              }
+            ],
+            "context": [
+              "The Reserve Bank of India is responsible for keeping retail inflation in check, and it weighs the Consumer Price Index closely when it sets interest rates, which in turn influence home and vehicle loan costs."
+            ],
+            "terms": [
+              {
+                "term": "Consumer Price Index",
+                "meaning": "A measure of how the prices of goods and services that households typically buy change over time, used as India's main gauge of retail inflation."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "Retail inflation (Consumer Price Index)",
+                  "value": 6.2,
+                  "unit": "per cent",
+                  "period": "November 2026",
+                  "previous": null,
+                  "previousLabel": "Previous month's figure not reported; November is a…",
+                  "from": "The Hindu"
+                },
+                "comparisons": [],
+                "drivers": [
+                  {
+                    "name": "Broad-based price rises",
+                    "direction": "up",
+                    "how": "Retail inflation continued to spread across categories, according to the Consumer Price Index data as reported by The Hindu."
+                  },
+                  {
+                    "name": "Lower oil prices",
+                    "direction": "down",
+                    "how": "Wholesale inflation cooled marginally because oil prices were lower, although it remained in double digits, The Hindu reports."
+                  }
+                ],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+              "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
+              "date": "2026-12-14T17:56:33.000Z",
+              "kind": "hard",
+              "summary": "While the Consumer Price Index showed that retail inflation continues to spread across categories, wholesale inflation cooled marginally on lower oil prices, but it remained in double-digits",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/xpwrxa/article71813786.ece/alternates/LANDSCAPE_1200/TH01-STANDALONEG3HGSB5AD.3.jpg.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
+              "url": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
+              "date": "2026-12-15T04:56:32.000Z",
+              "kind": "hard",
+              "summary": "Retail inflation rose to a more than a two-year high of 6.17% in November on higher food prices, with the reading remaining above the RBI's 6% upper tolerance limit for the second month in a row",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/9kovek/article71816599.ece/alternates/LANDSCAPE_1200/4_Union%20budget_Mumbai.jpg"
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-12-14T19:59:52.424Z",
+            "series": [
+              {
+                "title": "India all-India CPI inflation (combined), year-on-year, by month",
+                "unit": "%",
+                "publisher": "Ministry of Statistics & Programme Implementation (via PIB)",
+                "points": [
+                  {
+                    "period": "Jan 2026",
+                    "value": 2.74,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 3.21,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 3.4,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 3.48,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 3.93,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 4.38,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 4.45,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 4.83,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 5.54,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 6.09,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
+                    "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "",
+                "reused": true,
+                "checkedAt": "2026-11-20T13:59:54.380Z"
+              }
+            ]
+          },
+          "thread": "t577of2"
+        },
+        {
           "id": "s1vqso2x",
           "headline": "India, Canada sign $48-billion landmark trade pact, PM Modi calls it ‘historic milestone’",
           "url": "https://indianexpress.com/article/india/india-canada-conclude-48-billion-cepa-trade-pact-modi-mark-carney-ottawa-11003392/",
@@ -27095,6 +28324,16 @@
               "summary": "India-Canada trade pact could benefit Motherson, Bharat Forge through zero-duty access to Canada, improving export competitiveness and opening opportunities with global automakers. The agreement could also help Indian suppliers diversify markets and strengthen North American supply-chain links.",
               "summaryV": 3,
               "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/PTI03-02-2026-000290B-0_1772461224143_1772461252254_1797272460304_B8kL_ca4d78dc-b06e-4cc7-8aaf-8802664c2f50_ekzA.jpg"
+            },
+            {
+              "source": "thehindu",
+              "headline": "A closer look at the India-Canada CEPA",
+              "url": "https://www.thehindu.com/news/international/a-closer-look-at-the-india-canada-cepa/article71815397.ece",
+              "date": "2026-12-14T17:14:57.000Z",
+              "kind": "feature",
+              "summary": "India and Canada have announced the conclusion of negotiations on a Comprehensive Economic Partnership Agreement, which aims to ‘eliminate or reduce tariff and non-tariff barriers on over 95% of trade’ between the two countries; a significant development amid the unilateral trade measures adopted by the Trump…",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/6tz5xh/article71815393.ece/alternates/LANDSCAPE_1200/PTI12_13_2026_000074B.jpg"
             }
           ],
           "finChecked": true,
@@ -27104,360 +28343,6 @@
             "series": []
           },
           "thread": "tyy3z5r"
-        },
-        {
-          "id": "sr9kxs9",
-          "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-          "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
-          "source": "thehindu",
-          "date": "2026-12-14T17:56:33.000Z",
-          "relevance": "high",
-          "image": "https://th-i.thgim.com/public/incoming/xpwrxa/article71813786.ece/alternates/LANDSCAPE_1200/TH01-STANDALONEG3HGSB5AD.3.jpg.jpg",
-          "why": "Retail inflation, measured by the Consumer Price Index, rose to 6.2% in November 2026, a 25-month high, as price rises spread across categories. Wholesale inflation eased slightly on lower oil prices but stayed in double digits.",
-          "implications": [
-            "Because the price rises are spreading across categories rather than sitting in one item, more households are likely to feel the squeeze on everyday spending, not only those who buy one affected product.",
-            "Persistently high retail inflation could make the Reserve Bank of India more cautious about cutting interest rates, which would affect how quickly loan EMIs and deposit rates change."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-14T19:59:42.228Z",
-            "tier": "quick",
-            "primary": "decoder",
-            "complement": null,
-            "features": [
-              "scheduled",
-              "price_move"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "The Consumer Price Index tracks what households spend on daily needs, and rising inflation can also shape the interest-rate path that determines loan EMIs and deposit returns."
-            },
-            "horizon": {
-              "value": "now",
-              "reason": "The figure reflects prices households already paid in November 2026, so the pressure on budgets is already being felt."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a single outlet, The Hindu, reporting official data; the wholesale inflation level and the previous month's retail figure are not given."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Salaried workers",
-                "direction": "down",
-                "what": "purchasing power",
-                "effect": "If incomes do not rise as fast as prices, salaried households can buy less with the same pay as retail inflation spreads across categories.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Borrowers",
-                "direction": "unclear",
-                "what": "loan EMI outlook",
-                "effect": "Higher inflation could make the central bank slower to lower interest rates, which may delay any easing in loan EMIs.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Depositors & savers",
-                "direction": "down",
-                "what": "real deposit returns",
-                "effect": "When inflation rises faster than deposit interest rates, the real value of savings held in bank deposits could erode.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "The next monthly retail inflation release, to see whether price rises continue to spread across categories",
-                "why": "It would show whether the 25-month high was a peak or part of a continuing rise.",
-                "when": "",
-                "where": "Ministry of Statistics and Programme Implementation"
-              },
-              {
-                "what": "The Reserve Bank of India's next interest-rate decision and its comments on inflation",
-                "why": "It would show how the central bank weighs the rise in retail inflation against growth.",
-                "when": "",
-                "where": "Reserve Bank of India"
-              }
-            ],
-            "context": [
-              "The Reserve Bank of India is responsible for keeping retail inflation in check, and it weighs the Consumer Price Index closely when it sets interest rates, which in turn influence home and vehicle loan costs."
-            ],
-            "terms": [
-              {
-                "term": "Consumer Price Index",
-                "meaning": "A measure of how the prices of goods and services that households typically buy change over time, used as India's main gauge of retail inflation."
-              }
-            ],
-            "frameworks": {
-              "decoder": {
-                "kind": "release",
-                "headline": {
-                  "label": "Retail inflation (Consumer Price Index)",
-                  "value": 6.2,
-                  "unit": "per cent",
-                  "period": "November 2026",
-                  "previous": null,
-                  "previousLabel": "Previous month's figure not reported; November is a…",
-                  "from": "The Hindu"
-                },
-                "comparisons": [],
-                "drivers": [
-                  {
-                    "name": "Broad-based price rises",
-                    "direction": "up",
-                    "how": "Retail inflation continued to spread across categories, according to the Consumer Price Index data as reported by The Hindu."
-                  },
-                  {
-                    "name": "Lower oil prices",
-                    "direction": "down",
-                    "how": "Wholesale inflation cooled marginally because oil prices were lower, although it remained in double digits, The Hindu reports."
-                  }
-                ],
-                "decision": null
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.6,
-            "lon": 77.2
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-              "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
-              "date": "2026-12-14T17:56:33.000Z",
-              "kind": "hard",
-              "summary": "While the Consumer Price Index showed that retail inflation continues to spread across categories, wholesale inflation cooled marginally on lower oil prices, but it remained in double-digits",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/xpwrxa/article71813786.ece/alternates/LANDSCAPE_1200/TH01-STANDALONEG3HGSB5AD.3.jpg.jpg"
-            }
-          ],
-          "finChecked": true,
-          "stats": {
-            "v": 2,
-            "at": "2026-12-14T19:59:52.424Z",
-            "series": [
-              {
-                "title": "India all-India CPI inflation (combined), year-on-year, by month",
-                "unit": "%",
-                "publisher": "Ministry of Statistics & Programme Implementation (via PIB)",
-                "points": [
-                  {
-                    "period": "Jan 2026",
-                    "value": 2.74,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Feb 2026",
-                    "value": 3.21,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Mar 2026",
-                    "value": 3.4,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Apr 2026",
-                    "value": 3.48,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "May 2026",
-                    "value": 3.93,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Jun 2026",
-                    "value": 4.38,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Jul 2026",
-                    "value": 4.45,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Aug 2026",
-                    "value": 4.83,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Sep 2026",
-                    "value": 5.54,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  },
-                  {
-                    "period": "Oct 2026",
-                    "value": 6.09,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "source": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=48&lang=2",
-                    "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR OCTOBER, 2026",
-                    "domain": "pib.gov.in"
-                  }
-                ],
-                "domains": [
-                  "pib.gov.in"
-                ],
-                "dropped": 0,
-                "why": "",
-                "reused": true,
-                "checkedAt": "2026-11-20T13:59:54.380Z"
-              }
-            ]
-          },
-          "thread": "t577of2"
-        },
-        {
-          "id": "sj5jupt",
-          "headline": "India-US trade deal: What we know and what to expect as Trump meets PM Modi at Miami G20?",
-          "url": "https://www.livemint.com/news/india/indiaus-trade-deal-what-we-know-and-what-to-expect-as-trump-meets-pm-modi-at-miami-g20-11797129171505.html",
-          "source": "mint",
-          "date": "2026-12-13T02:51:53.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/New-Delhi--Nov-06--ANI----File-Photo--Prime-Minist_1730961119051_1797129356506_jgVL_5e7c87e9-8a9e-4fdd-b0b4-84318a488a22_7L4S.jpg",
-          "why": "US Ambassador Sergio Gor said the India-US trade deal is as close as it has ever been and that announcements may come when Prime Minister Narendra Modi meets Donald Trump at the G20 Summit in Miami.",
-          "implications": [
-            "Any agreement would set the tariff and market-access terms for Indian goods sold in the United States, which matters to exporters whose orders depend on those terms.",
-            "The ambassador spoke of possible announcements, not a signed agreement, so the terms and the timing remain open until the two governments publish them."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-13T09:18:18.339Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is Indian exports to the United States, so the effect falls on one bilateral trade relationship and the exporters who depend on it, not on household essentials."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Even if a deal is announced at the summit, tariff changes and their effect on export orders would follow only after the terms are published and take effect."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on one outlet, Mint, quoting the US Ambassador on the record; no agreement or terms have been announced."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "unclear",
-                "what": "tariff terms on US sales",
-                "effect": "A deal could change the tariffs and market access that large Indian exporters face in the United States, though the terms are not yet known.",
-                "basis": "inferred"
-              },
-              {
-                "group": "MSME exporters",
-                "direction": "unclear",
-                "what": "access to US buyers",
-                "effect": "Smaller exporters could gain or lose depending on which products the agreement covers and how tariffs on them change.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any announcement on the trade deal during the meeting between Modi and Trump at the Miami G20 Summit",
-                "why": "It would show whether the deal has been concluded and what terms apply to Indian exports.",
-                "when": "During the Miami G20 Summit",
-                "where": "Ministry of Commerce and Industry"
-              }
-            ],
-            "context": [
-              "Trade deals usually lower or fix tariffs on selected goods and services between two countries, and the United States is among the largest markets for Indian exports."
-            ],
-            "terms": [
-              {
-                "term": "G20 Summit",
-                "meaning": "A meeting of leaders from the world's major economies, where bilateral talks on the sidelines often produce trade and diplomatic announcements."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Ambassador signals a deal is close",
-                    "detail": "US Ambassador Sergio Gor said the trade deal is as close as it has ever been and that there might be some announcements.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Leaders meet at the Miami G20",
-                    "detail": "Modi and Trump are due to meet at the G20 Summit in Miami, which is where any announcement could be made.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Terms could change for exporters",
-                    "detail": "If a deal is concluded, it could change the tariffs and market access for Indian goods sold in the United States, which would reach exporters through their order books.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The two leaders announce nothing concrete, or the agreement leaves tariffs on the goods Indian exporters sell to the United States unchanged."
-              }
-            }
-          },
-          "place": {
-            "name": "Miami",
-            "country": "United States",
-            "lat": 25.76,
-            "lon": -80.19,
-            "involves": [
-              "India"
-            ]
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "India-US trade deal: What we know and what to expect as Trump meets PM Modi at Miami G20?",
-              "url": "https://www.livemint.com/news/india/indiaus-trade-deal-what-we-know-and-what-to-expect-as-trump-meets-pm-modi-at-miami-g20-11797129171505.html",
-              "date": "2026-12-13T02:51:53.000Z",
-              "kind": "hard",
-              "summary": "Ahead of PM Modi's visit to Miami for the G20 Summit, the US Ambassador to India, Sergio Gor, said, “There might even be some announcements. I think the trade deal is as close as it's ever been.”",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/New-Delhi--Nov-06--ANI----File-Photo--Prime-Minist_1730961119051_1797129356506_jgVL_5e7c87e9-8a9e-4fdd-b0b4-84318a488a22_7L4S.jpg"
-            },
-            {
-              "source": "mint",
-              "headline": "India-US trade deal nears finish line as legal negotiations continue",
-              "url": "https://www.livemint.com/news/india/indiaus-trade-deal-nears-finish-line-as-legal-negotiations-continue-11797261520508.html",
-              "date": "2026-12-14T17:09:06.000Z",
-              "kind": "hard",
-              "summary": "India and the US are nearing agreement on a bilateral trade deal, with an announcement expected soon. Formal signing may take two to three months while legal checks are completed. The pact aims to expand market access and support a goal of raising bilateral trade to $500 billion by 2030.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/India_Us_trade__1797266536949_hiPm_1797266537286_cLsi_89f105e5-ae71-4c14-b016-4142f2316371_tv52.png"
-            },
-            {
-              "source": "thehindu",
-              "headline": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
-              "url": "https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece",
-              "date": "2026-12-14T17:16:39.000Z",
-              "kind": "hard",
-              "summary": "While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/rq48y3/article71814099.ece/alternates/LANDSCAPE_1200/20261214129L.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t9rlf50"
         },
         {
           "id": "s4kxisz",
@@ -58190,251 +59075,6 @@
           },
           "finChecked": true,
           "priority": 65
-        },
-        {
-          "id": "s1u2z8p1",
-          "headline": "China considers new export curbs on solar, AI, biotech",
-          "url": "https://www.thehindu.com/news/international/china-considers-new-export-curbs-on-solar-ai-biotech/article71591880.ece",
-          "source": "thehindu",
-          "date": "2026-10-16T12:54:33.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/news/national/cfsytv/article71591945.ece/alternates/LANDSCAPE_1200/2026-06-08T083940Z_683439900_RC2GPLAIKHDA_RTRMADP_3_NORTHKOREA-CHINA.jpg",
-          "why": "A draft Chinese plan, Announcement No. 48, proposes a complete export ban on 14 technologies and restrictions on 26 more. It includes next-generation solar technologies, which could affect India's efforts to reduce its dependence on China.",
-          "implications": [
-            "If the draft is adopted, Indian solar manufacturers that hope to acquire or license advanced Chinese technology could lose access to it, which may slow plans to build domestic capacity.",
-            "A ban on technology exports could also leave India more reliant on finished Chinese products or on other suppliers, which may raise costs for projects in the affected areas."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T22:00:09.063Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is India's solar industry, which may depend on Chinese technology. Only one sector and one bilateral relationship are named, and the measure is still a draft."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The plan is only a draft with no reported adoption date, so any effect on Indian firms would come after it is finalised."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single report from The Hindu with no named official source, and the final content and timing of the plan are unconfirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "down",
-                "what": "access to Chinese solar technology",
-                "effect": "Indian companies that buy or license next-generation solar technology from China could find it barred or restricted if the draft is adopted.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Manufacturing workers",
-                "direction": "unclear",
-                "what": "solar manufacturing expansion",
-                "effect": "Limited access to Chinese technology could slow the expansion of India's solar manufacturing, which may affect future hiring in that industry.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether China finalises Announcement No. 48 and which technologies remain on the ban and restriction lists",
-                "why": "The final lists would show whether next-generation solar technologies are actually barred or restricted for Indian buyers.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "Governments often restrict exports of advanced technology to protect their domestic industries and strategic advantages. India has been trying to build its own clean-energy manufacturing and relies heavily on Chinese equipment and know-how."
-            ],
-            "terms": [
-              {
-                "term": "Announcement No. 48",
-                "meaning": "This is the title of China's draft plan that proposes the export ban and restrictions; the reports describe it as a proposal, not a final rule."
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "Announcement No. 48 (draft export curbs plan)",
-                  "issuer": "Chinese authorities",
-                  "jurisdiction": "China"
-                },
-                "stages": [
-                  {
-                    "stage": "draft",
-                    "date": "",
-                    "status": "current"
-                  },
-                  {
-                    "stage": "adopted",
-                    "date": "",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "Exporters of the listed technologies in China",
-                    "what": "If the draft is adopted, they would be barred from exporting 14 technologies and would face restrictions on exporting 26 more.",
-                    "from": ""
-                  }
-                ],
-                "applies_to_india": "partly",
-                "india_note": "The draft names next-generation solar technologies, which could affect India as it seeks to reduce dependence on China. It is not yet known how other listed technologies would reach India."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "China considers new export curbs on solar, AI, biotech",
-              "url": "https://www.thehindu.com/news/international/china-considers-new-export-curbs-on-solar-ai-biotech/article71591880.ece",
-              "date": "2026-10-16T12:54:33.000Z",
-              "kind": "hard",
-              "summary": "The draft plan, “Announcement No. 48”, proposes a complete export ban on 14 technologies and restrictions on 26 more, including next-generation solar technologies that could affect countries such as India seeking to reduce dependence on China",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/news/national/cfsytv/article71591945.ece/alternates/LANDSCAPE_1200/2026-06-08T083940Z_683439900_RC2GPLAIKHDA_RTRMADP_3_NORTHKOREA-CHINA.jpg"
-            }
-          ],
-          "thread": "tcaqe8k",
-          "place": {
-            "name": "Beijing",
-            "country": "China",
-            "lat": 39.9,
-            "lon": 116.4
-          },
-          "finChecked": true,
-          "priority": 60
-        },
-        {
-          "id": "s1r0nou5",
-          "headline": "Non-tariff barriers are biggest hurdle in India-China trade, says Nirmala Sitharaman",
-          "url": "https://www.thehindu.com/business/Economy/non-tariff-barriers-are-biggest-hurdle-in-india-china-trade-says-nirmala-sitharaman/article71591327.ece",
-          "source": "thehindu",
-          "date": "2026-10-16T07:55:42.000Z",
-          "relevance": "medium",
-          "image": "https://th-i.thgim.com/public/incoming/m77xe2/article71591353.ece/alternates/LANDSCAPE_1200/BVR_2263.JPG",
-          "why": "Union Finance Minister Nirmala Sitharaman said non-tariff barriers are the biggest hurdle in India-China trade. She also said an India-U.S. trade agreement would be concluded at the earliest, in the interest of global trade and bilateral ties.",
-          "implications": [
-            "Her remarks suggest that rules other than import duties, rather than tariffs alone, are what restrict Indian access to the Chinese market, which matters for exporters seeking to narrow that imbalance.",
-            "A concluded India-U.S. agreement could set clearer terms for Indian goods entering the U.S., but the reports give no details of what the agreement would contain or when it would be signed."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T22:01:35.035Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The statements concern two bilateral trade relationships, with China and the United States, which affect exporters and importers in particular industries. The reports describe no immediate change to rules or prices."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The Finance Minister gave no date for concluding the India-U.S. agreement and described no step to remove barriers with China, so any effect would take time."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a single report in The Hindu quoting the Finance Minister on record, but no timeline or terms for either trade relationship are confirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "unclear",
-                "what": "access to the U.S. market",
-                "effect": "A concluded India-U.S. agreement could change the terms on which Indian exporters sell into the U.S., but the reports do not say how.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "conditions for China trade",
-                "effect": "Non-tariff barriers in India-China trade could keep trading conditions difficult for firms that deal with China, because the minister calls them the biggest hurdle.",
-                "basis": "reported"
-              },
-              {
-                "group": "MSME exporters",
-                "direction": "unclear",
-                "what": "market access abroad",
-                "effect": "Smaller exporters may be more exposed to non-tariff barriers, which can be costly to meet, though the reports do not discuss them specifically.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Announcement that the India-U.S. trade agreement has been concluded",
-                "why": "This would show whether the minister's stated aim of concluding it at the earliest has been met, and on what terms.",
-                "when": "at the earliest",
-                "where": "Ministry of Commerce and Industry"
-              }
-            ],
-            "context": [
-              "India buys far more from China than it sells there, and the United States is one of India's largest export markets, so both relationships matter for Indian exporters and importers."
-            ],
-            "terms": [
-              {
-                "term": "non-tariff barriers",
-                "meaning": "Trade restrictions other than import duties, such as product standards, licensing rules, quotas and inspection requirements, that make it harder for foreign goods to enter a market."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Minister names non-tariff barriers as hurdle",
-                    "detail": "Nirmala Sitharaman said non-tariff barriers are the biggest hurdle in India-China trade, which points to restrictions other than duties limiting trade between the two countries.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "India-U.S. agreement promised at the earliest",
-                    "detail": "She also said the India-U.S. trade agreement would be concluded at the earliest, in the interest of global trade and bilateral economic ties between the two countries.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Exporters and traders face changed conditions",
-                    "detail": "If the U.S. agreement is concluded, Indian exporters may gain clearer access to that market, while unresolved barriers could keep trade with China constrained.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would not reach India if the India-U.S. agreement is delayed or concluded without changing market access terms, and if the barriers in India-China trade remain as they are."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "thehindu",
-              "headline": "Non-tariff barriers are biggest hurdle in India-China trade, says Nirmala Sitharaman",
-              "url": "https://www.thehindu.com/business/Economy/non-tariff-barriers-are-biggest-hurdle-in-india-china-trade-says-nirmala-sitharaman/article71591327.ece",
-              "date": "2026-10-16T07:55:42.000Z",
-              "kind": "hard",
-              "summary": "India-U.S. trade agreement would be concluded at the earliest, in the interest of global trade and bilateral economic ties between the two countries, says the Union Finance Minister",
-              "summaryV": 3,
-              "image": "https://th-i.thgim.com/public/incoming/m77xe2/article71591353.ece/alternates/LANDSCAPE_1200/BVR_2263.JPG"
-            }
-          ],
-          "thread": "t17x6u7n",
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21,
-            "involves": [
-              "China"
-            ]
-          },
-          "finChecked": true,
-          "priority": 60
         }
       ]
     },
@@ -58442,6 +59082,150 @@
       "id": "finance",
       "name": "Finance",
       "items": [
+        {
+          "id": "s1je4c33",
+          "headline": "Stock markets end lower on elevated domestic inflation, weak global trends",
+          "url": "https://www.thehindu.com/business/stock-markets-end-lower-on-elevated-domestic-inflation-weak-global-trends/article71817815.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T11:22:43.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/52hf2x/article71817863.ece/alternates/LANDSCAPE_1200/Japan_Financial_Markets_2_52.jpg",
+          "why": "Indian share indices closed slightly lower on 15 December as retail inflation rose to 6.17% in November and global markets weakened. The Sensex fell 0.17% and the Nifty fell 0.12%.",
+          "implications": [
+            "Because the indices fell only slightly, the day's effect on the value of most investors' share and mutual fund holdings was small.",
+            "Persistently high retail inflation can make the Reserve Bank of India more cautious about cutting interest rates, which affects how quickly loan costs for households and businesses ease."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:38:37.495Z",
+            "tier": "quick",
+            "primary": "market_move",
+            "complement": null,
+            "features": [
+              "market_move"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The move reaches households mainly through the value of shares and mutual fund holdings, and inflation feeds into interest-rate expectations. The fall was small, so the direct effect is limited."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": ""
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, The Hindu, and the attribution of the fall to inflation and weak global trends is the outlet's own account."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "down",
+                "what": "value of index-linked holdings",
+                "effect": "The small fall in the Sensex and Nifty slightly lowers the market value of holdings that track or resemble these indices.",
+                "basis": "reported"
+              },
+              {
+                "group": "Borrowers",
+                "direction": "unclear",
+                "what": "pace of loan cost easing",
+                "effect": "Higher inflation could make interest-rate cuts less likely, which may slow any fall in loan instalments linked to market rates.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Reserve Bank of India's next statement on interest rates and how it describes inflation",
+                "why": "It would show how far the central bank weighs the rise in retail inflation to 6.17% in its policy decisions.",
+                "when": "",
+                "where": "Reserve Bank of India"
+              }
+            ],
+            "context": [
+              "Share indices often react to inflation data because inflation shapes expectations about interest rates, which in turn affect company borrowing costs and valuations. Indian shares also tend to follow moves in global markets."
+            ],
+            "terms": [
+              {
+                "term": "Sensex and Nifty",
+                "meaning": "The Sensex and the Nifty are benchmark indices that track the share prices of large listed companies on the BSE and the NSE respectively."
+              }
+            ],
+            "frameworks": {
+              "market_move": {
+                "moved": {
+                  "what": "Sensex and Nifty",
+                  "kind": "share index",
+                  "direction": "down",
+                  "size": "0.17% for the Sensex and 0.12% for the Nifty",
+                  "period": "on 15 December"
+                },
+                "cause": {
+                  "text": "The Hindu attributes the fall to elevated domestic inflation, with retail inflation rising to 6.17% in November, and to weak global market trends.",
+                  "status": "reported",
+                  "by": "The Hindu's market report"
+                },
+                "duration": "one_day",
+                "channels": [
+                  {
+                    "channel": "borrowing costs",
+                    "india_link": "Higher retail inflation may reduce the room for the central bank to lower interest rates, which could keep loan costs for households and companies from easing.",
+                    "basis": "inferred"
+                  }
+                ],
+                "not_settled": "The relative weight of domestic inflation and weak global markets in the decline has not been stated."
+              }
+            }
+          },
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Stock markets end lower on elevated domestic inflation, weak global trends",
+              "url": "https://www.thehindu.com/business/stock-markets-end-lower-on-elevated-domestic-inflation-weak-global-trends/article71817815.ece",
+              "date": "2026-12-15T11:22:43.000Z",
+              "kind": "hard",
+              "summary": "The Sensex fell 0.17% to 84,459.91 and the Nifty 0.12% to 25,900.60, after retail inflation rose to 6.17% in November and global markets weakened",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/52hf2x/article71817863.ece/alternates/LANDSCAPE_1200/Japan_Financial_Markets_2_52.jpg"
+            }
+          ],
+          "thread": "t1dc6sy9"
+        },
+        {
+          "id": "s1t0zcma",
+          "headline": "Why raising Reit, InvIT cap may not spur more insurer investment",
+          "url": "https://www.livemint.com/industry/why-raising-reit-invit-cap-may-not-spur-more-insurer-investment-11797229436159.html",
+          "source": "mint",
+          "date": "2026-12-15T00:30:53.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/scott-graham-5fNmWej4tAA-unsplash_1706592386046_1797247825972_w4hU_e24d3a82-8558-49a2-ad5e-fc4cf0b3342a_tito.jpg",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Why raising Reit, InvIT cap may not spur more insurer investment",
+              "url": "https://www.livemint.com/industry/why-raising-reit-invit-cap-may-not-spur-more-insurer-investment-11797229436159.html",
+              "date": "2026-12-15T00:30:53.000Z",
+              "kind": "feature",
+              "summary": "Insurers have deployed just 0.14% of their combined portfolios in these trusts, with limited listed options and thin trading volumes holding back allocations despite ample regulatory headroom.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/scott-graham-5fNmWej4tAA-unsplash_1706592386046_1797247825972_w4hU_e24d3a82-8558-49a2-ad5e-fc4cf0b3342a_tito.jpg"
+            }
+          ],
+          "thread": "tdblcxp"
+        },
         {
           "id": "snz6pf0",
           "headline": "Rupee rises 32 paise to close at 92.19 against U.S. dollar",
@@ -104539,6 +105323,36 @@
       "name": "Manufacturing",
       "items": [
         {
+          "id": "su6sewf",
+          "headline": "Why does the government want to give every EV battery a digital identity? | Explained",
+          "url": "https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T08:34:00.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/incoming/1ezuek/article71817245.ece/alternates/LANDSCAPE_1200/IMG_EV-charging-kio_G9RG_2_1_5CGE6EAR.jpg",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Why does the government want to give every EV battery a digital identity? | Explained",
+              "url": "https://www.thehindu.com/business/Industry/why-does-the-government-want-to-give-every-ev-battery-a-digital-identity-explained/article71817084.ece",
+              "date": "2026-12-15T08:34:00.000Z",
+              "kind": "feature",
+              "summary": "The proposed Battery Pack Aadhaar System will help track electric and hybrid vehicle batteries from manufacturing to recycling, while building a record of their materials and carbon footprint",
+              "summaryV": 3,
+              "image": "https://th-i.thgim.com/public/incoming/1ezuek/article71817245.ece/alternates/LANDSCAPE_1200/IMG_EV-charging-kio_G9RG_2_1_5CGE6EAR.jpg"
+            }
+          ],
+          "thread": "tp13rxf"
+        },
+        {
           "id": "s1hh4lmy",
           "headline": "Govt’s new two-wheeler safety rules proposal explained: ABS, 2 free helmets and reflectors, what buyers need to know",
           "url": "https://www.livemint.com/news/india/govts-new-two-wheeler-safety-rules-proposal-explained-abs-2-free-helmets-and-reflectors-what-buyers-need-to-know-11797261086642.html",
@@ -104633,6 +105447,16 @@
               "summary": "The government has proposed new safety rules for two-wheelers from 2028. The draft includes better braking systems, two free BIS-approved helmets with every purchase and side reflectors. Here is what the changes mean for buyers and vehicle makers.",
               "summaryV": 3,
               "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/two_wheelers_1797266073511_wa2x_1797266073660_bZs0_0bf8d219-e872-40d8-bff3-ed205ca76ba7_xP9N.jpg"
+            },
+            {
+              "source": "mint",
+              "headline": "A small win and a big loss for two-wheeler makers in Centre's new safety push",
+              "url": "https://www.livemint.com/industry/manufacturing/india-abs-rule-for-two-wheelers-11797243042504.html",
+              "date": "2026-12-15T00:00:12.000Z",
+              "kind": "hard",
+              "summary": "The road transport ministry's 4 December proposal extends the deadline to April 2028 but also mandates advanced braking systems on both wheels across all models",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/2-0-1202724180-BajajAuto-0_1679665221691_1797270573987_HNyD_9dbfd5e0-1a7f-4d35-942a-8d18a2d17688_SJs3.jpg"
             }
           ],
           "thread": "t4igvtg"
@@ -115571,252 +116395,6 @@
             "at": "2026-11-05T20:25:27.485Z",
             "series": []
           }
-        },
-        {
-          "id": "sp70qd7",
-          "headline": "India’s top paintmakers plan second price hike this year as crude crosses $100",
-          "url": "https://www.livemint.com/industry/indias-top-paintmakers-plan-second-price-hike-this-year-as-crude-crosses-100-11792077945633.html",
-          "source": "mint",
-          "date": "2026-10-16T00:31:17.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/10/15/1600x900/logo/g197d7c49556bc46820897c64febc2cd938a6c97cfc6bd0d90_1725431347239_1792082616244_ZWA8_1ddd4cff-0d94-43fc-ac92-72ca9119a05e_gUmT.jpg",
-          "why": "Mint reports that Asian Paints, Berger and Birla Opus plan to raise prices by 3-4% before Diwali, their second increase this year, as crude oil above $100 pushes up input costs.",
-          "implications": [
-            "If the increases take effect, households and contractors buying paint for festive-season repainting may pay more, since demand for paint is usually strong before Diwali.",
-            "Three leading brands acting together suggests the cost pressure is felt across the industry, so smaller makers could also face pressure to raise prices."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T22:01:35.035Z",
-            "tier": "quick",
-            "primary": "pass_through",
-            "complement": null,
-            "features": [
-              "price_move"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is higher input costs for one industry, paint, passed on to buyers. Paint is not a household essential like fuel or food staples, so exposure is medium."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The increases are planned ahead of Diwali, so buyers could see higher prices within the coming weeks rather than immediately."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single Mint report of company plans; the reports do not confirm the exact timing, product coverage or whether the increases have been notified."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Salaried workers",
-                "direction": "up",
-                "what": "household paint costs",
-                "effect": "Households repainting homes before Diwali could pay more if the planned 3-4% increases are passed on through dealers.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether the three paintmakers formally implement the planned price increases before Diwali",
-                "why": "It would confirm whether the cost pressure is actually being passed on to buyers.",
-                "when": "ahead of Diwali",
-                "where": ""
-              },
-              {
-                "what": "Whether crude oil stays above $100 a barrel",
-                "why": "Sustained high crude prices would keep raw material costs elevated and could prompt further increases.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "Many paint ingredients, such as solvents and resins, are derived from crude oil, so higher crude prices raise paintmakers' costs. India imports most of its crude oil, so global price rises reach Indian manufacturers."
-            ],
-            "terms": [],
-            "frameworks": {
-              "pass_through": {
-                "driver": {
-                  "variable": "Crude oil price",
-                  "direction": "up",
-                  "size": "above $100"
-                },
-                "product": "other",
-                "rungs": [
-                  {
-                    "stage": "Global crude price → paint raw material costs",
-                    "pass": "likely",
-                    "damper": "Paintmakers hold raw material inventory and buy under contracts, which can delay the full effect of crude price rises on their costs.",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Raw material costs → paintmakers' price decision",
-                    "pass": "likely",
-                    "damper": "Companies weigh competition and festive demand, but the three leading brands are reported to be planning increases, which limits that restraint.",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Paintmaker price list → dealer and retail prices",
-                    "pass": "partial",
-                    "damper": "Dealers may hold older stock bought at earlier prices, and discounts during the festive season can soften the visible increase.",
-                    "lag": "weeks"
-                  }
-                ],
-                "end_user": {
-                  "group": "Salaried workers",
-                  "effect": "Households buying paint before Diwali may notice higher prices at dealers within weeks, although older stock and festive discounts could soften the increase."
-                }
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "India’s top paintmakers plan second price hike this year as crude crosses $100",
-              "url": "https://www.livemint.com/industry/indias-top-paintmakers-plan-second-price-hike-this-year-as-crude-crosses-100-11792077945633.html",
-              "date": "2026-10-16T00:31:17.000Z",
-              "kind": "hard",
-              "summary": "Asian Paints, Berger, and Birla Opus will raise prices by 3-4% ahead of Diwali as input costs soar.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/15/1600x900/logo/g197d7c49556bc46820897c64febc2cd938a6c97cfc6bd0d90_1725431347239_1792082616244_ZWA8_1ddd4cff-0d94-43fc-ac92-72ca9119a05e_gUmT.jpg"
-            }
-          ],
-          "thread": "t12l0avi",
-          "place": {
-            "name": "Mumbai",
-            "country": "India",
-            "lat": 19.08,
-            "lon": 72.88
-          },
-          "priority": 60,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-06T01:42:54.126Z",
-            "series": [
-              {
-                "title": "Brent crude oil spot price, monthly average",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration (via FRED, St. Louis Fed)",
-                "why": "Crude oil is the base for many paint inputs such as solvents and resins, so the monthly Brent price shows the cost pressure behind the planned price increases.",
-                "points": [
-                  {
-                    "period": "Nov 2025",
-                    "value": 63.8,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Dec 2025",
-                    "value": 62.54,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Jan 2026",
-                    "value": 66.6,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Feb 2026",
-                    "value": 70.89,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Mar 2026",
-                    "value": 103.13,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Apr 2026",
-                    "value": 117.29,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "May 2026",
-                    "value": 107.14,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Jun 2026",
-                    "value": 85.4,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Jul 2026",
-                    "value": 83.76,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Aug 2026",
-                    "value": 91.08,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Sep 2026",
-                    "value": 114.16,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  },
-                  {
-                    "period": "Oct 2026",
-                    "value": 123.93,
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "source": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed"
-                  }
-                ],
-                "dropped": 0,
-                "sources": [
-                  {
-                    "url": "https://fred.stlouisfed.org/data/MCOILBRENTEU",
-                    "title": "Table Data - Crude Oil Prices: Brent - Europe | FRED | St. Louis Fed",
-                    "domain": "fred.stlouisfed.org"
-                  }
-                ],
-                "domains": [
-                  "fred.stlouisfed.org"
-                ]
-              }
-            ]
-          }
-        },
-        {
-          "id": "sqyhh6h",
-          "headline": "Global auto once fled India; but some MNCs are now changing the script",
-          "url": "https://www.livemint.com/companies/news/suzuki-hyundai-stellantis-india-investments-11792062860055.html",
-          "source": "mint",
-          "date": "2026-10-16T00:30:55.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/10/15/1600x900/logo/volvo11a1_1791863724496_xLHG_1792077738130_kOZ1_a9d67a66-e57b-4202-92c3-ca3dbb2648ed_lE4T.png",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "Global auto once fled India; but some MNCs are now changing the script",
-              "url": "https://www.livemint.com/companies/news/suzuki-hyundai-stellantis-india-investments-11792062860055.html",
-              "date": "2026-10-16T00:30:55.000Z",
-              "kind": "feature",
-              "summary": "Stellantis, Hyundai, and Suzuki are committing billions of dollars in fresh investments in India. The aggressive push comes as foreign brands seek to counter market share gains by domestic rivals Tata Motors and Mahindra & Mahindra",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/15/1600x900/logo/volvo11a1_1791863724496_xLHG_1792077738130_kOZ1_a9d67a66-e57b-4202-92c3-ca3dbb2648ed_lE4T.png"
-            }
-          ],
-          "thread": "t1vetpwd",
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "priority": 25
         }
       ]
     },
@@ -126822,6 +127400,110 @@
       "name": "Agriculture & Food",
       "items": [
         {
+          "id": "sn6utr",
+          "headline": "Govt. wants ryots to enrol in Farmer Registry for availing schemes",
+          "url": "https://www.thehindu.com/news/national/telangana/govt-wants-ryots-to-enrol-in-farmer-registry-for-availing-schemes/article71819005.ece",
+          "source": "thehindu",
+          "date": "2026-12-15T15:31:56.000Z",
+          "relevance": "medium",
+          "image": "https://th-i.thgim.com/public/news/national/telangana/li0w9m/article71819013.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-15%20at%205.03.56%20PM.jpeg",
+          "why": "The government is urging farmers to enrol in the Farmer Registry so that they can avail themselves of government schemes. Farmers who do not enrol could find it harder to access scheme benefits.",
+          "implications": [
+            "Enrolment appears to be the route to scheme benefits, so farmers who are not registered could face delays or exclusion when they apply.",
+            "The push also means farmers need their details recorded in a government database, which may take effort in areas with limited digital access."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:40:35.263Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is access to government schemes for farmers, which matters to one occupational group and to the schemes' delivery rather than to household essentials generally."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Enrolment drives take time to reach farmers, and any link between registration and scheme benefits would be felt as scheme payments fall due."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single headline from one outlet with no further detail; the scheme names, deadlines and the issuing government have not been reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Farmers",
+                "direction": "unclear",
+                "what": "access to scheme benefits",
+                "effect": "Farmers who enrol may find it easier to claim scheme benefits, while those who do not could face delays; the specific schemes have not been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any deadline or rule making Farmer Registry enrolment mandatory for specific schemes",
+                "why": "It would show how soon unregistered farmers risk losing access to benefits.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The Farmer Registry is a digital database of farmers that governments are building so that benefits can be targeted and delivered directly, and it is typically linked to land records."
+            ],
+            "terms": [
+              {
+                "term": "Farmer Registry",
+                "meaning": "A government digital database of farmers, used to identify them and deliver scheme benefits to them."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Government urges enrolment",
+                    "detail": "The government wants farmers to enrol in the Farmer Registry in order to avail themselves of its schemes. The specific schemes have not been named.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Enrolment tied to scheme access",
+                    "detail": "",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Unregistered farmers may face delays",
+                    "detail": "Farmers who do not enrol could find their applications slower or ineligible, depending on how strictly the registry is required.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach farmers if schemes continue to accept applications without registry enrolment, making registration optional in practice."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2
+          },
+          "reports": [
+            {
+              "source": "thehindu",
+              "headline": "Govt. wants ryots to enrol in Farmer Registry for availing schemes",
+              "url": "https://www.thehindu.com/news/national/telangana/govt-wants-ryots-to-enrol-in-farmer-registry-for-availing-schemes/article71819005.ece",
+              "date": "2026-12-15T15:31:56.000Z",
+              "kind": "hard",
+              "image": "https://th-i.thgim.com/public/news/national/telangana/li0w9m/article71819013.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-15%20at%205.03.56%20PM.jpeg",
+              "ogTried": true,
+              "descTried": true,
+              "summary": "Govt. wants ryots to enrol in Farmer Registry for availing schemes",
+              "summaryV": 3
+            }
+          ],
+          "thread": "t1akyl36"
+        },
+        {
           "id": "sgylmpv",
           "headline": "Onion prices crash by 55% in a month; Bhujbal seeks Centre’s intervention",
           "url": "https://www.thehindu.com/news/national/maharashtra/onion-prices-crash-by-55-in-a-month-bhujbal-seeks-centres-intervention/article71810946.ece",
@@ -136908,6 +137590,116 @@
       "id": "governance",
       "name": "Policy & Governance",
       "items": [
+        {
+          "id": "sbww1eh",
+          "headline": "Gadkari rules out driverless cars in India, cites threat to jobs",
+          "url": "https://www.livemint.com/news/gadkari-rules-out-driverless-cars-in-india-cites-threat-to-jobs-11797335819468.html",
+          "source": "mint",
+          "date": "2026-12-15T12:41:42.000Z",
+          "relevance": "medium",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/ANI-20260402370-0_1776850636899_1776850654237_1797338225604_DenZ_d6d76462-d7bb-47a2-8400-000c4b815e91_zIBR.jpg",
+          "why": "Minister Gadkari has ruled out driverless cars in India, citing the threat to jobs. He also outlined plans to expand driver training for cab aggregator and delivery services.",
+          "implications": [
+            "By ruling out driverless cars, the government signals that it favours protecting existing driving jobs over autonomous vehicle technology, which could limit how such vehicles are tested or sold in India.",
+            "Gadkari says cab aggregator and delivery services could together generate around 200 million employment opportunities, so expanded driver training is meant to prepare people for that work."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-15T15:38:37.495Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The decision mainly concerns one industry, road transport and app-based driving and delivery work, and the livelihoods of people who depend on it."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Training programmes take time to be set up and to reach drivers, and no start date has been reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, Mint, quoting the minister's own statements, and the job estimate is his projection while formal policy steps remain unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "IT & services workers",
+                "direction": "up",
+                "what": "driving and delivery job prospects",
+                "effect": "Keeping driverless cars out and expanding training is intended to protect and grow work for drivers and delivery workers in app-based services.",
+                "basis": "reported"
+              },
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "availability of driverless rides",
+                "effect": "Passengers using cab services will not have driverless options, which may affect the cost or type of rides available over time.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Details of the expanded driver training plans, including who will run them and how many drivers they will reach",
+                "why": "These would show whether the promise of large-scale employment in cab and delivery services is being turned into a programme.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Driving and delivery work employs very large numbers of people in India, many of them in informal arrangements. Debates over automation in India often weigh efficiency gains against job losses in labour-intensive sectors."
+            ],
+            "terms": [
+              {
+                "term": "cab aggregator",
+                "meaning": "A cab aggregator is a digital platform that connects passengers with drivers who own or lease their own vehicles."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Driverless cars ruled out",
+                    "detail": "Gadkari has said driverless cars will not be allowed in India because they threaten jobs. This keeps human drivers at the centre of the road transport sector.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Driver training to expand",
+                    "detail": "The minister outlined plans to expand driver training, which is meant to prepare more people for paid driving work.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Cab and delivery jobs projected",
+                    "detail": "Gadkari said cab aggregator and delivery services could together generate around 200 million employment opportunities, which is the benefit he expects drivers and delivery workers to gain.",
+                    "basis": "reported"
+                  }
+                ],
+                "breaks_if": "The effect would not reach workers if the stated position is not turned into rules and funded training, or if demand for cab and delivery services does not create the jobs projected."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21
+          },
+          "reports": [
+            {
+              "source": "mint",
+              "headline": "Gadkari rules out driverless cars in India, cites threat to jobs",
+              "url": "https://www.livemint.com/news/gadkari-rules-out-driverless-cars-in-india-cites-threat-to-jobs-11797335819468.html",
+              "date": "2026-12-15T12:41:42.000Z",
+              "kind": "hard",
+              "summary": "The minister also outlined plans to expand driver training, saying cab aggregator and delivery services could together generate around 200 million employment opportunities.",
+              "summaryV": 3,
+              "image": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/ANI-20260402370-0_1776850636899_1776850654237_1797338225604_DenZ_d6d76462-d7bb-47a2-8400-000c4b815e91_zIBR.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "tuia9c6"
+        },
         {
           "id": "scxayf5",
           "headline": "President Murmu clears 3 laws for 50% more Lok Sabha seats and 33% women’s quota: What changes before 2029 polls?",
@@ -169046,232 +169838,6 @@
           "priority": 60
         },
         {
-          "id": "s1layesu",
-          "headline": "PM-SETU: Five ITI clusters to get ₹1,195 crore investment from Tata Steel Foundation, BVG India, others",
-          "url": "https://www.livemint.com/economy/pmsetu-five-iti-clusters-to-get-1-195-crore-investment-from-tata-steel-foundation-bvg-india-others-11792149570932.html",
-          "source": "mint",
-          "date": "2026-10-16T11:38:02.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/10/16/1600x900/logo/Defence-minister-Rajnath-Singh-addressing-the-PM-S_1792150432328_pyK0_1792150432507_gPaE_7453c787-2918-473c-9f22-ae8797a44c0e_tfet.jpeg",
-          "why": "Five Industrial Training Institute (ITI) clusters will be upgraded under the PM-SETU scheme, with ₹1,195 crore of investment from Tata Steel Foundation, BVG India and three other firms. Cumulative approved investment under the scheme is now ₹3,687 crore.",
-          "implications": [
-            "Private firms are partnering in the upgrades, so part of the cost of improving public training institutes may be met by industry rather than only by government budgets.",
-            "Upgraded clusters could produce workers whose skills are closer to what employers need, which may matter for factory and infrastructure firms that find it hard to hire trained staff."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T22:01:35.034Z",
-            "tier": "quick",
-            "primary": "winners_losers",
-            "complement": null,
-            "features": [
-              "allocation"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports describe investment in training institutes, which reaches workers and employers only indirectly and over time, and they do not describe any effect on prices, taxes or household essentials."
-            },
-            "horizon": {
-              "value": "years",
-              "reason": "Upgrading training institutes and then producing newly trained graduates takes a long time, and the reports give no completion dates."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single Mint report relaying a PTI news agency account, with no official statement quoted and no details of how the money will be spent."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Manufacturing workers",
-                "direction": "up",
-                "what": "quality of skills training",
-                "effect": "Better-equipped ITI clusters could give trainees stronger job skills, which may improve their chances of finding factory and infrastructure work.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "unclear",
-                "what": "share of training costs",
-                "effect": "Private partners are investing in the clusters, which may ease the burden on public money, but the reports do not say how costs are split.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further approvals of investment under the PM-SETU scheme beyond the current total of ₹3,687 crore",
-                "why": "This would show how quickly private partners are committing funds to upgrading training institutes.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "ITIs are vocational training centres that teach trades such as electrical work and welding, and employers have long said that graduates' skills often do not match what industry needs."
-            ],
-            "terms": [
-              {
-                "term": "ITI clusters",
-                "meaning": "Groups of Industrial Training Institutes, which are vocational training centres, that are upgraded together rather than one by one."
-              }
-            ],
-            "frameworks": {
-              "winners_losers": {
-                "groups": [
-                  {
-                    "group": "Government finances",
-                    "direction": "unclear",
-                    "directness": "indirect",
-                    "mechanism": "Private firms are putting money into the clusters, which may reduce what the public purse must spend, but it is not yet known how costs are shared."
-                  }
-                ],
-                "not_affected": "Households in general are not affected in the near term, because the reports describe training investment and not prices, taxes or wages."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "PM-SETU: Five ITI clusters to get ₹1,195 crore investment from Tata Steel Foundation, BVG India, others",
-              "url": "https://www.livemint.com/economy/pmsetu-five-iti-clusters-to-get-1-195-crore-investment-from-tata-steel-foundation-bvg-india-others-11792149570932.html",
-              "date": "2026-10-16T11:38:02.000Z",
-              "kind": "hard",
-              "summary": "Tata Steel Foundation, BVG India, Belrise Industries, Eagle Infra India and Inderdeep Infra India will partner in upgrading the five ITI clusters. The cumulative investment approved under the PM-SETU scheme till now is to the tune of ₹3,687 crore, news agency PTI agency said.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/16/1600x900/logo/Defence-minister-Rajnath-Singh-addressing-the-PM-S_1792150432328_pyK0_1792150432507_gPaE_7453c787-2918-473c-9f22-ae8797a44c0e_tfet.jpeg"
-            }
-          ],
-          "thread": "t15jzvfo",
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "finChecked": true,
-          "priority": 60
-        },
-        {
-          "id": "sz7b1a6",
-          "headline": "India overhauls drug patent guidelines to curb evergreening and speed up cheap generics",
-          "url": "https://www.livemint.com/companies/news/india-drugs-patents-rules-overhaul-evergreening-generics-11792122825531.html",
-          "source": "mint",
-          "date": "2026-10-16T08:14:03.000Z",
-          "relevance": "medium",
-          "image": "https://www.livemint.com/lm-img/img/2026/10/16/1600x900/logo/drugs_1716432555967_1792133615377_JP5U_d0b2fa21-1c0b-4a15-8e7d-d37cf30f0cd1_1fYb.jpg",
-          "why": "India has issued draft drug patent guidelines that require strict scientific proof of improved therapeutic efficacy before minor modifications of existing drugs can be patented. Mint reports the aim is to curb evergreening and speed up cheaper generic medicines.",
-          "implications": [
-            "If the guidelines are adopted, generic manufacturers may be able to launch copies of older drugs sooner, because small tweaks would no longer easily extend the original patent.",
-            "Originator drug companies could find it harder to protect revenues from improved versions of existing medicines, which may change how they plan products for the Indian market.",
-            "Patients and public health programmes could benefit from lower prices if more generics reach the market, though the reports do not say how large any effect would be."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T22:01:35.035Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The measure mainly reaches the pharmaceutical industry and, through generic drug availability, medicine buyers. The reports describe a draft only and give no figures on price effects."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The guidelines are still in draft form, so they must be finalised before patent examiners apply them, and the reports give no date."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single Mint report with only a short summary, no named official source, and no detail on who issued the draft or when it takes effect."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "mixed",
-                "what": "generic drug market access",
-                "effect": "Indian generic makers could gain faster entry for copies of older drugs, while firms relying on follow-on patents may lose protection.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "down",
-                "what": "public medicine procurement costs",
-                "effect": "If more cheap generics become available sooner, public health purchases of medicines may cost less.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Publication of the final drug patent guidelines after the draft stage",
-                "why": "This would show whether the strict efficacy test is kept in its current form.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India's patent law already denies patents on new forms of known substances unless they show significantly improved efficacy, and the pharmaceutical industry and health campaigners have long argued over how strictly this should be applied."
-            ],
-            "terms": [
-              {
-                "term": "evergreening",
-                "meaning": "The practice of making small changes to an existing drug to obtain a new patent and so extend the period without generic competition."
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "Draft drug patent guidelines on minor drug modifications",
-                  "issuer": "Government of India (issuing body not named in the report)",
-                  "jurisdiction": "India"
-                },
-                "stages": [
-                  {
-                    "stage": "draft",
-                    "date": "",
-                    "status": "current"
-                  },
-                  {
-                    "stage": "adopted",
-                    "date": "",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "Applicants seeking patents on modified versions of existing drugs",
-                    "what": "They must provide strict scientific proof that the modification improves therapeutic efficacy in order to qualify for a patent.",
-                    "from": ""
-                  }
-                ],
-                "applies_to_india": "yes",
-                "india_note": "The draft would apply to drug patent applications in India. It could speed up cheaper generics for patients and generic makers, while making it harder for originator firms to extend protection on minor changes."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "mint",
-              "headline": "India overhauls drug patent guidelines to curb evergreening and speed up cheap generics",
-              "url": "https://www.livemint.com/companies/news/india-drugs-patents-rules-overhaul-evergreening-generics-11792122825531.html",
-              "date": "2026-10-16T08:14:03.000Z",
-              "kind": "hard",
-              "summary": "The draft guidelines require strict scientific proof of improved therapeutic efficacy for minor drug modifications.",
-              "summaryV": 3,
-              "image": "https://www.livemint.com/lm-img/img/2026/10/16/1600x900/logo/drugs_1716432555967_1792133615377_JP5U_d0b2fa21-1c0b-4a15-8e7d-d37cf30f0cd1_1fYb.jpg"
-            }
-          ],
-          "thread": "ts911aq",
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "finChecked": true,
-          "priority": 60
-        },
-        {
           "id": "s540geo",
           "headline": "Govt plans model digitalized hospitals across districts for ease, efficiency",
           "url": "https://www.livemint.com/news/digitalized-hospitals-cut-patient-tripura-model-healthcare-ai-qr-based-registration-patient-records-diagnostics-nha-11793954679847.html",
@@ -169398,14 +169964,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 198,
-      "kept": 51,
+      "judged": 174,
+      "kept": 38,
       "guarded": 0
     },
     "health": {
-      "day": "2026-12-14",
-      "newStories24h": 28,
-      "keepRate2d": 0.197
+      "day": "2026-12-15",
+      "newStories24h": 19,
+      "keepRate2d": 0.229
     },
     "wars": {
       "linked": 0,
@@ -169413,37 +169979,36 @@
       "active": 10
     },
     "places": {
-      "labelled": 1,
-      "none": 3,
+      "labelled": 0,
+      "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-14T01:14:35.990Z",
+      "since": "2026-12-14T20:01:34.749Z",
       "counts": {
-        "section": 3
+        "section": 2
       },
       "examples": {
         "section": [
-          "Back on track: On India-Canada bilateral ties",
-          "AI’s immense promise is matched by its growing perils",
-          "Tackling EdTech’s engagement problem"
+          "Tackling EdTech’s engagement problem",
+          "AI’s immense promise is matched by its growing perils"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 10
+      "checked": 6
     },
-    "analysed": 198,
-    "added": 26,
+    "analysed": 174,
+    "added": 13,
     "merged": 25,
-    "rejected": 147,
+    "rejected": 136,
     "failedBatches": 0,
     "feeds": {
       "thehindu": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 352
+        "items": 353
       },
       "mint": {
         "feedsOk": 6,
@@ -169457,18 +170022,18 @@
       }
     },
     "shareImages": {
-      "tried": 0,
+      "tried": 1,
       "found": 0,
-      "summaries": 0
+      "summaries": 1
     },
     "threads": {
-      "assigned": 26,
-      "created": 12,
+      "assigned": 13,
+      "created": 7,
       "failedBatches": 0
     },
     "summaries": {
       "written": 0,
-      "due": 11
+      "due": 15
     },
     "kinds": {
       "labelled": 0,
@@ -169482,96 +170047,60 @@
       "budgetStopped": true
     },
     "stats": {
-      "searched": 8,
+      "searched": 4,
       "found": 1,
-      "reused": 4,
-      "none": 3,
+      "reused": 0,
+      "none": 0,
       "failed": 0,
-      "proposed": 30,
-      "droppedPoints": 18,
-      "pagesFetched": 4,
+      "proposed": 6,
+      "droppedPoints": 0,
+      "pagesFetched": 2,
       "samples": [
         {
-          "headline": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "QatarEnergy to slash LNG supplies to Petronet by a third in 2027",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "States ask Centre for GST revenue loss compensation, continuation of capex schem",
-          "result": "no figure found on an official page",
-          "proposed": 6,
-          "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "India’s overall exports rise 10.22% to $79.48 billion in November; trade deficit",
-          "result": "no figure found on an official page",
-          "proposed": 12,
-          "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Rupee rises 32 paise to close at 92.19 against U.S. dollar",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "10-kg LPG refill gets ₹500 price cut under deposit scheme",
-          "result": "none",
-          "proposed": 0,
-          "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Easing memory chip prices may bring relief to smartphone buyers amid rising devi",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "WPI inflation eases to 11.92% in November",
+          "headline": "New domestic LPG connection release resumes, at a higher cost",
           "result": "chart",
-          "proposed": 12,
-          "checked": 12,
-          "pagesFetched": 1
+          "proposed": 6,
+          "checked": 6,
+          "pagesFetched": 2
         }
-      ]
+      ],
+      "budgetStopped": true
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 25,
-        "inputTokens": 111188,
-        "outputTokens": 41473,
-        "cost": 0.0318
+        "calls": 15,
+        "inputTokens": 66387,
+        "outputTokens": 27435,
+        "cost": 0.0203
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 9,
-        "inputTokens": 30508,
-        "outputTokens": 42400,
-        "cost": 0.4851
+        "calls": 6,
+        "inputTokens": 18940,
+        "outputTokens": 23880,
+        "cost": 0.2765
       },
       "stats": {
         "model": "claude-sonnet-5-5",
-        "calls": 4,
-        "inputTokens": 1143943,
-        "outputTokens": 5297,
-        "searches": 9,
-        "fetches": 8,
-        "cost": 2.4309
+        "calls": 1,
+        "inputTokens": 168828,
+        "outputTokens": 1514,
+        "searches": 2,
+        "fetches": 3,
+        "cost": 0.3728
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 2,
-        "inputTokens": 22350,
-        "outputTokens": 729,
-        "cost": 0.052
+        "calls": 1,
+        "inputTokens": 11118,
+        "outputTokens": 377,
+        "cost": 0.026
       }
     },
     "spend": {
-      "thisDesk": 2.9997,
-      "today": 4.1073,
+      "thisDesk": 0.6958,
+      "today": 5.4388,
       "cap": 6
     }
   },
