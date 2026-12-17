@@ -2,12 +2,294 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-17T19:09:01.936Z",
+  "updatedAt": "2026-12-17T22:18:42.615Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s1d6un4e",
+          "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "source": "cnbc",
+          "date": "2026-12-17T16:04:38.000Z",
+          "relevance": "high",
+          "why": "At least five tankers were attacked in the Persian Gulf and Strait of Hormuz over the past day, and oil prices rose 3%. India imports most of its crude oil, so higher prices raise its import costs.",
+          "implications": [
+            "Higher crude prices raise refiners' costs, which can feed through to petrol, diesel and cooking gas prices and to transport and food costs if the increase lasts.",
+            "Repeated attacks on ships can make shipowners and insurers charge more for Gulf voyages, which could raise the cost of bringing cargoes to India even if no route is closed."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-17T19:04:21.677Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "price_move",
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Crude oil is among India's largest imports, and much of it is shipped through the Gulf. Higher prices or disrupted cargoes can reach households through fuel and cooking gas costs."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Crude prices respond immediately, but retail fuel prices and import bills change more slowly, depending on how long the attacks and the price rise last."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single early CNBC report that cites unnamed maritime security agencies; the attackers, the damage and any effect on shipping are not independently confirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "fuel and LPG costs",
+                "effect": "If crude prices stay higher, the cost of petrol, diesel and cooking gas could rise, because India buys most of its oil abroad.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "oil import bill",
+                "effect": "A higher oil import bill could widen the import bill and strain public finances if the government absorbs part of the increase through taxes or subsidies.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "Gulf shipping costs",
+                "effect": "Attacks on tankers could raise freight and insurance charges for cargoes moving through the Gulf, increasing costs for Indian importers.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further attacks on tankers in the Persian Gulf or the Strait of Hormuz",
+                "why": "Further attacks would show whether the risk to shipping is growing and whether oil prices keep rising.",
+                "when": "",
+                "where": "Ministry of Petroleum and Natural Gas"
+              },
+              {
+                "what": "Whether the 3% rise in oil prices holds or reverses in coming trading sessions",
+                "why": "A sustained rise would be more likely to reach Indian fuel prices and the import bill than a brief spike.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share of that and of its liquefied natural gas comes from Gulf producers, with cargoes passing through the Strait of Hormuz."
+            ],
+            "terms": [
+              {
+                "term": "Strait of Hormuz",
+                "meaning": "A narrow waterway between the Persian Gulf and the open sea through which a large share of the world's traded oil and gas passes."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Strait of Hormuz",
+                  "type": "strait",
+                  "status": "unknown",
+                  "as_of": "17 Dec 2026"
+                },
+                "cause": {
+                  "text": "Maritime security agencies report at least five tankers attacked in the Persian Gulf and Strait of Hormuz over the past day, and the attacks are attributed to Iran.",
+                  "status": "alleged"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "Tankers carrying oil are the targets. India imports most of its crude, and a large share of Gulf supply reaches Indian refineries through this route.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "LNG",
+                    "india_link": "India's liquefied natural gas imports from Gulf producers also pass through the strait, supplying power, fertiliser and city gas users.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Strait of Hormuz",
+            "country": "Iran",
+            "lat": 26.6,
+            "lon": 56.3
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+              "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+              "date": "2026-12-17T16:04:38.000Z",
+              "kind": "breaking",
+              "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Iran attacks most tankers in single day since start of war",
+              "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+              "date": "2026-12-17T19:44:09.000Z",
+              "kind": "hard",
+              "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+              "summaryV": 3
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-17T19:05:56.785Z",
+            "series": [
+              {
+                "title": "Oil flows through Strait of Hormuz, by quarter",
+                "unit": "million barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 20.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 21,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 21.3,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 21.6,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "1Q26",
+                    "value": 14.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              },
+              {
+                "title": "Brent crude oil spot price, monthly average",
+                "unit": "US$ per barrel",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "Oct 2025",
+                    "value": 64.54,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 63.8,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 62.54,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 66.6,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 70.89,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 103.13,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 117.29,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 107.14,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 85.4,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 83.76,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 0,
+                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
+                "reused": true,
+                "checkedAt": "2026-11-20T13:53:22.927Z"
+              }
+            ]
+          },
+          "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080",
+          "thread": "t2ogxay"
+        },
         {
           "id": "s10vs516",
           "headline": "High in the Himalayas, China’s next mega hydro facility takes shape",
@@ -453,279 +735,6 @@
               }
             ]
           }
-        },
-        {
-          "id": "s1d6un4e",
-          "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-          "source": "cnbc",
-          "date": "2026-12-17T16:04:38.000Z",
-          "relevance": "high",
-          "why": "At least five tankers were attacked in the Persian Gulf and Strait of Hormuz over the past day, and oil prices rose 3%. India imports most of its crude oil, so higher prices raise its import costs.",
-          "implications": [
-            "Higher crude prices raise refiners' costs, which can feed through to petrol, diesel and cooking gas prices and to transport and food costs if the increase lasts.",
-            "Repeated attacks on ships can make shipowners and insurers charge more for Gulf voyages, which could raise the cost of bringing cargoes to India even if no route is closed."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-17T19:04:21.677Z",
-            "tier": "quick",
-            "primary": "disruption_map",
-            "complement": null,
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "price_move",
-              "fast_moving"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Crude oil is among India's largest imports, and much of it is shipped through the Gulf. Higher prices or disrupted cargoes can reach households through fuel and cooking gas costs."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Crude prices respond immediately, but retail fuel prices and import bills change more slowly, depending on how long the attacks and the price rise last."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single early CNBC report that cites unnamed maritime security agencies; the attackers, the damage and any effect on shipping are not independently confirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "up",
-                "what": "fuel and LPG costs",
-                "effect": "If crude prices stay higher, the cost of petrol, diesel and cooking gas could rise, because India buys most of its oil abroad.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "unclear",
-                "what": "oil import bill",
-                "effect": "A higher oil import bill could widen the import bill and strain public finances if the government absorbs part of the increase through taxes or subsidies.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "up",
-                "what": "Gulf shipping costs",
-                "effect": "Attacks on tankers could raise freight and insurance charges for cargoes moving through the Gulf, increasing costs for Indian importers.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further attacks on tankers in the Persian Gulf or the Strait of Hormuz",
-                "why": "Further attacks would show whether the risk to shipping is growing and whether oil prices keep rising.",
-                "when": "",
-                "where": "Ministry of Petroleum and Natural Gas"
-              },
-              {
-                "what": "Whether the 3% rise in oil prices holds or reverses in coming trading sessions",
-                "why": "A sustained rise would be more likely to reach Indian fuel prices and the import bill than a brief spike.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil, and a large share of that and of its liquefied natural gas comes from Gulf producers, with cargoes passing through the Strait of Hormuz."
-            ],
-            "terms": [
-              {
-                "term": "Strait of Hormuz",
-                "meaning": "A narrow waterway between the Persian Gulf and the open sea through which a large share of the world's traded oil and gas passes."
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Strait of Hormuz",
-                  "type": "strait",
-                  "status": "unknown",
-                  "as_of": "17 Dec 2026"
-                },
-                "cause": {
-                  "text": "Maritime security agencies report at least five tankers attacked in the Persian Gulf and Strait of Hormuz over the past day, and the attacks are attributed to Iran.",
-                  "status": "alleged"
-                },
-                "flows": [
-                  {
-                    "flow": "crude",
-                    "india_link": "Tankers carrying oil are the targets. India imports most of its crude, and a large share of Gulf supply reaches Indian refineries through this route.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "LNG",
-                    "india_link": "India's liquefied natural gas imports from Gulf producers also pass through the strait, supplying power, fertiliser and city gas users.",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              }
-            }
-          },
-          "place": {
-            "name": "Strait of Hormuz",
-            "country": "Iran",
-            "lat": 26.6,
-            "lon": 56.3
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-              "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-              "date": "2026-12-17T16:04:38.000Z",
-              "kind": "breaking",
-              "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
-            }
-          ],
-          "stats": {
-            "v": 2,
-            "at": "2026-12-17T19:05:56.785Z",
-            "series": [
-              {
-                "title": "Oil flows through Strait of Hormuz, by quarter",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "1Q25",
-                    "value": 20.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "2Q25",
-                    "value": 21,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "3Q25",
-                    "value": 21.3,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "4Q25",
-                    "value": 21.6,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "1Q26",
-                    "value": 14.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 1,
-                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
-                "reused": true,
-                "checkedAt": "2026-11-28T17:58:04.928Z"
-              },
-              {
-                "title": "Brent crude oil spot price, monthly average",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "Oct 2025",
-                    "value": 64.54,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Nov 2025",
-                    "value": 63.8,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Dec 2025",
-                    "value": 62.54,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Jan 2026",
-                    "value": 66.6,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Feb 2026",
-                    "value": 70.89,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Mar 2026",
-                    "value": 103.13,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Apr 2026",
-                    "value": 117.29,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "May 2026",
-                    "value": 107.14,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Jun 2026",
-                    "value": 85.4,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Jul 2026",
-                    "value": 83.76,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
-                "reused": true,
-                "checkedAt": "2026-11-20T13:53:22.927Z"
-              }
-            ]
-          },
-          "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080",
-          "thread": "t2ogxay"
         },
         {
           "id": "s5eia7n",
@@ -42787,188 +42796,6 @@
             ]
           },
           "priority": 85
-        },
-        {
-          "id": "sood0sb",
-          "headline": "Live: ASX set to edge lower as oil keeps rising after Wall St slides on AI anxiety",
-          "url": "https://www.abc.net.au/news/2026-10-19/asx-markets-business-live-news/107280976",
-          "source": "abc",
-          "date": "2026-10-18T19:58:43.000Z",
-          "relevance": "medium",
-          "image": "https://live-production.wcms.abc-cdn.net.au/2bcc5de27112144035164dd51dacf77e?impolicy=wcms_crop_resize&cropH=530&cropW=942&xPos=0&yPos=14&width=862&height=485",
-          "why": "ABC News reports that oil prices keep rising as Wall Street fell on anxiety about artificial intelligence stocks. For India, which imports most of its crude oil, higher oil prices could eventually raise fuel and transport costs.",
-          "implications": [
-            "Higher crude prices raise the import bill and the cost of crude for refiners, which can later feed into petrol and diesel prices if retailers pass them on.",
-            "The report gives no size for the oil rise, so the effect on Indian consumers depends on whether the increase is sustained and how large it becomes."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-20T08:47:31.552Z",
-            "tier": "quick",
-            "primary": "pass_through",
-            "complement": null,
-            "features": [
-              "price_move"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "Fuel is a household essential and India depends on imported crude, but the report gives no size for the oil rise. Any pass-through to pump prices would also be slowed by taxes and pricing practices."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Changes in global crude prices usually take weeks to affect refiners' costs and, if at all, retail fuel prices in India."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on one live markets blog from ABC News, with no official source and no stated size or cause for the oil price rise."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "up",
-                "what": "possible petrol and diesel prices",
-                "effect": "If higher crude prices persist, refiners' costs could rise and may eventually be passed on to pump prices, although timing and size are not reported.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "unclear",
-                "what": "oil import bill",
-                "effect": "A sustained rise in crude prices could increase India's import bill and affect fuel tax decisions, though the reports do not discuss this.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether global crude oil prices keep rising over the coming trading days",
-                "why": "A sustained rise would be needed before refiners' costs and Indian fuel prices come under pressure.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of the crude oil it uses, so global price moves reach its economy through the import bill and refiners' costs. Retail fuel prices also depend on taxes and on pricing decisions by oil marketing companies."
-            ],
-            "terms": [
-              {
-                "term": "ASX",
-                "meaning": "The Australian Securities Exchange, Australia's main share market, which the report uses as its focus for the day's market movements."
-              }
-            ],
-            "frameworks": {
-              "pass_through": {
-                "driver": {
-                  "variable": "Global crude oil price",
-                  "direction": "up",
-                  "size": ""
-                },
-                "product": "petrol & diesel",
-                "rungs": [
-                  {
-                    "stage": "Global crude price to refiners' cost",
-                    "pass": "likely",
-                    "damper": "India imports most of its crude, so refiners face higher costs quickly, although purchase contracts and inventories already held can delay the full effect.",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Refiners' cost to retail pump prices",
-                    "pass": "partial",
-                    "damper": "Taxes form a large part of pump prices, and oil marketing companies do not always change retail prices in step with crude costs.",
-                    "lag": "weeks"
-                  },
-                  {
-                    "stage": "Pump prices to freight and household costs",
-                    "pass": "unclear",
-                    "damper": "Transporters may absorb small increases for a time, and it is not yet known whether the rise in oil prices will last.",
-                    "lag": "months"
-                  }
-                ],
-                "end_user": {
-                  "group": "Fuel & LPG users",
-                  "effect": "Motorists and households may notice higher petrol or diesel prices only if the oil rise is sustained and retailers pass it on, and any change would probably take weeks to appear."
-                }
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "abc",
-              "headline": "Live: ASX set to edge lower as oil keeps rising after Wall St slides on AI anxiety",
-              "url": "https://www.abc.net.au/news/2026-10-19/asx-markets-business-live-news/107280976",
-              "date": "2026-10-18T19:58:43.000Z",
-              "kind": "hard",
-              "summary": "Wall Street's key indices closed lower as investors bailed out of AI stocks, but the flow on to the ASX looks limited. Follow the day's events and insights from our business reporters on the ABC News live markets blog.",
-              "summaryV": 3,
-              "image": "https://live-production.wcms.abc-cdn.net.au/2bcc5de27112144035164dd51dacf77e?impolicy=wcms_crop_resize&cropH=530&cropW=942&xPos=0&yPos=14&width=862&height=485"
-            }
-          ],
-          "thread": "t1dbdiwl",
-          "placeTried": true,
-          "priority": 60,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-03T19:39:05.835Z",
-            "series": [
-              {
-                "title": "Brent crude spot price, daily",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "29 Sep 2026",
-                    "value": 113.96,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "30 Sep 2026",
-                    "value": 115.91,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "1 Oct 2026",
-                    "value": 114.82,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "2 Oct 2026",
-                    "value": 135.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "5 Oct 2026",
-                    "value": 125.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "6 Oct 2026",
-                    "value": 125.44,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "title": "Spot Prices for Crude Oil and Petroleum Products",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The Brent crude spot price series directly tracks the daily oil price movement that the story reports as rising, which is the central subject of the article.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:11:10.422Z"
-              }
-            ]
-          }
         }
       ]
     },
@@ -52741,6 +52568,165 @@
           "thread": "tdvclgr"
         },
         {
+          "id": "sj4lqg8",
+          "headline": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+          "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+          "source": "cnbc",
+          "date": "2026-12-17T01:14:18.000Z",
+          "relevance": "medium",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "India",
+            "country": "India",
+            "lat": 20.6,
+            "lon": 78.9,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+              "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+              "date": "2026-12-17T01:14:18.000Z",
+              "kind": "feature",
+              "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108093192-1738031896254-gettyimages-2191105314-20241229_navimumbaiinternationalairport_016.jpeg?v=1738031917&w=1920&h=1080"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://image.cnbcfm.com/api/v1/image/108093192-1738031896254-gettyimages-2191105314-20241229_navimumbaiinternationalairport_016.jpeg?v=1738031917&w=1920&h=1080",
+          "thread": "t91r2n6"
+        },
+        {
+          "id": "s6cm9pt",
+          "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+          "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+          "source": "nyt",
+          "date": "2026-12-14T19:18:48.000Z",
+          "relevance": "medium",
+          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-g20-econ-topart-01-wzcq/14dc-g20-econ-topart-01-wzcq-mediumSquareAt3X.jpg",
+          "why": "The two-day G20 summit in Miami is expected to be dominated by fears that President Trump will impose more tariffs on China, Canada and the European Union. Wider trade tension could affect India's exports and trade talks.",
+          "implications": [
+            "New U.S. tariffs on major trading partners could slow global trade and growth, which may weaken demand for Indian goods and services abroad.",
+            "Trade diverted away from tariff-hit economies could create openings or competition for Indian exporters, depending on how tariffs are set."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-14T19:47:25.083Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The reports mention tariffs on China, Canada and the European Union but not India, so any effect would be indirect, through global trade conditions."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Tariff decisions and their effect on trade flows and export orders usually take several months to show up in India."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, The New York Times, describing expectations; no tariff decision or official statement is reported."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "unclear",
+                "what": "export demand outlook",
+                "effect": "Higher U.S. tariffs on other economies could slow global demand or shift trade patterns, which may affect orders for Indian exporters.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "trade conditions",
+                "effect": "Tariff disputes among major economies could change shipping and sourcing patterns, which may alter costs for Indian traders.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether President Trump announces new tariffs on China, Canada or the European Union around the summit",
+                "why": "It would show how serious the trade tension is and how far it may spread to other economies.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The G20 brings together major economies, including India, and its summits are a main venue for discussing trade rules and global economic coordination.",
+              "Tariffs are taxes on imported goods; when large economies raise them, trade flows shift and companies in exporting countries face higher costs and uncertain demand."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Tariff fears dominate G20 summit",
+                    "detail": "The two-day summit in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Tension with allies and adversaries",
+                    "detail": "Economic tension between the United States and both its allies and its adversaries hangs over the gathering of global leaders.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Global trade effects may reach India",
+                    "detail": "If tariffs are imposed, slower global trade and shifting trade flows could affect demand and competition for Indian exporters.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if the summit eases the tension or if the tariffs are not imposed, or if they leave Indian trade largely untouched."
+              }
+            }
+          },
+          "place": {
+            "name": "Miami",
+            "country": "United States",
+            "lat": 25.76,
+            "lon": -80.19,
+            "involves": [
+              "China",
+              "Canada",
+              "European Union"
+            ]
+          },
+          "reports": [
+            {
+              "source": "nyt",
+              "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+              "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+              "date": "2026-12-14T19:18:48.000Z",
+              "kind": "hard",
+              "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-g20-econ-topart-01-wzcq/14dc-g20-econ-topart-01-wzcq-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "nyt",
+              "headline": "World Leaders Push Back on Trump Policies at G20 Summit",
+              "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+              "date": "2026-12-16T22:41:31.000Z",
+              "kind": "hard",
+              "summary": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-trump-deference-top-kbcg/16dc-trump-deference-top-kbcg-mediumSquareAt3X.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1kt4hm2"
+        },
+        {
           "id": "svkpecc",
           "headline": "G20 risks first summit without joint declaration as China, developing nations defy the US",
           "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
@@ -54881,119 +54867,6 @@
               "summary": "US President Donald Trump on Monday defended his decision to impose global tariffs during his opening address at the G20 leaders’ summit at his Florida resort, even as Chinese leader Xi Jinping offered a pointed critique of protectionism without directly naming Washington.",
               "summaryV": 3,
               "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/06d386b2-4c31-45dc-8abd-b1de499d6695_9668255d.jpg?itok=L5awnTj5&v=1797281519"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1kt4hm2"
-        },
-        {
-          "id": "s6cm9pt",
-          "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-          "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-          "source": "nyt",
-          "date": "2026-12-14T19:18:48.000Z",
-          "relevance": "medium",
-          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-g20-econ-topart-01-wzcq/14dc-g20-econ-topart-01-wzcq-mediumSquareAt3X.jpg",
-          "why": "The two-day G20 summit in Miami is expected to be dominated by fears that President Trump will impose more tariffs on China, Canada and the European Union. Wider trade tension could affect India's exports and trade talks.",
-          "implications": [
-            "New U.S. tariffs on major trading partners could slow global trade and growth, which may weaken demand for Indian goods and services abroad.",
-            "Trade diverted away from tariff-hit economies could create openings or competition for Indian exporters, depending on how tariffs are set."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-14T19:47:25.083Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports mention tariffs on China, Canada and the European Union but not India, so any effect would be indirect, through global trade conditions."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Tariff decisions and their effect on trade flows and export orders usually take several months to show up in India."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, The New York Times, describing expectations; no tariff decision or official statement is reported."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "unclear",
-                "what": "export demand outlook",
-                "effect": "Higher U.S. tariffs on other economies could slow global demand or shift trade patterns, which may affect orders for Indian exporters.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "trade conditions",
-                "effect": "Tariff disputes among major economies could change shipping and sourcing patterns, which may alter costs for Indian traders.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether President Trump announces new tariffs on China, Canada or the European Union around the summit",
-                "why": "It would show how serious the trade tension is and how far it may spread to other economies.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "The G20 brings together major economies, including India, and its summits are a main venue for discussing trade rules and global economic coordination.",
-              "Tariffs are taxes on imported goods; when large economies raise them, trade flows shift and companies in exporting countries face higher costs and uncertain demand."
-            ],
-            "terms": [],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Tariff fears dominate G20 summit",
-                    "detail": "The two-day summit in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Tension with allies and adversaries",
-                    "detail": "Economic tension between the United States and both its allies and its adversaries hangs over the gathering of global leaders.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Global trade effects may reach India",
-                    "detail": "If tariffs are imposed, slower global trade and shifting trade flows could affect demand and competition for Indian exporters.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would not reach India if the summit eases the tension or if the tariffs are not imposed, or if they leave Indian trade largely untouched."
-              }
-            }
-          },
-          "place": {
-            "name": "Miami",
-            "country": "United States",
-            "lat": 25.76,
-            "lon": -80.19,
-            "involves": [
-              "China",
-              "Canada",
-              "European Union"
-            ]
-          },
-          "reports": [
-            {
-              "source": "nyt",
-              "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-              "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-              "date": "2026-12-14T19:18:48.000Z",
-              "kind": "hard",
-              "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-g20-econ-topart-01-wzcq/14dc-g20-econ-topart-01-wzcq-mediumSquareAt3X.jpg"
             }
           ],
           "finChecked": true,
@@ -78914,328 +78787,6 @@
             "at": "2026-11-03T19:10:55.141Z",
             "series": []
           }
-        },
-        {
-          "id": "syiiucs",
-          "headline": "Trump says he's \"negotiating Peace\" as Russia, Ukraine trade strikes",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-drone-st-petersburg-oil-facilites/",
-          "source": "cbs",
-          "date": "2026-10-18T21:14:54.000Z",
-          "relevance": "medium",
-          "why": "CBS News reports that Trump says he is negotiating peace while Russia and Ukraine trade strikes, and tensions between Ukraine and Washington have deepened. Any effect on India would come mainly through energy, commodity markets and diplomacy.",
-          "implications": [
-            "Strikes continuing during talks mean a settlement is not yet visible, so uncertainty over energy and commodity supplies linked to the region may persist.",
-            "Deepening tension between Ukraine and Washington could complicate any peace effort, which may in turn affect how India balances its relations with the parties involved."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-20T08:47:31.552Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report describes strikes and diplomacy but gives no reported link to oil, shipping or trade. Any channel to India, such as energy prices, would be indirect and unconfirmed."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Peace talks and strikes are ongoing with no reported outcome, so any effect on India would depend on how the conflict and negotiations develop over time."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, CBS News, and on Trump's own description of his negotiating efforts; the scale of the strikes is not detailed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "energy and commodity trade costs",
-                "effect": "Continued fighting could affect the cost and availability of energy and commodities that Indian traders import, though the reports describe no such effect directly.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any announced ceasefire, peace framework or formal talks between Russia, Ukraine and the United States",
-                "why": "It would show whether the negotiation Trump describes is turning into concrete steps that reduce fighting.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "Wars often involve military exchanges and diplomatic efforts at the same time, so talks and attacks can continue together. India maintains ties with both Russia and Western countries, and conflicts involving Russia can move global energy and commodity prices."
-            ],
-            "terms": [],
-            "frameworks": {
-              "escalation": {
-                "current_rung": 4,
-                "evidence": "CBS News reports that Russia and Ukraine traded strikes, which places the conflict at limited strikes or attacks.",
-                "previous_rung": null,
-                "next_signals": [
-                  {
-                    "rung": 5,
-                    "signal": "Reports of repeated, large-scale strikes by either side over several consecutive days, rather than isolated exchanges."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "trade"
-                ]
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "cbs",
-              "headline": "Trump says he's \"negotiating Peace\" as Russia, Ukraine trade strikes",
-              "url": "https://www.cbsnews.com/news/ukraine-russia-drone-st-petersburg-oil-facilites/",
-              "date": "2026-10-18T21:14:54.000Z",
-              "kind": "hard",
-              "summary": "The strikes came as tensions between Ukraine and Washington deepened.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/18/5d7f6e2f-973f-491f-aaef-1e9e441ac32a/thumbnail/1200x630/ba1f86980a64fba7f6dedec0d2ce8274/gettyimages-2300263219.jpg"
-            }
-          ],
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/18/5d7f6e2f-973f-491f-aaef-1e9e441ac32a/thumbnail/1200x630/ba1f86980a64fba7f6dedec0d2ce8274/gettyimages-2300263219.jpg",
-          "thread": "tq9ru94",
-          "conflict": "wzti51f",
-          "finChecked": true,
-          "placeTried": true,
-          "priority": 60
-        },
-        {
-          "id": "s6p42cy",
-          "headline": "U.S. Starlink curbs embolden Russia to intensify attacks on Ukraine, minister tells CNBC",
-          "url": "https://www.cnbc.com/2026/10/16/zelenskyy-trump-eu-summit-russia-ukraine.html",
-          "source": "cnbc",
-          "date": "2026-10-16T10:25:46.000Z",
-          "relevance": "medium",
-          "why": "Speed limits on SpaceX's Starlink service grounded Ukrainian interceptors during Russian strikes, and Kyiv and Washington dispute who ordered them. The episode shows how a foreign-controlled satellite network can be curtailed, a concern for India's satellite communication policy.",
-          "implications": [
-            "ABC News reports that Ukraine relies on Starlink to operate its interceptors, so the curbs weakened its defences while Russian strikes intensified.",
-            "Ukrainian officials say SpaceX limited connectivity without advance notice, showing that users may have little warning when a private provider changes service.",
-            "Indian regulators and defence planners could see the episode as a reason to weigh security conditions on foreign satellite internet providers more carefully.",
-            "ABC News also reports that President Trump has paused some Russian sanctions, adding to Ukraine's concerns about the reliability of US support."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-20T08:47:31.552Z",
-            "tier": "deep",
-            "primary": "conflicting",
-            "complement": "impact_chain",
-            "features": [
-              "conflict",
-              "armed_conflict",
-              "fast_moving"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports describe no direct effect on India. The link is indirect, through lessons for how India regulates and relies on foreign-controlled satellite networks."
-            },
-            "horizon": {
-              "value": "years",
-              "reason": "Any effect on India would come through slow-moving satellite and defence communication policy rather than immediate changes for consumers."
-            },
-            "confidence": {
-              "level": "high",
-              "reason": "Five outlets confirm the restrictions, with on-record statements from Trump and Zelensky; who ordered the curbs remains unconfirmed."
-            },
-            "outlets": 5,
-            "affected": [
-              {
-                "group": "IT & services workers",
-                "direction": "unclear",
-                "what": "satellite communication policy",
-                "effect": "Indian firms in satellite communications could be affected if policymakers respond by tightening rules on foreign providers or favouring domestic capacity.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "An official explanation from SpaceX or the US government on why Starlink speeds were limited",
-                "why": "It would clarify whether the restrictions came from a government decision or from the company itself.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Restoration of normal Starlink and Starshield access for Ukraine's armed forces",
-                "why": "Restored access would show the dispute easing and Ukraine's air defences regaining full capability.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "Satellite internet networks such as Starlink are controlled by the companies that operate them, which can change coverage or speeds remotely for particular areas or users.",
-              "In India, satellite communication services require government licensing and must meet security conditions, and Starlink has sought to offer services in the Indian market.",
-              "Militaries increasingly rely on commercial satellite links to control drones and coordinate units, which makes access to such networks a strategic issue."
-            ],
-            "terms": [
-              {
-                "term": "Starshield",
-                "meaning": "A military-grade version of SpaceX's satellite internet service, designed for government and defence users."
-              },
-              {
-                "term": "interceptors",
-                "meaning": "Missiles or drones launched to destroy incoming enemy missiles or drones before they reach their targets."
-              }
-            ],
-            "frameworks": {
-              "conflicting": {
-                "disputed": {
-                  "item": "who is responsible for the Starlink restrictions in Ukraine",
-                  "unit": "attribution of respo"
-                },
-                "accounts": [
-                  {
-                    "outlet": "NPR",
-                    "value": "The US government is behind the Ukrainian military's loss of normal access to th",
-                    "origin": "Ukrainian President Volodymyr Zelenskyy",
-                    "time": "2026-10-18"
-                  },
-                  {
-                    "outlet": "BBC News",
-                    "value": "Trump denies limiting Ukraine's access to the Starlink network.",
-                    "origin": "US President Donald Trump",
-                    "time": "2026-10-16"
-                  },
-                  {
-                    "outlet": "CNBC",
-                    "value": "The White House did not order the Starlink restrictions in Ukraine.",
-                    "origin": "US President Donald Trump",
-                    "time": "2026-10-16"
-                  },
-                  {
-                    "outlet": "CNBC",
-                    "value": "SpaceX limited internet connectivity without advance notice.",
-                    "origin": "Ukrainian officials",
-                    "time": "2026-10-16"
-                  }
-                ],
-                "agreed": [
-                  "Ukraine's armed forces lost normal access to Starlink satellite internet because speed restrictions were imposed.",
-                  "The restrictions hampered Ukraine's defences during intensifying Russian strikes.",
-                  "Ukraine's military relies on SpaceX satellite communication services for its operations."
-                ],
-                "explanations": [
-                  {
-                    "type": "different source",
-                    "note": "The Ukrainian accounts come from Kyiv's leadership and officials, while the denials come from President Trump, and each side has a political interest in how responsibility is assigned."
-                  },
-                  {
-                    "type": "unexplained",
-                    "note": "None of the reports includes a public explanation from SpaceX that could show whether the curbs were a company decision or followed government instructions."
-                  }
-                ],
-                "status": "unresolved"
-              },
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "SpaceX restricts Starlink speeds in Ukraine",
-                    "detail": "Ukrainian officials report that SpaceX limited the connectivity its military relies on without advance notice, causing a loss of normal access to the service.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Ukrainian air defences are weakened",
-                    "detail": "ABC News reports that the restrictions grounded interceptors as Russian strikes battered Ukraine, and the BBC reports that they limited defences against deadly attacks.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Dispute over government or company control",
-                    "detail": "President Zelensky blames the US government, while President Trump says the White House did not order the curbs, which raises the question of who controls access.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "India may reassess satellite dependence",
-                    "detail": "Indian regulators and defence planners could treat the episode as evidence that foreign-controlled satellite services can be curtailed, which may shape licensing and security conditions.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would not reach India if Indian authorities judge the episode to be specific to the Ukraine war and see no need to change their approach to foreign satellite providers."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "U.S. Starlink curbs embolden Russia to intensify attacks on Ukraine, minister tells CNBC",
-              "url": "https://www.cnbc.com/2026/10/16/zelenskyy-trump-eu-summit-russia-ukraine.html",
-              "date": "2026-10-16T10:25:46.000Z",
-              "kind": "hard",
-              "summary": "Ukraine is seeking winter energy and air-defense support as Russian strikes intensify and Starlink limits disrupt military operations.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108372369-1791184306989-gettyimages-2297669360-AFP_D23K3WE.jpeg?v=1791184494&w=1920&h=1080"
-            },
-            {
-              "source": "bbc",
-              "headline": "Trump denies limiting Ukraine access to Starlink network",
-              "url": "https://www.bbc.co.uk/news/articles/ckz65g34wyd8o",
-              "date": "2026-10-16T19:33:48.000Z",
-              "kind": "hard",
-              "summary": "Speed curbs limited Ukraine's defences against deadly Russian attacks on Tuesday night.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a95/live/08a3c460-c990-11f1-adc3-01d8629f0470.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8a95/live/08a3c460-c990-11f1-adc3-01d8629f0470.jpg"
-            },
-            {
-              "source": "cnbc",
-              "headline": "Trump says White House didn't order Starlink restrictions in Ukraine",
-              "url": "https://www.cnbc.com/2026/10/16/trump-denies-musk-claim-he-ordered-starlink-restrictions-in-ukraine.html",
-              "date": "2026-10-16T20:28:10.000Z",
-              "kind": "hard",
-              "summary": "Ukrainian officials complained this week that SpaceX had limited internet connectivity without advance notice.",
-              "summaryV": 3
-            },
-            {
-              "source": "abc",
-              "headline": "Starlink speed restrictions ground interceptors as Russian strikes batter Ukraine",
-              "url": "https://www.abc.net.au/news/2026-10-18/ukraine-grapples-with-starlink-restrictions/107279672",
-              "date": "2026-10-17T13:48:35.000Z",
-              "kind": "hard",
-              "summary": "Ukraine is grappling with Starlink restrictions vital to operating its interceptors as Trump pauses some Russian sanctions.",
-              "summaryV": 3,
-              "image": "https://live-production.wcms.abc-cdn.net.au/d82f3844343222adc0f0d61cd957d6d5?impolicy=wcms_crop_resize&cropH=1999&cropW=3554&xPos=0&yPos=5&width=862&height=485"
-            },
-            {
-              "source": "npr",
-              "headline": "Ukraine and the U.S. are at odds over Starshield. Here's what to know",
-              "url": "https://www.npr.org/2026/10/18/nx-s1-6007382/ukraine-us-starshield-starlink-what-to-know-trump",
-              "date": "2026-10-18T18:38:49.000Z",
-              "kind": "hard",
-              "summary": "Ukrainian President Volodymyr Zelenskyy has said he believes the U.S. government is behind his military's loss of normal access to the key satellite communications service used by the Ukrainian military.",
-              "summaryV": 3,
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x3401+0+0/resize/5101x3401!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ff5%2F9f%2F6ee4e955401a8491a881a8f28365%2Fap26289442815625.jpg"
-            },
-            {
-              "source": "nyt",
-              "headline": "What Is Starshield, SpaceX’s Military-Grade Satellite Internet Service Ukraine Relies On?",
-              "url": "https://www.nytimes.com/2026/10/14/business/starshield-spacex-ukraine-starlink-satellites-musk.html",
-              "date": "2026-10-18T19:36:51.000Z",
-              "kind": "feature",
-              "summary": "For years, Ukraine’s armed forces have relied on satellite communication services developed by Elon Musk’s SpaceX. Recent restrictions have hampered its war effort.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/10/14/multimedia/14Biz-Starshield-Explainer-gchj/14Biz-Starshield-Explainer-gchj-mediumSquareAt3X.jpg"
-            }
-          ],
-          "image": "https://image.cnbcfm.com/api/v1/image/108372369-1791184306989-gettyimages-2297669360-AFP_D23K3WE.jpeg?v=1791184494&w=1920&h=1080",
-          "thread": "tq9ru94",
-          "stats": {
-            "v": 2,
-            "at": "2026-10-18T23:23:54.853Z",
-            "series": []
-          },
-          "finChecked": true,
-          "placeTried": true,
-          "priority": 75
         }
       ]
     },
@@ -79652,6 +79203,15 @@
               "date": "2026-12-17T15:09:51.000Z",
               "kind": "hard",
               "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+              "summaryV": 3
+            },
+            {
+              "source": "cnbc",
+              "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+              "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+              "date": "2026-12-17T00:01:01.000Z",
+              "kind": "hard",
+              "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
               "summaryV": 3
             }
           ],
@@ -97107,9 +96667,73 @@
               "summary": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
               "summaryV": 3,
               "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+              "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal",
+              "date": "2026-12-17T20:21:47.000Z",
+              "kind": "hard",
+              "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+              "summaryV": 3
+            },
+            {
+              "source": "nyt",
+              "headline": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+              "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+              "date": "2026-12-17T20:22:37.000Z",
+              "kind": "investigative",
+              "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-entity-list-bcpg/17lutnick-live-entity-list-bcpg-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "cnbc",
+              "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+              "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+              "date": "2026-12-17T21:15:30.000Z",
+              "kind": "hard",
+              "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+              "summaryV": 3
+            },
+            {
+              "source": "bbc",
+              "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+              "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+              "date": "2026-12-17T21:20:29.000Z",
+              "kind": "hard",
+              "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
+            },
+            {
+              "source": "scmp",
+              "headline": "Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
+              "date": "2026-12-17T21:25:12.000Z",
+              "kind": "hard",
+              "summary": "US Commerce Secretary Howard Lutnick walked into a bipartisan buzz saw at the Senate Banking Committee on Thursday, facing furious Republicans and Democrats demanding to know how billions of dollars’ worth of restricted Nvidia AI chips ended up in China on his watch.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/1628fbea-cd21-405b-9bef-b23a70f32597_3a984697.jpg?itok=TiFfUzQn&v=1797542698"
+            },
+            {
+              "source": "france24",
+              "headline": "Lutnick grilled in US Senate over Nvidia scandal",
+              "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+              "date": "2026-12-17T22:15:35.000Z",
+              "kind": "hard",
+              "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/394795f4-fa66-11f1-bd30-216aed18483f/w:1024/p:16x9/202612176369WD-NVIDIA-CEOLUTNICK-WRAP-O.png"
             }
           ],
-          "thread": "tjdsk7n"
+          "thread": "tjdsk7n",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-17T22:18:34.493Z",
+            "series": []
+          }
         },
         {
           "id": "s14pbdku",
@@ -97698,6 +97322,16 @@
               "summaryV": 3,
               "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
               "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
+            },
+            {
+              "source": "nyt",
+              "headline": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+              "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+              "date": "2026-12-17T02:54:58.000Z",
+              "kind": "feature",
+              "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg"
             }
           ],
           "stats": {
@@ -111165,6 +110799,25 @@
               "date": "2026-12-17T18:46:30.000Z",
               "kind": "hard",
               "summary": "The Connected Vehicle Security Act of 2026 would ban connected Chinese cars from the U.S. until at least 2042.",
+              "summaryV": 3
+            },
+            {
+              "source": "scmp",
+              "headline": "US Senate passes Chinese car ban until at least 2042",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+              "date": "2026-12-16T23:32:43.000Z",
+              "kind": "hard",
+              "summary": "Hours after Chinese President Xi Jinping left the United States and a long dinner with President Donald Trump, the ⁠US Senate on Wednesday delivered a preview of tougher times ahead when it unanimously passed legislation banning Chinese cars in the US until at least 2042, seen as the ⁠most significant auto legislation…",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/44794d92-3237-44e4-9232-63aa9cbc721c_7dd02a99.jpg?itok=U4fV7s4G&v=1797463950"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "US House votes to approve Chinese car ban, sends to Trump",
+              "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+              "date": "2026-12-17T19:16:08.000Z",
+              "kind": "hard",
+              "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
               "summaryV": 3
             }
           ],
@@ -144578,100 +144231,6 @@
           "finChecked": true,
           "placeTried": true,
           "priority": 60
-        },
-        {
-          "id": "s5l9pm3",
-          "headline": "Russia’s war on Ukraine ‘must be brought to an end’, Zelenskyy says",
-          "url": "https://www.aljazeera.com/news/2026/10/18/russias-war-on-ukraine-must-be-brought-to-an-end-zelenskyy-says",
-          "source": "aljazeera",
-          "date": "2026-10-18T19:11:27.000Z",
-          "relevance": "medium",
-          "why": "Ukraine's president Zelenskyy says Russia's war must be brought to an end and that Kyiv and Washington talk almost constantly, despite a spat with Trump. Any change in the war's course could reach India through energy and trade.",
-          "implications": [
-            "Statements alone change nothing on the ground, so any effect on India would come only if diplomacy leads to concrete steps such as new sanctions or talks.",
-            "A strained relationship between Kyiv and Washington could slow efforts to end the war, which would leave the uncertainty around global energy and commodity markets in place."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-20T19:33:13.939Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report contains only a statement about diplomacy, with no reported action on sanctions, energy or trade. Any channel to India, such as crude oil or commodity prices, is indirect and would depend on later events."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Diplomatic positions take time to turn into policy changes, so any effect on India's trade or energy costs would appear well after this statement."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, Al Jazeera, reporting Zelenskyy's own account of contacts with Washington, which no other source has confirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "trade and energy uncertainty",
-                "effect": "Importers who depend on energy and commodities linked to Russia and Ukraine could face continued uncertainty if diplomacy does not end the war.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any announced sanctions, ceasefire proposals or formal talks involving Washington, Kyiv and Moscow",
-                "why": "Concrete steps would show whether the diplomacy Zelenskyy describes is moving beyond statements.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India has kept trade and energy ties with Russia while also maintaining relations with Washington and Ukraine's supporters. Shifts in diplomacy over the war can therefore affect its trade and import costs."
-            ],
-            "terms": [],
-            "frameworks": {
-              "escalation": {
-                "current_rung": 1,
-                "evidence": "Al Jazeera reports that Zelenskyy said the war must be brought to an end and that communication with Washington is virtually nonstop despite a spat with Trump. Only statements are reported.",
-                "previous_rung": null,
-                "next_signals": [
-                  {
-                    "rung": 2,
-                    "signal": "New sanctions or formal diplomatic measures are announced by Washington or other governments in response to the war."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "trade"
-                ]
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Russia’s war on Ukraine ‘must be brought to an end’, Zelenskyy says",
-              "url": "https://www.aljazeera.com/news/2026/10/18/russias-war-on-ukraine-must-be-brought-to-an-end-zelenskyy-says",
-              "date": "2026-10-18T19:11:27.000Z",
-              "kind": "hard",
-              "summary": "Ukraine's president says communication between Washington and Kyiv 'virtually nonstop', despite a spat with Trump.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad51255-1792348757.jpg?resize=1920%2C1440"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad51255-1792348757.jpg?resize=1920%2C1440",
-          "thread": "tq9ru94",
-          "conflict": "wzti51f",
-          "finChecked": true,
-          "placeTried": true,
-          "priority": 60
         }
       ]
     }
@@ -144748,14 +144307,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 300,
-      "kept": 43,
+      "judged": 119,
+      "kept": 13,
       "guarded": 0
     },
     "health": {
       "day": "2026-12-17",
-      "newStories24h": 17,
-      "keepRate2d": 0.136
+      "newStories24h": 18,
+      "keepRate2d": 0.131
     },
     "wars": {
       "linked": 0,
@@ -144764,60 +144323,49 @@
     },
     "places": {
       "labelled": 0,
-      "none": 2,
+      "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-16T08:54:41.214Z",
+      "since": "2026-12-17T19:09:01.936Z",
       "counts": {
-        "section": 65,
-        "video_audio": 1,
-        "live_blog": 8,
-        "podcast_quiz_gallery": 2
+        "live_blog": 3,
+        "section": 6
       },
       "examples": {
-        "section": [
-          "Key moments: Lutnick grilled in Senate over Nvidia chips",
-          "Two catchy songs, one familiar tune and a $10m dispute",
-          "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-          "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-          "What we know about Andy Burnham's 10-year plan"
-        ],
-        "video_audio": [
-          "Watch: Moment Trump's last-minute veto of Epstein bill is read to House"
-        ],
         "live_blog": [
-          "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-          "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-          "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-          "Senate voting to override Trump’s veto of Epstein bill after House measure passes – live",
-          "LIVE: US Senate votes on whether to override Trump veto of Epstein bill"
+          "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+          "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+          "Here’s the latest."
         ],
-        "podcast_quiz_gallery": [
-          "Ratcliffe-on-Soar: the UK’s last coal plant – in pictures",
-          "Australia’s best news agency photography for 2026 – in pictures"
+        "section": [
+          "India and the EU sign landmark free trade agreement",
+          "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+          "Iranian FM visits western Africa to build trade and security relations",
+          "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+          "If Scaring People on Climate Change Didn’t Work, What Will?"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 5
+      "checked": 1
     },
-    "analysed": 300,
-    "added": 17,
-    "merged": 24,
-    "rejected": 259,
+    "analysed": 119,
+    "added": 1,
+    "merged": 12,
+    "rejected": 106,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 151
+        "items": 157
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 195
+        "items": 196
       },
       "npr": {
         "feedsOk": 4,
@@ -144827,22 +144375,22 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 13
+        "items": 16
       },
       "mercopress": {
-        "feedsOk": 3,
-        "feedsFailed": 0,
-        "items": 30
+        "feedsOk": 0,
+        "feedsFailed": 3,
+        "items": 0
       },
       "abc": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 32
+        "items": 33
       },
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 188
+        "items": 192
       },
       "cnbc": {
         "feedsOk": 3,
@@ -144857,12 +144405,12 @@
       "dw": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 32
+        "items": 31
       },
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 67
+        "items": 70
       },
       "africanews": {
         "feedsOk": 1,
@@ -144872,22 +144420,22 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 146
+        "items": 145
       }
     },
     "shareImages": {
-      "tried": 9,
-      "found": 9,
+      "tried": 1,
+      "found": 1,
       "summaries": 0
     },
     "threads": {
-      "assigned": 17,
-      "created": 7,
+      "assigned": 1,
+      "created": 1,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 8,
-      "due": 8
+      "written": 0,
+      "due": 0
     },
     "kinds": {
       "labelled": 0,
@@ -144895,101 +144443,58 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 4,
-      "waiting": 0,
-      "failedBatches": 0
+      "done": 0,
+      "waiting": 2,
+      "failedBatches": 0,
+      "budgetStopped": true
     },
     "stats": {
-      "searched": 7,
-      "found": 1,
-      "reused": 4,
-      "none": 2,
+      "searched": 1,
+      "found": 0,
+      "reused": 0,
+      "none": 1,
       "failed": 0,
-      "proposed": 9,
+      "proposed": 0,
       "droppedPoints": 0,
-      "pagesFetched": 3,
+      "pagesFetched": 0,
       "samples": [
         {
-          "headline": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-          "result": "too few checked figures",
-          "proposed": 2,
-          "checked": 2,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Treasury yields rise for a second day as stocks recover and oil climbs",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "ECB raises interest rates again amid Iran war energy inflation",
-          "result": "nothing",
+          "headline": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+          "result": "none",
           "proposed": 0,
           "checked": 0,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "G20 risks first summit without joint declaration as China, developing nations de",
-          "result": "chart",
-          "proposed": 7,
-          "checked": 7,
-          "pagesFetched": 1
+          "pagesFetched": 0
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 33,
-        "inputTokens": 128874,
-        "outputTokens": 54300,
-        "cost": 0.04
-      },
-      "analysis_quick": {
-        "model": "claude-sonnet-5-5",
-        "calls": 10,
-        "inputTokens": 30973,
-        "outputTokens": 24583,
-        "cost": 0.3077
+        "calls": 8,
+        "inputTokens": 41438,
+        "outputTokens": 18390,
+        "cost": 0.0134
       },
       "stats": {
         "model": "claude-sonnet-5-5",
-        "calls": 3,
-        "inputTokens": 211715,
-        "outputTokens": 3199,
-        "searches": 6,
-        "fetches": 5,
-        "cost": 0.5154
-      },
-      "analysis": {
-        "model": "claude-opus-5-5",
-        "calls": 2,
-        "inputTokens": 8960,
-        "outputTokens": 11455,
-        "cost": 0.2649
+        "calls": 1,
+        "inputTokens": 110080,
+        "outputTokens": 1348,
+        "searches": 2,
+        "fetches": 4,
+        "cost": 0.2536
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 9,
-        "inputTokens": 27823,
-        "outputTokens": 5391,
-        "cost": 0.1096
+        "calls": 1,
+        "inputTokens": 8635,
+        "outputTokens": 219,
+        "cost": 0.0195
       }
     },
     "spend": {
-      "thisDesk": 1.2377,
-      "today": 1.2377,
+      "thisDesk": 0.2864,
+      "today": 3.5133,
       "cap": 6
     }
   },
