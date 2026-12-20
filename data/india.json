@@ -2,7 +2,7 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-20T05:21:43.927Z",
+  "updatedAt": "2026-12-20T12:42:51.270Z",
   "sectors": [
     {
       "id": "energy",
@@ -16,16 +16,16 @@
           "date": "2026-12-18T05:33:27.000Z",
           "relevance": "medium",
           "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=044b54fc549ddf03871f0c0c540a01e4",
-          "why": "An explosion at an underground coal mine in West Bengal has killed at least 42 workers, and toxic gases are slowing rescuers on the sixth day. The disaster strikes mining families directly and puts safety in India's growing coal sector under scrutiny.",
+          "why": "An explosion at an underground coal mine in West Bengal has killed 50 people, and rescuers are fighting toxic gases and flooding. The disaster raises questions about safety in India's expanding coal sector.",
           "implications": [
-            "Rescuers may need up to five more days to reach the far end of the mine, and hopes of finding any survivors among the trapped workers are fading.",
-            "Questions have been raised about how many workers were inside the mine when the blast occurred, so the final death toll could rise beyond the current official figure.",
-            "France 24 reports that the disaster shows how India's growing coal sector exploits the most vulnerable workers and neglects miners' safety, which could add pressure for tighter oversight of mines.",
-            "Families of missing miners are keeping an anxious vigil behind a security barricade near the mine, which shows the human toll on communities that depend on mining work."
+            "France 24 reports that 58 people were trapped after the blast. That would leave several miners still missing, although the BBC reports doubts about how many workers were actually inside.",
+            "The New York Times reports that miners say they warned their bosses for weeks about dangerous conditions. If confirmed, this could focus scrutiny on how the mine was supervised and who ignored the warnings.",
+            "Rescue teams face waterlogging, toxic gases and damaged infrastructure. Army divers have joined the effort, which shows how hard it is to reach the deepest parts of the mine.",
+            "A disaster of this size could prompt state and central authorities to review safety inspections at other underground coal mines, which may affect how those mines operate."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-18T20:29:21.570Z",
+            "at": "2026-12-20T12:42:40.601Z",
             "tier": "deep",
             "primary": "impact_chain",
             "complement": "scenarios",
@@ -33,91 +33,96 @@
               "pending_outcome"
             ],
             "exposure": {
-              "level": "medium",
-              "reason": "The disaster reaches India through the deaths of workers at one West Bengal mine and scrutiny of a single industry. No disruption to coal supply or electricity has been reported, so exposure is medium."
+              "level": "high",
+              "reason": "The disaster directly concerns the safety of Indian workers, and it has killed dozens of miners and their families' breadwinners in West Bengal."
             },
             "horizon": {
               "value": "now",
-              "reason": "The rescue is under way and could take up to five more days, so families and the local community are feeling the effect immediately."
+              "reason": "The rescue and recovery operation is in its final stage, and families are receiving news of deaths as bodies are recovered."
             },
             "confidence": {
               "level": "medium",
-              "reason": "The Guardian, BBC, France 24 and Al Jazeera agree on 42 deaths, citing the government, but this is an early report and the number of workers inside is unconfirmed."
+              "reason": "Several outlets cite government figures, but the death toll is still rising, the number of workers inside is uncertain, and the warnings rest on The New York Times' interviews."
             },
-            "outlets": 4,
+            "outlets": 6,
             "affected": [],
             "watch": [
               {
-                "what": "Official updates on the death toll and the number of workers still missing",
-                "why": "Revised figures would show whether more workers were inside the mine than first counted.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Rescuers reaching the far end of the mine",
-                "why": "Reaching it would settle whether any of the trapped miners have survived.",
+                "what": "Rescuers reaching the far end of the mine and completing the recovery of bodies",
+                "why": "This would settle the final death toll and show whether any of the missing workers survived.",
                 "when": "up to five more days",
                 "where": ""
               },
               {
-                "what": "Any government announcement of an inquiry into the blast or a safety review of coal mines",
-                "why": "An inquiry would indicate whether the disaster leads to tighter safety enforcement across India's coal sector.",
+                "what": "An official count of how many workers were inside the mine at the time of the blast",
+                "why": "It would show whether the confirmed figures cover everyone who was inside the mine.",
                 "when": "",
                 "where": ""
+              },
+              {
+                "what": "Any official inquiry into the explosion and into the miners' reported safety warnings",
+                "why": "It would show whether authorities will examine supervision failures and could lead to wider mine-safety checks.",
+                "when": "",
+                "where": "Directorate General of Mines Safety"
               }
             ],
             "context": [
-              "Coal remains the main fuel for India's electricity generation, and the government has been pushing to raise domestic coal output to meet rising power demand and reduce imports.",
-              "Underground coal mines can build up methane and carbon monoxide, which create a risk of explosions and make rescue work after a blast slow and dangerous.",
-              "Mine safety in India is overseen by the Directorate General of Mines Safety (DGMS), and the eastern coalfields have long faced concerns over poorly supervised and informal mining."
+              "Coal supplies most of India's electricity, and the government has pushed to raise domestic output to cut imports and meet rising power demand.",
+              "Underground coal mines carry a risk that methane and coal dust build up and explode, so ventilation, gas monitoring and evacuation routes are central to mine safety.",
+              "Safety in Indian mines is regulated by the central government's Directorate General of Mines Safety (DGMS), which inspects mines and investigates serious accidents."
             ],
-            "terms": [],
+            "terms": [
+              {
+                "term": "toxic gases",
+                "meaning": "Poisonous gases such as carbon monoxide that collect underground after a mine explosion and endanger both trapped workers and rescuers."
+              }
+            ],
             "frameworks": {
               "impact_chain": {
                 "chain": [
                   {
-                    "step": "Blast traps workers underground",
-                    "detail": "An explosion at an underground coal mine in West Bengal trapped 58 workers. Authorities have confirmed at least 42 deaths, which turned the operation into a prolonged search for survivors.",
+                    "step": "Explosion traps miners underground",
+                    "detail": "An explosion at an underground coal mine in West Bengal trapped 58 people, according to France 24. Authorities have now confirmed 50 deaths.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Toxic gases slow the rescue",
-                    "detail": "On the sixth day of operations, toxic gases continued to hamper rescuers. Reaching the far end of the mine could take up to five more days, and hopes of finding survivors are fading.",
+                    "step": "Rescue slowed by gas and flooding",
+                    "detail": "Toxic gases, waterlogging and damaged infrastructure have slowed the rescue for about a week. Authorities have told families to prepare for the worst as army divers join the recovery.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Headcount comes into question",
-                    "detail": "Questions have been raised about how many workers were inside the mine when the explosion occurred. As a result, the final death toll is not yet known.",
+                    "step": "Safety warnings come to light",
+                    "detail": "The New York Times reports that miners say they warned their bosses for weeks about dangerous conditions, and the BBC reports questions over how many workers were inside the mine.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Pressure on coal-sector safety",
-                    "detail": "The disaster could increase pressure on authorities and mine operators to tighten safety enforcement. France 24 reports that the coal sector neglects the safety of vulnerable miners.",
+                    "step": "Possible scrutiny of mine safety",
+                    "detail": "These questions could lead to official inquiries and closer inspection of underground coal mines. That may affect how mines across India are supervised and operated.",
                     "basis": "inferred"
                   }
                 ],
-                "breaks_if": "The wider effect beyond the bereaved families would stay limited if the disaster leads to no inquiry, enforcement action or change in how coal mines are run."
+                "breaks_if": "Wider effects would stay limited if authorities treat the blast as an isolated failure at one mine and do not open inquiries or tighten inspections elsewhere."
               },
               "scenarios": {
-                "question": "Will rescuers find any survivors among the trapped miners, and how many workers were actually inside the mine?",
+                "question": "Will rescuers find any of the remaining missing miners alive, and how many workers were actually inside the mine?",
                 "scenarios": [
                   {
-                    "name": "Survivors are found",
-                    "what": "Rescuers reach the far end of the mine and find some trapped workers alive. The search would then end with fewer deaths than now feared.",
-                    "signal": "Officials announce that rescuers have made contact with living miners or brought them out.",
-                    "india_effect": "This would ease the toll on families in West Bengal. Questions about safety at the mine could still lead to official scrutiny."
+                    "name": "Survivors found",
+                    "what": "Rescuers reach the far end of the mine and find some missing workers alive, despite toxic gases and flooding.",
+                    "signal": "Authorities announce that trapped workers have been brought out alive from the deeper sections of the mine.",
+                    "india_effect": "Survivors' accounts could clarify what happened before the blast. Such accounts may shape any inquiry into the miners' reported safety warnings."
                   },
                   {
-                    "name": "Toll rises further",
-                    "what": "Hopes of survival fade as rescuers recover more bodies, and the death toll climbs towards the total number of trapped workers.",
-                    "signal": "Authorities report more bodies recovered as the search reaches deeper sections of the mine.",
-                    "india_effect": "A higher toll could deepen public concern over coal-mine safety. It may also increase pressure for inspections or an official inquiry."
+                    "name": "Recovery confirms full loss",
+                    "what": "As authorities have warned families, the final push recovers only bodies, and the death toll rises further.",
+                    "signal": "Authorities end the rescue operation and announce a final death toll above the current 50.",
+                    "india_effect": "The disaster would be confirmed as one of India's deadliest mining accidents in decades, which could increase pressure for accountability and tighter mine-safety enforcement."
                   },
                   {
-                    "name": "Headcount revised upward",
-                    "what": "It emerges that more workers were inside the mine than first reported, which would raise the number of missing above the 58 counted as trapped.",
-                    "signal": "Officials or families report missing workers who were not included in the original count of trapped miners.",
-                    "india_effect": "A revised count could raise questions about record-keeping at mines. It may sharpen scrutiny of how vulnerable workers are employed in the coal sector."
+                    "name": "Headcount revised",
+                    "what": "Investigators find that more workers were inside the mine than the 58 initially reported as trapped.",
+                    "signal": "Officials or company records revise the number of workers who were underground when the explosion happened.",
+                    "india_effect": "A revised headcount could raise questions about record-keeping and workforce practices in coal mining, and may affect how inspectors monitor who works underground."
                   }
                 ]
               }
@@ -190,6 +195,26 @@
               "summary": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion that has killed 42 people.",
               "summaryV": 3,
               "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/def8a51b-c53a-4b7b-96d6-f3c15992273a_f6f55c73.jpg?itok=M_tGjLiX&v=1797664054"
+            },
+            {
+              "source": "nyt",
+              "headline": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+              "date": "2026-12-20T06:00:07.000Z",
+              "kind": "investigative",
+              "summary": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "scmp",
+              "headline": "Families wait for worst as India mine rescue enters final push",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+              "date": "2026-12-20T10:46:05.000Z",
+              "kind": "hard",
+              "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/10202206-0615-4dd6-8c71-cd410addef3a_a00ef299.jpg?itok=kaZIFl2E&v=1797763563"
             }
           ],
           "thread": "t1j8d8aa",
@@ -277,6 +302,394 @@
               }
             ]
           }
+        },
+        {
+          "id": "se6g5vh",
+          "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+          "source": "nyt",
+          "date": "2026-12-20T10:00:38.000Z",
+          "relevance": "medium",
+          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+          "why": "President Trump has struck an unconventional deal with a Venezuelan billionaire that moves him closer to U.S. control over foreign oil. Any effect on India depends on how it shifts crude supply and prices, which is not yet known.",
+          "implications": [
+            "If the deal changes who controls or buys Venezuelan crude, it could alter the supply available to other buyers, including Indian refiners that import most of their oil.",
+            "A shift in global crude availability can move international prices, which in turn affect India's import bill and the costs of refiners and fuel retailers."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:40:56.198Z",
+            "tier": "quick",
+            "primary": "trade_flow",
+            "complement": null,
+            "features": [
+              "trade_flow"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "No direct channel to India is described. Any effect would come indirectly through global crude supply and prices, and the deal's terms and volumes are not yet known."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The terms of the deal and its effect on actual oil flows have yet to emerge, so any change in supply would take time to appear."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single New York Times piece, and the deal's terms, volumes, timing and the parties involved are not described in detail."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "crude sourcing and costs",
+                "effect": "Indian refiners that buy crude abroad could face changed supply or pricing if the deal alters who controls Venezuelan oil, though the direction is not known.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Publication of the deal's terms, including how much Venezuelan oil is covered and who may buy it",
+                "why": "The terms would show whether supply to other buyers, including Indian refiners, is likely to change.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it uses, so changes in who controls major oil supplies can matter to its refiners and its import bill.",
+              "Venezuela holds large oil reserves, and U.S. policy has long influenced who is able to buy its crude."
+            ],
+            "terms": [],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Crude oil",
+                "actors": [
+                  {
+                    "country": "Venezuela",
+                    "role": "exporter",
+                    "is_india": false
+                  },
+                  {
+                    "country": "United States",
+                    "role": "third_party",
+                    "is_india": false
+                  }
+                ],
+                "change": {
+                  "type": "deal",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "not_involved",
+                  "note": "India is not named in the deal. As a large crude importer, it could face changed competition or availability for Venezuelan barrels if the arrangement redirects supply, though the terms are not known."
+                },
+                "volumes": []
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "Venezuela"
+            ]
+          },
+          "reports": [
+            {
+              "source": "nyt",
+              "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+              "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+              "date": "2026-12-20T10:00:38.000Z",
+              "kind": "hard",
+              "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-20T12:41:07.950Z",
+            "series": [
+              {
+                "title": "US crude oil imports from Venezuela, monthly",
+                "unit": "thousand barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "Sep 2025",
+                    "value": 102,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Oct 2025",
+                    "value": 135,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 139,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 137,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 200,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 231,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 373,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 429,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 471,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 630,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 701,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "source": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCRIMUSVE2&f=M",
+                    "title": "U.S. Imports from Venezuela of Crude Oil (Thousand Barrels per Day)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "Monthly U.S. crude oil imports from Venezuela directly track the flow of Venezuelan oil that the deal would place under U.S. control.",
+                "reused": true,
+                "checkedAt": "2026-12-07T13:57:20.845Z"
+              }
+            ]
+          },
+          "thread": "t1j3j8p1"
+        },
+        {
+          "id": "s1cu0zlw",
+          "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+          "source": "aljazeera",
+          "date": "2026-12-20T09:24:33.000Z",
+          "relevance": "medium",
+          "why": "The Saudi-led coalition says a Houthi drone struck the Khazeen gas company facility in Jeddah, hours after the Houthis threatened Saudi Red Sea ports. Any wider escalation could affect Saudi energy exports, Red Sea shipping and travel to Jeddah that India relies on.",
+          "implications": [
+            "The extent of damage and any interruption to gas output have not been reported, so the effect on supplies is still unknown.",
+            "If the Houthis follow through on their threat against Saudi Red Sea ports, cargo handling and shipping on that coast could be disrupted."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:40:08.766Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "India buys energy from Saudi Arabia and sends pilgrims through Jeddah, so a widening conflict on the Red Sea coast could reach fuel supply and travel. No disruption to either has been reported yet."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Any effect on India depends on whether further attacks on Saudi ports or energy sites follow, which would take days or weeks to become clear."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single early Al Jazeera report relaying a claim by the Saudi-led coalition, and the damage and the attacker have not been independently confirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "Gulf gas and fuel supply",
+                "effect": "If attacks spread to Saudi energy sites or ports, supplies of gas and fuel from the Gulf to India could tighten, which may raise costs.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "travel safety to Jeddah",
+                "effect": "Further attacks near Jeddah could raise safety concerns and may disrupt flights or pilgrimage travel by Indians to Saudi Arabia.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any further Houthi attack on Saudi Red Sea ports or energy facilities",
+                "why": "It would show whether the threat is being carried out and whether exports and shipping are at risk.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Official statements on the damage and operating status of the Khazeen gas facility",
+                "why": "They would confirm whether gas production was interrupted and for how long.",
+                "when": "",
+                "where": "Saudi-led coalition statements"
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil and a large share of its cooking gas, and Gulf producers, including Saudi Arabia, are among its main suppliers.",
+              "Jeddah is also the main gateway for Indian pilgrims travelling to Saudi Arabia for Hajj and Umrah."
+            ],
+            "terms": [
+              {
+                "term": "Houthis",
+                "meaning": "The Houthis are an armed group based in Yemen that is opposed by the Saudi-led military coalition."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Khazeen gas company facility, Jeddah",
+                  "type": "other",
+                  "status": "unknown",
+                  "as_of": "20 Dec 2026"
+                },
+                "cause": {
+                  "text": "The Saudi-led coalition says a Houthi drone hit the facility, hours after the Houthis warned they would target Saudi Red Sea ports.",
+                  "status": "claimed"
+                },
+                "flows": [
+                  {
+                    "flow": "cargo",
+                    "india_link": "Saudi Red Sea ports could handle cargo linked to India, so a threat to them may affect trade.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "pilgrims",
+                    "india_link": "",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Jeddah",
+            "country": "Saudi Arabia",
+            "lat": 21.5,
+            "lon": 39.2,
+            "involves": [
+              "Yemen"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+              "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+              "date": "2026-12-20T09:24:33.000Z",
+              "kind": "breaking",
+              "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-20T12:41:10.117Z",
+            "series": [
+              {
+                "title": "Oil flows through Bab el-Mandeb Strait, by year",
+                "unit": "million barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "2020",
+                    "value": 5.7,
+                    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+                    "source": "International - Analysis - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2021",
+                    "value": 6,
+                    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+                    "source": "International - Analysis - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2022",
+                    "value": 8,
+                    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+                    "source": "International - Analysis - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2023",
+                    "value": 9.3,
+                    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+                    "source": "International - Analysis - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2024",
+                    "value": 4.1,
+                    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+                    "source": "International - Analysis - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+                    "title": "International - Analysis - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "The series tracks oil flows through the Bab el-Mandeb Strait, the Red Sea chokepoint whose shipping the Houthi threats against Saudi Red Sea ports could disrupt.",
+                "reused": true,
+                "checkedAt": "2026-12-19T21:30:46.551Z"
+              }
+            ]
+          },
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
+          "thread": "tq5ix5r"
         },
         {
           "id": "s1onnc4f",
@@ -40284,247 +40697,6 @@
             ]
           },
           "priority": 95
-        },
-        {
-          "id": "ss9m2xp",
-          "headline": "Oil prices climb as traders assess Middle East developments",
-          "url": "https://www.cnbc.com/2026/10/21/oil-price-today-wti-brent-rise-on-middle-east-worries.html",
-          "source": "cnbc",
-          "date": "2026-10-21T07:54:59.000Z",
-          "relevance": "high",
-          "why": "Iran's Revolutionary Guards say naval mines stopped three tankers from passing through the Strait of Hormuz, and oil prices rose. India imports most of its crude oil, so any lasting disruption there could raise its fuel import costs.",
-          "implications": [
-            "If shipping through the strait stays restricted, crude cargoes bound for Indian refiners could be delayed or become more expensive to move, which can raise refiners' costs.",
-            "Higher crude costs can feed through to petrol, diesel and cooking gas prices, and they widen India's import bill, which affects government finances."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T12:04:46.459Z",
-            "tier": "quick",
-            "primary": "disruption_map",
-            "complement": null,
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "price_move"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Crude oil is among India's largest imports, and a disruption near Hormuz could raise import costs that reach household fuel prices. The level is high because fuel is a household essential."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Timing depends on whether the shipping disruption persists and how quickly higher crude costs pass through to Indian refiners and pump prices."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The mine claim comes from one party, Iran's Revolutionary Guards, as relayed by CNBC alone, and it is not independently confirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "up",
-                "what": "fuel price pressure",
-                "effect": "If crude prices stay high, refiners' costs could rise, and this may eventually pass into the prices households pay for petrol, diesel and cooking gas.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "down",
-                "what": "import bill pressure",
-                "effect": "Costlier crude could raise India's import bill and may add pressure on the government's finances if it chooses to cushion consumers.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further reports of tankers being stopped or turned back at the Strait of Hormuz, or independent confirmation of the mines",
-                "why": "It would show whether the Guards' claim reflects a lasting disruption to oil shipping.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "The Strait of Hormuz is a narrow waterway through which a large share of the world's oil exports travels, so even small disruptions can move global prices.",
-              "India imports most of the crude oil it uses, and its fuel prices and import bill respond to changes in global oil prices."
-            ],
-            "terms": [
-              {
-                "term": "Strait of Hormuz",
-                "meaning": "A narrow sea passage between Iran and the Arabian Peninsula through which much of the world's oil shipping passes."
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Strait of Hormuz",
-                  "type": "strait",
-                  "status": "unknown",
-                  "as_of": "21 Oct 2026"
-                },
-                "cause": {
-                  "text": "Iran's Revolutionary Guards said that naval mines had prevented three tankers from passing through the strait.",
-                  "status": "claimed"
-                },
-                "flows": [
-                  {
-                    "flow": "crude",
-                    "india_link": "Tankers carrying oil through the strait may include cargoes for Indian refiners, since India imports most of its crude. Delays could raise costs for refiners and, eventually, fuel consumers.",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "Oil prices climb as traders assess Middle East developments",
-              "url": "https://www.cnbc.com/2026/10/21/oil-price-today-wti-brent-rise-on-middle-east-worries.html",
-              "date": "2026-10-21T07:54:59.000Z",
-              "kind": "hard",
-              "summary": "Iran's Revolutionary Guards said Tuesday that naval mines had prevented three tankers attempting to pass through the Strait of Hormuz.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108367941-1790326873884-gettyimages-2293738554-AA_09092026_2944252.jpeg?v=1790326911&w=1920&h=1080"
-            }
-          ],
-          "image": "https://image.cnbcfm.com/api/v1/image/108367941-1790326873884-gettyimages-2293738554-AA_09092026_2944252.jpeg?v=1790326911&w=1920&h=1080",
-          "thread": "t2ogxay",
-          "place": {
-            "name": "Strait of Hormuz",
-            "country": "Oman",
-            "lat": 26.57,
-            "lon": 56.25,
-            "involves": [
-              "Iran"
-            ]
-          },
-          "priority": 80,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-02T06:29:53.829Z",
-            "series": [
-              {
-                "title": "Brent crude spot price, daily",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "29 Sep 2026",
-                    "value": 113.96,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "30 Sep 2026",
-                    "value": 115.91,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "1 Oct 2026",
-                    "value": 114.82,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "2 Oct 2026",
-                    "value": 135.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "5 Oct 2026",
-                    "value": 125.51,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  },
-                  {
-                    "period": "6 Oct 2026",
-                    "value": 125.44,
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "source": "Spot Prices for Crude Oil and Petroleum Products"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-                    "title": "Spot Prices for Crude Oil and Petroleum Products",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The Brent crude spot price tracks the oil price rise the story reports, and total oil flows through the Strait of Hormuz measure the shipping disruption the story describes.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:11:10.422Z"
-              },
-              {
-                "title": "Oil flows through the Strait of Hormuz, total",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 19.2,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 19.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 21.9,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2023",
-                    "value": 21.8,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2024",
-                    "value": 20.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "1H25",
-                    "value": 20.9,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "title": "eia.gov",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The Brent crude spot price tracks the oil price rise the story reports, and total oil flows through the Strait of Hormuz measure the shipping disruption the story describes.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:50.395Z"
-              }
-            ]
-          }
         }
       ]
     },
@@ -40532,6 +40704,218 @@
       "id": "logistics",
       "name": "Logistics & Shipping",
       "items": [
+        {
+          "id": "s9qkxk",
+          "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+          "source": "scmp",
+          "date": "2026-12-19T15:39:29.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760",
+          "why": "Romania's president has blamed Russia for drone attacks that struck three merchant ships in the Black Sea, and Romania shot down a drone in NATO airspace. Further risk to Black Sea shipping could affect trade and freight costs that reach India.",
+          "implications": [
+            "The BBC reports that the attacks took place in the waters of a NATO member. Attacks there carry a greater risk of drawing European countries further into the conflict.",
+            "France 24 reports concern that Moscow might seek escalation with Europe to weaken European support for Ukraine. If so, Black Sea shipping could face continued danger.",
+            "More attacks on commercial ships could raise war-risk insurance and freight costs for Black Sea cargoes. Those costs could pass to Indian importers of goods shipped from the region."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:42:40.602Z",
+            "tier": "deep",
+            "primary": "escalation",
+            "complement": "scenarios",
+            "features": [
+              "armed_conflict",
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "India is exposed mainly through shipping and trade: higher risk in the Black Sea can raise freight and insurance costs for imports such as edible oil from the region."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Insurance and freight costs usually respond to repeated attacks over weeks, and any effect on Indian import prices would follow those changes."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Five outlets report the attacks and cite Romania's president on record, but Russian responsibility rests on Romania's accusation and has not been independently confirmed."
+            },
+            "outlets": 5,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "freight and insurance costs",
+                "effect": "Attacks on merchant ships could raise war-risk insurance and freight charges for Black Sea cargoes, which may increase costs for Indian importers of goods from the region.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Food shoppers",
+                "direction": "unclear",
+                "what": "edible oil prices",
+                "effect": "If shipping from the Black Sea becomes costlier or slower, prices of imported sunflower oil in India could be affected.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further drone attacks on commercial ships in the Black Sea, especially in NATO members' waters",
+                "why": "Repeated attacks would show that the risk to shipping is lasting, not a single incident.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "A formal NATO response to the attacks on ships in Romanian waters",
+                "why": "It would show whether the alliance treats the attacks as a wider security threat, which could escalate the conflict.",
+                "when": "",
+                "where": "NATO"
+              },
+              {
+                "what": "Changes in war-risk insurance premiums for Black Sea voyages",
+                "why": "Higher premiums would show that the attacks are raising shipping costs that could reach Indian importers.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "The Black Sea is a major export route for grain and sunflower oil from Russia and Ukraine. India imports much of its sunflower oil from the region.",
+              "When ships are attacked in a sea lane, insurers usually raise war-risk premiums and some shipowners avoid the route. Both can raise costs and slow deliveries of goods from the region.",
+              "Under NATO's collective defence principle, an attack on one member can be treated as an attack on all. This makes incidents in member states' waters especially sensitive."
+            ],
+            "terms": [
+              {
+                "term": "NATO",
+                "meaning": "The North Atlantic Treaty Organization, a military alliance of North American and European countries, including Romania, that commits members to collective defence."
+              },
+              {
+                "term": "merchant ships",
+                "meaning": "Commercial vessels that carry cargo or goods for trade, as opposed to naval or military ships."
+              }
+            ],
+            "frameworks": {
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "Drones struck three merchant ships in the Black Sea, one of which was left ablaze. Romania blames Russia and shot down a drone in NATO airspace.",
+                "evidence": "Attacks on commercial shipping in a third country's waters fit the war's existing rung of strikes on critical infrastructure or third countries. No reported action reaches full-scale war, and no de-escalation has occurred.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "NATO members or Romania engage Russian forces directly in combat, or the attacks expand into open military conflict between Russia and a NATO country."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Attacks on power infrastructure and third-country shipping stop, while the two sides continue sustained strikes on each other's military targets."
+                  }
+                ],
+                "india_channels": [
+                  "shipping",
+                  "trade",
+                  "oil"
+                ],
+                "conflict": "wzti51f",
+                "applied": "none",
+                "from": 6
+              },
+              "scenarios": {
+                "question": "Will Russia escalate attacks on shipping and European countries, or will the Black Sea strikes remain isolated incidents?",
+                "scenarios": [
+                  {
+                    "name": "Escalation with Europe",
+                    "what": "Further attacks hit shipping or territory of NATO members, as concern grows that Moscow might seek escalation with Europe to weaken support for Ukraine.",
+                    "signal": "More merchant ships are struck in NATO waters, or more drones enter NATO airspace and are shot down.",
+                    "india_effect": "Black Sea shipping could become costlier and riskier. This may raise freight and insurance charges for Indian imports from the region, including edible oil."
+                  },
+                  {
+                    "name": "Contained to accusations",
+                    "what": "No further attacks on merchant ships follow, and the dispute stays limited to Romania's accusations and diplomatic exchanges.",
+                    "signal": "Weeks pass without new strikes on commercial vessels in the Black Sea or drone incursions into Romanian airspace.",
+                    "india_effect": "Shipping costs from the region could stay close to current levels. This would limit any effect on Indian importers."
+                  }
+                ]
+              }
+            },
+            "reading": [
+              {
+                "headline": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+                "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+                "source": "nyt",
+                "date": "2026-12-04T11:19:33.000Z"
+              },
+              {
+                "headline": "Russia-Ukraine war extends to the Baltic and the Mediterranean",
+                "url": "https://www.dw.com/en/russia-ukraine-war-extends-to-the-baltic-and-the-mediterranean/a-80054604",
+                "source": "dw",
+                "date": "2026-11-26T09:27:00.000Z"
+              }
+            ]
+          },
+          "conflict": "wzti51f",
+          "place": {
+            "name": "Black Sea",
+            "country": "Romania",
+            "lat": 44,
+            "lon": 29,
+            "involves": [
+              "Russia"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+              "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+              "date": "2026-12-19T15:39:29.000Z",
+              "kind": "hard",
+              "summary": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760"
+            },
+            {
+              "source": "bbc",
+              "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+              "date": "2026-12-19T16:20:25.000Z",
+              "kind": "hard",
+              "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+            },
+            {
+              "source": "abc",
+              "headline": "Romania blames Russia for Black Sea drone strikes on ships",
+              "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+              "date": "2026-12-19T18:51:13.000Z",
+              "kind": "hard",
+              "summary": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
+              "summaryV": 3,
+              "image": "https://live-production.wcms.abc-cdn.net.au/deef5c7b53aea190c6e10ccc69449c36?impolicy=wcms_crop_resize&cropH=1956&cropW=3477&xPos=29&yPos=0&width=862&height=485"
+            },
+            {
+              "source": "cbs",
+              "headline": "Romania accuses Russia of attacking its ships, shoots down drone",
+              "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+              "date": "2026-12-20T08:42:31.000Z",
+              "kind": "hard",
+              "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
+              "summaryV": 3
+            },
+            {
+              "source": "france24",
+              "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+              "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+              "date": "2026-12-20T10:02:02.000Z",
+              "kind": "hard",
+              "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/75f5112c-fc53-11f1-a085-216aed18483f/w:1024/p:16x9/EN-20261220-081056-081223-CS.jpg"
+            }
+          ],
+          "thread": "t14axxk2"
+        },
         {
           "id": "sjcs2xc",
           "headline": "Houthis threaten Red Sea ports after Saudi strikes",
@@ -40746,185 +41130,6 @@
             ]
           },
           "thread": "tq5ix5r"
-        },
-        {
-          "id": "s9qkxk",
-          "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-          "source": "scmp",
-          "date": "2026-12-19T15:39:29.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760",
-          "why": "Romania's president accused Russia of drone attacks that struck three merchant ships in the Black Sea, leaving one ablaze in waters of a Nato member. This raises risks on a shipping route that matters for India's edible oil and other imports.",
-          "implications": [
-            "Attacks on merchant ships could deter more shipowners from the Black Sea, which may reduce exports of grain and sunflower oil that India buys from the region.",
-            "Insurers could raise war-risk premiums for Black Sea voyages, which may add to freight costs for Indian importers sourcing goods from Russia and Ukraine.",
-            "Because the ships were reportedly hit in the waters of a Nato member, the incident could deepen tensions between Russia and Western countries.",
-            "Wider tension between Russia and the West could complicate India's balancing of its ties with Moscow and with Western partners."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-19T21:31:38.647Z",
-            "tier": "standard",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The effect reaches India indirectly, through Black Sea shipping costs and supplies of edible oil and crude, rather than through a direct disruption of Indian trade."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Any effect depends on how quickly shipowners and insurers react to the attacks, which typically shows up in freight costs within weeks."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Three outlets report the attacks and Romania's president accused Russia on the record, but Russian responsibility remains an accusation by one party."
-            },
-            "outlets": 3,
-            "affected": [
-              {
-                "group": "Food shoppers",
-                "direction": "up",
-                "what": "edible oil prices",
-                "effect": "If Black Sea shipments of sunflower oil fall, tighter supply could raise import costs and may push up cooking oil prices in India.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "up",
-                "what": "freight and insurance costs",
-                "effect": "Higher war-risk insurance on Black Sea voyages could raise the cost of shipping goods from Russia and Ukraine to Indian buyers.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "Russian crude shipping costs",
-                "effect": "Greater danger to Black Sea shipping could raise the cost of moving Russian crude to Indian refiners, which may affect fuel costs.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Russia's official response to Romania's accusation",
-                "why": "A denial or an admission would show whether the incident is likely to widen tensions between Russia and Nato.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Romania seeking formal consultations or a response from its Nato allies",
-                "why": "Formal alliance action would signal that the Black Sea attacks are drawing Western countries closer to the conflict.",
-                "when": "",
-                "where": "Nato"
-              },
-              {
-                "what": "Insurers raising war-risk premiums or ships avoiding Black Sea routes",
-                "why": "Such moves would show the attacks are raising costs and cutting supplies of food and oil bound for buyers like India.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "The Black Sea is a major export route for grain and sunflower oil from Ukraine and Russia, and India sources much of its sunflower oil from that region.",
-              "Attacks on shipping during the war have already led many commercial vessels to avoid the Black Sea, which can tighten global food supplies and raise prices.",
-              "India buys large volumes of Russian crude oil, part of which is shipped from Russian ports on the Black Sea."
-            ],
-            "terms": [
-              {
-                "term": "Nato",
-                "meaning": "The North Atlantic Treaty Organization, a Western military alliance whose members pledge to defend one another; Romania is a member."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "Romania's president accused Russia of drone attacks that struck three merchant ships in the Black Sea, in the waters of a Nato member, leaving one ship ablaze.",
-                "evidence": "The war is already at the level of strikes on critical infrastructure and third countries. Attacks on merchant ships in a third country's waters fit that level and do not amount to full-scale war.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "Russian and Nato forces engage each other directly, or either side launches a full-scale military offensive beyond the current pattern of strikes."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "A ceasefire on infrastructure and shipping takes effect, and strikes on third countries and merchant vessels are reported to have stopped."
-                  }
-                ],
-                "india_channels": [
-                  "shipping",
-                  "trade",
-                  "oil"
-                ],
-                "conflict": "wzti51f",
-                "applied": "none",
-                "from": 6
-              }
-            },
-            "reading": [
-              {
-                "headline": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
-                "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-                "source": "nyt",
-                "date": "2026-12-04T11:19:33.000Z"
-              },
-              {
-                "headline": "Russia-Ukraine war extends to the Baltic and the Mediterranean",
-                "url": "https://www.dw.com/en/russia-ukraine-war-extends-to-the-baltic-and-the-mediterranean/a-80054604",
-                "source": "dw",
-                "date": "2026-11-26T09:27:00.000Z"
-              }
-            ]
-          },
-          "conflict": "wzti51f",
-          "place": {
-            "name": "Black Sea",
-            "country": "Romania",
-            "lat": 44,
-            "lon": 29,
-            "involves": [
-              "Russia"
-            ]
-          },
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-              "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-              "date": "2026-12-19T15:39:29.000Z",
-              "kind": "hard",
-              "summary": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760"
-            },
-            {
-              "source": "bbc",
-              "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-              "date": "2026-12-19T16:20:25.000Z",
-              "kind": "hard",
-              "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
-            },
-            {
-              "source": "abc",
-              "headline": "Romania blames Russia for Black Sea drone strikes on ships",
-              "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-              "date": "2026-12-19T18:51:13.000Z",
-              "kind": "hard",
-              "summary": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
-              "summaryV": 3,
-              "image": "https://live-production.wcms.abc-cdn.net.au/deef5c7b53aea190c6e10ccc69449c36?impolicy=wcms_crop_resize&cropH=1956&cropW=3477&xPos=29&yPos=0&width=862&height=485"
-            }
-          ],
-          "thread": "t14axxk2"
         },
         {
           "id": "s11j3t5l",
@@ -49786,214 +49991,6 @@
               }
             ]
           }
-        },
-        {
-          "id": "sug6ouw",
-          "headline": "Blast heard in Yemen’s Aden as Houthis claim attack on military camp",
-          "url": "https://www.aljazeera.com/news/2026/10/21/blast-heard-in-yemens-aden-as-houthis-claim-attack-on-military-camp",
-          "source": "aljazeera",
-          "date": "2026-10-21T09:02:18.000Z",
-          "relevance": "medium",
-          "why": "Al Jazeera reports that a blast was heard in Aden, Yemen, with smoke rising near the airport, as the Houthis claimed a ballistic missile attack on a military camp. Any effect on India would come only if fighting spreads to travel or shipping.",
-          "implications": [
-            "Smoke near Aden's airport raises the possibility of disruption to flights there, which could matter for Indians who live in or travel through Yemen, although the report mentions no such disruption.",
-            "If Houthi attacks widened beyond military targets to shipping, vessels carrying Indian cargo through nearby sea routes could face higher risk and costs."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T12:05:50.531Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report describes an attack on a military camp and mentions no shipping, oil or Indian nationals, so any link to India is indirect and depends on whether fighting spreads."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Any effect on shipping or travel would depend on whether further attacks follow, which would become clear over the coming weeks rather than immediately."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The report comes from one outlet, Al Jazeera, and the attack itself is a claim by the Houthis, with damage and casualties not confirmed by any official source."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Red Sea shipping risk",
-                "effect": "Indian traders could face higher freight and insurance costs only if the Houthis extend attacks to ships, which this report does not say has happened.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Official confirmation of damage or casualties in Aden, and any further Houthi attacks claimed",
-                "why": "It would show whether this was an isolated incident or the start of a series of attacks.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "The Houthis control large parts of Yemen and have in the past targeted shipping near the Red Sea, a route used for a large share of trade between India and Europe."
-            ],
-            "terms": [
-              {
-                "term": "Houthis",
-                "meaning": "The Houthis are an armed group that controls large parts of Yemen and is engaged in the country's long-running conflict."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "current_rung": 4,
-                "evidence": "The Houthis claim they attacked a military camp with a ballistic missile, and a blast was heard in Aden with smoke seen near the airport. This is a single reported attack, so it fits limited strikes.",
-                "previous_rung": null,
-                "next_signals": [
-                  {
-                    "rung": 5,
-                    "signal": "Repeated missile or drone attacks on Aden or other targets over several days would indicate a move to sustained strikes."
-                  }
-                ],
-                "india_channels": [
-                  "shipping",
-                  "flights",
-                  "diaspora safety"
-                ]
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Blast heard in Yemen’s Aden as Houthis claim attack on military camp",
-              "url": "https://www.aljazeera.com/news/2026/10/21/blast-heard-in-yemens-aden-as-houthis-claim-attack-on-military-camp",
-              "date": "2026-10-21T09:02:18.000Z",
-              "kind": "breaking",
-              "summary": "Smoke seen rising near airport in Aden as Houthis say they attacked a military camp with a ballistic missile.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26286485676861-1792079540.jpg?resize=1920%2C1440"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26286485676861-1792079540.jpg?resize=1920%2C1440",
-          "thread": "t1j5n1me",
-          "conflict": "w1f5pudc",
-          "place": {
-            "name": "Aden",
-            "country": "Yemen",
-            "lat": 12.79,
-            "lon": 45.02
-          },
-          "priority": 60
-        },
-        {
-          "id": "skris0u",
-          "headline": "US sanctions target Iran's rail sector as Tehran shifts cargo from sea routes to overland corridors",
-          "url": "https://www.dw.com/en/us-sanctions-target-iran-s-rail-sector-as-tehran-shifts-cargo-from-sea-routes-to-overland-corridors/a-79681413",
-          "source": "dw",
-          "date": "2026-10-21T08:30:00.000Z",
-          "relevance": "medium",
-          "why": "As US sanctions widen to Iran's rail sector, Iran is relying more on overland routes to China and Central Asia, though rail cannot fully replace sea trade. Indian traders dealing with Iran could be affected indirectly.",
-          "implications": [
-            "Because rail has limited capacity and adds delays and costs, Iran's trade may stay partly dependent on sea routes, so shipping disruptions there could continue to matter for its trading partners.",
-            "Indian exporters and importers who trade with Iran may face slower or costlier deliveries if Iranian cargo handling becomes more congested."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T12:04:46.459Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports describe Iran's rail and trade routes and name no Indian cargo or route, so any effect on Indian traders is indirect and limited to those dealing with Iran."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Changes in trade routes and sanctions enforcement tend to take months to alter shipping patterns and costs."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The account rests on a single outlet, DW, with no named official source, and it does not address any effect on India."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Iran trade logistics",
-                "effect": "Indian firms trading with Iran may face delays or higher costs if Iran's rail and sea routes stay constrained under sanctions.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further US sanctions or reports on how much cargo Iran can actually move by rail to China and Central Asia",
-                "why": "It would show whether overland routes can ease the pressure on Iran's sea trade.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India has long traded with Iran, and that trade has relied heavily on shipping routes.",
-              "Sanctions on a country's transport sector can raise costs for its trade partners by limiting available services and payment channels."
-            ],
-            "terms": [],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "US sanctions reach Iran's rail sector",
-                    "detail": "The United States is expanding sanctions to cover Iran's rail sector, which narrows the transport options available to Tehran as it tries to move cargo.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Iran shifts cargo to overland links",
-                    "detail": "Tehran is relying more on rail links with China and Central Asia. Capacity constraints, delays and costs limit how far rail can replace maritime trade.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Indian trade with Iran may face friction",
-                    "detail": "Because rail cannot fully substitute for sea routes, Indian traders dealing with Iran could still face delays and higher costs on shipments.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "Indian trade with Iran is small or routed in ways unaffected by Iran's rail sanctions, so the constraints on Iranian cargo handling do not reach Indian shipments."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "dw",
-              "headline": "US sanctions target Iran's rail sector as Tehran shifts cargo from sea routes to overland corridors",
-              "url": "https://www.dw.com/en/us-sanctions-target-iran-s-rail-sector-as-tehran-shifts-cargo-from-sea-routes-to-overland-corridors/a-79681413",
-              "date": "2026-10-21T08:30:00.000Z",
-              "kind": "hard",
-              "summary": "As US sanctions expand to Iran's rail sector, Tehran is relying more heavily on overland links with China and Central Asia. But capacity constraints, delays and costs limit rail's ability to replace maritime trade.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://static.dw.com/image/79682779_6.jpg"
-            }
-          ],
-          "image": "https://static.dw.com/image/79682779_6.jpg",
-          "thread": "t8rkbto",
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.91,
-            "lon": -77.04,
-            "involves": [
-              "Iran"
-            ]
-          },
-          "priority": 60
         }
       ]
     },
@@ -74657,443 +74654,6 @@
             ]
           },
           "priority": 60
-        },
-        {
-          "id": "s1s90yp2",
-          "headline": "The EU will ‘pull its punches’ on China despite growing trade war talk: analysts",
-          "url": "https://www.scmp.com/economy/china-economy/article/3371655/eu-will-pull-its-punches-china-despite-growing-trade-war-talk-analysts",
-          "source": "scmp",
-          "date": "2026-10-21T12:00:10.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/21/db9d0135-0146-4123-a34e-fe28cde6c5c2_21842e20.jpg?itok=Jp_bIayq&v=1792576149",
-          "why": "A research firm's analysts say the European Union is likely to avoid a full-blown trade confrontation with China because of divisions within the bloc and fear of retaliation. Any effect on India would be indirect, through trade flows and competition.",
-          "implications": [
-            "If the EU holds back from sweeping trade barriers, Chinese exporters may have less reason to redirect goods to other markets, which could ease pressure on Indian importers and domestic producers.",
-            "Indian exporters of goods that compete with Chinese products in Europe may continue to face that competition, because a milder EU stance leaves China's position in that market largely unchanged."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T12:06:50.676Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report describes only the EU's likely approach to China and names no direct channel to India. Any effect would come indirectly, through changes in trade flows and competition in third markets."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Trade policy decisions in the EU take time to agree and implement, so any shift in trade flows would appear gradually."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single South China Morning Post report summarising analysts' views, with no on-record official source and no confirmed EU decision."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "unclear",
-                "what": "competition in the EU market",
-                "effect": "Indian exporters that compete with Chinese goods in Europe may see little change in competition if the EU avoids sharp trade barriers on China.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "diversion of Chinese goods",
-                "effect": "Less EU pressure on Chinese exporters could mean fewer Chinese goods being redirected towards India, though the report does not address this directly.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any formal EU decision to impose new trade measures on Chinese goods, or a public decision to hold back",
-                "why": "It would show whether the analysts' view that the bloc will avoid a full confrontation with China holds.",
-                "when": "",
-                "where": "European Commission"
-              }
-            ],
-            "context": [
-              "The EU sets trade policy jointly, so disagreement among member states limits how firm its measures can be. When one large market raises barriers, exporters often redirect goods to other markets, including India."
-            ],
-            "terms": [],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Analysts expect EU restraint",
-                    "detail": "Analysts at a prominent research firm say the European Union is likely to avoid a full-blown trade confrontation with China, despite growing talk of a trade war.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Divisions and fear of retaliation",
-                    "detail": "The restraint is attributed to internal divisions within the bloc and fear of retaliation from China, which limit how far the EU is willing to go.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Limited change in trade flows",
-                    "detail": "With no sharp new barriers, Chinese exporters may have less reason to redirect goods to other markets such as India. Indian exporters may also still face Chinese competition in Europe.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The EU agrees firm measures against China despite its divisions, or China retaliates in a way that redirects its exports, which would change the effect on India."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "The EU will ‘pull its punches’ on China despite growing trade war talk: analysts",
-              "url": "https://www.scmp.com/economy/china-economy/article/3371655/eu-will-pull-its-punches-china-despite-growing-trade-war-talk-analysts",
-              "date": "2026-10-21T12:00:10.000Z",
-              "kind": "hard",
-              "summary": "The European Union is likely to avoid a full-blown trade confrontation with China due to internal divisions in the bloc and fear of retaliation, according to a prominent research firm.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/21/db9d0135-0146-4123-a34e-fe28cde6c5c2_21842e20.jpg?itok=Jp_bIayq&v=1792576149"
-            }
-          ],
-          "thread": "t1vem20c",
-          "finChecked": true,
-          "place": {
-            "name": "Brussels",
-            "country": "Belgium",
-            "lat": 50.85,
-            "lon": 4.35,
-            "involves": [
-              "China"
-            ]
-          },
-          "priority": 60
-        },
-        {
-          "id": "s1624lat",
-          "headline": "A Battle for Control of India’s Biggest Business Empire",
-          "url": "https://www.nytimes.com/2026/10/21/business/tata-india-boardroom-fight.html",
-          "source": "nyt",
-          "date": "2026-10-21T09:01:54.000Z",
-          "relevance": "medium",
-          "image": "https://static01.nyt.com/images/2026/10/21/multimedia/00biz-india-tata-hwvj/00biz-india-tata-hwvj-mediumSquareAt3X.jpg",
-          "why": "The New York Times reports that a boardroom fight, an attempted veto and government intervention have pushed the Tata Group, described as one of India's most revered institutions, into a dispute over its future. Its reach into the Indian economy makes the outcome important.",
-          "implications": [
-            "Prolonged disagreement at the top of a large conglomerate can delay major decisions, which may affect the companies, employees and business partners connected to the group.",
-            "Government involvement suggests the dispute is being treated as more than a private matter, so its handling could shape how Indian regulators approach disputes in other large business groups."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T12:05:50.531Z",
-            "tier": "quick",
-            "primary": "timeline",
-            "complement": null,
-            "features": [
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report gives no specific channel to households, prices or trade, so any effect would be indirect, for example through employees or investors of Tata companies, and cannot be judged from this summary."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Boardroom and governance disputes usually unfold through meetings, negotiations and possible official processes, so any visible effect on companies would probably appear over months."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The account rests on a single outlet, The New York Times, and only a short summary with no named official source or details of the dispute."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Salaried workers",
-                "direction": "unclear",
-                "what": "job and strategy uncertainty",
-                "effect": "Employees of Tata Group companies could face uncertainty if the leadership dispute delays decisions on business strategy, although the report does not describe any direct effect on staff.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any further government action or formal board decision on the control of the Tata Group",
-                "why": "It would show whether the dispute is moving towards a settlement or deepening into a formal confrontation.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "Large Indian business groups are often controlled through holding companies that sit above many separate firms, so a dispute over control can influence the strategy of several businesses at once."
-            ],
-            "terms": [
-              {
-                "term": "attempted veto",
-                "meaning": "A veto is a power to block a decision; an attempted veto means someone tried to use that power to stop a board decision."
-              }
-            ],
-            "frameworks": {
-              "timeline": {
-                "entries": [
-                  {
-                    "when": "Date not given in the report",
-                    "what": "The New York Times reports that a boardroom fight has broken out within the Tata Group over its future direction.",
-                    "actor": "Tata Group board",
-                    "outlet": "The New York Times",
-                    "type": "claim",
-                    "verification": "claimed"
-                  },
-                  {
-                    "when": "Date not given in the report",
-                    "what": "The report says there was an attempted veto during the dispute, but its summary does not say who attempted it or what decision it targeted.",
-                    "actor": "Party not named in the report",
-                    "outlet": "The New York Times",
-                    "type": "claim",
-                    "verification": "claimed"
-                  }
-                ],
-                "current_status": "According to the single report available, the Tata Group is in an open fight over its future, involving its board and government intervention. No resolution is reported.",
-                "open_questions": [
-                  "Who attempted the veto, and which board decision was it meant to block?",
-                  "What form did the government's intervention take, and which authority was involved?"
-                ]
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "nyt",
-              "headline": "A Battle for Control of India’s Biggest Business Empire",
-              "url": "https://www.nytimes.com/2026/10/21/business/tata-india-boardroom-fight.html",
-              "date": "2026-10-21T09:01:54.000Z",
-              "kind": "hard",
-              "summary": "A boardroom fight, an attempted veto and government intervention have plunged the Tata Group, one of India’s most revered institutions, into a fight over its future.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/10/21/multimedia/00biz-india-tata-hwvj/00biz-india-tata-hwvj-mediumSquareAt3X.jpg"
-            }
-          ],
-          "thread": "tengsqj",
-          "finChecked": true,
-          "place": {
-            "name": "Mumbai",
-            "country": "India",
-            "lat": 19.08,
-            "lon": 72.88
-          },
-          "priority": 60
-        },
-        {
-          "id": "sgis117",
-          "headline": "Saudi Arabia Postpones Its FII Investment Event After Houthi Attacks",
-          "url": "https://www.nytimes.com/2026/10/19/business/saudi-investment-fii-houthis.html",
-          "source": "nyt",
-          "date": "2026-10-19T18:21:01.000Z",
-          "relevance": "medium",
-          "image": "https://static01.nyt.com/images/2026/10/19/multimedia/19biz-saudi-investment-ktlm/19biz-saudi-investment-ktlm-mediumSquareAt3X.jpg",
-          "why": "Saudi Arabia has postponed its flagship Future Investment Initiative conference to 2027 and ordered government staff to work from home after repeated Houthi attacks. This signals business disruption in a country central to India's oil supply and overseas workforce.",
-          "implications": [
-            "The order for government staff to work from home suggests Saudi authorities see a continuing threat to people in cities, where many Indian workers and their families live.",
-            "The conference is central to Saudi efforts to diversify away from energy, so its postponement could delay deals and investment talks that Indian companies may have been pursuing.",
-            "The South China Morning Post reports that the widening Middle East conflict is disrupting business, which could affect Indian firms operating in Saudi Arabia and the jobs they provide.",
-            "If disruption spreads from events to oil operations, which the Houthis have also targeted, crude supply and prices for India could be affected."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T21:56:50.411Z",
-            "tier": "deep",
-            "primary": "escalation",
-            "complement": "scenarios",
-            "features": [
-              "armed_conflict"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "The disruption reflects attacks threatening the safety of Indians in Saudi Arabia and the oil infrastructure behind a top Indian import, beyond the immediate effect on business deals."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The conference is pushed to 2027, and any effect on investment, jobs or Saudi business activity would build over the coming months."
-            },
-            "confidence": {
-              "level": "high",
-              "reason": "The New York Times, CNBC, Al Jazeera, SCMP and NPR agree, and organisers confirmed the postponement in a statement; new dates and the work-from-home order's duration are unreported."
-            },
-            "outlets": 5,
-            "affected": [
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "down",
-                "what": "safety and job stability",
-                "effect": "Indian workers in Saudi Arabia could face safety risks and slower business activity as attacks force event postponements and remote working.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Large exporters",
-                "direction": "down",
-                "what": "Saudi deal-making opportunities",
-                "effect": "Indian companies seeking Saudi contracts or investment could see talks delayed because the main investor conference is postponed until 2027.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Travellers & pilgrims",
-                "direction": "unclear",
-                "what": "travel to Saudi Arabia",
-                "effect": "Indian business travellers and pilgrims could face changed plans or flight disruptions if attacks on Saudi airports and cities continue.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Saudi organisers announce new dates for the Future Investment Initiative",
-                "why": "Fixed dates would signal that Saudi authorities expect the security situation to stabilise.",
-                "when": "2027",
-                "where": ""
-              },
-              {
-                "what": "Saudi Arabia lifts the work-from-home order for government staff",
-                "why": "Lifting the order would suggest authorities judge the threat to cities has eased.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Safety advisories for Indian nationals in Saudi Arabia",
-                "why": "They would show whether Indian authorities consider the risk to their citizens rising.",
-                "when": "",
-                "where": "Embassy of India, Riyadh"
-              }
-            ],
-            "context": [
-              "The Future Investment Initiative, nicknamed 'Davos in the Desert', is an annual Riyadh gathering where global investors and companies meet Saudi officials to discuss deals linked to the kingdom's economic diversification plans.",
-              "Saudi Arabia is one of India's largest crude oil suppliers and hosts millions of Indian workers whose remittances support households in India.",
-              "Saudi Arabia and India have been expanding investment ties, with Saudi funds looking at Indian projects and Indian firms working on Saudi construction and infrastructure."
-            ],
-            "terms": [
-              {
-                "term": "Future Investment Initiative",
-                "meaning": "Saudi Arabia's flagship annual investment conference in Riyadh, often called 'Davos in the Desert', which promotes economic diversification away from oil."
-              },
-              {
-                "term": "Davos in the Desert",
-                "meaning": "A nickname for the Future Investment Initiative, comparing it to the World Economic Forum's annual meeting in Davos, Switzerland."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "Saudi Arabia postponed the Future Investment Initiative to 2027 and ordered government staff to work from home in response to repeated Houthi missile and drone volleys.",
-                "evidence": "The reports describe consequences of the existing Houthi attacks rather than a new, higher-level action, and no truce or halt in attacks is reported, so the war stays at rung 6.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "The conflict turns into all-out war, with ground offensives or the direct entry of outside powers into combat."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "Houthi attacks continue but stop targeting Saudi airports, oil facilities and cities."
-                  },
-                  {
-                    "rung": 4,
-                    "signal": "Houthi strikes on Saudi Arabia drop to occasional limited attacks and normal government work resumes."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "diaspora safety",
-                  "flights",
-                  "trade"
-                ],
-                "conflict": "w1f5pudc",
-                "applied": "none",
-                "from": 6
-              },
-              "scenarios": {
-                "question": "Will Houthi attacks keep disrupting business in Saudi Arabia, or will conditions allow the postponed conference to go ahead in 2027?",
-                "scenarios": [
-                  {
-                    "name": "Conference held in 2027",
-                    "what": "Attacks ease enough for Saudi Arabia to stage the Future Investment Initiative next year, as organisers now plan.",
-                    "signal": "Organisers confirm 2027 dates and government staff return to their offices.",
-                    "india_effect": "A return to normal business could allow Indian companies to resume Saudi investment talks and ease concerns for Indian workers there."
-                  },
-                  {
-                    "name": "Disruption widens",
-                    "what": "The widening Middle East conflict, which SCMP says is already disrupting business, continues to force cancellations, remote working and other emergency measures.",
-                    "signal": "More Saudi events are postponed or the work-from-home order is extended to other sectors.",
-                    "india_effect": "Prolonged disruption could weigh on jobs for Indian workers, delay Indian business deals and may raise risks to Saudi oil supplies."
-                  }
-                ]
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "nyt",
-              "headline": "Saudi Arabia Postpones Its FII Investment Event After Houthi Attacks",
-              "url": "https://www.nytimes.com/2026/10/19/business/saudi-investment-fii-houthis.html",
-              "date": "2026-10-19T18:21:01.000Z",
-              "kind": "hard",
-              "summary": "The Future Investment Initiative, a centerpiece of Saudi efforts to diversify its economy from its reliance on the energy industry, was set to begin next week.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/10/19/multimedia/19biz-saudi-investment-ktlm/19biz-saudi-investment-ktlm-mediumSquareAt3X.jpg"
-            },
-            {
-              "source": "cnbc",
-              "headline": "Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom",
-              "url": "https://www.cnbc.com/2026/10/19/saudi-arabia-postpones-fii-investor-conference-to-2027.html",
-              "date": "2026-10-19T19:37:51.000Z",
-              "kind": "hard",
-              "summary": "Iran-backed Houthi militants have launched repeated volleys of missiles and drones at Saudi Arabia since a deadly airport attack earlier this month.",
-              "summaryV": 3
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Saudi Arabia cancels 2026 ‘Davos in the Desert’ amid Houthi attacks",
-              "url": "https://www.aljazeera.com/news/2026/10/20/saudi-arabia-cancels-2026-davos-in-the-desert-amid-houthi-attacks",
-              "date": "2026-10-20T01:05:31.000Z",
-              "kind": "hard",
-              "summary": "Riyadh postpones flagship investment conference until 2027, orders government staff to work from home.",
-              "summaryV": 3
-            },
-            {
-              "source": "scmp",
-              "headline": "Saudi Arabia postpones ‘Davos in the Desert’ summit to 2027 after deadly attacks",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3371441/saudi-arabia-postpones-davos-desert-summit-2027-after-deadly-attacks",
-              "date": "2026-10-20T01:57:11.000Z",
-              "kind": "hard",
-              "summary": "Saudi Arabia has decided to postpone its flagship investment conference until next year, organisers confirmed in a statement on Monday, following deadly attacks which rocked ‌the kingdom in recent weeks as the Middle East conflict widens, disrupting business.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/20/aca6961f-937a-494c-80fb-57451a5b6706_de3d41f8.jpg?itok=vqZ8m6eY&v=1792461421"
-            },
-            {
-              "source": "npr",
-              "headline": "Saudi Arabia cancels 'Davos in the Desert' due to Yemen's Houthi strikes",
-              "url": "https://www.npr.org/2026/10/21/nx-s1-6009545/saudi-arabia-cancels-davos-in-the-desert-due-to-air-strikes",
-              "date": "2026-10-21T08:40:51.000Z",
-              "kind": "hard",
-              "summary": "Britain offers military support as Saudi cancels renowned 'Davos in desert\" investor meeting due to strikes from Houthi forces in Yemen.",
-              "summaryV": 3
-            }
-          ],
-          "thread": "t1j5n1me",
-          "stats": {
-            "v": 2,
-            "at": "2026-10-22T05:07:46.395Z",
-            "series": []
-          },
-          "conflict": "w1f5pudc",
-          "finChecked": true,
-          "place": {
-            "name": "Riyadh",
-            "country": "Saudi Arabia",
-            "lat": 24.71,
-            "lon": 46.68,
-            "involves": [
-              "Yemen"
-            ]
-          },
-          "priority": 95
         }
       ]
     },
@@ -111609,34 +111169,6 @@
             }
           ],
           "thread": "t1t1f6ye"
-        },
-        {
-          "id": "s1omxssp",
-          "headline": "Who owns India’s textile traditions in age of AI-enabled mass production?",
-          "url": "https://www.aljazeera.com/features/2026/10/21/who-owns-indias-textile-traditions-in-age-of-ai-enabled-mass-production",
-          "source": "aljazeera",
-          "date": "2026-10-21T06:22:04.000Z",
-          "relevance": "medium",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Who owns India’s textile traditions in age of AI-enabled mass production?",
-              "url": "https://www.aljazeera.com/features/2026/10/21/who-owns-indias-textile-traditions-in-age-of-ai-enabled-mass-production",
-              "date": "2026-10-21T06:22:04.000Z",
-              "kind": "feature",
-              "summary": "Technological tools meant to preserve a craft are now able to digitally reproduce it without involving the craftsperson.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP21364503723969-1792490500.jpg?resize=1920%2C1440"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP21364503723969-1792490500.jpg?resize=1920%2C1440",
-          "thread": "t10j9m71",
-          "placeTried": true,
-          "priority": 25
         }
       ]
     },
@@ -118741,6 +118273,382 @@
       "name": "Policy & Governance",
       "items": [
         {
+          "id": "s2hq10l",
+          "headline": "Pakistan and India summon diplomats over border incident",
+          "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+          "source": "aljazeera",
+          "date": "2026-12-20T10:38:22.000Z",
+          "relevance": "medium",
+          "why": "India and Pakistan have each summoned the other's diplomats over a border incident. India alleges cross-border infiltration, while Pakistan rejects this and says Indian forces fired on an unarmed civilian.",
+          "implications": [
+            "The two accounts directly contradict each other, so the incident could harden positions in both capitals and make a quick settlement of the dispute harder.",
+            "Residents of districts near the border are the people most directly exposed if the dispute leads to further firing or tighter security."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:40:56.199Z",
+            "tier": "quick",
+            "primary": "escalation",
+            "complement": null,
+            "features": [
+              "armed_conflict",
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The main channel is the India–Pakistan relationship and the security of border communities. No effect on household essentials or trade has been reported."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The effect depends on whether the diplomatic exchange calms or leads to further incidents, which would become clear over the coming weeks."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on one Al Jazeera report, and the central claims of infiltration and firing on a civilian are made by the parties and are unverified."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "border-area security",
+                "effect": "Residents of Indian districts along the Pakistan border could face greater tension or security measures if the incident leads to further firing, though the location has not been reported.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further official statements or reports of firing from the Indian or Pakistani governments or militaries",
+                "why": "These would show whether the dispute is settling down or widening beyond diplomatic protests.",
+                "when": "",
+                "where": "Ministry of External Affairs, India; Foreign Office, Pakistan"
+              }
+            ],
+            "context": [
+              "India and Pakistan share a long and sensitive border, and relations have often been tense. Summoning diplomats is a routine formal way of lodging a protest and does not by itself signal military action."
+            ],
+            "terms": [
+              {
+                "term": "infiltration",
+                "meaning": "The movement of armed or unauthorised people across a border without permission, which India often cites when it accuses Pakistan of cross-border activity."
+              }
+            ],
+            "frameworks": {
+              "escalation": {
+                "move": "none",
+                "rung": 2,
+                "current_rung": 2,
+                "previous_rung": null,
+                "development": "Both governments summoned the other's diplomats over a border incident, with India alleging infiltration and Pakistan alleging that Indian forces fired on an unarmed civilian.",
+                "evidence": "Summoning diplomats is a diplomatic measure, which belongs to the second rung. The firing allegation is a claim by one party and no new military action has been confirmed, so the level does not change.",
+                "next_signals": [
+                  {
+                    "rung": 3,
+                    "signal": "Either country announces or is reported to send additional troops or military equipment to the border area."
+                  },
+                  {
+                    "rung": 4,
+                    "signal": "Both sides' militaries confirm an exchange of fire or a limited strike across the border."
+                  }
+                ],
+                "india_channels": [
+                  "trade",
+                  "flights"
+                ],
+                "conflict": "w1nn24rv",
+                "applied": "set",
+                "from": null
+              }
+            }
+          },
+          "conflict": "w1nn24rv",
+          "place": {
+            "name": "India-Pakistan border",
+            "country": "India",
+            "lat": 33,
+            "lon": 74.5,
+            "involves": [
+              "Pakistan"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Pakistan and India summon diplomats over border incident",
+              "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+              "date": "2026-12-20T10:38:22.000Z",
+              "kind": "hard",
+              "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
+          "thread": "taix5py"
+        },
+        {
+          "id": "s16i6d8j",
+          "headline": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+          "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
+          "source": "scmp",
+          "date": "2026-12-18T23:17:34.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/79672c87-b88d-42cf-b8d7-c676d64a9804_5f8acae8.jpg?itok=FUAMjwjd&v=1797635843",
+          "why": "The US Senate failed to advance an estimated US$1 trillion defence bill amid opposition to funding the Iran war. That puts proposed US curbs on chip exports to China in doubt, which could affect global technology supply chains that India relies on.",
+          "implications": [
+            "The impasse ends, for now, a 65-year record of Congress passing the annual defence bill, which also sets troops' pay rises and other military priorities.",
+            "Opposition to funding the Iran war is the stated reason for the stall. This shows that the conflict is now shaping US spending and security legislation.",
+            "If chip export controls carried in the bill are delayed, rules on China's access to advanced semiconductors could stay unchanged for longer. That may affect competition in electronics supply chains in which India seeks a role."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:42:40.601Z",
+            "tier": "standard",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled",
+              "policy_stage",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "Any effect on India is indirect: it would come through delays to US chip curbs on China and shifts in global electronics supply chains. No direct Indian channel is reported."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect depends on whether and when Congress revives the bill and its chip provisions, and no timetable has been reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Two outlets, the South China Morning Post and The New York Times, agree the bill stalled. The effect on chip curbs is reported only as a concern."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "chip trade rules",
+                "effect": "A delay in US chip curbs on China could leave global semiconductor trade rules unchanged for longer, which may shape supply conditions for Indian electronics importers.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "A renewed Senate vote to advance the National Defense Authorization Act",
+                "why": "It would show whether the impasse over Iran war funding has been resolved and whether the bill's provisions survive.",
+                "when": "",
+                "where": "US Senate"
+              },
+              {
+                "what": "Whether the China chip export controls remain in any revised defence bill",
+                "why": "It would show whether the planned US curbs on China's access to chips go ahead or are delayed.",
+                "when": "",
+                "where": "US Congress"
+              }
+            ],
+            "context": [
+              "The National Defense Authorization Act is passed every year and often carries provisions beyond defence, including export controls and measures on technology competition with China.",
+              "India imports most of its semiconductors and is trying to attract chip and electronics manufacturing, partly by presenting itself as an alternative supply base to China."
+            ],
+            "terms": [
+              {
+                "term": "National Defense Authorization Act (NDAA)",
+                "meaning": "The annual US law that sets the defence budget and policy, including troop pay and military priorities."
+              },
+              {
+                "term": "chip export controls",
+                "meaning": "Government rules restricting the sale of advanced semiconductors or chip-making technology to certain countries, here China."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "decision",
+                "headline": {
+                  "label": "Estimated size of the US defence policy bill",
+                  "value": 1,
+                  "unit": "US$ trillion",
+                  "period": "annual",
+                  "previous": null,
+                  "previousLabel": "",
+                  "from": "South China Morning Post"
+                },
+                "comparisons": [
+                  {
+                    "label": "Years of consecutive annual passage before the stall",
+                    "value": 65,
+                    "unit": "years",
+                    "from": "South China Morning Post"
+                  }
+                ],
+                "drivers": [
+                  {
+                    "name": "Opposition to Iran war funding",
+                    "direction": "down",
+                    "how": "Heated opposition in Congress to funding the Iran war stalled the bill and prevented the Senate from advancing it."
+                  }
+                ],
+                "decision": {
+                  "action": "other",
+                  "size": "The Senate failed to advance the bill",
+                  "stance": "Lawmakers opposed to funding the Iran war blocked the bill, breaking for now a 65-year record of bipartisan passage by year-end."
+                }
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+              "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
+              "date": "2026-12-18T23:17:34.000Z",
+              "kind": "hard",
+              "summary": "Washington’s 65-year streak that has seen bipartisan passage of the National Defense Authorization Act (NDAA) by year-end is on the brink of breaking amid heated opposition to funding the Iran war, raising concerns about chip export controls.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/79672c87-b88d-42cf-b8d7-c676d64a9804_5f8acae8.jpg?itok=FUAMjwjd&v=1797635843"
+            },
+            {
+              "source": "scmp",
+              "headline": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+              "date": "2026-12-20T09:59:52.000Z",
+              "kind": "hard",
+              "summary": "The United States Senate failed to advance an estimated US$1 trillion defence policy bill early on Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay rises for the troops and other military priorities.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/c5ccd5cf-da29-42cc-a50b-2157d4b77d2b_a6d6120e.jpg?itok=0F7uVHDu&v=1797760786"
+            },
+            {
+              "source": "nyt",
+              "headline": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+              "date": "2026-12-20T10:05:08.000Z",
+              "kind": "hard",
+              "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1eqvcqr"
+        },
+        {
+          "id": "s1kfqy3g",
+          "headline": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+          "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg",
+          "source": "aljazeera",
+          "date": "2026-12-20T05:17:46.000Z",
+          "relevance": "medium",
+          "why": "Al Jazeera reports that police across Uttar Pradesh are shooting accused people, often in the leg, in so-called 'half encounters', and that Muslims are being targeted. This raises rule-of-law and civil-liberty concerns for residents of the state.",
+          "implications": [
+            "Punishment delivered by police before any trial could weaken the role of the courts and expose people merely accused of crimes to physical harm without a verdict.",
+            "If the targeting of Muslims is borne out, it could deepen mistrust of the police among minority communities and draw scrutiny from courts and rights bodies."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:39:37.097Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The reported effect falls on the safety and legal rights of people in one state, Uttar Pradesh, through police conduct. No economic or cross-border channel is described, so the exposure is not broader."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The shootings are described as already happening across the state, so any effect on residents is immediate rather than dependent on a future event."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, Al Jazeera, with no official source quoted, and the claim that Muslims are targeted is unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "Uttar Pradesh policing and civil liberties",
+                "effect": "Residents of Uttar Pradesh, especially Muslims according to Al Jazeera, face police shootings of accused people outside the trial process.",
+                "basis": "reported"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any court, state government or National Human Rights Commission review of the police shootings in Uttar Pradesh",
+                "why": "It would show whether the practice faces formal oversight and whether the allegations of targeting are tested.",
+                "when": "",
+                "where": "National Human Rights Commission; Supreme Court of India"
+              }
+            ],
+            "context": [
+              "Law and order is largely a state responsibility in India, so police practices differ between states. Police shootings are meant to be investigated independently, and courts and the National Human Rights Commission can examine complaints about them."
+            ],
+            "terms": [
+              {
+                "term": "half encounters",
+                "meaning": "A label for police shootings in which an accused person is wounded, typically in the leg, rather than killed, usually described by police as happening during an arrest."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Police shoot suspects in leg",
+                    "detail": "Al Jazeera reports that police across Uttar Pradesh shoot accused people in so-called 'half encounters', which leaves suspects injured before any court has judged them.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Pattern alleged, Muslims targeted",
+                    "detail": "The outlet describes this as a pattern of extrajudicial punishment and says Muslims are the ones targeted, which turns individual incidents into a question of equal treatment.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Scrutiny and mistrust may follow",
+                    "detail": "The allegations could prompt legal challenges and public debate over policing standards, and could reduce minority communities' trust in the police in the state.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Courts or state authorities stop the practice, or independent inquiries find the claims of a pattern and of targeting Muslims unsupported."
+              }
+            }
+          },
+          "place": {
+            "name": "Uttar Pradesh",
+            "country": "India",
+            "lat": 26.85,
+            "lon": 80.95
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+              "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg",
+              "date": "2026-12-20T05:17:46.000Z",
+              "kind": "hard",
+              "summary": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797163547.jpg?resize=1920%2C1440"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797163547.jpg?resize=1920%2C1440",
+          "thread": "t18xle3r"
+        },
+        {
           "id": "s15nx1ji",
           "headline": "What a rare parade invite reveals about India-Sri Lanka ties",
           "url": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
@@ -119067,124 +118975,6 @@
             "at": "2026-12-19T17:14:29.210Z",
             "series": []
           }
-        },
-        {
-          "id": "s16i6d8j",
-          "headline": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
-          "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
-          "source": "scmp",
-          "date": "2026-12-18T23:17:34.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/79672c87-b88d-42cf-b8d7-c676d64a9804_5f8acae8.jpg?itok=FUAMjwjd&v=1797635843",
-          "why": "The annual US defence law, the National Defense Authorization Act (NDAA), is stalled by opposition to funding the Iran war, which puts planned chip export curbs on China at risk. Any effect on India would be indirect.",
-          "implications": [
-            "If the chip curbs are not enacted, rules on selling advanced semiconductors to China could stay as they are, which may shape global chip supply and prices that Indian electronics makers depend on.",
-            "Which chip curbs are at stake and how they would work has not been reported, so the scale of any effect on Indian firms cannot yet be judged."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-19T00:43:31.551Z",
-            "tier": "quick",
-            "primary": "policy_tracker",
-            "complement": null,
-            "features": [
-              "policy_stage",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The reports describe a US legislative standoff with no direct mechanism to India. Any effect would come indirectly through global chip supply chains that Indian electronics manufacturers use."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Any change would follow only after Congress passes the bill and the chip rules are implemented, and Congress's year-end deadline sets the first test."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single South China Morning Post report with no named official quoted, and the content of the chip curbs is unconfirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Manufacturing workers",
-                "direction": "unclear",
-                "what": "chip supply conditions",
-                "effect": "Indian electronics manufacturers rely on imported chips, so changes in US chip export rules aimed at China could alter supply and costs, though the direction is unknown.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether the US Congress passes the National Defense Authorization Act before the end of the year",
-                "why": "Passage would keep the chip export curbs on track, while failure would leave them in doubt.",
-                "when": "year-end",
-                "where": "congress.gov"
-              }
-            ],
-            "context": [
-              "The NDAA is the annual US law that sets defence policy and spending, and Congress often attaches other measures, such as technology export controls, to it.",
-              "India imports most of its crude oil, much of it from West Asia, so conflicts involving Iran matter to its economy."
-            ],
-            "terms": [
-              {
-                "term": "export controls",
-                "meaning": "Government rules that restrict the sale of sensitive goods, such as advanced computer chips, to particular countries or buyers."
-              }
-            ],
-            "frameworks": {
-              "policy_tracker": {
-                "instrument": {
-                  "name": "National Defense Authorization Act (NDAA)",
-                  "issuer": "US Congress",
-                  "jurisdiction": "United States"
-                },
-                "stages": [
-                  {
-                    "stage": "draft",
-                    "date": "",
-                    "status": "current"
-                  },
-                  {
-                    "stage": "adopted",
-                    "date": "",
-                    "status": "next"
-                  }
-                ],
-                "obligations": [
-                  {
-                    "who": "US Congress",
-                    "what": "Congress must pass the bill, as it has done each year for 65 years, for the measures in it, including the chip export controls on China, to proceed.",
-                    "from": "year-end"
-                  }
-                ],
-                "applies_to_india": "partly",
-                "india_note": "The measure is US law and does not bind Indian firms directly. Indian electronics makers and chip buyers could feel indirect effects through global semiconductor supply, if the China curbs are passed or dropped."
-              }
-            }
-          },
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.9,
-            "lon": -77,
-            "involves": [
-              "China"
-            ]
-          },
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
-              "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
-              "date": "2026-12-18T23:17:34.000Z",
-              "kind": "hard",
-              "summary": "Washington’s 65-year streak that has seen bipartisan passage of the National Defense Authorization Act (NDAA) by year-end is on the brink of breaking amid heated opposition to funding the Iran war, raising concerns about chip export controls.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/79672c87-b88d-42cf-b8d7-c676d64a9804_5f8acae8.jpg?itok=FUAMjwjd&v=1797635843"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1eqvcqr"
         },
         {
           "id": "sxl3mjd",
@@ -141067,124 +140857,6 @@
             ]
           },
           "priority": 75
-        },
-        {
-          "id": "s19mcmea",
-          "headline": "Pakistan-Taliban conflict: How India could benefit from shifting regional dynamics",
-          "url": "https://www.dw.com/en/pakistan-taliban-conflict-how-india-could-benefit-from-shifting-regional-dynamics/a-79721426",
-          "source": "dw",
-          "date": "2026-10-21T10:35:00.000Z",
-          "relevance": "medium",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "dw",
-              "headline": "Pakistan-Taliban conflict: How India could benefit from shifting regional dynamics",
-              "url": "https://www.dw.com/en/pakistan-taliban-conflict-how-india-could-benefit-from-shifting-regional-dynamics/a-79721426",
-              "date": "2026-10-21T10:35:00.000Z",
-              "kind": "feature",
-              "summary": "As Pakistan's influence in Afghanistan comes under strain, India is rebuilding ties with the Taliban in Kabul. Can New Delhi turn this diplomatic opening into lasting strategic gains?",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://static.dw.com/image/77746735_6.jpg"
-            }
-          ],
-          "image": "https://static.dw.com/image/77746735_6.jpg",
-          "thread": "tcgsca7",
-          "finChecked": true,
-          "placeTried": true,
-          "priority": 25
-        },
-        {
-          "id": "srf2h71",
-          "headline": "India’s voter roll overhaul fuels citizenship fears: ‘what if they ask us to leave?’",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3371589/indias-voter-roll-overhaul-fuels-citizenship-fears-what-if-they-ask-us-leave",
-          "source": "scmp",
-          "date": "2026-10-21T04:46:08.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/21/2164ccca-45f3-456d-b930-d1f38c3d5d86_02c0736c.jpg?itok=GPycaPsl&v=1792556876",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "India’s voter roll overhaul fuels citizenship fears: ‘what if they ask us to leave?’",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3371589/indias-voter-roll-overhaul-fuels-citizenship-fears-what-if-they-ask-us-leave",
-              "date": "2026-10-21T04:46:08.000Z",
-              "kind": "soft",
-              "summary": "Laddli Khatun pulled one document after another from a yellow bag, desperately hoping one would be enough to keep her name on India’s electoral rolls. As the world’s largest democracy overhauls its voter lists, millions like Khatun are scrambling to re-establish their credentials, despite having voted before.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/21/2164ccca-45f3-456d-b930-d1f38c3d5d86_02c0736c.jpg?itok=GPycaPsl&v=1792556876"
-            },
-            {
-              "source": "npr",
-              "headline": "Millions are struck off India's voter rolls in largest disenfranchisement in history",
-              "url": "https://www.npr.org/2026/10/21/nx-s1-5997960/india-voter-rolls",
-              "date": "2026-10-21T08:42:10.000Z",
-              "kind": "hard",
-              "summary": "India is plunged into political crisis after 130 million names were struck off voter rolls during a massive revision.",
-              "summaryV": 3,
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F1e%2F11%2F3bec4bab492fad78bc012d6c6bd9%2F10132023voterissueindia-26.jpg"
-            }
-          ],
-          "thread": "t1kqejni",
-          "finChecked": true,
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.61,
-            "lon": 77.21
-          },
-          "priority": 30
-        },
-        {
-          "id": "s146xgfe",
-          "headline": "Is Donald Trump ready to do business with Myanmar?",
-          "url": "https://www.bbc.co.uk/news/articles/cw203zx1x1rno",
-          "source": "bbc",
-          "date": "2026-10-20T23:21:39.000Z",
-          "relevance": "medium",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ca/live/9dc70340-c7a6-11f1-a624-a3d8608fc192.jpg",
-          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8ca/live/9dc70340-c7a6-11f1-a624-a3d8608fc192.jpg",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "bbc",
-              "headline": "Is Donald Trump ready to do business with Myanmar?",
-              "url": "https://www.bbc.co.uk/news/articles/cw203zx1x1rno",
-              "date": "2026-10-20T23:21:39.000Z",
-              "kind": "feature",
-              "summary": "There are signs the United States is shifting its policy towards Myanmar, formerly a global pariah.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ca/live/9dc70340-c7a6-11f1-a624-a3d8608fc192.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8ca/live/9dc70340-c7a6-11f1-a624-a3d8608fc192.jpg"
-            },
-            {
-              "source": "scmp",
-              "headline": "What’s behind the quiet US diplomatic thaw with Myanmar?",
-              "url": "https://www.scmp.com/week-asia/politics/article/3371605/whats-behind-quiet-us-diplomatic-thaw-myanmar",
-              "date": "2026-10-21T05:58:55.000Z",
-              "kind": "feature",
-              "summary": "Fresh from walking down red carpets laid out by his Southeast Asian neighbours, Myanmar’s ex-military chief Min Aung Hlaing appears to have a new diplomatic feather in his cap: re-engagement with the United States.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/21/4be08134-a8b7-4b7a-b153-bd4ab164bad1_5ffbe551.jpg?itok=AozkzxyV&v=1792562331"
-            }
-          ],
-          "thread": "t154wf6t",
-          "finChecked": true,
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.91,
-            "lon": -77.04,
-            "involves": [
-              "Myanmar"
-            ]
-          },
-          "priority": 30
         }
       ]
     }
@@ -141261,17 +140933,16 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 70,
-      "kept": 2,
+      "judged": 100,
+      "kept": 10,
       "guarded": 0
     },
     "health": {
       "day": "2026-12-20",
-      "newStories24h": 7,
-      "keepRate2d": 0.059,
+      "newStories24h": 9,
+      "keepRate2d": 0.068,
       "alarm": [
-        "only 7 new stories in 24 hours (expected 10+)",
-        "filter kept 5.9% of headlines over two days (expected 6%+)"
+        "only 9 new stories in 24 hours (expected 10+)"
       ]
     },
     "wars": {
@@ -141285,38 +140956,42 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-19T21:32:07.761Z",
+      "since": "2026-12-20T05:21:43.927Z",
       "counts": {
-        "section": 16,
-        "live_blog": 1
+        "live_blog": 1,
+        "section": 15,
+        "podcast_quiz_gallery": 1
       },
       "examples": {
-        "section": [
-          "US strike on alleged drug boat in Caribbean kills four",
-          "Australia’s Department of Home Affairs hit by cyberattack",
-          "Thief robs Brazilian reporter live on air",
-          "5.7 magnitude earthquake hits eastern Turkiye",
-          "13 year old Iranian girl invades pitch to hug favourite player"
-        ],
         "live_blog": [
-          "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%"
+          "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest upda"
+        ],
+        "section": [
+          "New Zealand eye drought-breaking victory in second Test against Australia",
+          "JD Vance booed and heckled at conservative conference in Arizona",
+          "Belgian students protest police brutality and tuition fees",
+          "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+          "Rhetoric vs reality: Israel’s new PR offensive"
+        ],
+        "podcast_quiz_gallery": [
+          "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 1
+      "checked": 2
     },
-    "analysed": 70,
-    "added": 1,
-    "merged": 1,
-    "rejected": 68,
+    "analysed": 100,
+    "added": 4,
+    "merged": 6,
+    "rejected": 90,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 156
+        "items": 158
       },
       "guardian": {
         "feedsOk": 7,
@@ -141331,7 +141006,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 10
+        "items": 11
       },
       "mercopress": {
         "feedsOk": 3,
@@ -141346,7 +141021,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 184
+        "items": 187
       },
       "cnbc": {
         "feedsOk": 3,
@@ -141356,7 +141031,7 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 45
+        "items": 47
       },
       "dw": {
         "feedsOk": 3,
@@ -141376,22 +141051,22 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 144
+        "items": 143
       }
     },
     "shareImages": {
-      "tried": 0,
-      "found": 0,
+      "tried": 3,
+      "found": 3,
       "summaries": 0
     },
     "threads": {
-      "assigned": 1,
-      "created": 1,
+      "assigned": 4,
+      "created": 2,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 0,
-      "due": 0
+      "written": 2,
+      "due": 2
     },
     "kinds": {
       "labelled": 0,
@@ -141399,54 +141074,63 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 1,
+      "done": 3,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 0,
+      "searched": 2,
       "found": 0,
-      "reused": 0,
+      "reused": 2,
       "none": 0,
       "failed": 0,
       "proposed": 0,
       "droppedPoints": 0,
       "pagesFetched": 0,
-      "samples": []
+      "samples": [
+        {
+          "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+          "result": "reused saved series"
+        },
+        {
+          "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "result": "reused saved series"
+        }
+      ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 6,
-        "inputTokens": 21116,
-        "outputTokens": 8382,
-        "cost": 0.0062
+        "calls": 12,
+        "inputTokens": 40749,
+        "outputTokens": 15826,
+        "cost": 0.0119
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 2870,
-        "outputTokens": 2283,
-        "cost": 0.0286
+        "calls": 3,
+        "inputTokens": 9528,
+        "outputTokens": 8746,
+        "cost": 0.1066
       },
       "analysis": {
         "model": "claude-opus-5-5",
         "calls": 1,
-        "inputTokens": 3821,
-        "outputTokens": 3508,
-        "cost": 0.0854
+        "inputTokens": 6376,
+        "outputTokens": 9312,
+        "cost": 0.2117
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 8636,
-        "outputTokens": 41,
-        "cost": 0.0177
+        "calls": 3,
+        "inputTokens": 12806,
+        "outputTokens": 1344,
+        "cost": 0.039
       }
     },
     "spend": {
-      "thisDesk": 0.138,
-      "today": 1.2493,
+      "thisDesk": 0.3693,
+      "today": 2.1473,
       "cap": 6
     }
   },
