@@ -2,12 +2,437 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-20T19:27:29.100Z",
+  "updatedAt": "2026-12-21T00:32:01.482Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "su5hi6",
+          "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+          "source": "guardian",
+          "date": "2026-12-18T05:33:27.000Z",
+          "relevance": "medium",
+          "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=044b54fc549ddf03871f0c0c540a01e4",
+          "why": "An explosion at an underground coal mine in West Bengal has killed 50 people, and rescuers are fighting toxic gases and flooding. The disaster raises questions about safety in India's expanding coal sector.",
+          "implications": [
+            "France 24 reports that 58 people were trapped after the blast. That would leave several miners still missing, although the BBC reports doubts about how many workers were actually inside.",
+            "The New York Times reports that miners say they warned their bosses for weeks about dangerous conditions. If confirmed, this could focus scrutiny on how the mine was supervised and who ignored the warnings.",
+            "Rescue teams face waterlogging, toxic gases and damaged infrastructure. Army divers have joined the effort, which shows how hard it is to reach the deepest parts of the mine.",
+            "A disaster of this size could prompt state and central authorities to review safety inspections at other underground coal mines, which may affect how those mines operate."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-20T12:42:40.601Z",
+            "tier": "deep",
+            "primary": "impact_chain",
+            "complement": "scenarios",
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The disaster directly concerns the safety of Indian workers, and it has killed dozens of miners and their families' breadwinners in West Bengal."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The rescue and recovery operation is in its final stage, and families are receiving news of deaths as bodies are recovered."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "Several outlets cite government figures, but the death toll is still rising, the number of workers inside is uncertain, and the warnings rest on The New York Times' interviews."
+            },
+            "outlets": 6,
+            "affected": [],
+            "watch": [
+              {
+                "what": "Rescuers reaching the far end of the mine and completing the recovery of bodies",
+                "why": "This would settle the final death toll and show whether any of the missing workers survived.",
+                "when": "up to five more days",
+                "where": ""
+              },
+              {
+                "what": "An official count of how many workers were inside the mine at the time of the blast",
+                "why": "It would show whether the confirmed figures cover everyone who was inside the mine.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Any official inquiry into the explosion and into the miners' reported safety warnings",
+                "why": "It would show whether authorities will examine supervision failures and could lead to wider mine-safety checks.",
+                "when": "",
+                "where": "Directorate General of Mines Safety"
+              }
+            ],
+            "context": [
+              "Coal supplies most of India's electricity, and the government has pushed to raise domestic output to cut imports and meet rising power demand.",
+              "Underground coal mines carry a risk that methane and coal dust build up and explode, so ventilation, gas monitoring and evacuation routes are central to mine safety.",
+              "Safety in Indian mines is regulated by the central government's Directorate General of Mines Safety (DGMS), which inspects mines and investigates serious accidents."
+            ],
+            "terms": [
+              {
+                "term": "toxic gases",
+                "meaning": "Poisonous gases such as carbon monoxide that collect underground after a mine explosion and endanger both trapped workers and rescuers."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Explosion traps miners underground",
+                    "detail": "An explosion at an underground coal mine in West Bengal trapped 58 people, according to France 24. Authorities have now confirmed 50 deaths.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Rescue slowed by gas and flooding",
+                    "detail": "Toxic gases, waterlogging and damaged infrastructure have slowed the rescue for about a week. Authorities have told families to prepare for the worst as army divers join the recovery.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Safety warnings come to light",
+                    "detail": "The New York Times reports that miners say they warned their bosses for weeks about dangerous conditions, and the BBC reports questions over how many workers were inside the mine.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Possible scrutiny of mine safety",
+                    "detail": "These questions could lead to official inquiries and closer inspection of underground coal mines. That may affect how mines across India are supervised and operated.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Wider effects would stay limited if authorities treat the blast as an isolated failure at one mine and do not open inquiries or tighten inspections elsewhere."
+              },
+              "scenarios": {
+                "question": "Will rescuers find any of the remaining missing miners alive, and how many workers were actually inside the mine?",
+                "scenarios": [
+                  {
+                    "name": "Survivors found",
+                    "what": "Rescuers reach the far end of the mine and find some missing workers alive, despite toxic gases and flooding.",
+                    "signal": "Authorities announce that trapped workers have been brought out alive from the deeper sections of the mine.",
+                    "india_effect": "Survivors' accounts could clarify what happened before the blast. Such accounts may shape any inquiry into the miners' reported safety warnings."
+                  },
+                  {
+                    "name": "Recovery confirms full loss",
+                    "what": "As authorities have warned families, the final push recovers only bodies, and the death toll rises further.",
+                    "signal": "Authorities end the rescue operation and announce a final death toll above the current 50.",
+                    "india_effect": "The disaster would be confirmed as one of India's deadliest mining accidents in decades, which could increase pressure for accountability and tighter mine-safety enforcement."
+                  },
+                  {
+                    "name": "Headcount revised",
+                    "what": "Investigators find that more workers were inside the mine than the 58 initially reported as trapped.",
+                    "signal": "Officials or company records revise the number of workers who were underground when the explosion happened.",
+                    "india_effect": "A revised headcount could raise questions about record-keeping and workforce practices in coal mining, and may affect how inspectors monitor who works underground."
+                  }
+                ]
+              }
+            }
+          },
+          "place": {
+            "name": "Coal mine, India",
+            "country": "India",
+            "lat": 22,
+            "lon": 79
+          },
+          "reports": [
+            {
+              "source": "guardian",
+              "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+              "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+              "date": "2026-12-18T05:33:27.000Z",
+              "kind": "breaking",
+              "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading",
+              "summaryV": 3,
+              "lede": "Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said.",
+              "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=044b54fc549ddf03871f0c0c540a01e4"
+            },
+            {
+              "source": "bbc",
+              "headline": "India mine blast toll rises to 42 as search for missing workers continues",
+              "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo",
+              "date": "2026-12-18T06:13:25.000Z",
+              "kind": "hard",
+              "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg"
+            },
+            {
+              "source": "france24",
+              "headline": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+              "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+              "date": "2026-12-18T07:36:07.000Z",
+              "kind": "hard",
+              "summary": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine following the blast and rescue workers are still searching for survivors.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/2d18f7f2-fab4-11f1-8b49-93f4f5b28d02/w:1024/p:16x9/AP26350312088520.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "‘I want my brother back’: Families of missing Indian coal miners despair",
+              "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
+              "date": "2026-12-18T10:32:27.000Z",
+              "kind": "soft",
+              "summary": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+              "summaryV": 3
+            },
+            {
+              "source": "france24",
+              "headline": "The human cost of India’s growing coal industry",
+              "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
+              "date": "2026-12-18T19:27:44.000Z",
+              "kind": "feature",
+              "summary": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/6b8600c0-fb0e-11f1-82bf-dda51d11c6f2/w:1024/p:16x9/AP26349155553270.jpg"
+            },
+            {
+              "source": "scmp",
+              "headline": "Hopes fade for missing Indian miners after blast kills 42",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
+              "date": "2026-12-19T07:27:06.000Z",
+              "kind": "hard",
+              "summary": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion that has killed 42 people.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/def8a51b-c53a-4b7b-96d6-f3c15992273a_f6f55c73.jpg?itok=M_tGjLiX&v=1797664054"
+            },
+            {
+              "source": "nyt",
+              "headline": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+              "date": "2026-12-20T06:00:07.000Z",
+              "kind": "investigative",
+              "summary": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "scmp",
+              "headline": "Families wait for worst as India mine rescue enters final push",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+              "date": "2026-12-20T10:46:05.000Z",
+              "kind": "hard",
+              "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/10202206-0615-4dd6-8c71-cd410addef3a_a00ef299.jpg?itok=kaZIFl2E&v=1797763563"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+              "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
+              "date": "2026-12-20T22:28:58.000Z",
+              "kind": "hard",
+              "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+              "summaryV": 3
+            }
+          ],
+          "thread": "t1j8d8aa",
+          "stats": {
+            "v": 2,
+            "at": "2026-12-19T00:43:37.936Z",
+            "series": [
+              {
+                "title": "Fatalities in Indian coal mine accidents, by year",
+                "unit": "persons killed",
+                "publisher": "Ministry of Coal (via Press Information Bureau)",
+                "points": [
+                  {
+                    "period": "2020",
+                    "value": 53,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "source": "Measures in place to Ensure Coal Mines Safety"
+                  },
+                  {
+                    "period": "2021",
+                    "value": 51,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "source": "Measures in place to Ensure Coal Mines Safety"
+                  },
+                  {
+                    "period": "2022",
+                    "value": 28,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "source": "Measures in place to Ensure Coal Mines Safety"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "title": "Measures in place to Ensure Coal Mines Safety",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "Both series track fatalities and fatal accidents at Indian coal mines, the same kind of mine-safety disaster the story describes.",
+                "reused": true,
+                "checkedAt": "2026-12-15T15:35:42.777Z"
+              },
+              {
+                "title": "Fatal accidents at Indian coal mines, by year",
+                "unit": "number of fatal accidents",
+                "publisher": "Ministry of Coal (via Press Information Bureau)",
+                "points": [
+                  {
+                    "period": "2020",
+                    "value": 48,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "source": "Measures in place to Ensure Coal Mines Safety"
+                  },
+                  {
+                    "period": "2021",
+                    "value": 43,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "source": "Measures in place to Ensure Coal Mines Safety"
+                  },
+                  {
+                    "period": "2022",
+                    "value": 24,
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "source": "Measures in place to Ensure Coal Mines Safety"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
+                    "title": "Measures in place to Ensure Coal Mines Safety",
+                    "domain": "pib.gov.in"
+                  }
+                ],
+                "domains": [
+                  "pib.gov.in"
+                ],
+                "dropped": 0,
+                "why": "Both series track fatalities and fatal accidents at Indian coal mines, the same kind of mine-safety disaster the story describes.",
+                "reused": true,
+                "checkedAt": "2026-12-15T15:35:42.777Z"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sitlhg3",
+          "headline": "Who is Iran’s new oil minister, Hamid Bovard?",
+          "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+          "source": "aljazeera",
+          "date": "2026-12-20T20:19:08.000Z",
+          "relevance": "medium",
+          "why": "Iran's parliament has approved Hamid Bovard as oil minister while US sanctions and energy pressures mount. India imports most of its crude oil, so it would feel any change in Iranian policy only indirectly, through global oil prices.",
+          "implications": [
+            "A new minister could change how Iran manages oil production, exports and talks with buyers, which matters to Asian importers that weigh Iranian supply against sanctions risk.",
+            "If sanctions further limit Iranian oil reaching the market, global supply could tighten and lift crude prices, which would raise India's import bill."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-21T00:31:44.978Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "low",
+              "reason": "The report describes no change in oil flows to India. Any effect would run indirectly through global crude prices and sanctions risk, which makes the exposure low for now."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "A ministerial appointment changes policy slowly, and no immediate change in oil supply or sanctions is reported."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Al Jazeera report of the parliamentary approval, and the new minister's policy plans and any change in sanctions are not detailed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "possible fuel price pressure",
+                "effect": "If Iranian supply tightens and global crude prices rise, refiners' costs could increase and may eventually feed through to petrol and diesel prices, though no such move is reported.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "unclear",
+                "what": "crude import bill",
+                "effect": "Higher global crude prices caused by tighter Iranian supply could raise the cost of India's oil imports and put pressure on the trade balance.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any statement by the new oil minister on Iran's oil production, export plans or dealings with buyers",
+                "why": "It would show whether Iranian supply to the world market is likely to change.",
+                "when": "",
+                "where": "Iran's oil ministry"
+              },
+              {
+                "what": "New US sanctions measures or enforcement actions targeting Iranian oil",
+                "why": "They would indicate whether Iranian barrels are likely to be squeezed out of the global market.",
+                "when": "",
+                "where": "US Treasury Department"
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it uses, so movements in global prices reach its fuel costs and its trade balance.",
+              "Indian refiners have in the past cut Iranian purchases when US sanctions applied, so Iran now matters to India mainly through world prices."
+            ],
+            "terms": [
+              {
+                "term": "US sanctions",
+                "meaning": "Legal restrictions imposed by the United States on trade and financial dealings with a country, which can lead banks and buyers to avoid that country's oil."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Parliament approves new oil minister",
+                    "detail": "Iran's parliament has approved Hamid Bovard as oil minister, placing him in charge of the energy sector as US sanctions and energy pressures mount.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Sanctions and energy pressure persist",
+                    "detail": "The new minister takes office under mounting US sanctions, which limit how freely Iran can sell its oil and shape the choices he can make.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Global crude supply and prices may shift",
+                    "detail": "If his policies or tighter sanctions change how much Iranian oil reaches the market, world crude prices could move, which would affect India's import costs and fuel prices.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach India if the new minister's policies leave Iranian exports and global crude supply unchanged, or if other producers fully offset any shortfall."
+              }
+            }
+          },
+          "place": {
+            "name": "Tehran",
+            "country": "Iran",
+            "lat": 35.69,
+            "lon": 51.39,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Who is Iran’s new oil minister, Hamid Bovard?",
+              "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+              "date": "2026-12-20T20:19:08.000Z",
+              "kind": "hard",
+              "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1920%2C1440"
+            }
+          ],
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1920%2C1440",
+          "thread": "t2pomob"
+        },
         {
           "id": "s1cu0zlw",
           "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
@@ -246,301 +671,6 @@
           },
           "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
           "thread": "tq5ix5r"
-        },
-        {
-          "id": "su5hi6",
-          "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-          "source": "guardian",
-          "date": "2026-12-18T05:33:27.000Z",
-          "relevance": "medium",
-          "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=044b54fc549ddf03871f0c0c540a01e4",
-          "why": "An explosion at an underground coal mine in West Bengal has killed 50 people, and rescuers are fighting toxic gases and flooding. The disaster raises questions about safety in India's expanding coal sector.",
-          "implications": [
-            "France 24 reports that 58 people were trapped after the blast. That would leave several miners still missing, although the BBC reports doubts about how many workers were actually inside.",
-            "The New York Times reports that miners say they warned their bosses for weeks about dangerous conditions. If confirmed, this could focus scrutiny on how the mine was supervised and who ignored the warnings.",
-            "Rescue teams face waterlogging, toxic gases and damaged infrastructure. Army divers have joined the effort, which shows how hard it is to reach the deepest parts of the mine.",
-            "A disaster of this size could prompt state and central authorities to review safety inspections at other underground coal mines, which may affect how those mines operate."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-20T12:42:40.601Z",
-            "tier": "deep",
-            "primary": "impact_chain",
-            "complement": "scenarios",
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "The disaster directly concerns the safety of Indian workers, and it has killed dozens of miners and their families' breadwinners in West Bengal."
-            },
-            "horizon": {
-              "value": "now",
-              "reason": "The rescue and recovery operation is in its final stage, and families are receiving news of deaths as bodies are recovered."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Several outlets cite government figures, but the death toll is still rising, the number of workers inside is uncertain, and the warnings rest on The New York Times' interviews."
-            },
-            "outlets": 6,
-            "affected": [],
-            "watch": [
-              {
-                "what": "Rescuers reaching the far end of the mine and completing the recovery of bodies",
-                "why": "This would settle the final death toll and show whether any of the missing workers survived.",
-                "when": "up to five more days",
-                "where": ""
-              },
-              {
-                "what": "An official count of how many workers were inside the mine at the time of the blast",
-                "why": "It would show whether the confirmed figures cover everyone who was inside the mine.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Any official inquiry into the explosion and into the miners' reported safety warnings",
-                "why": "It would show whether authorities will examine supervision failures and could lead to wider mine-safety checks.",
-                "when": "",
-                "where": "Directorate General of Mines Safety"
-              }
-            ],
-            "context": [
-              "Coal supplies most of India's electricity, and the government has pushed to raise domestic output to cut imports and meet rising power demand.",
-              "Underground coal mines carry a risk that methane and coal dust build up and explode, so ventilation, gas monitoring and evacuation routes are central to mine safety.",
-              "Safety in Indian mines is regulated by the central government's Directorate General of Mines Safety (DGMS), which inspects mines and investigates serious accidents."
-            ],
-            "terms": [
-              {
-                "term": "toxic gases",
-                "meaning": "Poisonous gases such as carbon monoxide that collect underground after a mine explosion and endanger both trapped workers and rescuers."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Explosion traps miners underground",
-                    "detail": "An explosion at an underground coal mine in West Bengal trapped 58 people, according to France 24. Authorities have now confirmed 50 deaths.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Rescue slowed by gas and flooding",
-                    "detail": "Toxic gases, waterlogging and damaged infrastructure have slowed the rescue for about a week. Authorities have told families to prepare for the worst as army divers join the recovery.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Safety warnings come to light",
-                    "detail": "The New York Times reports that miners say they warned their bosses for weeks about dangerous conditions, and the BBC reports questions over how many workers were inside the mine.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Possible scrutiny of mine safety",
-                    "detail": "These questions could lead to official inquiries and closer inspection of underground coal mines. That may affect how mines across India are supervised and operated.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "Wider effects would stay limited if authorities treat the blast as an isolated failure at one mine and do not open inquiries or tighten inspections elsewhere."
-              },
-              "scenarios": {
-                "question": "Will rescuers find any of the remaining missing miners alive, and how many workers were actually inside the mine?",
-                "scenarios": [
-                  {
-                    "name": "Survivors found",
-                    "what": "Rescuers reach the far end of the mine and find some missing workers alive, despite toxic gases and flooding.",
-                    "signal": "Authorities announce that trapped workers have been brought out alive from the deeper sections of the mine.",
-                    "india_effect": "Survivors' accounts could clarify what happened before the blast. Such accounts may shape any inquiry into the miners' reported safety warnings."
-                  },
-                  {
-                    "name": "Recovery confirms full loss",
-                    "what": "As authorities have warned families, the final push recovers only bodies, and the death toll rises further.",
-                    "signal": "Authorities end the rescue operation and announce a final death toll above the current 50.",
-                    "india_effect": "The disaster would be confirmed as one of India's deadliest mining accidents in decades, which could increase pressure for accountability and tighter mine-safety enforcement."
-                  },
-                  {
-                    "name": "Headcount revised",
-                    "what": "Investigators find that more workers were inside the mine than the 58 initially reported as trapped.",
-                    "signal": "Officials or company records revise the number of workers who were underground when the explosion happened.",
-                    "india_effect": "A revised headcount could raise questions about record-keeping and workforce practices in coal mining, and may affect how inspectors monitor who works underground."
-                  }
-                ]
-              }
-            }
-          },
-          "place": {
-            "name": "Coal mine, India",
-            "country": "India",
-            "lat": 22,
-            "lon": 79
-          },
-          "reports": [
-            {
-              "source": "guardian",
-              "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-              "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-              "date": "2026-12-18T05:33:27.000Z",
-              "kind": "breaking",
-              "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading",
-              "summaryV": 3,
-              "lede": "Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said.",
-              "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=044b54fc549ddf03871f0c0c540a01e4"
-            },
-            {
-              "source": "bbc",
-              "headline": "India mine blast toll rises to 42 as search for missing workers continues",
-              "url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo",
-              "date": "2026-12-18T06:13:25.000Z",
-              "kind": "hard",
-              "summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d387/live/72435fa0-faa2-11f1-adf2-2fe89d6085c8.jpg"
-            },
-            {
-              "source": "france24",
-              "headline": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-              "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-              "date": "2026-12-18T07:36:07.000Z",
-              "kind": "hard",
-              "summary": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine following the blast and rescue workers are still searching for survivors.",
-              "summaryV": 3,
-              "image": "https://s.france24.com/media/display/2d18f7f2-fab4-11f1-8b49-93f4f5b28d02/w:1024/p:16x9/AP26350312088520.jpg"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "‘I want my brother back’: Families of missing Indian coal miners despair",
-              "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
-              "date": "2026-12-18T10:32:27.000Z",
-              "kind": "soft",
-              "summary": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
-              "summaryV": 3
-            },
-            {
-              "source": "france24",
-              "headline": "The human cost of India’s growing coal industry",
-              "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-              "date": "2026-12-18T19:27:44.000Z",
-              "kind": "feature",
-              "summary": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-              "summaryV": 3,
-              "image": "https://s.france24.com/media/display/6b8600c0-fb0e-11f1-82bf-dda51d11c6f2/w:1024/p:16x9/AP26349155553270.jpg"
-            },
-            {
-              "source": "scmp",
-              "headline": "Hopes fade for missing Indian miners after blast kills 42",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
-              "date": "2026-12-19T07:27:06.000Z",
-              "kind": "hard",
-              "summary": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion that has killed 42 people.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/def8a51b-c53a-4b7b-96d6-f3c15992273a_f6f55c73.jpg?itok=M_tGjLiX&v=1797664054"
-            },
-            {
-              "source": "nyt",
-              "headline": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
-              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-              "date": "2026-12-20T06:00:07.000Z",
-              "kind": "investigative",
-              "summary": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg"
-            },
-            {
-              "source": "scmp",
-              "headline": "Families wait for worst as India mine rescue enters final push",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
-              "date": "2026-12-20T10:46:05.000Z",
-              "kind": "hard",
-              "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/10202206-0615-4dd6-8c71-cd410addef3a_a00ef299.jpg?itok=kaZIFl2E&v=1797763563"
-            }
-          ],
-          "thread": "t1j8d8aa",
-          "stats": {
-            "v": 2,
-            "at": "2026-12-19T00:43:37.936Z",
-            "series": [
-              {
-                "title": "Fatalities in Indian coal mine accidents, by year",
-                "unit": "persons killed",
-                "publisher": "Ministry of Coal (via Press Information Bureau)",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 53,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "source": "Measures in place to Ensure Coal Mines Safety"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 51,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "source": "Measures in place to Ensure Coal Mines Safety"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 28,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "source": "Measures in place to Ensure Coal Mines Safety"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "title": "Measures in place to Ensure Coal Mines Safety",
-                    "domain": "pib.gov.in"
-                  }
-                ],
-                "domains": [
-                  "pib.gov.in"
-                ],
-                "dropped": 0,
-                "why": "Both series track fatalities and fatal accidents at Indian coal mines, the same kind of mine-safety disaster the story describes.",
-                "reused": true,
-                "checkedAt": "2026-12-15T15:35:42.777Z"
-              },
-              {
-                "title": "Fatal accidents at Indian coal mines, by year",
-                "unit": "number of fatal accidents",
-                "publisher": "Ministry of Coal (via Press Information Bureau)",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 48,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "source": "Measures in place to Ensure Coal Mines Safety"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 43,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "source": "Measures in place to Ensure Coal Mines Safety"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 24,
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "source": "Measures in place to Ensure Coal Mines Safety"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1946382&reg=3&lang=2",
-                    "title": "Measures in place to Ensure Coal Mines Safety",
-                    "domain": "pib.gov.in"
-                  }
-                ],
-                "domains": [
-                  "pib.gov.in"
-                ],
-                "dropped": 0,
-                "why": "Both series track fatalities and fatal accidents at Indian coal mines, the same kind of mine-safety disaster the story describes.",
-                "reused": true,
-                "checkedAt": "2026-12-15T15:35:42.777Z"
-              }
-            ]
-          }
         },
         {
           "id": "se6g5vh",
@@ -39822,238 +39952,6 @@
                 ],
                 "dropped": 0,
                 "why": "Both series track U.S. oil imports from Russia, the same country and flow at the center of the story's reported diesel deal and the sanctions debate.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:10:06.410Z"
-              }
-            ]
-          }
-        },
-        {
-          "id": "s1vngyow",
-          "headline": "Russia to send first diesel tanker to the US amid Trump deal",
-          "url": "https://www.aljazeera.com/economy/2026/10/21/russia-to-send-first-diesel-tanker-to-the-us-amid-trump-deal",
-          "source": "aljazeera",
-          "date": "2026-10-21T14:54:55.000Z",
-          "relevance": "medium",
-          "why": "Al Jazeera reports that Russia will send its first diesel tanker to the US on Thursday, to an undisclosed port, amid a deal linked to President Trump. It could matter to India as a diesel exporter and Russian oil buyer.",
-          "implications": [
-            "The report gives no volumes or deal terms, so the shipment may be a single symbolic cargo and not the start of a large trade.",
-            "If Russian diesel flows to the US grew, it could change global diesel trade patterns and competition among refined fuel exporters, including Indian refiners."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T17:24:44.055Z",
-            "tier": "quick",
-            "primary": "trade_flow",
-            "complement": null,
-            "features": [
-              "trade_flow"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report describes one tanker and gives no volumes or deal details, so no direct channel to Indian fuel prices or supplies is reported. Any effect would come indirectly through global diesel markets."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Any change in global diesel trade would depend on whether further shipments follow, which is not reported and would take time to show."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The report rests on a single short Al Jazeera item; the port, the cargo size and the terms of the Trump deal are not disclosed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Large exporters",
-                "direction": "unclear",
-                "what": "diesel export competition",
-                "effect": "Indian refiners that export diesel could face added competition if Russian diesel reaches new markets such as the US in larger quantities.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "The tanker's departure for the US and the disclosure of its destination port",
-                "why": "It would confirm that the shipment has started and show how the deal works in practice.",
-                "when": "2026-10-22",
-                "where": ""
-              },
-              {
-                "what": "Official details of the Trump deal and any further Russian diesel cargoes to the US",
-                "why": "They would show whether this is a one-off cargo or a lasting trade flow.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India is a large importer of crude oil and also exports refined fuels such as diesel, so shifts in who sells diesel to whom can affect Indian refiners' markets."
-            ],
-            "terms": [],
-            "frameworks": {
-              "trade_flow": {
-                "good": "diesel",
-                "actors": [
-                  {
-                    "country": "Russia",
-                    "role": "exporter",
-                    "is_india": false
-                  },
-                  {
-                    "country": "United States",
-                    "role": "importer",
-                    "is_india": false
-                  }
-                ],
-                "change": {
-                  "type": "start",
-                  "effective": "2026-10-22"
-                },
-                "india_position": {
-                  "role": "rival_exporter",
-                  "note": "India exports refined fuels, so larger Russian diesel sales to new buyers could add competition for Indian refiners. The reports give no volumes, so the effect on Indian sellers is uncertain and may be small."
-                },
-                "volumes": []
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Russia to send first diesel tanker to the US amid Trump deal",
-              "url": "https://www.aljazeera.com/economy/2026/10/21/russia-to-send-first-diesel-tanker-to-the-us-amid-trump-deal",
-              "date": "2026-10-21T14:54:55.000Z",
-              "kind": "hard",
-              "summary": "Russia will send on Thursday its first diesel tanker to the US to an undisclosed port.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad8c7dc48b83-1792591836.jpg?resize=1920%2C1440"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Will Russia’s diesel shipment to the US lower prices before midterms?",
-              "url": "https://www.aljazeera.com/economy/2026/10/21/will-russias-diesel-shipment-to-the-us-lower-prices-before-midterms",
-              "date": "2026-10-21T20:54:27.000Z",
-              "kind": "hard",
-              "summary": "Moscow dispatches its inaugural diesel shipment to the US, aiming to ease fuel shortages as midterm elections loom.",
-              "summaryV": 3
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad8c7dc48b83-1792591836.jpg?resize=1920%2C1440",
-          "thread": "t1uohici",
-          "place": {
-            "name": "Moscow",
-            "country": "Russia",
-            "lat": 55.76,
-            "lon": 37.62,
-            "involves": [
-              "United States"
-            ]
-          },
-          "priority": 60,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-02T06:29:49.115Z",
-            "series": [
-              {
-                "title": "U.S. imports of distillate fuel oil (diesel) from Russia, annual",
-                "unit": "thousand barrels",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2019",
-                    "value": 2436,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  },
-                  {
-                    "period": "2020",
-                    "value": 3207,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 8809,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 2267,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "title": "Distillate Fuel Oil Imports from Russia",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series track petroleum flows between Russia and the United States, the same country pair and trade direction as the story's diesel tanker shipment, with one covering diesel specifically and the o",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:06.829Z"
-              },
-              {
-                "title": "U.S. net imports of crude oil and products from Russia",
-                "unit": "thousand barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 540,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2021",
-                    "value": 673,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2022",
-                    "value": 147,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2023",
-                    "value": 0,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2024",
-                    "value": 0,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2025",
-                    "value": 0,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "title": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S.",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series track petroleum flows between Russia and the United States, the same country pair and trade direction as the story's diesel tanker shipment, with one covering diesel specifically and the o",
                 "reused": true,
                 "checkedAt": "2026-10-13T23:10:06.410Z"
               }
@@ -92460,6 +92358,17 @@
               "kind": "hard",
               "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
               "summaryV": 3
+            },
+            {
+              "source": "guardian",
+              "headline": "US Senate passes export-control bill amid Nvidia concerns",
+              "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+              "date": "2026-12-21T00:19:42.000Z",
+              "kind": "hard",
+              "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
+              "summaryV": 3,
+              "lede": "The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.",
+              "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36"
             }
           ],
           "stats": {
@@ -106892,189 +106801,6 @@
           },
           "placeTried": true,
           "priority": 75
-        },
-        {
-          "id": "s15l728e",
-          "headline": "Inside India newsletter: Asia’s hottest data center market aims to quell concerns over water and power use",
-          "url": "https://www.cnbc.com/2026/10/22/india-data-center-google-amazon.html",
-          "source": "cnbc",
-          "date": "2026-10-22T00:07:48.000Z",
-          "relevance": "medium",
-          "why": "",
-          "implications": [],
-          "place": {
-            "name": "India",
-            "country": "India",
-            "lat": 20.6,
-            "lon": 78.9
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "Inside India newsletter: Asia’s hottest data center market aims to quell concerns over water and power use",
-              "url": "https://www.cnbc.com/2026/10/22/india-data-center-google-amazon.html",
-              "date": "2026-10-22T00:07:48.000Z",
-              "kind": "feature",
-              "summary": "India is grappling with growing public anger against data centers that pose a threat to its ambitions to host the whole world's data.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108436227-1792484468325-gettyimages-2299069320-AFP_C83L2RR.jpeg?v=1792484492&w=1920&h=1080"
-            }
-          ],
-          "image": "https://image.cnbcfm.com/api/v1/image/108436227-1792484468325-gettyimages-2299069320-AFP_C83L2RR.jpeg?v=1792484492&w=1920&h=1080",
-          "thread": "tsluzs0",
-          "priority": 25
-        },
-        {
-          "id": "s19f1z8u",
-          "headline": "Calls grow for India to lure tech talent home as US tightens job curbs",
-          "url": "https://www.scmp.com/week-asia/economics/article/3371404/calls-grow-india-lure-tech-talent-home-us-tightens-job-curbs",
-          "source": "scmp",
-          "date": "2026-10-19T11:57:16.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/19/fc070834-3790-4136-aac1-678ccfda7f6d_e44b5b25.jpg?itok=smFR2eBU&v=1792411026",
-          "why": "Tighter US visa, sponsorship and green card rules, together with US tech firms cutting foreign hiring, are making American jobs and residency harder for Indian graduates and tech workers. This is pushing some home and prompting calls for India to attract them back.",
-          "implications": [
-            "Indian students weighing costly US master's degrees may reconsider, because the reports describe graduates struggling to secure the employer sponsorship they need to stay and work after their studies.",
-            "Families that borrowed to fund overseas education could face financial strain if graduates return without US jobs, because loan repayments may have been planned around foreign salaries.",
-            "Returning graduates could add skilled talent to India's technology sector, and the South China Morning Post reports growing calls for India to lure such talent home.",
-            "The BBC reports that green card curbs are putting permanent residency further out of reach for many Indians already working in the US, which adds uncertainty to their long-term plans."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T05:10:58.352Z",
-            "tier": "standard",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [],
-            "exposure": {
-              "level": "medium",
-              "reason": "The effect reaches India through the US job and residency prospects of Indian students and tech workers. That concentrates it on one industry and one bilateral relationship rather than on household essentials."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The effect builds over academic and hiring cycles as graduates look for work after their courses end and students decide on future applications."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a South China Morning Post report and a BBC feature; neither summary cites an on-record official, and the specific rule changes are not detailed."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Students abroad",
-                "direction": "down",
-                "what": "US job prospects after graduation",
-                "effect": "Indian graduates in the US find it harder to get jobs because frequent visa rule changes and employer sponsorship requirements deter hiring, so some are returning to India.",
-                "basis": "reported"
-              },
-              {
-                "group": "IT & services workers",
-                "direction": "down",
-                "what": "US residency prospects",
-                "effect": "Indian tech workers in the US face green card curbs and reduced foreign hiring by tech firms, which makes permanent residency increasingly distant for many.",
-                "basis": "reported"
-              },
-              {
-                "group": "Salaried workers",
-                "direction": "mixed",
-                "what": "competition for tech jobs",
-                "effect": "Graduates returning from the US could increase competition for skilled technology jobs in India while also widening the talent pool available to Indian employers.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "US government announcements of further changes to visa, sponsorship or green card rules",
-                "why": "These would show whether pressure on Indian graduates and tech workers in the US is easing or intensifying.",
-                "when": "",
-                "where": "US Citizenship and Immigration Services (USCIS)"
-              },
-              {
-                "what": "Indian government schemes or incentives aimed at attracting overseas tech talent back to India",
-                "why": "These would indicate whether the reported calls to lure talent home are turning into actual policy.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India sends one of the largest groups of international students to the United States, and Indian professionals have long been among the main users of US skilled-worker visas, particularly in technology.",
-              "US green cards are subject to per-country limits, so applicants from high-demand countries such as India typically wait far longer for permanent residency than applicants from most other countries.",
-              "Indian IT services companies earn a large share of their revenue from US clients and have historically relied on sending staff to work on-site in the United States."
-            ],
-            "terms": [
-              {
-                "term": "green card",
-                "meaning": "A US permanent resident card that allows a foreign national to live and work in the United States indefinitely."
-              },
-              {
-                "term": "employer sponsorship",
-                "meaning": "The process in which a US employer formally backs a foreign worker's visa or residency application, which is usually required to work there."
-              }
-            ],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "US tightens visa and residency rules",
-                    "detail": "The US administration has imposed immigration curbs, including on green cards, and visa and employer sponsorship rules change frequently. This makes it harder for foreign graduates and workers to stay.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "US tech firms cut foreign hiring",
-                    "detail": "The BBC reports that US technology companies are reducing their hiring of foreign workers, which narrows job options for Indian graduates and professionals seeking to remain in the country.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Indian graduates return home",
-                    "detail": "Some Indian graduates are returning home after failing to find US jobs. The South China Morning Post cites a data science master's graduate from Pace University who returned to India in October.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Indian job market absorbs returnees",
-                    "detail": "Returnees could add skilled talent to India's technology sector and raise competition for jobs. This may strengthen the growing calls for India to attract overseas tech talent back home.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would stall if US authorities eased visa and green card rules or if US technology firms resumed hiring foreign graduates at earlier levels."
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "Calls grow for India to lure tech talent home as US tightens job curbs",
-              "url": "https://www.scmp.com/week-asia/economics/article/3371404/calls-grow-india-lure-tech-talent-home-us-tightens-job-curbs",
-              "date": "2026-10-19T11:57:16.000Z",
-              "kind": "hard",
-              "summary": "After completing a master’s degree in data science at Pace University in New York in May last year, Tarun returned to India in October, saying frequent changes in US visa rules and employer sponsorship requirements had made it difficult for him to find a job in the world’s largest economy.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/19/fc070834-3790-4136-aac1-678ccfda7f6d_e44b5b25.jpg?itok=smFR2eBU&v=1792411026"
-            },
-            {
-              "source": "bbc",
-              "headline": "Trump's green card curbs test Indian tech workers' American dream",
-              "url": "https://www.bbc.co.uk/news/articles/cqj34j7dk771o",
-              "date": "2026-10-21T23:06:37.000Z",
-              "kind": "feature",
-              "summary": "With immigration curbs and tech firms cutting foreign hiring, US residency is becoming a distant dream for many Indians.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51e1/live/804b8da0-cc6e-11f1-baeb-8d65d4bcd7ab.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/51e1/live/804b8da0-cc6e-11f1-baeb-8d65d4bcd7ab.jpg"
-            }
-          ],
-          "thread": "t1glzf0p",
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.91,
-            "lon": -77.04,
-            "involves": [
-              "India"
-            ]
-          },
-          "priority": 65
         }
       ]
     },
@@ -139807,199 +139533,6 @@
           "thread": "tcgsca7",
           "finChecked": true,
           "priority": 60
-        },
-        {
-          "id": "swrarpu",
-          "headline": "Putin orders release of jailed American as he meets Trump envoy for Ukraine talks",
-          "url": "https://www.theguardian.com/world/2026/oct/21/putin-witkoff-russia-ukraine-trump-stephen-hubbard-release",
-          "source": "guardian",
-          "date": "2026-10-21T15:24:58.000Z",
-          "relevance": "medium",
-          "image": "https://i.guim.co.uk/img/media/3b6f9d48538efe71034a096db4868d7da488b502/460_0_4252_3402/master/4252.jpg?width=700&quality=85&auto=format&fit=max&s=dee286bf18b296c565836a82508333b6",
-          "why": "Vladimir Putin met US envoy Steve Witkoff and freed a jailed American. Moscow indicated that trilateral talks with Ukraine could resume in November, a process that may eventually shape the sanctions and oil flows on which India's Russian crude purchases depend.",
-          "implications": [
-            "Any peace process could alter Western sanctions on Russian oil, which may change the discounts and payment conditions faced by Indian refiners buying Russian crude.",
-            "Russia's demand that Ukraine make \"necessary decisions\" suggests the two sides remain far apart, so strikes on energy infrastructure may continue to unsettle global fuel prices.",
-            "The release of Stephen Hubbard signals warmer US–Russia contact, which could change the diplomatic pressure India faces over its trade with Russia."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-21T21:56:50.410Z",
-            "tier": "standard",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is India's crude oil trade with Russia. These talks have changed nothing yet, so the effect on Indian fuel costs remains potential rather than immediate."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Talks could resume only in November, and any change to sanctions or oil flows would take further time to emerge."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "The Guardian and CBS News report the meeting and the release, but the November resumption of talks is only indicated by Moscow and remains unconfirmed."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel import costs",
-                "effect": "Progress or failure in talks could shift global oil prices and sanctions on Russian crude, which may feed through to the price of fuel refined in India.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Russia trade conditions",
-                "effect": "Indian firms trading with Russia may face changed sanctions risk and payment conditions if US–Russia diplomacy produces a settlement.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Resumption of trilateral talks involving the United States, Russia and Ukraine",
-                "why": "Their resumption would show whether diplomacy is gaining momentum while strikes on infrastructure continue.",
-                "when": "November 2026",
-                "where": "Kremlin"
-              },
-              {
-                "what": "Further Russian or Ukrainian strikes on power infrastructure and oil depots",
-                "why": "Continued strikes would show the war remains at the infrastructure-attack level despite the diplomatic contacts.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India has consistently called for dialogue and diplomacy to end the war while maintaining close defence and energy ties with Russia."
-            ],
-            "terms": [
-              {
-                "term": "ICC",
-                "meaning": "The International Criminal Court, a tribunal in The Hague that has issued an arrest warrant for Vladimir Putin."
-              },
-              {
-                "term": "trilateral talks",
-                "meaning": "Negotiations involving three parties, here the United States, Russia and Ukraine."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "This story adds diplomacy: Putin met US envoy Steve Witkoff, freed jailed American Stephen Hubbard, and Moscow indicated trilateral talks with Ukraine could resume in November.",
-                "evidence": "The reports describe talks, a prisoner release and statements, but no ceasefire or halt to fighting. The war therefore remains at the level of strikes on each other's power infrastructure set on 2026-10-18.",
-                "next_signals": [
-                  {
-                    "rung": 5,
-                    "signal": "A renewed energy ceasefire takes effect and both sides stop striking power infrastructure and oil depots, while other fighting continues."
-                  },
-                  {
-                    "rung": 7,
-                    "signal": "Either side announces general mobilisation or launches major new offensives across the whole front alongside continued infrastructure strikes."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "trade"
-                ],
-                "conflict": "wzti51f",
-                "applied": "none",
-                "from": 6
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "guardian",
-              "headline": "Putin orders release of jailed American as he meets Trump envoy for Ukraine talks",
-              "url": "https://www.theguardian.com/world/2026/oct/21/putin-witkoff-russia-ukraine-trump-stephen-hubbard-release",
-              "date": "2026-10-21T15:24:58.000Z",
-              "kind": "hard",
-              "summary": "Russia frees Stephen Hubbard after US request while Steve Witkoff praises Putin, wanted by ICC as war criminal, as a ‘humanitarian’",
-              "summaryV": 3,
-              "lede": "Europe live – latest updates",
-              "image": "https://i.guim.co.uk/img/media/3b6f9d48538efe71034a096db4868d7da488b502/460_0_4252_3402/master/4252.jpg?width=700&quality=85&auto=format&fit=max&s=dee286bf18b296c565836a82508333b6"
-            },
-            {
-              "source": "cbs",
-              "headline": "Russia says Ukraine must make \"necessary decisions\" to end the war",
-              "url": "https://www.cbsnews.com/news/russia-ukraine-war-witkoff-putin-trump-zelenskyy/",
-              "date": "2026-10-21T17:15:19.000Z",
-              "kind": "hard",
-              "summary": "U.S. envoy Steve Witkoff, meeting with Vladimir Putin in Russia, voiced hope for new trilateral talks involving Ukraine, and Moscow indicated the talks could resume in November.",
-              "summaryV": 3
-            },
-            {
-              "source": "npr",
-              "headline": "Putin releases American Stephen Hubbard from Russian prison",
-              "url": "https://www.npr.org/2026/10/21/nx-s1-6010608/putin-releases-american-stephen-hubbard-from-russian-prison",
-              "date": "2026-10-21T22:39:19.000Z",
-              "kind": "hard",
-              "summary": "Russian President Vladimir Putin has freed another American, 74-year-old Michigan native Stephen Hubbard, from a Russian prison following a request from President Trump.",
-              "summaryV": 3
-            }
-          ],
-          "thread": "tq9ru94",
-          "conflict": "wzti51f",
-          "finChecked": true,
-          "place": {
-            "name": "Moscow",
-            "country": "Russia",
-            "lat": 55.76,
-            "lon": 37.62,
-            "involves": [
-              "United States"
-            ]
-          },
-          "priority": 70
-        },
-        {
-          "id": "s1qhf3m6",
-          "headline": "Trump, Putin and Xi at one table, without Ukraine. What Moscow wants from the proposal and why Beijing might agree.",
-          "url": "https://www.dw.com/en/trump-putin-and-xi-at-one-table-without-ukraine-what-moscow-wants-from-the-proposal-and-why-beijing-might-agree/a-79726190",
-          "source": "dw",
-          "date": "2026-10-21T19:32:00.000Z",
-          "relevance": "medium",
-          "why": "",
-          "implications": [],
-          "place": {
-            "name": "Moscow",
-            "country": "Russia",
-            "lat": 55.75,
-            "lon": 37.62,
-            "involves": [
-              "China",
-              "United States",
-              "Ukraine"
-            ]
-          },
-          "reports": [
-            {
-              "source": "dw",
-              "headline": "Trump, Putin and Xi at one table, without Ukraine. What Moscow wants from the proposal and why Beijing might agree.",
-              "url": "https://www.dw.com/en/trump-putin-and-xi-at-one-table-without-ukraine-what-moscow-wants-from-the-proposal-and-why-beijing-might-agree/a-79726190",
-              "date": "2026-10-21T19:32:00.000Z",
-              "kind": "feature",
-              "summary": "Moscow is pushing for a summit with Donald Trump and Xi Jinping to discuss ending the war in Ukraine, without Kyiv or the EU. What does Russia hope to gain, and why might China be willing to take part?",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://static.dw.com/image/78582192_6.jpg"
-            }
-          ],
-          "image": "https://static.dw.com/image/78582192_6.jpg",
-          "thread": "t1n5yxh0",
-          "finChecked": true,
-          "priority": 25
         }
       ]
     }
@@ -140076,14 +139609,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 76,
-      "kept": 5,
-      "guarded": 1
+      "judged": 53,
+      "kept": 4,
+      "guarded": 0
     },
     "health": {
-      "day": "2026-12-20",
+      "day": "2026-12-21",
       "newStories24h": 9,
-      "keepRate2d": 0.067,
+      "keepRate2d": 0.07,
       "alarm": [
         "only 9 new stories in 24 hours (expected 10+)"
       ]
@@ -140094,27 +139627,26 @@
       "active": 11
     },
     "places": {
-      "labelled": 1,
+      "labelled": 0,
       "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-20T12:42:51.270Z",
+      "since": "2026-12-20T19:27:29.100Z",
       "counts": {
-        "section": 18,
-        "live_blog": 2
+        "section": 8,
+        "live_blog": 1
       },
       "examples": {
         "section": [
-          "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-          "Storm to cause 'problems with Christmas travel' in the US",
-          "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
-          "Protesters take to streets of Tel Aviv against new Israeli government – video",
-          "Manchester United go bottom of Premier League table after defeat to Arsenal"
+          "Christmas pudding rises to the occasion as lighter options get their just deserts",
+          "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | A",
+          "Students narrowly escape university fire in Hama, Syria",
+          "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "What will the end of the UN mission in Lebanon mean?"
         ],
         "live_blog": [
-          "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it hap",
-          "Arsenal defeat Manchester United 3-2 LIVE: Premier League"
+          "Iran war live: Araghchi says Iranians will not kneel despite US sanctions"
         ]
       }
     },
@@ -140122,10 +139654,10 @@
       "moved": 0,
       "checked": 0
     },
-    "analysed": 76,
-    "added": 3,
+    "analysed": 53,
+    "added": 1,
     "merged": 2,
-    "rejected": 71,
+    "rejected": 50,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
@@ -140136,7 +139668,7 @@
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 203
+        "items": 202
       },
       "npr": {
         "feedsOk": 4,
@@ -140146,7 +139678,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 11
+        "items": 12
       },
       "mercopress": {
         "feedsOk": 3,
@@ -140156,12 +139688,12 @@
       "abc": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 31
+        "items": 33
       },
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 187
+        "items": 186
       },
       "cnbc": {
         "feedsOk": 3,
@@ -140181,7 +139713,7 @@
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 80
+        "items": 81
       },
       "africanews": {
         "feedsOk": 1,
@@ -140200,13 +139732,13 @@
       "summaries": 0
     },
     "threads": {
-      "assigned": 3,
+      "assigned": 1,
       "created": 1,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 2,
-      "due": 2
+      "written": 0,
+      "due": 0
     },
     "kinds": {
       "labelled": 0,
@@ -140214,79 +139746,47 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 2,
+      "done": 0,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 3,
-      "found": 1,
-      "reused": 2,
+      "searched": 0,
+      "found": 0,
+      "reused": 0,
       "none": 0,
       "failed": 0,
-      "proposed": 6,
+      "proposed": 0,
       "droppedPoints": 0,
-      "pagesFetched": 2,
-      "samples": [
-        {
-          "headline": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
-          "result": "reused saved series"
-        },
-        {
-          "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "result": "chart",
-          "proposed": 6,
-          "checked": 6,
-          "pagesFetched": 2
-        }
-      ]
+      "pagesFetched": 0,
+      "samples": []
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 11,
-        "inputTokens": 39378,
-        "outputTokens": 12042,
-        "cost": 0.0099
+        "calls": 4,
+        "inputTokens": 18508,
+        "outputTokens": 6848,
+        "cost": 0.0053
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 2,
-        "inputTokens": 5839,
-        "outputTokens": 4669,
-        "cost": 0.0584
-      },
-      "stats": {
-        "model": "claude-sonnet-5-5",
         "calls": 1,
-        "inputTokens": 69923,
-        "outputTokens": 1093,
-        "searches": 2,
-        "fetches": 2,
-        "cost": 0.1708
-      },
-      "analysis": {
-        "model": "claude-opus-5-5",
-        "calls": 1,
-        "inputTokens": 3894,
-        "outputTokens": 5391,
-        "cost": 0.1234
+        "inputTokens": 3396,
+        "outputTokens": 3132,
+        "cost": 0.0381
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 3,
-        "inputTokens": 14115,
-        "outputTokens": 1274,
-        "cost": 0.0409
+        "calls": 1,
+        "inputTokens": 8634,
+        "outputTokens": 360,
+        "cost": 0.0209
       }
     },
     "spend": {
-      "thisDesk": 0.4035,
-      "today": 0.4035,
+      "thisDesk": 0.0643,
+      "today": 0.6167,
       "cap": 6
     }
   },
