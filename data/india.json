@@ -2,12 +2,613 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-21T00:32:01.482Z",
+  "updatedAt": "2026-12-21T10:59:03.698Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s1d6un4e",
+          "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "source": "cnbc",
+          "date": "2026-12-17T16:04:38.000Z",
+          "relevance": "high",
+          "why": "Iran has sharply stepped up attacks on tankers in the Persian Gulf and Strait of Hormuz, pushing Brent crude near $90. Higher crude prices and shipping risk could raise India's oil import bill and domestic fuel costs.",
+          "implications": [
+            "Six of the eight tankers struck in one day were carrying crude oil, so the attacks fall on the kind of Gulf cargoes Indian refiners depend on.",
+            "Attacks have spread beyond the Strait of Hormuz, which could raise war-risk insurance and freight costs for ships serving Indian ports across a wider area.",
+            "Iranian Foreign Minister Abbas Araghchi said Iran would not 'kneel before the enemy' despite US pressure, and two more ships were attacked in Hormuz on 21 December.",
+            "If crude prices stay high, state-run fuel retailers may absorb losses or pass costs to consumers, and a larger import bill could put pressure on the rupee."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-21T10:58:48.810Z",
+            "tier": "deep",
+            "primary": "disruption_map",
+            "complement": "escalation",
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "price_move",
+              "fast_moving"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The attacks hit crude shipments on a route central to India's oil and gas imports, which feed petrol, diesel and LPG prices, a household essential. That makes exposure high."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Crude price rises feed into refiners' costs and India's import bill over several weeks, depending on how long the attacks continue."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on CNBC and Al Jazeera citing maritime security agencies, but tanker counts differ between at least five and eight, and early details remain unconfirmed."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "fuel and LPG costs",
+                "effect": "Higher crude prices raise refiners' costs, which could feed through to petrol, diesel and LPG prices for Indian households if the increase persists.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "down",
+                "what": "subsidy and import pressure",
+                "effect": "A costlier oil import bill could widen India's trade deficit and increase pressure on fuel subsidies or on state-run oil companies' finances.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "freight and insurance costs",
+                "effect": "Attacks spreading across Gulf waters could raise shipping insurance and freight rates for cargo moving between the Gulf and Indian ports.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "unclear",
+                "what": "seafarer and worker safety",
+                "effect": "Indian seafarers who crew merchant tankers, and Indians working in Gulf states, could face greater safety risks as attacks on shipping spread.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Brent crude prices holding near or above $90 a barrel.",
+                "why": "Sustained high prices would show that markets expect lasting supply disruption, raising India's import costs.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Further attacks on tankers in the Persian Gulf and Strait of Hormuz.",
+                "why": "Continued attacks would indicate that shipping risks for Gulf oil and gas cargoes are not easing.",
+                "when": "",
+                "where": "UK Maritime Trade Operations (UKMTO)"
+              },
+              {
+                "what": "Revisions to petrol, diesel or LPG prices by India's state-run oil companies.",
+                "why": "Price changes would show whether higher crude costs are being passed on to Indian consumers.",
+                "when": "",
+                "where": "Petroleum Planning and Analysis Cell"
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it refines, and a large share comes from Gulf producers whose shipments pass through the Strait of Hormuz.",
+              "India also relies heavily on Gulf suppliers for liquefied petroleum gas (LPG) and liquefied natural gas (LNG), much of which is shipped through the same waterway.",
+              "Retail petrol and diesel prices in India are set by state-run oil marketing companies and usually follow global crude moves with a lag, while household LPG prices are partly cushioned by government support."
+            ],
+            "terms": [
+              {
+                "term": "Brent",
+                "meaning": "A benchmark grade of crude oil whose price is widely used to set the cost of oil traded internationally, including much of India's imports."
+              },
+              {
+                "term": "Strait of Hormuz",
+                "meaning": "A narrow sea passage between Iran and Oman through which much of the Gulf's oil and gas exports are shipped."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Strait of Hormuz and Persian Gulf shipping lanes",
+                  "type": "strait",
+                  "status": "unknown",
+                  "as_of": "21 Dec 2026"
+                },
+                "cause": {
+                  "text": "Iran attacked tankers across the Persian Gulf and Strait of Hormuz, striking eight in one day, the most since the war began, and two more ships later.",
+                  "status": "confirmed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "Six of the eight tankers struck were carrying crude oil. India buys much of its crude from Gulf producers shipping via this route, so Indian refiners and fuel users depend on it.",
+                    "basis": "reported"
+                  },
+                  {
+                    "flow": "LNG",
+                    "india_link": "India imports a significant share of its liquefied natural gas from Gulf suppliers through Hormuz, so disruption may affect gas for power, fertiliser and city gas users.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "other",
+                    "india_link": "Much of India's imported LPG for household cooking comes from Gulf producers via this route, so attacks may raise supply costs for Indian households.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              },
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "This story adds a surge in Iranian attacks on tankers, with eight struck in a single day, attacks spreading beyond the Strait of Hormuz, and two more ships hit later.",
+                "evidence": "Attacks on commercial shipping and a critical energy route already define rung 6, set on 20 October 2026. No full-scale war, ceasefire or halt in fighting has been reported.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "Reports of full-scale war between the United States and Iran, such as a ground invasion or an all-out military campaign across either side's territory."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Reports that Iranian attacks on shipping and third countries have stopped while strikes between the United States and Iran continue."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "shipping",
+                  "diaspora safety",
+                  "trade"
+                ],
+                "conflict": "w1ye2krf",
+                "applied": "none",
+                "from": 6
+              }
+            },
+            "reading": [
+              {
+                "headline": "Why Iran is demanding compensation from five Arab countries over Iran war",
+                "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+                "source": "aljazeera",
+                "date": "2026-12-18T13:38:16.000Z"
+              },
+              {
+                "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+                "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+                "source": "aljazeera",
+                "date": "2026-12-17T15:43:36.000Z"
+              }
+            ]
+          },
+          "place": {
+            "name": "Strait of Hormuz",
+            "country": "Iran",
+            "lat": 26.6,
+            "lon": 56.3
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+              "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+              "date": "2026-12-17T16:04:38.000Z",
+              "kind": "breaking",
+              "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Iran attacks most tankers in single day since start of war",
+              "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+              "date": "2026-12-17T19:44:09.000Z",
+              "kind": "hard",
+              "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+              "summaryV": 3
+            },
+            {
+              "source": "cnbc",
+              "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+              "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+              "date": "2026-12-18T12:56:43.000Z",
+              "kind": "hard",
+              "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+              "summaryV": 3
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Two more ships attacked in Hormuz as Iran remains defiant",
+              "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+              "date": "2026-12-21T08:37:50.000Z",
+              "kind": "hard",
+              "summary": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
+              "summaryV": 3
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-17T19:05:56.785Z",
+            "series": [
+              {
+                "title": "Oil flows through Strait of Hormuz, by quarter",
+                "unit": "million barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 20.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 21,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 21.3,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 21.6,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "1Q26",
+                    "value": 14.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              },
+              {
+                "title": "Brent crude oil spot price, monthly average",
+                "unit": "US$ per barrel",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "Oct 2025",
+                    "value": 64.54,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 63.8,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 62.54,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 66.6,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 70.89,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 103.13,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 117.29,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 107.14,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 85.4,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 83.76,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
+                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 0,
+                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
+                "reused": true,
+                "checkedAt": "2026-11-20T13:53:22.927Z"
+              }
+            ]
+          },
+          "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080",
+          "thread": "t2ogxay",
+          "conflict": "w1ye2krf"
+        },
+        {
+          "id": "s8sn4yd",
+          "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+          "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+          "source": "cnbc",
+          "date": "2026-12-21T05:04:04.000Z",
+          "relevance": "high",
+          "why": "Rubio said in a Fox News interview that the United States is no closer to resolving its war with Iran, and attacks in the Strait of Hormuz continue. The strait is a key route for Gulf energy that India relies on.",
+          "implications": [
+            "Continued attacks could raise insurance and freight costs for tankers using the strait, which would add to the landed cost of imported crude oil and gas for Indian buyers.",
+            "If supplies are disrupted or prices rise, Indian oil marketing companies and the government may face higher costs, and pressure could build on petrol, diesel and cooking gas prices."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-21T10:55:41.860Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Crude oil and gas imports through the Gulf feed directly into the prices of petrol, diesel and cooking gas, which are household essentials and among India's largest imports."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Oil and freight prices can react within days, but retail fuel prices and import bills in India adjust more slowly as new cargoes are priced."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "This rests on one outlet, CNBC, citing Rubio on the record, while the nature of the attacks and the status of shipping in the strait are not detailed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "fuel and cooking gas prices",
+                "effect": "Higher crude and gas import costs may feed through to petrol, diesel and cooking gas prices if disruption in the strait persists.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "up",
+                "what": "energy import and subsidy costs",
+                "effect": "A higher oil and gas import bill, and any decision to cushion consumers from price rises, could strain the government's finances.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any report that shipping through the Strait of Hormuz has been halted or restricted",
+                "why": "It would show whether the attacks are physically cutting India's energy supply routes rather than only raising risk.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Any US statement of progress in talks to end the war with Iran",
+                "why": "It would signal whether the risk to Gulf energy flows is likely to ease.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil, and a large share of that, along with much of its liquefied natural gas, comes from Gulf producers whose cargoes pass through the Strait of Hormuz.",
+              "Conflict near a major shipping lane usually raises insurance premiums and oil prices even when ships continue to move."
+            ],
+            "terms": [
+              {
+                "term": "Hormuz",
+                "meaning": "The Strait of Hormuz is the narrow waterway between Iran and Oman that links the Persian Gulf to the open sea and carries much of the world's oil."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Strait of Hormuz",
+                  "type": "strait",
+                  "status": "unknown",
+                  "as_of": "21 Dec 2026"
+                },
+                "cause": {
+                  "text": "Rubio said the United States is not closer to resolving its war with Iran, and CNBC reports that attacks in the Strait of Hormuz continue.",
+                  "status": "confirmed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "India imports most of its crude oil, and a large share of Gulf supply to Indian refiners passes through this strait.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "LNG",
+                    "india_link": "Liquefied natural gas from Gulf producers reaches India through the strait and supplies power, fertiliser and city gas users.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Strait of Hormuz",
+            "country": "Iran",
+            "lat": 26.6,
+            "lon": 56.3,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+              "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+              "date": "2026-12-21T05:04:04.000Z",
+              "kind": "hard",
+              "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-21T10:57:10.082Z",
+            "series": [
+              {
+                "title": "Oil flows through Strait of Hormuz, by quarter",
+                "unit": "million barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 20.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 21,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 21.3,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 21.6,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "1Q26",
+                    "value": 14.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "Both series directly measure energy flows through the Strait of Hormuz, the chokepoint whose ongoing attacks the story describes as a key route for Gulf energy that India depends on.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              },
+              {
+                "title": "LNG flows through Strait of Hormuz, by quarter",
+                "unit": "billion cubic feet per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 11.7,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 11,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 10.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 10.5,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 2,
+                "why": "Both series directly measure energy flows through the Strait of Hormuz, the chokepoint whose ongoing attacks the story describes as a key route for Gulf energy that India depends on.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              }
+            ]
+          },
+          "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
+          "thread": "t2ogxay"
+        },
         {
           "id": "su5hi6",
           "headline": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
@@ -1033,322 +1634,6 @@
             }
           ],
           "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1947c16990-1796818881.jpg?resize=1920%2C1440",
-          "thread": "t2ogxay"
-        },
-        {
-          "id": "s1d6un4e",
-          "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-          "source": "cnbc",
-          "date": "2026-12-17T16:04:38.000Z",
-          "relevance": "high",
-          "why": "Iran has attacked several oil tankers in the Persian Gulf and the Strait of Hormuz, and Brent crude is holding near $90. Higher oil prices could raise India's crude import bill and fuel costs.",
-          "implications": [
-            "Six of the eight tankers struck across the Gulf were carrying crude oil, so the attacks fall directly on the cargo that Indian refiners buy from Gulf producers.",
-            "The attacks have spread beyond the Strait of Hormuz into the wider Gulf, which could make it harder for shipowners to find a safe route through the region.",
-            "Brent was on track for a weekly gain of more than 5%. A sustained rise could raise refiners' costs, which may feed through to petrol, diesel and LPG prices in India.",
-            "If state-run fuel retailers hold pump prices steady, the extra cost could fall on their margins or on government finances rather than on consumers."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-18T20:29:21.571Z",
-            "tier": "standard",
-            "primary": "disruption_map",
-            "complement": null,
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "price_move",
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "Crude oil is India's largest import, and much of it moves through the Gulf. Price rises and shipping risk there reach household fuel and LPG costs."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Higher crude prices take some weeks to pass through refinery purchase contracts and retail fuel pricing decisions in India."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "CNBC and Al Jazeera agree that attacks surged, citing maritime security agencies. Tanker counts differ between reports and over time, and the situation is still developing."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "up",
-                "what": "petrol, diesel and LPG costs",
-                "effect": "Higher crude prices could raise refiners' costs, which may eventually lift retail fuel and cooking gas prices in India.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "down",
-                "what": "fuel subsidy and import bill",
-                "effect": "If retail prices are held down, the government or state-run oil companies may absorb higher crude costs, which could strain public finances.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "up",
-                "what": "freight and insurance costs",
-                "effect": "Attacks on Gulf shipping could raise freight and war-risk insurance costs for cargo moving between India and the Gulf.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further tanker attacks reported in the Gulf or the Strait of Hormuz",
-                "why": "More attacks would show whether the disruption is widening or easing for crude shipments heading to India.",
-                "when": "",
-                "where": "Maritime security agencies"
-              },
-              {
-                "what": "Whether Brent crude stays near or above $90 a barrel",
-                "why": "A sustained price at this level would raise India's import bill and increase pressure on domestic fuel prices.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Changes to retail petrol, diesel or LPG prices by Indian state-run fuel retailers",
-                "why": "Retail price changes would show whether higher crude costs are being passed on to Indian households.",
-                "when": "",
-                "where": "Ministry of Petroleum and Natural Gas"
-              }
-            ],
-            "context": [
-              "India imports most of the crude oil it consumes, and a large share comes from Gulf producers whose shipments pass through the Strait of Hormuz.",
-              "Attacks on merchant ships usually raise war-risk insurance premiums and freight rates for vessels in the area, which increases the landed cost of oil even when supply keeps flowing.",
-              "India also imports much of its liquefied natural gas (LNG) and cooking gas from Gulf suppliers, so disruption on this route can reach household fuel as well as transport fuel."
-            ],
-            "terms": [
-              {
-                "term": "Brent",
-                "meaning": "Brent is the international benchmark price for crude oil, and it is widely used to price the oil that India imports."
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Strait of Hormuz and Persian Gulf shipping lanes",
-                  "type": "strait",
-                  "status": "unknown",
-                  "as_of": "18 Dec 2026"
-                },
-                "cause": {
-                  "text": "Iran has escalated attacks on tankers in the Persian Gulf and the Strait of Hormuz, striking eight tankers in a single day, which is the most since the war began.",
-                  "status": "confirmed"
-                },
-                "flows": [
-                  {
-                    "flow": "crude",
-                    "india_link": "Six of the tankers struck were carrying crude oil. India depends on Gulf crude moving through this route to supply its refineries, which produce petrol and diesel for Indian consumers.",
-                    "basis": "reported"
-                  },
-                  {
-                    "flow": "LNG",
-                    "india_link": "India imports liquefied natural gas from Gulf suppliers through the Strait of Hormuz. Disruption there could affect gas supplies for power, fertiliser plants and city gas users.",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              }
-            },
-            "reading": [
-              {
-                "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-                "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
-                "source": "aljazeera",
-                "date": "2026-12-17T15:43:36.000Z"
-              },
-              {
-                "headline": "Iran war has cost the typical household $2,340, economist estimates",
-                "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
-                "source": "cbs",
-                "date": "2026-12-08T18:01:54.000Z"
-              }
-            ]
-          },
-          "place": {
-            "name": "Strait of Hormuz",
-            "country": "Iran",
-            "lat": 26.6,
-            "lon": 56.3
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-              "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-              "date": "2026-12-17T16:04:38.000Z",
-              "kind": "breaking",
-              "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Iran attacks most tankers in single day since start of war",
-              "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
-              "date": "2026-12-17T19:44:09.000Z",
-              "kind": "hard",
-              "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
-              "summaryV": 3
-            },
-            {
-              "source": "cnbc",
-              "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-              "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-              "date": "2026-12-18T12:56:43.000Z",
-              "kind": "hard",
-              "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-              "summaryV": 3
-            }
-          ],
-          "stats": {
-            "v": 2,
-            "at": "2026-12-17T19:05:56.785Z",
-            "series": [
-              {
-                "title": "Oil flows through Strait of Hormuz, by quarter",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "1Q25",
-                    "value": 20.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "2Q25",
-                    "value": 21,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "3Q25",
-                    "value": 21.3,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "4Q25",
-                    "value": 21.6,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "1Q26",
-                    "value": 14.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 1,
-                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
-                "reused": true,
-                "checkedAt": "2026-11-28T17:58:04.928Z"
-              },
-              {
-                "title": "Brent crude oil spot price, monthly average",
-                "unit": "US$ per barrel",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "Oct 2025",
-                    "value": 64.54,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Nov 2025",
-                    "value": 63.8,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Dec 2025",
-                    "value": 62.54,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Jan 2026",
-                    "value": 66.6,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Feb 2026",
-                    "value": 70.89,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Mar 2026",
-                    "value": 103.13,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Apr 2026",
-                    "value": 117.29,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "May 2026",
-                    "value": 107.14,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Jun 2026",
-                    "value": 85.4,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  },
-                  {
-                    "period": "Jul 2026",
-                    "value": 83.76,
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&s=rbrte&f=m",
-                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "The series tracks oil flows through the Strait of Hormuz, where the tanker attacks occurred, and the monthly Brent crude spot price, which is the benchmark whose 3% rise the story reports.",
-                "reused": true,
-                "checkedAt": "2026-11-20T13:53:22.927Z"
-              }
-            ]
-          },
-          "image": "https://image.cnbcfm.com/api/v1/image/108573246-1797519954286-108573246-17975198892026-12-09t043526z_994295803_rc2hzoa0then_rtrmadp_0_oil-research-goldman-sachs.jpg?v=1797519962&w=1920&h=1080",
           "thread": "t2ogxay"
         },
         {
@@ -39394,569 +39679,6 @@
               }
             ]
           }
-        },
-        {
-          "id": "s14woks4",
-          "headline": "Russian strikes hit Kyiv after Witkoff meets Putin",
-          "url": "https://www.aljazeera.com/news/2026/10/22/russian-strikes-hit-kyiv-after-witkoff-meets-putin",
-          "source": "aljazeera",
-          "date": "2026-10-22T08:18:39.000Z",
-          "relevance": "medium",
-          "why": "Russia fired ballistic missiles at Kyiv after US envoy Steve Witkoff met Vladimir Putin, showing peace efforts have not changed the war. A prolonged war keeps uncertainty around Russian oil, which India buys in large quantities.",
-          "implications": [
-            "Volodymyr Zelensky said the strikes showed the Kremlin's position had not changed, which suggests US-led talks have not yet narrowed the gap between the sides.",
-            "Russian attacks on Kyiv killed 1 person and injured 22, according to Ukraine, while both sides traded major attacks despite President Trump touting progress.",
-            "Continued fighting could keep Western sanctions on Russia in place, which may affect the terms on which Indian refiners buy Russian crude."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T21:53:09.987Z",
-            "tier": "standard",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "These reports describe strikes and stalled talks without a direct mechanism to India; any effect would come indirectly through oil markets and sanctions on Russian crude."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Any effect on India would depend on how talks and sanctions evolve over coming months rather than on these specific strikes."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "Al Jazeera and the South China Morning Post both report the strikes, with on-record statements from Zelensky; casualty figures come from Ukraine."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel price uncertainty",
-                "effect": "A prolonged war could keep global oil markets unsettled, which may influence petrol and diesel costs in India over time.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Russian crude purchase terms",
-                "effect": "Continued fighting and sanctions could affect the prices and payment terms Indian buyers face for Russian oil.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Further meetings between US envoy Steve Witkoff and Russian officials",
-                "why": "They would show whether US diplomacy produces any change in the Kremlin's position.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "New Russian or Ukrainian strikes on power and oil facilities",
-                "why": "They would indicate whether attacks on energy infrastructure, which can affect oil markets, are continuing.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India has become a major buyer of Russian crude oil since the war began, so the course of the conflict and related sanctions can affect India's fuel import costs.",
-              "Strikes on energy facilities in Russia and Ukraine can unsettle global oil and fuel markets, which feed into prices paid by import-dependent countries such as India."
-            ],
-            "terms": [],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "This story adds Russian ballistic missile strikes on Kyiv and an exchange of major attacks shortly after talks between US envoy Steve Witkoff and Vladimir Putin.",
-                "evidence": "The strikes on Kyiv and traded attacks continue fighting already at rung 6 after strikes on power infrastructure; they do not reach full-scale war or reflect any reported ceasefire.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "Russia or Ukraine launches a major new offensive involving full mobilisation of forces across the front and attacks on the other's capital."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "Both sides stop striking each other's power and oil infrastructure while missile and drone attacks on other targets continue."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "trade"
-                ],
-                "conflict": "wzti51f",
-                "applied": "none",
-                "from": 6
-              }
-            },
-            "reading": [
-              {
-                "headline": "Former U.S. ambassador on Trump's recent moves to embrace Russia",
-                "url": "https://www.npr.org/2026/10/20/nx-s1-6007865/former-u-s-ambassador-on-trumps-recent-moves-to-embrace-russia",
-                "source": "npr",
-                "date": "2026-10-20T11:03:48.000Z"
-              },
-              {
-                "headline": "Ukraine: Coerced into a Corner?",
-                "url": "https://www.france24.com/en/tv-shows/spotlight/20261011-ukraine-coerced-into-a-corner",
-                "source": "france24",
-                "date": "2026-10-11T17:36:49.000Z"
-              }
-            ]
-          },
-          "conflict": "wzti51f",
-          "place": {
-            "name": "Kyiv",
-            "country": "Ukraine",
-            "lat": 50.45,
-            "lon": 30.52,
-            "involves": [
-              "Russia",
-              "United States"
-            ]
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Russian strikes hit Kyiv after Witkoff meets Putin",
-              "url": "https://www.aljazeera.com/news/2026/10/22/russian-strikes-hit-kyiv-after-witkoff-meets-putin",
-              "date": "2026-10-22T08:18:39.000Z",
-              "kind": "hard",
-              "summary": "Ukraine says 'appeasement' will not end war as Russian attacks kill 1, injure 22 in its capital.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad9afe10e916-1792651233.jpg?resize=1920%2C1440"
-            },
-            {
-              "source": "scmp",
-              "headline": "Russia and Ukraine trade major attacks as Trump touts progress",
-              "url": "https://www.scmp.com/news/world/europe/article/3371739/russia-and-ukraine-trade-major-attacks-trump-touts-progress",
-              "date": "2026-10-22T05:04:43.000Z",
-              "kind": "hard",
-              "summary": "Moscow firing ballistic missiles at Ukraine shortly after talks between US envoy Steve Witkoff and Russia’s Vladimir Putin showed the Kremlin’s position on the war had not changed, President Volodymyr Zelensky said on Thursday.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/22/1c12db51-356d-4fe6-95e3-1b6df47157dc_1a522c60.jpg?itok=sZzb2YYS&v=1792655230"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ad9afe10e916-1792651233.jpg?resize=1920%2C1440",
-          "thread": "tq9ru94",
-          "priority": 65
-        },
-        {
-          "id": "s1e9v7nh",
-          "headline": "Egypt will 'defend Saudi territory' and won't attack Yemen, Sisi says",
-          "url": "http://www.africanews.com/2026/10/22/egypt-will-defend-saudi-territory-and-wont-attack-yemen-sisi-says/",
-          "source": "africanews",
-          "date": "2026-10-22T06:46:04.000Z",
-          "relevance": "medium",
-          "why": "Egyptian President Sisi has asked parliament to authorise military support for Saudi Arabia against the Houthis if Riyadh requests it, while ruling out an attack on Yemen. A wider Gulf war could affect India's oil supplies and its citizens in Saudi Arabia.",
-          "implications": [
-            "The offer is conditional on a Saudi request and limited to defending Saudi territory. It signals possible Arab backing for Riyadh without, so far, any reported Egyptian action against Yemen.",
-            "If Egyptian forces were deployed to guard Saudi sites, the conflict would involve another state. That could raise the risk to Saudi airports and oil facilities, which affects flights and crude supplies reaching India."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T12:08:02.577Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The story reports a proposal, not a new attack. It reaches India indirectly, through the risk to Saudi oil supplies, flights and the many Indians living in the kingdom."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Any effect depends on parliament's authorisation and a possible Saudi request, which would take some time and have not been reported."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a single outlet, Africanews, but it quotes President Sisi on the record. Parliament's decision and any Saudi request remain unconfirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "safety in Saudi Arabia",
-                "effect": "Indian workers in Saudi Arabia could face greater risk if wider involvement prolongs or widens attacks on the kingdom, which could worry their families at home.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel price risk",
-                "effect": "A wider war around Saudi oil facilities could raise crude prices and refiners' costs, which may eventually feed through to petrol, diesel and LPG prices.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Egypt's parliament votes on whether to authorise military support for Saudi Arabia",
-                "why": "A vote in favour would show that Egypt's offer is moving from a statement towards possible deployment.",
-                "when": "",
-                "where": "Egyptian parliament"
-              },
-              {
-                "what": "Saudi Arabia formally requests Egyptian military help",
-                "why": "Sisi's offer applies only if Riyadh asks, so a request would show Saudi Arabia wants other states involved.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil, and a large share comes from the Gulf, so attacks on Saudi energy infrastructure can raise global prices and Indian import costs.",
-              "Millions of Indians live and work in Gulf states, and Saudi Arabia is also a major destination for Indian pilgrims."
-            ],
-            "terms": [],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "Egypt's president asked parliament to authorise support for Saudi Arabia if requested, and said Egypt would defend Saudi territory and not attack Yemen.",
-                "evidence": "The report describes a proposal and a statement, not a new attack or deployment. The war therefore stays at rung 6, set by the Houthi strikes on Riyadh and later attacks on Saudi airports and oil infrastructure.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "Egyptian or other foreign forces are deployed in the conflict, or the coalition and the Houthis begin large-scale, sustained operations across Yemeni and Saudi territory."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "A ceasefire takes effect, or the Houthi strikes on Saudi airports and oil sites are reported to have stopped."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "flights",
-                  "diaspora safety"
-                ],
-                "conflict": "w1f5pudc",
-                "applied": "none",
-                "from": 6
-              }
-            }
-          },
-          "conflict": "w1f5pudc",
-          "place": {
-            "name": "Cairo",
-            "country": "Egypt",
-            "lat": 30.04,
-            "lon": 31.24,
-            "involves": [
-              "Saudi Arabia",
-              "Yemen"
-            ]
-          },
-          "reports": [
-            {
-              "source": "africanews",
-              "headline": "Egypt will 'defend Saudi territory' and won't attack Yemen, Sisi says",
-              "url": "http://www.africanews.com/2026/10/22/egypt-will-defend-saudi-territory-and-wont-attack-yemen-sisi-says/",
-              "date": "2026-10-22T06:46:04.000Z",
-              "kind": "hard",
-              "summary": "Egypt’s proposed military support for Saudi Arabia is aimed at defending the Gulf kingdom and will not involve an attack on Yemen, President Sisi said on Wednesday. Sisi has asked parliament to authorize support for Riyadh and its war against Yemen’s Iran-backed Houthi rebels “if requested.”",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://images.euronews.com/articles/stories/09/96/25/64/1024x538_cmsv2_9f6faa65-5ec3-5ec4-a935-80e11bb2abbe-9962564.jpg"
-            }
-          ],
-          "image": "https://images.euronews.com/articles/stories/09/96/25/64/1024x538_cmsv2_9f6faa65-5ec3-5ec4-a935-80e11bb2abbe-9962564.jpg",
-          "thread": "tq5ix5r",
-          "priority": 60
-        },
-        {
-          "id": "s103h3wi",
-          "headline": "Trump makes Russia-friendly moves as he looks for a way to end the war with Ukraine",
-          "url": "https://www.npr.org/2026/10/20/nx-s1-6007897/trump-makes-russia-friendly-moves-as-he-looks-for-a-way-to-end-the-war-with-ukraine",
-          "source": "npr",
-          "date": "2026-10-20T11:03:52.000Z",
-          "relevance": "medium",
-          "why": "President Trump has moved towards Russia, including a reported Russia diesel deal and sanctions pause, while seeking an end to the Ukraine war. Any easing of sanctions could change the terms on which India buys Russian oil.",
-          "implications": [
-            "The Guardian reports a sanctions pause on Russia, which could ease compliance pressure on Indian refiners that buy Russian crude, though the details and scope have not been reported.",
-            "NPR reports that high energy costs ahead of the US midterms are driving Trump's push, so his policy may shift again depending on domestic political pressure.",
-            "Republican lawmakers are threatening to withdraw support for Trump's agenda, which could limit or reverse the Russia-friendly measures and keep uncertainty high for oil importers such as India."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T05:10:58.351Z",
-            "tier": "standard",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "trade_flow",
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The story reaches India mainly through US sanctions policy on Russian oil, which shapes how Indian refiners buy Russian crude; the reported measures are not yet detailed."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "Any change to sanctions takes time to affect oil contracts and shipping, and US policy remains unsettled amid Republican pushback before the midterms."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "NPR, The Guardian, France 24 and ABC News describe Trump's pivot, but the diesel deal and sanctions pause rest on The Guardian's summary without official detail."
-            },
-            "outlets": 4,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "mixed",
-                "what": "Russian oil sanctions compliance",
-                "effect": "Indian refiners buying Russian crude could face lighter US sanctions risk if the pause holds, but shifting US policy keeps contract planning uncertain.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel price outlook",
-                "effect": "Easier Russian oil and diesel flows could soften global fuel prices that feed into Indian pump prices, but the effect depends on how far sanctions actually change.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Publication of the terms of the US sanctions pause and the Russia diesel deal",
-                "why": "The details would show whether Indian purchases of Russian oil face fewer restrictions.",
-                "when": "",
-                "where": "US Treasury Department"
-              },
-              {
-                "what": "Republican lawmakers acting to block or reverse Trump's Russia measures",
-                "why": "Successful pushback would signal that any sanctions relief may be short-lived.",
-                "when": "",
-                "where": "US Congress"
-              },
-              {
-                "what": "A renewed energy ceasefire between Russia and Ukraine taking effect",
-                "why": "A truce in force would ease strikes on energy infrastructure that are disturbing global fuel markets.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India has become one of the largest buyers of Russian crude since 2022, and US sanctions on Russian oil have affected how Indian refiners pay for and ship those cargoes.",
-              "Diplomatic shifts change sanctions and price expectations, but they do not alter the battlefield; strikes on energy infrastructure continue to affect global fuel markets until fighting actually stops."
-            ],
-            "terms": [
-              {
-                "term": "sanctions pause",
-                "meaning": "A temporary suspension of economic penalties, here US measures against Russia, which can change who may legally trade with targeted Russian firms."
-              },
-              {
-                "term": "GOP",
-                "meaning": "The 'Grand Old Party', a common name for the US Republican Party."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "This story adds a US diplomatic shift towards Russia, including a reported diesel deal and sanctions pause, as President Trump seeks a way to end the war.",
-                "evidence": "The reports describe diplomacy and US domestic politics, not a ceasefire, withdrawal or halt in fighting, so the war remains at the level of strikes on critical infrastructure.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "Russia or Ukraine launches a major new ground offensive or general mobilisation that is reported as a move to full-scale war."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "Both sides stop striking power and oil infrastructure while other military strikes continue, for example under a restored energy ceasefire."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "trade"
-                ],
-                "conflict": "wzti51f",
-                "applied": "none",
-                "from": 6
-              }
-            }
-          },
-          "reports": [
-            {
-              "source": "npr",
-              "headline": "Trump makes Russia-friendly moves as he looks for a way to end the war with Ukraine",
-              "url": "https://www.npr.org/2026/10/20/nx-s1-6007897/trump-makes-russia-friendly-moves-as-he-looks-for-a-way-to-end-the-war-with-ukraine",
-              "date": "2026-10-20T11:03:52.000Z",
-              "kind": "hard",
-              "summary": "President Trump's up and down relationship with Russia is back on as he presses to find an end to the war in Ukraine amid high energy costs ahead of the U.S. midterms.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true
-            },
-            {
-              "source": "guardian",
-              "headline": "Republicans push back on Donald Trump’s wavering support for Ukraine",
-              "url": "https://www.theguardian.com/us-news/2026/oct/20/republicans-push-back-trump-ukraine-russia",
-              "date": "2026-10-20T17:32:57.000Z",
-              "kind": "hard",
-              "summary": "GOP lawmakers threaten to pull support for president’s agenda after Russia diesel deal and sanctions pause",
-              "summaryV": 3,
-              "lede": "US politics live – latest updates",
-              "image": "https://i.guim.co.uk/img/media/d47579aeaf14d8ad5d80418a2fdb2f7743db4810/665_0_5338_4272/master/5338.jpg?width=700&quality=85&auto=format&fit=max&s=8b24ace60e9d52adfbc9702ad2395c28"
-            },
-            {
-              "source": "france24",
-              "headline": "Trump faces fresh questions over ties to 'humanitarian' Putin",
-              "url": "https://www.france24.com/en/trump-faces-fresh-questions-over-ties-to-humanitarian-putin",
-              "date": "2026-10-21T18:53:28.000Z",
-              "kind": "hard",
-              "summary": "US President Donald Trump's pivot away from Ukraine has triggered fresh questions about his attachment to Russian leader Vladimir Putin, the man a top American envoy flattered on Wednesday as a \"humanitarian.",
-              "summaryV": 3,
-              "image": "https://s.france24.com/media/display/6eda9058-cd3f-11f1-84de-8bea73bbe173/w:1024/p:16x9/2026-10-21T102625Z-722811654-RC2M7OATXY8O-RTRMADP-3-UKRAINE-CRISIS-PUTIN-WITKOFF.jpg"
-            },
-            {
-              "source": "abc",
-              "headline": "The Trump about-turn that might have even surprised Putin",
-              "url": "https://www.abc.net.au/news/2026-10-22/trump-gives-putin-a-huge-victory-in-russia-ukraine-war/107295366",
-              "date": "2026-10-22T03:55:08.000Z",
-              "kind": "feature",
-              "summary": "The US president stuns even some of his own Republican colleagues by giving his Russian counterpart his biggest economic and propaganda victory since the invasion of Ukraine in 2022.",
-              "summaryV": 3,
-              "image": "https://live-production.wcms.abc-cdn.net.au/8f589c99b94569844fae00313f4b8b37?impolicy=wcms_crop_resize&cropH=1680&cropW=2983&xPos=17&yPos=77&width=862&height=485"
-            }
-          ],
-          "thread": "tq9ru94",
-          "image": "https://i.guim.co.uk/img/media/d47579aeaf14d8ad5d80418a2fdb2f7743db4810/665_0_5338_4272/master/5338.jpg?width=700&quality=85&auto=format&fit=max&s=8b24ace60e9d52adfbc9702ad2395c28",
-          "conflict": "wzti51f",
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.91,
-            "lon": -77.04,
-            "involves": [
-              "Russia",
-              "Ukraine"
-            ]
-          },
-          "priority": 75,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-02T06:29:45.229Z",
-            "series": [
-              {
-                "title": "U.S. imports of distillate fuel oil (diesel) from Russia, annual",
-                "unit": "thousand barrels",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2019",
-                    "value": 2436,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  },
-                  {
-                    "period": "2020",
-                    "value": 3207,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 8809,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 2267,
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "source": "Distillate Fuel Oil Imports from Russia"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/PET_MOVE_IMPCUS_A1_NRS_EPD0_IM0_MBBL_A.htm",
-                    "title": "Distillate Fuel Oil Imports from Russia",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series track U.S. oil imports from Russia, the same country and flow at the center of the story's reported diesel deal and the sanctions debate.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:06.829Z"
-              },
-              {
-                "title": "U.S. net imports of crude oil and products from Russia",
-                "unit": "thousand barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 540,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2021",
-                    "value": 673,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2022",
-                    "value": 147,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2023",
-                    "value": 0,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2024",
-                    "value": 0,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  },
-                  {
-                    "period": "2025",
-                    "value": 0,
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "source": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S."
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/dnav/pet/pet_move_neti_dc_nus-nrs_mbblpd_a.htm",
-                    "title": "Russia Net Imports of Crude Oil and Petroleum Products into the U.S.",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series track U.S. oil imports from Russia, the same country and flow at the center of the story's reported diesel deal and the sanctions debate.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:10:06.410Z"
-              }
-            ]
-          }
         }
       ]
     },
@@ -39964,6 +39686,117 @@
       "id": "logistics",
       "name": "Logistics & Shipping",
       "items": [
+        {
+          "id": "s1qjstrx",
+          "headline": "Air India reports staff to police over theft of plane parts",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+          "source": "scmp",
+          "date": "2026-12-21T05:22:20.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/87e2a4a7-f99a-4b1b-81a1-efcf7ed374cc_888f757d.jpg?itok=zH09zyvO&v=1797830475",
+          "why": "The South China Morning Post reports that Air India has told police some of its staff stole safety-critical aircraft parts and sold them to outside dealers, with some offered to overseas buyers. The case bears on the safety and reliability of an airline many Indians fly.",
+          "implications": [
+            "If parts were taken from aircraft or stores in use, the airline may have to check its inventory and maintenance records, which could disrupt maintenance schedules.",
+            "Safety-critical parts that reach the resale market without a clear history could be installed on other aircraft, so aviation regulators and buyers abroad may look more closely at such trade."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-21T10:56:17.860Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is one industry, aviation, through the maintenance and safety assurance of an airline that carries many Indian passengers. No effect on flights or aircraft in service has been reported, so the level stays medium."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Police inquiries, any airline audit of parts and any regulatory response usually take months, and no immediate disruption to flights has been reported."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet citing a document its reporters saw, the allegations are unproven, and no police or airline statement is included."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "confidence in flight safety",
+                "effect": "If parts were taken from aircraft in service, the airline may need to inspect and replace them, which could affect aircraft availability and schedules for passengers.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any police action or public statement by Air India on the complaint about staff and stolen parts",
+                "why": "It would show whether the allegations are substantiated and whether any aircraft in service were affected.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Any inspection or enforcement step by the aviation safety regulator concerning Air India's parts handling",
+                "why": "It would indicate whether regulators see a wider safety or compliance problem.",
+                "when": "",
+                "where": "Directorate General of Civil Aviation"
+              }
+            ],
+            "context": [
+              "Aircraft parts are tracked by serial numbers and maintenance records, and a safety-critical part generally needs a documented history before it can be fitted to an aircraft.",
+              "Civil aviation safety in India is overseen by the Directorate General of Civil Aviation, which can inspect airlines' maintenance practices."
+            ],
+            "terms": [
+              {
+                "term": "safety-critical aircraft parts",
+                "meaning": "These are components whose failure could endanger an aircraft, its crew or its passengers, so they must meet strict certification and record-keeping standards."
+              }
+            ],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Air India files a police complaint",
+                    "detail": "The South China Morning Post reports, citing a document, that Air India alleges some of its staff stole safety-critical aircraft parts and sold them to outside dealers.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Parts offered to overseas buyers",
+                    "detail": "According to the document, some of the parts were offered to buyers in the Middle East and Asia-Pacific, so the parts may have moved beyond India's borders.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Scrutiny of maintenance and parts records",
+                    "detail": "The inquiry may lead to checks of inventory and aircraft records, which could affect maintenance work and, if any aircraft are held back, the availability of flights for Indian passengers.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The effect would not reach travellers if the parts are shown not to have come from aircraft in service, or are replaced with certified parts before any flights are affected."
+              }
+            }
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Air India reports staff to police over theft of plane parts",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+              "date": "2026-12-21T05:22:20.000Z",
+              "kind": "investigative",
+              "summary": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia-Pacific, according to a document seen by reporters.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/87e2a4a7-f99a-4b1b-81a1-efcf7ed374cc_888f757d.jpg?itok=zH09zyvO&v=1797830475"
+            }
+          ],
+          "place": {
+            "name": "Mumbai",
+            "country": "India",
+            "lat": 19.08,
+            "lon": 72.88
+          },
+          "thread": "t14tgw97"
+        },
         {
           "id": "siufie7",
           "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
@@ -49188,285 +49021,6 @@
                 "domains": [
                   "eia.gov"
                 ]
-              }
-            ]
-          }
-        },
-        {
-          "id": "s1h3m1c9",
-          "headline": "Maritime and port workers: how is the Middle East conflict affecting you?",
-          "url": "https://www.theguardian.com/business/2026/mar/04/maritime-and-port-workers-how-is-the-middle-east-conflict-affecting-you",
-          "source": "guardian",
-          "date": "2026-10-22T10:18:30.000Z",
-          "relevance": "medium",
-          "image": "https://i.guim.co.uk/img/media/0095f133164b12898aed21bab5e5871c7d1fa42c/388_0_2925_2340/master/2925.jpg?width=700&quality=85&auto=format&fit=max&s=765d1db7595343ed32c785d3d9eba5a9",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "guardian",
-              "headline": "Maritime and port workers: how is the Middle East conflict affecting you?",
-              "url": "https://www.theguardian.com/business/2026/mar/04/maritime-and-port-workers-how-is-the-middle-east-conflict-affecting-you",
-              "date": "2026-10-22T10:18:30.000Z",
-              "kind": "soft",
-              "summary": "We want to hear from those working or living at sea, including maritime workers, sailors, port staff and family about how the situation is affecting their work",
-              "summaryV": 3,
-              "lede": "The conflict in the Middle East continues to disrupt shipping across the region, including in the strait of Hormuz, one of the world’s busiest maritime routes.",
-              "image": "https://i.guim.co.uk/img/media/0095f133164b12898aed21bab5e5871c7d1fa42c/388_0_2925_2340/master/2925.jpg?width=700&quality=85&auto=format&fit=max&s=765d1db7595343ed32c785d3d9eba5a9"
-            }
-          ],
-          "thread": "t1ailfzg",
-          "placeTried": true,
-          "priority": 25
-        },
-        {
-          "id": "sksfpnp",
-          "headline": "Qatar, France call for opening of Hormuz and Gaza ceasefire implementation",
-          "url": "https://www.aljazeera.com/news/2026/10/22/qatar-france-call-for-opening-of-hormuz-and-gaza-ceasefire-implementation",
-          "source": "aljazeera",
-          "date": "2026-10-22T01:45:48.000Z",
-          "relevance": "medium",
-          "why": "Al Jazeera reports that Qatari and French leaders called for restoring freedom of navigation in the Strait of Hormuz and for implementation of the Gaza ceasefire. India could be affected because the strait is a key energy shipping route.",
-          "implications": [
-            "The call suggests that passage through the strait is a live diplomatic concern, which could matter to Indian importers and shippers who rely on Gulf sea routes.",
-            "Linking Hormuz with the Gaza ceasefire shows that the two Middle East issues are being treated together in diplomacy, so progress on one could affect the other."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T05:06:30.314Z",
-            "tier": "quick",
-            "primary": "disruption_map",
-            "complement": null,
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The report describes only a diplomatic call on navigation, but India's fuel and LPG imports depend on Gulf shipping, so exposure would rise if passage stays restricted."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The timing depends on whether diplomatic calls lead to restored passage, and the report gives no timeline."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a single Al Jazeera report of statements by Qatari and French leaders; the current status of the strait and the cause of any restriction are not described."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel supply security",
-                "effect": "If shipping through Hormuz stays restricted, supplies of crude and gas reaching India could be disrupted, which may feed into fuel and LPG prices.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "Gulf shipping conditions",
-                "effect": "Traders using Gulf sea routes could face delays or higher shipping costs if freedom of navigation is not restored.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Confirmation that freedom of navigation in the Strait of Hormuz has been restored",
-                "why": "It would show whether the diplomatic calls have eased the shipping concerns that affect India's energy supply.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Steps to implement the Gaza ceasefire",
-                "why": "Progress could influence wider Middle East tensions linked to shipping routes.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "The Strait of Hormuz is the narrow sea passage at the mouth of the Persian Gulf. A large share of the world's oil and gas shipments pass through it, and India imports most of its crude oil."
-            ],
-            "terms": [
-              {
-                "term": "Strait of Hormuz",
-                "meaning": "A narrow waterway between the Persian Gulf and the open sea through which much of the world's oil and gas is shipped."
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Strait of Hormuz",
-                  "type": "strait",
-                  "status": "unknown",
-                  "as_of": "22 Oct 2026"
-                },
-                "cause": {
-                  "text": "It is not yet known what is restricting passage; it records only Qatari and French calls to restore freedom of navigation.",
-                  "status": "claimed"
-                },
-                "flows": [
-                  {
-                    "flow": "Crude",
-                    "india_link": "A large share of the crude oil India imports from the Gulf is shipped through the Strait of Hormuz, so disruption there can raise India's fuel import costs.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "LNG",
-                    "india_link": "Much of India's liquefied natural gas from Qatar and the UAE passes through the strait, supplying power plants, fertiliser makers and city gas networks.",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              }
-            }
-          },
-          "place": {
-            "name": "Strait of Hormuz",
-            "country": "Iran",
-            "lat": 26.6,
-            "lon": 56.3,
-            "involves": [
-              "Qatar",
-              "France"
-            ]
-          },
-          "reports": [
-            {
-              "source": "aljazeera",
-              "headline": "Qatar, France call for opening of Hormuz and Gaza ceasefire implementation",
-              "url": "https://www.aljazeera.com/news/2026/10/22/qatar-france-call-for-opening-of-hormuz-and-gaza-ceasefire-implementation",
-              "date": "2026-10-22T01:45:48.000Z",
-              "kind": "hard",
-              "summary": "Qatari and French leaders stress need to restore freedom of navigation in Strait of Hormuz.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad9506a-1792626794.jpg?resize=1920%2C1440"
-            }
-          ],
-          "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad9506a-1792626794.jpg?resize=1920%2C1440",
-          "thread": "t2ogxay",
-          "priority": 60,
-          "stats": {
-            "v": 2,
-            "at": "2026-11-02T06:29:46.788Z",
-            "series": [
-              {
-                "title": "Oil flows through the Strait of Hormuz, total",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 19.2,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 19.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 21.9,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2023",
-                    "value": 21.8,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2024",
-                    "value": 20.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "1H25",
-                    "value": 20.9,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "title": "eia.gov",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series measure oil flows through the Strait of Hormuz, the waterway whose freedom of navigation the story says Qatar and France called for restoring.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:50.395Z"
-              },
-              {
-                "title": "Crude oil and condensate through the Strait of Hormuz",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 14.4,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 14.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 16.2,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2023",
-                    "value": 15.8,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2024",
-                    "value": 14.6,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "1H25",
-                    "value": 14.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "title": "eia.gov",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series measure oil flows through the Strait of Hormuz, the waterway whose freedom of navigation the story says Qatar and France called for restoring.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:50.395Z"
               }
             ]
           }
@@ -73907,120 +73461,6 @@
           "thread": "t1vem20c",
           "finChecked": true,
           "priority": 60
-        },
-        {
-          "id": "s102116o",
-          "headline": "CNBC Daily Open: War worries meet AI anxiety",
-          "url": "https://www.cnbc.com/2026/10/22/trump-iran-musk-tesla-spacex-merger-.html",
-          "source": "cnbc",
-          "date": "2026-10-22T01:49:18.000Z",
-          "relevance": "medium",
-          "why": "CNBC reports that Washington says it has no plans to renew strikes on Iran before the 3 November midterms, but that escalation may not wait long afterwards. Renewed fighting could affect India through oil and shipping.",
-          "implications": [
-            "The stated pause appears tied to the US political calendar, so it does not signal a lasting settlement and the risk of renewed strikes could return after the election.",
-            "Renewed strikes could again threaten Gulf energy routes, which could raise crude costs for Indian refiners and put pressure on fuel prices and the import bill."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T05:06:30.314Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is oil and Gulf shipping, which matter to Indian fuel costs, but this report adds only a statement about a pause and a warning, not a new disruption."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "The 3 November midterms mark the stated end of the pause, so any renewed escalation would most plausibly follow within weeks, though the report gives no firm date."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "This rests on a single CNBC newsletter summary of a Washington statement with no named official, and the claim that escalation may follow is an assessment."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel price risk",
-                "effect": "If strikes resume and disrupt Gulf energy supplies, higher crude costs could feed through to petrol, diesel and LPG prices in India.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "US midterm elections and any move by Washington to renew strikes on Iran afterwards",
-                "why": "It would show whether the stated pause ends once the election is over.",
-                "when": "2026-11-03",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil, and a large share of its oil and gas supplies comes from the Gulf. Conflict near Gulf shipping routes therefore tends to feed quickly into Indian energy costs."
-            ],
-            "terms": [
-              {
-                "term": "midterms",
-                "meaning": "US congressional elections held halfway through a president's four-year term."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "Washington says it has no plans to renew strikes on Iran before the 3 November midterms, while CNBC notes that escalation may not wait long after that.",
-                "evidence": "A statement about intentions and a warning about the future are not actions, and talks or statements do not lower the war's level. No new attack or ceasefire is reported, so the war stays at rung 6.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "The United States and Iran begin full-scale war, with large, sustained operations by both sides beyond the current strikes on infrastructure and third countries."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "shipping"
-                ],
-                "conflict": "w1ye2krf",
-                "applied": "none",
-                "from": 6
-              }
-            }
-          },
-          "conflict": "w1ye2krf",
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.9,
-            "lon": -77,
-            "involves": [
-              "Iran"
-            ]
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "CNBC Daily Open: War worries meet AI anxiety",
-              "url": "https://www.cnbc.com/2026/10/22/trump-iran-musk-tesla-spacex-merger-.html",
-              "date": "2026-10-22T01:49:18.000Z",
-              "kind": "hard",
-              "summary": "Washington says it has no plans to renew strikes on Iran before the Nov. 3 midterms, but escalation may not wait long after that.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108408368-1791979687138-gettyimages-2294353668-AA_12092026_2948093.jpeg?v=1791979737&w=1920&h=1080"
-            }
-          ],
-          "image": "https://image.cnbcfm.com/api/v1/image/108408368-1791979687138-gettyimages-2294353668-AA_12092026_2948093.jpeg?v=1791979737&w=1920&h=1080",
-          "thread": "t2ogxay",
-          "finChecked": true,
-          "priority": 60
         }
       ]
     },
@@ -92234,88 +91674,106 @@
           "date": "2026-12-20T17:31:13.000Z",
           "relevance": "medium",
           "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=JqPZr4Gq&v=1797787790",
-          "why": "The US Senate has passed three bills tightening controls on exports of artificial intelligence (AI) chips after a scandal involving Nvidia. Any effect on India would be indirect, through global chip supply and wider US-China trade tensions.",
+          "why": "The US Senate unanimously passed legislation tightening exports of advanced artificial intelligence (AI) chips after the alleged diversion of Nvidia processors to China. If enacted, it could change how Indian technology firms and data-centre builders obtain American chips.",
           "implications": [
-            "The bills now go to the House of Representatives, so none of the restrictions takes effect unless that chamber also passes them and they become law.",
-            "China could retaliate against the tighter controls, and a fresh round of US-China trade friction could unsettle the electronics and semiconductor supply chains that Indian manufacturers depend on.",
-            "Indian firms building AI computing capacity could face additional paperwork or checks when buying advanced American chips if the final law extends beyond China-focused provisions.",
-            "If the US closes off routes for advanced chips to China, India could gain weight as an alternative location for chip-related investment, although this is not certain."
+            "The legislation still needs a vote in the House of Representatives, expected this week, and President Donald Trump's signature, so no new rule yet binds chip exporters.",
+            "Controls aimed at stopping diversion to China could bring more checks on buyers in third countries, which may slow deliveries of advanced chips to Indian companies building AI capacity.",
+            "The Senate's move risks retaliation from China, and a fresh flare-up in US–China trade tensions could disrupt electronics supply chains on which Indian manufacturers and importers rely.",
+            "Outlets differ on whether the Senate passed three separate bills or one combined bill, so the precise scope of any new obligations remains unclear."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-20T19:27:19.785Z",
-            "tier": "standard",
+            "at": "2026-12-21T10:58:48.809Z",
+            "tier": "deep",
             "primary": "policy_tracker",
-            "complement": null,
+            "complement": "scenarios",
             "features": [
+              "trade_flow",
               "policy_stage",
               "pending_outcome"
             ],
             "exposure": {
-              "level": "low",
-              "reason": "The bills are aimed mainly at China, so India is touched only indirectly, through possible effects on global chip supply chains and on US-China trade tensions."
+              "level": "medium",
+              "reason": "The measure reaches India through one industry: imports of advanced US chips for data centres and AI work. It does not touch household essentials directly, so exposure is medium."
             },
             "horizon": {
               "value": "months",
-              "reason": "The bills still need House approval and presidential signature, and any rules would then have to be implemented, so effects would take months to appear."
+              "reason": "The legislation still needs House passage and a presidential signature, and any new rules would then take time to apply to buyers abroad."
             },
             "confidence": {
-              "level": "medium",
-              "reason": "Two outlets, the South China Morning Post and CNBC, report the Senate vote, but the bills' detailed provisions and their final form in the House are unconfirmed."
+              "level": "high",
+              "reason": "Five outlets, including CNBC, The Guardian and France 24, report the Senate vote, but the number of bills and their detailed provisions remain unconfirmed."
             },
-            "outlets": 2,
+            "outlets": 5,
             "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "chip import checks",
+                "effect": "Indian importers of advanced US chips could face extra end-use checks or licensing steps if the legislation becomes law and tightens controls on onward diversion.",
+                "basis": "inferred"
+              },
               {
                 "group": "IT & services workers",
                 "direction": "unclear",
-                "what": "access to advanced AI chips",
-                "effect": "Indian technology firms building AI services could face tighter conditions on buying advanced US chips if the final law reaches beyond China.",
+                "what": "access to AI computing",
+                "effect": "Indian technology firms building AI services could find access to advanced US processors slower or costlier if export controls tighten.",
                 "basis": "inferred"
               },
               {
                 "group": "Manufacturing workers",
                 "direction": "unclear",
-                "what": "electronics supply chain stability",
-                "effect": "A US-China trade flare-up could disrupt component supplies for Indian electronics assembly plants, or could shift some investment towards India.",
+                "what": "electronics supply chains",
+                "effect": "Possible Chinese retaliation and renewed US–China trade tensions could disrupt component supplies used by Indian electronics assembly plants.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "A vote in the US House of Representatives on the chip export control bills",
-                "why": "House passage would bring the restrictions much closer to becoming binding law.",
-                "when": "",
-                "where": "US Congress"
+                "what": "The House of Representatives votes on the Senate-passed chip export-control legislation.",
+                "why": "A House vote would show whether the tighter controls are close to becoming law or face delay.",
+                "when": "this week",
+                "where": "US House of Representatives"
               },
               {
-                "what": "Any retaliatory trade measures announced by China in response to the bills",
-                "why": "Retaliation would signal a wider trade dispute that could affect global electronics and chip supply chains.",
+                "what": "President Donald Trump signs or rejects the legislation.",
+                "why": "A signature would turn the measure into binding law that chip exporters must follow.",
                 "when": "",
-                "where": "Ministry of Commerce of China"
+                "where": "The White House"
+              },
+              {
+                "what": "China announces countermeasures in response to the new US chip export controls.",
+                "why": "Retaliation would signal a wider flare-up in US–China trade tensions affecting global supply chains.",
+                "when": "",
+                "where": "China's Ministry of Commerce"
               }
             ],
             "context": [
-              "The United States already restricts exports of its most advanced AI chips and chipmaking tools to China, arguing that they could strengthen China's military and technological capabilities.",
-              "India relies heavily on imported advanced chips, many designed by American companies such as Nvidia, for its data centres and AI programmes, while it is still building domestic semiconductor manufacturing.",
-              "A bill passed by the US Senate must also pass the House of Representatives and be signed by the President before it becomes law."
+              "In recent years the United States has used export controls to restrict China's access to advanced chips and chipmaking tools, and enforcement has increasingly focused on smuggling and diversion through third countries.",
+              "India has very little domestic production of advanced processors, so its data centres, research bodies and technology firms depend on imported graphics processors, many of them designed by Nvidia.",
+              "In the US system, a bill passed by the Senate becomes law only after the House of Representatives passes the same text and the President signs it."
             ],
             "terms": [
               {
                 "term": "export controls",
-                "meaning": "Government rules that require licences for, or ban, sales of sensitive goods and technology to particular countries or buyers."
+                "meaning": "Government rules that restrict or require licences for selling certain sensitive goods or technologies to foreign buyers or countries."
+              },
+              {
+                "term": "AI Overwatch Act",
+                "meaning": "One of several proposed US laws on AI chip exports whose language has been folded into the legislation the Senate passed."
               }
             ],
             "frameworks": {
               "policy_tracker": {
                 "instrument": {
-                  "name": "AI chip export control bills (including AI Overwatch Act, Chip Security Act and MATCH Act language)",
+                  "name": "AI chip export-control legislation (including language from the AI Overwatch Act, Chip Security Act and MATCH Act)",
                   "issuer": "US Senate",
                   "jurisdiction": "United States"
                 },
                 "stages": [
                   {
                     "stage": "draft",
-                    "date": "2026-12-20",
+                    "date": "20 Dec 2026",
                     "status": "current"
                   },
                   {
@@ -92324,11 +91782,54 @@
                     "status": "next"
                   }
                 ],
-                "obligations": [],
+                "obligations": [
+                  {
+                    "who": "US exporters of advanced AI chips, such as Nvidia",
+                    "what": "If enacted, they would have to comply with tighter export controls designed to stop advanced AI chips from ending up with Chinese companies; the detailed requirements have not been reported.",
+                    "from": ""
+                  }
+                ],
                 "applies_to_india": "partly",
-                "india_note": "The bills target chip exports mainly with China in mind. Indian firms that buy advanced US chips could face knock-on compliance requirements, and India could feel the effects of any wider US-China trade dispute."
+                "india_note": "The law would bind US exporters, not Indian firms directly. Indian buyers of advanced US chips could still face additional checks if controls on diversion to China tighten."
+              },
+              "scenarios": {
+                "question": "Will the House of Representatives pass the Senate's chip export-control legislation, and will President Trump sign it into law?",
+                "scenarios": [
+                  {
+                    "name": "House passes, Trump signs",
+                    "what": "The House approves the Senate text in its vote this week and President Trump signs it, making the tighter AI chip export controls law.",
+                    "signal": "A recorded House vote approving the Senate-passed text, followed by a presidential signature.",
+                    "india_effect": "Indian buyers of advanced US chips could face additional checks or licensing steps, which may lengthen procurement for data centres and research projects."
+                  },
+                  {
+                    "name": "House delays or amends",
+                    "what": "The House postpones its vote or changes the text, sending it back to the Senate and leaving current export rules unchanged for now.",
+                    "signal": "House leaders postpone the scheduled vote or adopt amendments that require further Senate action.",
+                    "india_effect": "Existing arrangements for Indian imports of US chips would likely continue while the legislation remains uncertain."
+                  },
+                  {
+                    "name": "China retaliates",
+                    "what": "China responds to the US measures with its own trade restrictions, causing the fresh flare-up in trade tensions that some coverage warns of.",
+                    "signal": "Beijing announces countermeasures such as export limits or investigations aimed at US companies.",
+                    "india_effect": "Wider US–China trade friction could disrupt electronics and component supply chains, which may raise costs for Indian manufacturers that rely on them."
+                  }
+                ]
               }
-            }
+            },
+            "reading": [
+              {
+                "headline": "Why is the world fighting over AI chips?",
+                "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips",
+                "source": "aljazeera",
+                "date": "2026-12-19T11:30:48.000Z"
+              },
+              {
+                "headline": "Can the US stop Nvidia's AI chips reaching China?",
+                "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471",
+                "source": "dw",
+                "date": "2026-12-15T10:43:00.000Z"
+              }
+            ]
           },
           "place": {
             "name": "Washington",
@@ -92369,6 +91870,26 @@
               "summaryV": 3,
               "lede": "The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.",
               "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36"
+            },
+            {
+              "source": "mercopress",
+              "headline": "US Senate passes new chip export controls in wake of Nvidia scandal",
+              "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal",
+              "date": "2026-12-21T03:09:00.000Z",
+              "kind": "hard",
+              "summary": "The US Senate unanimously approved new export controls on artificial intelligence chips in the early hours of Sunday, amid the controversy over the alleged diversion of Nvidia processors to China. The text now goes to the House of Representatives before reaching President Donald Trump.",
+              "summaryV": 3,
+              "image": "https://en.mercopress.com/data/cache/noticias/112504/100x80/nvidia.jpg"
+            },
+            {
+              "source": "france24",
+              "headline": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+              "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+              "date": "2026-12-21T09:50:19.000Z",
+              "kind": "hard",
+              "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/3642948c-fd1b-11f1-9cc3-b345180e84f4/w:1024/p:16x9/EN-20261221-091055-091444-CS.jpg"
             }
           ],
           "stats": {
@@ -92458,6 +91979,39 @@
               }
             ]
           },
+          "thread": "tjdsk7n"
+        },
+        {
+          "id": "s1b68z68",
+          "headline": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+          "source": "scmp",
+          "date": "2026-12-21T06:00:10.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Beijing",
+            "country": "China",
+            "lat": 39.9,
+            "lon": 116.4,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+              "date": "2026-12-21T06:00:10.000Z",
+              "kind": "feature",
+              "summary": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising scrutiny of Nvidia.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/eaac7606-feba-4d00-932e-d53b92d1cf9e_5479fbfc.jpg?itok=GG9jK_ci&v=1797829261"
+            }
+          ],
           "thread": "tjdsk7n"
         },
         {
@@ -117436,6 +116990,141 @@
       "name": "Policy & Governance",
       "items": [
         {
+          "id": "sal3a5c",
+          "headline": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+          "source": "nyt",
+          "date": "2026-12-21T05:01:06.000Z",
+          "relevance": "medium",
+          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg",
+          "why": "New Indian rules on social media content led to a spike in blocked posts this year, with Meta removing 5.4 million posts, according to The New York Times. The change has drawn protests, lawsuits and online complaints.",
+          "implications": [
+            "Platforms that face legal risk for hosted content may remove posts more readily to stay compliant, which could take down lawful material along with unlawful material.",
+            "The lawsuits could lead courts to clarify how far the government and platforms may go in blocking content, which would shape what Indian users and publishers can post."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-21T10:55:41.858Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect runs through compliance obligations on social media platforms and the posts of their Indian users, which is one industry and its users rather than a household essential."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "The rules are already in force and the posts have already been removed, so users are experiencing the effect at present."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, The New York Times, with no official source reported, and the content of the rules is not detailed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "IT & services workers",
+                "direction": "unclear",
+                "what": "content moderation workload",
+                "effect": "Staff at technology and platform companies who handle takedown requests and legal compliance may face a heavier workload as blocking volumes rise.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Court rulings in the lawsuits challenging the new social media rules",
+                "why": "They would show whether the rules stand, are narrowed or are struck down.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Indian law lets the government direct platforms to block content, and platforms risk losing legal protection from liability for user posts if they do not comply with such directions.",
+              "India is one of the largest user markets for Meta's platforms, so changes in Indian content rules affect a very large number of people."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "New rules take effect in India",
+                    "detail": "India introduced new rules on social media content this year, which set the conditions under which platforms must block or remove posts.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Blocked posts spike",
+                    "detail": "The rules prompted a spike in blocked posts, and Meta removed 5.4 million posts on its platforms in India.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Backlash from users and groups",
+                    "detail": "The removals led to protests, lawsuits and widespread complaints online, which may keep the rules under legal and public scrutiny.",
+                    "basis": "reported"
+                  }
+                ],
+                "breaks_if": "Courts strike down or narrow the rules, or the government relaxes them, so that platforms are no longer pushed to remove posts at this scale."
+              }
+            }
+          },
+          "place": {
+            "name": "India",
+            "country": "India",
+            "lat": 20.6,
+            "lon": 78.9
+          },
+          "reports": [
+            {
+              "source": "nyt",
+              "headline": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+              "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+              "date": "2026-12-21T05:01:06.000Z",
+              "kind": "hard",
+              "summary": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t15r34rm"
+        },
+        {
+          "id": "svs6tq1",
+          "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+          "source": "bbc",
+          "date": "2026-12-21T00:12:22.000Z",
+          "relevance": "medium",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+          "why": "",
+          "implications": [],
+          "place": {
+            "name": "Punjab",
+            "country": "India",
+            "lat": 31.1,
+            "lon": 75.3,
+            "involves": [
+              "Pakistan"
+            ]
+          },
+          "reports": [
+            {
+              "source": "bbc",
+              "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+              "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+              "date": "2026-12-21T00:12:22.000Z",
+              "kind": "feature",
+              "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1d23yc9"
+        },
+        {
           "id": "s2hq10l",
           "headline": "Pakistan and India summon diplomats over border incident",
           "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
@@ -139252,287 +138941,6 @@
             ]
           },
           "priority": 65
-        },
-        {
-          "id": "s1vyzdnu",
-          "headline": "Former U.S. ambassador on Trump's recent moves to embrace Russia",
-          "url": "https://www.npr.org/2026/10/20/nx-s1-6007865/former-u-s-ambassador-on-trumps-recent-moves-to-embrace-russia",
-          "source": "npr",
-          "date": "2026-10-20T11:03:48.000Z",
-          "relevance": "medium",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "npr",
-              "headline": "Former U.S. ambassador on Trump's recent moves to embrace Russia",
-              "url": "https://www.npr.org/2026/10/20/nx-s1-6007865/former-u-s-ambassador-on-trumps-recent-moves-to-embrace-russia",
-              "date": "2026-10-20T11:03:48.000Z",
-              "kind": "feature",
-              "summary": "NPR's Steve Inskeep speaks with former U.S. Ambassador to Russia Michael McFaul about President Trump's latest embrace of Russia and what it means for Ukraine and any hopes of peace.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true
-            },
-            {
-              "source": "npr",
-              "headline": "Current U.S. support for Ukraine looks very different than it did",
-              "url": "https://www.npr.org/2026/10/20/nx-s1-6009227/current-u-s-support-for-ukraine-looks-very-different-than-it-did",
-              "date": "2026-10-20T20:27:23.000Z",
-              "kind": "feature",
-              "summary": "NPR's Scott Detrow talks with William Taylor, former U.S. Ambassador to Ukraine, about President Trump's recent moves to support Russia and how that compares to past administrations.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true
-            },
-            {
-              "source": "npr",
-              "headline": "Former U.S. Ambassador to Ukraine on Trump's turn toward Russia",
-              "url": "https://www.npr.org/2026/10/21/nx-s1-6009376/former-u-s-ambassador-to-ukraine-on-trumps-turn-toward-russia",
-              "date": "2026-10-21T10:56:00.000Z",
-              "kind": "feature",
-              "summary": "NPR's Steve Inskeep asks former U.S. Ambassador to Ukraine John Herbst about President Trump's embrace of Russia as envoy Steve Witkoff heads to Moscow after meeting Ukraine's Volodymyr Zelenskyy.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true
-            },
-            {
-              "source": "npr",
-              "headline": "Former U.S. Ambassador to Ukraine William Taylor on Trump's embrace of Russia",
-              "url": "https://www.npr.org/2026/10/22/nx-s1-6010509/former-u-s-ambassador-to-ukraine-william-taylor-on-trumps-embrace-of-russia",
-              "date": "2026-10-22T09:59:02.000Z",
-              "kind": "feature",
-              "summary": "NPR's Steve Inskeep asks former U.S. Ambassador to Ukraine William Taylor about President Trump's embrace of Russia as envoy Steve Witkoff visits Moscow after meeting Ukraine's Volodymyr Zelenskyy.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true
-            }
-          ],
-          "thread": "tq9ru94",
-          "finChecked": true,
-          "place": {
-            "name": "Washington",
-            "country": "United States",
-            "lat": 38.91,
-            "lon": -77.04,
-            "involves": [
-              "Russia"
-            ]
-          },
-          "priority": 25
-        },
-        {
-          "id": "sgkhkbd",
-          "headline": "India seeks to expand navy’s reach with 4 amphibious warships",
-          "url": "https://www.scmp.com/week-asia/politics/article/3371775/india-seeks-expand-navys-reach-4-amphibious-warships",
-          "source": "scmp",
-          "date": "2026-10-22T09:00:12.000Z",
-          "relevance": "medium",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/22/b1bcc58f-f129-4d55-8ea3-62a2c461bea7_b861c1b7.jpg?itok=m_4bqWjR&v=1792657416",
-          "why": "The South China Morning Post reports that India plans to acquire four large amphibious warships to strengthen naval logistics and humanitarian missions across the Indian Ocean. Security experts say their value depends on how the navy uses them in a crisis.",
-          "implications": [
-            "Ships that can carry supplies and personnel could let the navy deliver relief to Indian Ocean countries more readily, which may add to India's standing as a regional first responder.",
-            "Experts quoted by the newspaper say the ships' value depends on how effectively the navy uses them in a crisis, so buying them alone does not guarantee capability."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T12:09:03.458Z",
-            "tier": "quick",
-            "primary": "winners_losers",
-            "complement": null,
-            "features": [
-              "allocation"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report describes a planned naval acquisition with no direct channel to prices, jobs or travel. Any effect on households would be indirect, through defence spending or Indian Ocean security."
-            },
-            "horizon": {
-              "value": "years",
-              "reason": "The ships are only planned, and acquiring large warships normally takes years from approval to delivery and operational use."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, the South China Morning Post, quoting unnamed security experts, with no official Indian statement on cost, timing or approval in the report."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Government finances",
-                "direction": "up",
-                "what": "defence spending",
-                "effect": "Buying four large warships would add to the defence budget, which could limit the money available for other government priorities.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "A formal government approval, tender or contract announcement for the four amphibious warships",
-                "why": "It would confirm that the plan has moved from intention to a funded acquisition, and would show its cost and timeline.",
-                "when": "",
-                "where": "Ministry of Defence"
-              }
-            ],
-            "context": [
-              "Amphibious warships are large vessels that carry troops, vehicles, helicopters and landing craft, and navies commonly use them for disaster relief and evacuations as well as for military tasks.",
-              "Major defence acquisitions in India usually pass through several approval stages and take years from planning to delivery, and the cost is met from the defence budget."
-            ],
-            "terms": [
-              {
-                "term": "amphibious warships",
-                "meaning": "Large naval ships built to carry troops, vehicles and landing craft close to shore, and also used to deliver supplies and humanitarian aid."
-              }
-            ],
-            "frameworks": {
-              "winners_losers": {
-                "groups": [
-                  {
-                    "group": "Government finances",
-                    "direction": "lose",
-                    "directness": "indirect",
-                    "mechanism": "Acquiring four large warships would be paid for from the defence budget, which could reduce the room for other public spending if the plan goes ahead."
-                  }
-                ],
-                "not_affected": "Household consumers such as fuel users and food shoppers are not affected, because the report describes only a naval acquisition plan and mentions no change in prices or supplies."
-              }
-            }
-          },
-          "place": {
-            "name": "New Delhi",
-            "country": "India",
-            "lat": 28.6,
-            "lon": 77.2
-          },
-          "reports": [
-            {
-              "source": "scmp",
-              "headline": "India seeks to expand navy’s reach with 4 amphibious warships",
-              "url": "https://www.scmp.com/week-asia/politics/article/3371775/india-seeks-expand-navys-reach-4-amphibious-warships",
-              "date": "2026-10-22T09:00:12.000Z",
-              "kind": "hard",
-              "summary": "India’s planned acquisition of four large amphibious warships would strengthen its ability to support naval logistics and humanitarian missions across the Indian Ocean, with security experts saying their value depends on how the navy could effectively utilise them during a crisis.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/22/b1bcc58f-f129-4d55-8ea3-62a2c461bea7_b861c1b7.jpg?itok=m_4bqWjR&v=1792657416"
-            }
-          ],
-          "thread": "t1iuok8q",
-          "finChecked": true,
-          "priority": 60
-        },
-        {
-          "id": "s1j34yac",
-          "headline": "‘Open War’ Between Afghanistan and Pakistan Adds a Volatile Element",
-          "url": "https://www.nytimes.com/2026/10/22/world/asia/afghanistan-pakistan-proxy-war.html",
-          "source": "nyt",
-          "date": "2026-10-22T04:10:29.000Z",
-          "relevance": "medium",
-          "image": "https://static01.nyt.com/images/2026/10/22/multimedia/22int-afghanistan-pakistan-hwkc/22int-afghanistan-pakistan-hwkc-mediumSquareAt3X.jpg",
-          "why": "The New York Times reports that Afghanistan and Pakistan, after eight months of conflict, are now turning to proxy groups. India could be affected through regional security and cross-border trade, although the report names no direct channel.",
-          "implications": [
-            "Fighting through proxy groups can be harder to contain than clashes between state forces, which makes the conflict less predictable for neighbouring countries, including India, that watch the region's security.",
-            "Prolonged fighting that takes a heavy toll on civilians can unsettle the region, and any resulting disruption could affect Indian interests in the neighbourhood."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-22T05:07:24.615Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict"
-            ],
-            "exposure": {
-              "level": "low",
-              "reason": "The report describes no direct channel to India, such as fuel, trade flows or the safety of Indians. Any effect would be indirect, through regional security or trade, and is not reported."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "The conflict has run for eight months and is shifting to proxy fighting, so any effect on India would build slowly rather than arrive within weeks."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single outlet, The New York Times, with only a short summary available and no on-record official source."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "regional trade conditions",
-                "effect": "Prolonged conflict between neighbours could disrupt trade and transit links in the region, which may affect Indian traders who deal with Afghanistan or Pakistan.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Reports of further attacks by proxy groups or direct strikes between Afghan and Pakistani forces",
-                "why": "These would show whether the conflict is spreading beyond its present level or settling into a longer proxy contest.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India borders Pakistan and has long followed developments in Afghanistan closely, so a worsening conflict between the two is usually read in New Delhi as a regional security matter."
-            ],
-            "terms": [
-              {
-                "term": "proxy groups",
-                "meaning": "Armed groups that a state backs or uses to fight on its behalf, so that it avoids direct confrontation between its own forces."
-              }
-            ],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 4,
-                "current_rung": 4,
-                "previous_rung": null,
-                "development": "The two sides are reported to have turned to proxy groups after eight months of conflict that has caused heavy civilian casualties.",
-                "evidence": "The report describes an ongoing conflict, a heavy civilian toll and a turn to proxy groups. It does not describe new strikes at a higher level, so the war is placed at limited attacks.",
-                "next_signals": [
-                  {
-                    "rung": 5,
-                    "signal": "Reports of sustained, repeated strikes by Afghan or Pakistani forces across the border over several days."
-                  },
-                  {
-                    "rung": 6,
-                    "signal": "Attacks on critical infrastructure, or strikes that reach third countries."
-                  }
-                ],
-                "india_channels": [
-                  "trade",
-                  "diaspora safety"
-                ],
-                "conflict": "w1wd7bb4",
-                "applied": "set",
-                "from": null
-              }
-            }
-          },
-          "conflict": "w1wd7bb4",
-          "place": {
-            "name": "Torkham, Pakistan-Afghanistan border",
-            "country": "Pakistan",
-            "lat": 34.1,
-            "lon": 71.1,
-            "involves": [
-              "Afghanistan"
-            ]
-          },
-          "reports": [
-            {
-              "source": "nyt",
-              "headline": "‘Open War’ Between Afghanistan and Pakistan Adds a Volatile Element",
-              "url": "https://www.nytimes.com/2026/10/22/world/asia/afghanistan-pakistan-proxy-war.html",
-              "date": "2026-10-22T04:10:29.000Z",
-              "kind": "hard",
-              "summary": "The two sides turn to proxy groups after eight months of a conflict that has taken a heavy toll on civilians.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/10/22/multimedia/22int-afghanistan-pakistan-hwkc/22int-afghanistan-pakistan-hwkc-mediumSquareAt3X.jpg"
-            }
-          ],
-          "thread": "tcgsca7",
-          "finChecked": true,
-          "priority": 60
         }
       ]
     }
@@ -139609,14 +139017,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 53,
-      "kept": 4,
-      "guarded": 0
+      "judged": 165,
+      "kept": 10,
+      "guarded": 1
     },
     "health": {
       "day": "2026-12-21",
       "newStories24h": 9,
-      "keepRate2d": 0.07,
+      "keepRate2d": 0.067,
       "alarm": [
         "only 9 new stories in 24 hours (expected 10+)"
       ]
@@ -139627,48 +139035,50 @@
       "active": 11
     },
     "places": {
-      "labelled": 0,
+      "labelled": 1,
       "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-20T19:27:29.100Z",
+      "since": "2026-12-21T00:32:01.482Z",
       "counts": {
-        "section": 8,
-        "live_blog": 1
+        "section": 22,
+        "live_blog": 3
       },
       "examples": {
         "section": [
-          "Christmas pudding rises to the occasion as lighter options get their just deserts",
-          "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | A",
-          "Students narrowly escape university fire in Hama, Syria",
-          "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-          "What will the end of the UN mission in Lebanon mean?"
+          "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+          "Drugs and drones spark fear in India",
+          "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+          "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
+          "New Zealand end 15-year wait for Test win over Australia in dramatic style"
         ],
         "live_blog": [
-          "Iran war live: Araghchi says Iranians will not kneel despite US sanctions"
+          "Men who sexually abused Joanne Young due to be sentenced alongside former husband – latest updates",
+          "Markets shrug off US export control legislation on chip sales to China – business live",
+          "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics liv"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 0
+      "checked": 2
     },
-    "analysed": 53,
-    "added": 1,
-    "merged": 2,
-    "rejected": 50,
+    "analysed": 165,
+    "added": 5,
+    "merged": 3,
+    "rejected": 157,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 155
+        "items": 159
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 202
+        "items": 201
       },
       "npr": {
         "feedsOk": 4,
@@ -139678,7 +139088,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 12
+        "items": 13
       },
       "mercopress": {
         "feedsOk": 3,
@@ -139693,7 +139103,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 186
+        "items": 187
       },
       "cnbc": {
         "feedsOk": 3,
@@ -139703,7 +139113,7 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 47
+        "items": 45
       },
       "dw": {
         "feedsOk": 3,
@@ -139713,7 +139123,7 @@
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 81
+        "items": 79
       },
       "africanews": {
         "feedsOk": 1,
@@ -139723,7 +139133,7 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 143
+        "items": 146
       }
     },
     "shareImages": {
@@ -139732,13 +139142,13 @@
       "summaries": 0
     },
     "threads": {
-      "assigned": 1,
-      "created": 1,
+      "assigned": 5,
+      "created": 3,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 0,
-      "due": 0
+      "written": 2,
+      "due": 2
     },
     "kinds": {
       "labelled": 0,
@@ -139746,47 +139156,59 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 0,
+      "done": 2,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 0,
+      "searched": 1,
       "found": 0,
-      "reused": 0,
+      "reused": 1,
       "none": 0,
       "failed": 0,
       "proposed": 0,
       "droppedPoints": 0,
       "pagesFetched": 0,
-      "samples": []
+      "samples": [
+        {
+          "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz cont",
+          "result": "reused saved series"
+        }
+      ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 4,
-        "inputTokens": 18508,
-        "outputTokens": 6848,
-        "cost": 0.0053
+        "calls": 16,
+        "inputTokens": 55716,
+        "outputTokens": 24472,
+        "cost": 0.0178
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
+        "calls": 4,
+        "inputTokens": 11971,
+        "outputTokens": 8629,
+        "cost": 0.1103
+      },
+      "analysis": {
+        "model": "claude-opus-5-5",
         "calls": 1,
-        "inputTokens": 3396,
-        "outputTokens": 3132,
-        "cost": 0.0381
+        "inputTokens": 5718,
+        "outputTokens": 10545,
+        "cost": 0.2338
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 1,
-        "inputTokens": 8634,
-        "outputTokens": 360,
-        "cost": 0.0209
+        "calls": 3,
+        "inputTokens": 15357,
+        "outputTokens": 1884,
+        "cost": 0.0495
       }
     },
     "spend": {
-      "thisDesk": 0.0643,
-      "today": 0.6167,
+      "thisDesk": 0.4114,
+      "today": 1.1022,
       "cap": 6
     }
   },
