@@ -2,12 +2,216 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-23T19:16:44.131Z",
+  "updatedAt": "2026-12-24T01:38:54.040Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "sbldnw0",
+          "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "source": "aljazeera",
+          "date": "2026-12-23T19:50:40.000Z",
+          "relevance": "high",
+          "why": "A security official told Al Jazeera that Iraq cannot export oil after drone attacks on three tankers near Basra. India imports most of its crude oil, so a prolonged halt could tighten supply and raise prices.",
+          "implications": [
+            "Indian refiners that buy Iraqi crude may have to find replacement cargoes, probably at higher prices, if loadings from Basra stay suspended.",
+            "Higher crude prices raise refiners' costs, which can feed through to petrol, diesel and cooking gas prices or squeeze the finances of state-run oil companies.",
+            "Attacks on tankers can also raise shipping insurance and freight costs for Gulf voyages, which adds to the landed cost of crude."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T01:35:36.635Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "Crude oil is India's largest import and the raw material for petrol, diesel and LPG. A halt at a major Gulf export hub could raise costs for households and the government."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Crude prices may react quickly, but physical supply effects depend on cargo schedules and voyage times from the Gulf, and on how long the halt lasts."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The account rests on a single outlet, Al Jazeera, quoting an unnamed security official; who carried out the attacks and how long the halt will last are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "fuel price pressure",
+                "effect": "If the halt lasts, higher crude costs for refiners could feed through to petrol, diesel and LPG prices, or raise the subsidy burden on oil companies.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "up",
+                "what": "oil import bill",
+                "effect": "A rise in crude prices would increase India's import bill and could strain the budget if the government absorbs part of the cost through taxes or subsidies.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether Iraq resumes oil exports from Basra and whether further drone attacks hit tankers in the area",
+                "why": "A restart would ease supply fears, while renewed attacks would suggest the disruption could last longer and push crude prices higher.",
+                "when": "",
+                "where": "Iraq's Ministry of Oil"
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it uses, and a large share of that comes from Gulf producers, with Iraq among its main suppliers. Disruption at a Gulf export hub therefore matters directly to India's fuel supply."
+            ],
+            "terms": [],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Basra oil export port, Iraq",
+                  "type": "port",
+                  "status": "closed",
+                  "as_of": "23 Dec 2026"
+                },
+                "cause": {
+                  "text": "Drone attacks on three oil tankers near Basra have escalated, and a security official says Iraq is unable to export oil as a result.",
+                  "status": "claimed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "Iraq is a major crude supplier to India, and Basra is its main southern export outlet, so Indian refiners that buy Iraqi oil depend on loadings from this area.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Basra",
+            "country": "Iraq",
+            "lat": 30.51,
+            "lon": 47.78
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+              "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+              "date": "2026-12-23T19:50:40.000Z",
+              "kind": "breaking",
+              "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-24T01:37:24.161Z",
+            "series": [
+              {
+                "title": "Brent crude oil spot price, monthly average",
+                "unit": "US$ per barrel",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "Jan 2026",
+                    "value": 66.6,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 70.89,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 103.13,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 117.29,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 107.14,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 85.4,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 83.76,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Aug 2026",
+                    "value": 91.08,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 114.16,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 123.93,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  },
+                  {
+                    "period": "Nov 2026",
+                    "value": 95.66,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "source": "Europe Brent Spot Price FOB  (Dollars per Barrel)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=RBRTE&f=M",
+                    "title": "Europe Brent Spot Price FOB  (Dollars per Barrel)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 0,
+                "why": "Monthly Brent crude spot prices directly track the oil-price effect the story predicts from a halt in crude exports and tighter supply for importers such as India.",
+                "reused": true,
+                "checkedAt": "2026-12-21T20:45:40.248Z"
+              }
+            ]
+          },
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
+          "thread": "t2ogxay"
+        },
         {
           "id": "s8sn4yd",
           "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -46353,6 +46557,469 @@
       "id": "economy",
       "name": "Economy & Trade",
       "items": [
+        {
+          "id": "s1y1ogg1",
+          "headline": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+          "source": "scmp",
+          "date": "2026-12-23T21:47:01.000Z",
+          "relevance": "medium",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/24b5da41-547e-4975-9566-b0b0464182d9_f29f8b5f.jpg?itok=YT8vDL2G&v=1798069068",
+          "why": "The United States and China have extended their trade truce by six months to 10 July 2027, keeping tariffs at current levels. This shapes the conditions in which Indian exporters compete with Chinese goods in the American market.",
+          "implications": [
+            "Frozen tariffs on Chinese goods mean Indian exporters to the US may see no new price advantage over Chinese rivals from higher US duties on China during the truce period.",
+            "The truce could forestall Chinese retaliation against new US curbs on chips, which may reduce the risk of sudden disruptions to supply chains that Indian manufacturers depend on.",
+            "President Trump is still weighing legislation to tighten export controls on artificial intelligence (AI) chips, and Beijing has criticised the move, so the truce does not settle the technology dispute.",
+            "A calmer relationship between the world's two largest economies could steady global trade and market sentiment, which can affect demand for Indian exports and flows into Indian markets."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T01:38:24.405Z",
+            "tier": "deep",
+            "primary": "trade_flow",
+            "complement": "scenarios",
+            "features": [
+              "trade_flow",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "India is not a party to the truce. The effect reaches India only indirectly, through competition with Chinese goods in the US market and through the stability of supply chains that use Chinese inputs."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The truce keeps tariffs frozen until 10 July 2027, so any effect on Indian trade would build gradually over the coming months."
+            },
+            "confidence": {
+              "level": "high",
+              "reason": "Seven outlets report the extension, citing Trump, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer on record. The full terms of the extension have not been published."
+            },
+            "outlets": 7,
+            "affected": [
+              {
+                "group": "Large exporters",
+                "direction": "mixed",
+                "what": "competition with Chinese goods",
+                "effect": "Indian exporters selling to the US may face unchanged competition from Chinese goods, because the truce freezes US tariffs on China at current levels.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "unclear",
+                "what": "stability of Chinese supplies",
+                "effect": "Indian firms buying Chinese inputs could face fewer sudden disruptions if the truce prevents a fresh escalation between Washington and Beijing.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "relocation of production",
+                "effect": "Steady US tariffs on China may slow or sustain moves by companies to shift factories to countries such as India, which could affect manufacturing jobs.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "President Trump's decision on legislation tightening export controls on AI chips",
+                "why": "New chip curbs could provoke Chinese retaliation and test whether the truce holds.",
+                "when": "",
+                "where": "The White House"
+              },
+              {
+                "what": "Expiry of the extended US-China trade truce",
+                "why": "It will show whether tariffs stay frozen or a new round of escalation begins.",
+                "when": "2027-07-10",
+                "where": "Office of the US Trade Representative"
+              },
+              {
+                "what": "Any official Chinese response to new US restrictions on chips",
+                "why": "A retaliatory step by Beijing would signal that the truce is under strain.",
+                "when": "",
+                "where": "China's Ministry of Commerce"
+              }
+            ],
+            "context": [
+              "India imports a large share of its electronics, machinery and industrial inputs from China, so trade tensions affecting Chinese production and shipping can alter prices and availability for Indian manufacturers.",
+              "The United States is one of India's largest export markets, and Indian firms in sectors such as textiles, electronics and engineering goods often compete directly with Chinese suppliers there.",
+              "Some multinational companies have moved part of their production out of China to reduce risk. India has sought to attract such investment, and US-China tariff levels influence how attractive that shift is."
+            ],
+            "terms": [
+              {
+                "term": "Busan trade truce",
+                "meaning": "An agreement between the United States and China that keeps tariff rates low and eases export restrictions between the two countries."
+              },
+              {
+                "term": "export controls",
+                "meaning": "Government rules that restrict or ban the sale of certain goods or technologies, such as advanced chips, to other countries."
+              }
+            ],
+            "frameworks": {
+              "trade_flow": {
+                "good": "Goods traded between the United States and China, including advanced chips",
+                "actors": [
+                  {
+                    "country": "United States",
+                    "role": "importer",
+                    "is_india": false
+                  },
+                  {
+                    "country": "China",
+                    "role": "exporter",
+                    "is_india": false
+                  },
+                  {
+                    "country": "India",
+                    "role": "third_party",
+                    "is_india": true
+                  }
+                ],
+                "change": {
+                  "type": "deal",
+                  "effective": ""
+                },
+                "india_position": {
+                  "role": "rival_exporter",
+                  "note": "India is not part of this trade, but its exporters compete with Chinese suppliers in the US market. A freeze on US tariffs on China may leave that competition broadly unchanged rather than shifting orders towards Indian sellers."
+                },
+                "volumes": []
+              },
+              "scenarios": {
+                "question": "Will the extended US-China trade truce hold until July 2027 if Washington tightens export controls on AI chips?",
+                "scenarios": [
+                  {
+                    "name": "Truce holds to July",
+                    "what": "Tariffs stay at current levels until 10 July 2027 and neither side imposes major new trade measures.",
+                    "signal": "Both governments keep to existing tariff rates and China does not respond to US chip measures with retaliation.",
+                    "india_effect": "Indian exporters may face a stable competitive picture in the US market. Indian manufacturers that rely on Chinese inputs could see steadier supplies."
+                  },
+                  {
+                    "name": "Chip curbs trigger retaliation",
+                    "what": "Trump signs tighter AI chip export controls, which Beijing has criticised, and China responds with measures of its own despite the truce.",
+                    "signal": "The chip export bill becomes law and China announces countermeasures against the United States.",
+                    "india_effect": "Renewed tension could disrupt supply chains for electronics and components used by Indian firms. It could also revive company interest in moving production out of China."
+                  },
+                  {
+                    "name": "Truce lapses in July",
+                    "what": "The truce expires on 10 July 2027 without a further extension, and the freeze on tariffs ends.",
+                    "signal": "No new agreement is announced as the 10 July 2027 deadline approaches.",
+                    "india_effect": "Higher US tariffs on China could make some Indian goods more competitive in the US. It could also unsettle global trade and markets."
+                  }
+                ]
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77,
+            "involves": [
+              "China"
+            ]
+          },
+          "reports": [
+            {
+              "source": "scmp",
+              "headline": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+              "date": "2026-12-23T21:47:01.000Z",
+              "kind": "hard",
+              "summary": "The US and China have agreed to extend their trade truce by half a year, US President Donald Trump said on Wednesday, days after he met with Chinese leader Xi Jinping in Miami.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/24b5da41-547e-4975-9566-b0b0464182d9_f29f8b5f.jpg?itok=YT8vDL2G&v=1798069068"
+            },
+            {
+              "source": "cnbc",
+              "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+              "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+              "date": "2026-12-23T22:12:49.000Z",
+              "kind": "hard",
+              "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+              "summaryV": 3
+            },
+            {
+              "source": "nyt",
+              "headline": "U.S. and China Extend Trade Truce to July",
+              "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+              "date": "2026-12-23T22:40:21.000Z",
+              "kind": "hard",
+              "summary": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "guardian",
+              "headline": "US and China agree to extend trade truce for another six months",
+              "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+              "date": "2026-12-23T22:48:12.000Z",
+              "kind": "hard",
+              "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027",
+              "summaryV": 3,
+              "lede": "The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire.",
+              "image": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=700&quality=85&auto=format&fit=max&s=dd08290451fdb213d652641dc4c326c6"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "US and China extend trade truce by 6 months, Trump administration says",
+              "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+              "date": "2026-12-24T00:30:20.000Z",
+              "kind": "hard",
+              "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+              "summaryV": 3
+            },
+            {
+              "source": "bbc",
+              "headline": "US and China agree to extend trade truce by six months",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+              "date": "2026-12-24T00:39:29.000Z",
+              "kind": "hard",
+              "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
+            },
+            {
+              "source": "france24",
+              "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+              "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+              "date": "2026-12-24T00:54:09.000Z",
+              "kind": "hard",
+              "summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
+              "summaryV": 3,
+              "image": "https://s.france24.com/media/display/169c7cb2-8785-11f1-975a-005056bfb2b6/w:1024/p:16x9/2026-07-24T092458Z-815161318-RC2Q0GAAVSGR-RTRMADP-3-USA-TRUMP-TARIFFS.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t1tc0guw"
+        },
+        {
+          "id": "sd4jril",
+          "headline": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+          "source": "npr",
+          "date": "2026-12-23T23:27:39.000Z",
+          "relevance": "medium",
+          "why": "US consumer prices rose faster in November than forecasters had expected, and the US Federal Reserve is expected to raise interest rates again next month. Higher US rates can affect the rupee and foreign investment flows into India.",
+          "implications": [
+            "Higher US interest rates make dollar assets more attractive, which can draw foreign money away from emerging markets such as India and put pressure on the rupee.",
+            "A weaker rupee raises the rupee cost of imported goods, including crude oil, which can add to inflation in India."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T01:37:09.500Z",
+            "tier": "quick",
+            "primary": "decoder",
+            "complement": null,
+            "features": [
+              "scheduled",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches India indirectly through foreign investment flows and the rupee's value rather than through a household essential, so exposure is medium."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "The Federal Reserve's expected rate decision falls next month, so any shift in capital flows would most likely appear in the coming weeks."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single NPR report that gives no named official source, and the expected rate rise has not yet been decided."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Equity & mutual fund investors",
+                "direction": "unclear",
+                "what": "foreign fund flows",
+                "effect": "Higher US rates could prompt foreign investors to move money out of Indian shares and bonds, which may increase market volatility.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "import costs",
+                "effect": "If the rupee weakens because of capital outflows, importers could pay more in rupees for dollar-priced goods.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "The Federal Reserve's decision on whether to raise interest rates again at its next meeting",
+                "why": "It would confirm whether the expected increase happens and how strongly it affects global capital flows.",
+                "when": "next month",
+                "where": "Federal Reserve"
+              }
+            ],
+            "context": [
+              "The Federal Reserve's rate decisions influence borrowing costs and investor risk appetite worldwide. India is exposed through foreign portfolio flows, the rupee's exchange rate and the Reserve Bank of India's own interest-rate choices."
+            ],
+            "terms": [
+              {
+                "term": "Federal Reserve",
+                "meaning": "The Federal Reserve is the central bank of the United States, and its benchmark interest rate influences borrowing costs and capital flows across the world."
+              }
+            ],
+            "frameworks": {
+              "decoder": {
+                "kind": "release",
+                "headline": {
+                  "label": "US consumer price inflation compared with forecasts",
+                  "value": null,
+                  "unit": "",
+                  "period": "November",
+                  "previous": null,
+                  "previousLabel": "",
+                  "from": "NPR"
+                },
+                "comparisons": [],
+                "drivers": [],
+                "decision": null
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77
+          },
+          "reports": [
+            {
+              "source": "npr",
+              "headline": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+              "date": "2026-12-23T23:27:39.000Z",
+              "kind": "hard",
+              "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true
+            }
+          ],
+          "finChecked": true,
+          "stats": {
+            "v": 2,
+            "at": "2026-12-24T01:37:19.685Z",
+            "series": [
+              {
+                "title": "US core PCE price index, change from a year earlier",
+                "unit": "%",
+                "publisher": "U.S. Bureau of Economic Analysis",
+                "points": [
+                  {
+                    "period": "Aug 2026",
+                    "value": 3.1,
+                    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+                    "source": "Personal Consumption Expenditures Price Index, Excluding Food and Energy | U.S. Bureau of Economic Analysis (BEA)"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 3.2,
+                    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+                    "source": "Personal Consumption Expenditures Price Index, Excluding Food and Energy | U.S. Bureau of Economic Analysis (BEA)"
+                  },
+                  {
+                    "period": "Oct 2026",
+                    "value": 3.3,
+                    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+                    "source": "Personal Consumption Expenditures Price Index, Excluding Food and Energy | U.S. Bureau of Economic Analysis (BEA)"
+                  },
+                  {
+                    "period": "Nov 2026",
+                    "value": 3.4,
+                    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+                    "source": "Personal Consumption Expenditures Price Index, Excluding Food and Energy | U.S. Bureau of Economic Analysis (BEA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+                    "title": "Personal Consumption Expenditures Price Index, Excluding Food and Energy | U.S. Bureau of Economic Analysis (BEA)",
+                    "domain": "bea.gov"
+                  }
+                ],
+                "domains": [
+                  "bea.gov"
+                ],
+                "dropped": 0,
+                "why": "The US price series tracks the inflation gauge that came in above forecasts, and the Fed funds target range tracks the rate increase that markets expect next month.",
+                "reused": true,
+                "checkedAt": "2026-12-23T19:13:29.572Z"
+              },
+              {
+                "title": "US Fed target federal funds rate range after each change",
+                "unit": "% (target range)",
+                "publisher": "Board of Governors of the Federal Reserve System",
+                "points": [
+                  {
+                    "period": "Sep 2024",
+                    "value": 4.75,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Nov 2024",
+                    "value": 4.5,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Dec 2024",
+                    "value": 4.25,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Sep 2025",
+                    "value": 4,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Oct 2025",
+                    "value": 3.75,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 3.5,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Sep 2026",
+                    "value": 3.75,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  },
+                  {
+                    "period": "Dec 2026",
+                    "value": 4,
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "source": "Open Market Operations"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+                    "title": "Open Market Operations",
+                    "domain": "federalreserve.gov"
+                  }
+                ],
+                "domains": [
+                  "federalreserve.gov"
+                ],
+                "dropped": 0,
+                "why": "The US price series tracks the inflation gauge that came in above forecasts, and the Fed funds target range tracks the rate increase that markets expect next month.",
+                "reused": true,
+                "checkedAt": "2026-12-10T14:50:23.978Z"
+              }
+            ]
+          },
+          "thread": "tpnacn3"
+        },
         {
           "id": "sa0v4yg",
           "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -104003,6 +104670,123 @@
       "name": "Manufacturing",
       "items": [
         {
+          "id": "s8qbp9p",
+          "headline": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+          "source": "aljazeera",
+          "date": "2026-12-23T22:32:54.000Z",
+          "relevance": "medium",
+          "why": "Chile has shut down a major copper mine amid what is described as the country's greatest environmental tragedy, and Anglo American executives face legal scrutiny. The closure could affect copper supply to Indian industries that depend on imports.",
+          "implications": [
+            "If the shutdown lasts, less Chilean copper reaching global markets could push up prices, which would raise costs for Indian makers of cables, electrical equipment and electronics that use the metal.",
+            "Indian smelters and traders that import copper from Chile could need to find other suppliers, possibly at higher prices or on different delivery schedules."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T01:36:28.771Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is imported copper, an input for several Indian manufacturing industries. The level is medium because the effect depends on how long the mine stays shut, which has not been reported."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The length of the shutdown is not reported, and any change in copper supply would take time to work through shipments and inventories before Indian buyers feel it."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The story rests on a single outlet, Al Jazeera, with no official statement quoted and no details on the mine, the cause or the length of the closure."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Importers & traders",
+                "direction": "up",
+                "what": "copper import costs",
+                "effect": "If lost Chilean output tightens global supply, Indian copper importers may pay more or need to turn to other suppliers.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "input availability",
+                "effect": "Industries that use copper may face higher input costs, which could affect production plans, though the reports give no direct evidence of this.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Any decision by Chilean authorities or Anglo American on how long the mine will stay closed or when it might reopen",
+                "why": "The length of the shutdown determines how much copper supply is lost.",
+                "when": "",
+                "where": "Anglo American company statements"
+              },
+              {
+                "what": "Legal action or findings involving Anglo American executives over the contamination",
+                "why": "Legal outcomes could affect the conditions and timing for any restart of operations.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports a large share of the copper it uses, because domestic mine output is limited, and Chile is one of the world's biggest copper producers.",
+              "Copper is used widely in power networks, buildings, vehicles and electronics, so changes in its price tend to spread through many manufacturing sectors."
+            ],
+            "terms": [],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Major copper mine in Chile operated by Anglo American",
+                  "type": "other",
+                  "status": "closed",
+                  "as_of": "23 Dec 2026"
+                },
+                "cause": {
+                  "text": "The mine was shut amid an environmental contamination crisis described as the country's greatest environmental tragedy, and Anglo American executives face legal scrutiny.",
+                  "status": "claimed"
+                },
+                "flows": [
+                  {
+                    "flow": "cargo",
+                    "india_link": "Chile is a major copper supplier to the world, and India relies on imported copper for its cable, electrical and electronics industries. Lost output could tighten supply for Indian buyers.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Santiago",
+            "country": "Chile",
+            "lat": -33.45,
+            "lon": -70.67
+          },
+          "reports": [
+            {
+              "source": "aljazeera",
+              "headline": "Chile shuts down major copper mine amid environmental contamination crisis",
+              "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+              "date": "2026-12-23T22:32:54.000Z",
+              "kind": "hard",
+              "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440"
+            }
+          ],
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c29b6d1b3-1798056374.jpg?resize=1920%2C1440",
+          "thread": "tnx9w67"
+        },
+        {
           "id": "s337o9p",
           "headline": "The sand pile central to ending China's rare earths monopoly",
           "url": "https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768",
@@ -114645,6 +115429,276 @@
       "name": "Policy & Governance",
       "items": [
         {
+          "id": "s182u3k3",
+          "headline": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+          "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+          "source": "cnbc",
+          "date": "2026-12-23T23:58:09.000Z",
+          "relevance": "medium",
+          "why": "India has proposed guidelines to curb children's use of social media and artificial intelligence. Experts warn that the penalties could follow those in the Digital Personal Data Protection Act, which would affect technology platforms and families.",
+          "implications": [
+            "Platforms that serve Indian children could face new compliance duties, such as stricter handling of children's data, if the guidelines are adopted in their proposed form.",
+            "If the penalties follow the data protection law, firms could face financial costs for mistakes in handling children's data."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T01:37:09.501Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The proposal mainly affects one industry, technology and social media platforms, through possible compliance obligations, and it reaches families only if the rules are adopted."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The guidelines are still a proposal, so they must be finalised before any obligations or penalties take effect."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single CNBC newsletter item that gives only experts' warnings, and the guidelines' details and the penalty link are unconfirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "IT & services workers",
+                "direction": "unclear",
+                "what": "platform compliance workload",
+                "effect": "Technology and platform staff could face extra work on age checks and data handling if the guidelines are finalised.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Publication of the final guidelines and any confirmation of how penalties link to the data protection law",
+                "why": "It would show what platforms must do and what penalties they could face.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India's Digital Personal Data Protection Act sets rules for how organisations collect and use personal data, including special protections for children, and provides for penalties for breaches.",
+              "India has a very large population of young internet users, so rules on children's online activity can reach many families and platforms."
+            ],
+            "terms": [
+              {
+                "term": "Digital Personal Data Protection Act",
+                "meaning": "India's law governing how organisations collect, store and use personal data, including children's data, with penalties for breaches."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Proposed guidelines to curb children's use of social media and AI",
+                  "issuer": "",
+                  "jurisdiction": "India"
+                },
+                "stages": [
+                  {
+                    "stage": "draft",
+                    "date": "",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [],
+                "applies_to_india": "yes",
+                "india_note": "The proposal concerns Indian children, their parents and the platforms that serve them. Experts say its penalties could follow those in the Digital Personal Data Protection Act for children's data."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.6,
+            "lon": 77.2
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+              "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+              "date": "2026-12-23T23:58:09.000Z",
+              "kind": "hard",
+              "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108576569-1797984878018-gettyimages-1808156686-Faisalapp1.jpeg?v=1797984894&w=1920&h=1080"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://image.cnbcfm.com/api/v1/image/108576569-1797984878018-gettyimages-1808156686-Faisalapp1.jpeg?v=1797984894&w=1920&h=1080",
+          "thread": "t1yqzpy4"
+        },
+        {
+          "id": "se4e4ll",
+          "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
+          "source": "bbc",
+          "date": "2026-12-23T01:18:57.000Z",
+          "relevance": "medium",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+          "why": "Sheikh Hasina, Bangladesh's exiled former prime minister, plans to return home from India by land on Saturday, her aide says. Her move from Indian territory could deepen already simmering India-Bangladesh tensions.",
+          "implications": [
+            "Because Hasina would cross the border from India, Bangladesh may see India as linked to her return, which could strain diplomatic ties further.",
+            "Hasina faces a death sentence in Bangladesh, so her arrival could provoke political confrontation there that may spill into security concerns along the shared border.",
+            "Unrest in Bangladesh could disrupt cross-border trade and travel through land crossings, which would affect traders and residents in Indian border states.",
+            "Her return is dividing Bangladesh, and New Delhi's response will be closely watched by Bangladeshi political groups that are critical of India."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T01:38:24.405Z",
+            "tier": "standard",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The effect reaches India through a single bilateral relationship and the shared land border. It does not directly touch household essentials or a top Indian import or export."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "Her aide says Hasina will cross into Bangladesh on Saturday, so any political or border effects would appear within days."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "The return date comes from Hasina's own political aide, reported by the South China Morning Post and BBC News. Neither the Indian nor the Bangladeshi government has confirmed the plan."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "A named state or region",
+                "direction": "unclear",
+                "what": "border security and movement",
+                "effect": "Indian states bordering Bangladesh could see tighter security or disrupted crossings if Hasina's return triggers unrest on the Bangladeshi side.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Importers & traders",
+                "direction": "down",
+                "what": "cross-border trade flows",
+                "effect": "Traders using land ports between India and Bangladesh could face delays if political tension or unrest slows the movement of goods across the border.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "cross-border travel",
+                "effect": "People travelling between India and Bangladesh by land could face disruption if border crossings are restricted during her return.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Sheikh Hasina's planned crossing from India into Bangladesh by land",
+                "why": "It will show whether the return goes ahead and how Bangladeshi authorities and the public react.",
+                "when": "2026-12-26",
+                "where": ""
+              },
+              {
+                "what": "An official statement from India on Hasina's departure from Indian territory",
+                "why": "It would show how New Delhi positions itself and whether it seeks to limit diplomatic fallout.",
+                "when": "",
+                "where": "Ministry of External Affairs, India"
+              },
+              {
+                "what": "The Bangladeshi government's response to Hasina's arrival, given her death sentence",
+                "why": "It would indicate whether her return leads to arrest, confrontation or wider unrest.",
+                "when": "",
+                "where": "Government of Bangladesh"
+              }
+            ],
+            "context": [
+              "India and Bangladesh share a long land border, and land ports along it carry a large share of trade between the two countries, linking Indian border states closely to events in Bangladesh.",
+              "Hasina's government was seen as close to New Delhi, and after her fall from power, relations between India and Bangladesh became more strained."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Hasina announces return from India",
+                    "detail": "Sheikh Hasina's aide says she will cross into Bangladesh from India by land on Saturday. The move puts Indian territory at the centre of her return.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Bilateral tensions come into focus",
+                    "detail": "India-Bangladesh tensions are already simmering. Her departure from India may lead Bangladeshi groups opposed to her to direct criticism at New Delhi.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Political confrontation inside Bangladesh",
+                    "detail": "Hasina faces a death sentence and her vow to return is dividing the country. Her arrival could therefore lead to arrests, protests or clashes.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "step": "Pressure on the shared border",
+                    "detail": "Unrest could prompt tighter security and slower movement at land crossings. This may affect trade, travel and residents in Indian border states.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "Hasina's return is called off, or she arrives and the handover passes peacefully, with both governments keeping the border open and diplomatic exchanges calm."
+              }
+            }
+          },
+          "place": {
+            "name": "Dhaka",
+            "country": "Bangladesh",
+            "lat": 23.8,
+            "lon": 90.4,
+            "involves": [
+              "India"
+            ]
+          },
+          "reports": [
+            {
+              "source": "bbc",
+              "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+              "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
+              "date": "2026-12-23T01:18:57.000Z",
+              "kind": "hard",
+              "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
+            },
+            {
+              "source": "scmp",
+              "headline": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+              "date": "2026-12-23T19:34:49.000Z",
+              "kind": "hard",
+              "summary": "Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide said.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/5297d141-7896-49f7-a75a-eec725b287ac_266a811e.jpg?itok=r_yDLeH4&v=1798054482"
+            },
+            {
+              "source": "bbc",
+              "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+              "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+              "date": "2026-12-23T23:00:48.000Z",
+              "kind": "feature",
+              "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg"
+            }
+          ],
+          "finChecked": true,
+          "thread": "t9atzme"
+        },
+        {
           "id": "s1mnxpjy",
           "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
           "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
@@ -115139,117 +116193,6 @@
           ],
           "finChecked": true,
           "thread": "t1am6o6d"
-        },
-        {
-          "id": "se4e4ll",
-          "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
-          "source": "bbc",
-          "date": "2026-12-23T01:18:57.000Z",
-          "relevance": "medium",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-          "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-          "why": "BBC News reports that Bangladesh's exiled former prime minister Hasina has promised to return within days, while tensions between India and Bangladesh simmer. The episode could test India's relations with a key neighbour.",
-          "implications": [
-            "A return attempt by Hasina could sharpen political divisions in Bangladesh, and India's position on her could come under closer scrutiny from Dhaka and from Bangladeshi public opinion.",
-            "If tensions deepen, cooperation between the two neighbours on border management, trade and security could become harder to sustain, which would matter most to Indian businesses and communities near the frontier."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-23T05:58:25.772Z",
-            "tier": "quick",
-            "primary": "impact_chain",
-            "complement": null,
-            "features": [
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is the bilateral relationship with a neighbour that shares a long border and substantial trade with India. No direct effect on household essentials is reported, so the exposure is medium."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Hasina has promised to return within days, but any diplomatic or trade consequences for India would take some weeks to become visible."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single BBC News report that quotes no official source, and neither Hasina's return nor the state of India-Bangladesh relations is independently confirmed."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "cross-border trade conditions",
-                "effect": "Strained India-Bangladesh relations could disrupt or complicate cross-border trade and border arrangements, although the report describes no specific trade measure.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Whether Hasina actually returns to Bangladesh within the days she has promised",
-                "why": "It would show whether her announcement is a genuine plan and how seriously the political situation could escalate.",
-                "when": "within days",
-                "where": ""
-              },
-              {
-                "what": "Any statement from India's Ministry of External Affairs on Hasina's plans or on relations with Bangladesh",
-                "why": "An official Indian position would show how New Delhi intends to manage the tension.",
-                "when": "",
-                "where": "Ministry of External Affairs, India"
-              }
-            ],
-            "context": [
-              "India shares a long land border with Bangladesh, and the two countries are significant trading partners that cooperate on security. Political turbulence in Dhaka therefore tends to carry diplomatic and economic consequences for India."
-            ],
-            "terms": [],
-            "frameworks": {
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "Hasina in exile after protest crackdown",
-                    "detail": "Hasina went into exile after a brutal crackdown on anti-government protests in Bangladesh. This leaves her status and political future contested and is the background to the current tension.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Return promised as tensions simmer",
-                    "detail": "She has now promised to return within days, and BBC News describes India-Bangladesh tensions as simmering. The announcement adds a new source of friction between the two governments.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Possible strain on bilateral ties",
-                    "detail": "A contested return could further strain diplomatic relations. That could affect border cooperation and trade between India and Bangladesh.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "The effect would not reach India if Hasina does not return, or if the two governments contain the dispute without any change to border or trade arrangements."
-              }
-            }
-          },
-          "place": {
-            "name": "Dhaka",
-            "country": "Bangladesh",
-            "lat": 23.8,
-            "lon": 90.4,
-            "involves": [
-              "India"
-            ]
-          },
-          "reports": [
-            {
-              "source": "bbc",
-              "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-              "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
-              "date": "2026-12-23T01:18:57.000Z",
-              "kind": "hard",
-              "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
-            }
-          ],
-          "finChecked": true,
-          "thread": "t9atzme"
         },
         {
           "id": "s9z4pf7",
@@ -137245,14 +138188,14 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 146,
-      "kept": 18,
+      "judged": 89,
+      "kept": 13,
       "guarded": 0
     },
     "health": {
-      "day": "2026-12-23",
-      "newStories24h": 13,
-      "keepRate2d": 0.121
+      "day": "2026-12-24",
+      "newStories24h": 14,
+      "keepRate2d": 0.117
     },
     "wars": {
       "linked": 0,
@@ -137261,25 +138204,25 @@
     },
     "places": {
       "labelled": 0,
-      "none": 2,
+      "none": 0,
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-23T10:32:16.355Z",
+      "since": "2026-12-23T19:16:44.131Z",
       "counts": {
-        "section": 24,
+        "section": 13,
         "live_blog": 1
       },
       "examples": {
         "section": [
-          "Deadly Russian strike on Kyiv damages residential buildings and a school",
-          "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
-          "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
-          "IBU ban on Russian athletes remains in place after CAS ruling",
-          "Is NATO still fit for purpose? Military chief on a changing threat"
+          "Catherine Pollard becomes first woman to lead UN on interim basis",
+          "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+          "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+          "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+          "South Korean students protest ousting of Supreme Court chief justice"
         ],
         "live_blog": [
-          "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questio"
+          "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz"
         ]
       }
     },
@@ -137287,21 +138230,21 @@
       "moved": 0,
       "checked": 3
     },
-    "analysed": 146,
-    "added": 7,
-    "merged": 11,
-    "rejected": 128,
+    "analysed": 89,
+    "added": 5,
+    "merged": 8,
+    "rejected": 76,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 151
+        "items": 155
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 198
+        "items": 200
       },
       "npr": {
         "feedsOk": 4,
@@ -137311,7 +138254,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 9
+        "items": 15
       },
       "mercopress": {
         "feedsOk": 3,
@@ -137326,7 +138269,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 186
+        "items": 190
       },
       "cnbc": {
         "feedsOk": 3,
@@ -137336,7 +138279,7 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 46
+        "items": 45
       },
       "dw": {
         "feedsOk": 3,
@@ -137346,7 +138289,7 @@
       "france24": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 79
+        "items": 80
       },
       "africanews": {
         "feedsOk": 1,
@@ -137356,22 +138299,22 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 147
+        "items": 145
       }
     },
     "shareImages": {
-      "tried": 2,
-      "found": 2,
+      "tried": 4,
+      "found": 3,
       "summaries": 0
     },
     "threads": {
-      "assigned": 7,
-      "created": 1,
+      "assigned": 5,
+      "created": 2,
       "failedBatches": 0
     },
     "summaries": {
-      "written": 6,
-      "due": 6
+      "written": 3,
+      "due": 3
     },
     "kinds": {
       "labelled": 0,
@@ -137379,86 +138322,63 @@
       "failedBatches": 0
     },
     "frames": {
-      "done": 5,
+      "done": 2,
       "waiting": 0,
       "failedBatches": 0
     },
     "stats": {
-      "searched": 4,
-      "found": 2,
+      "searched": 2,
+      "found": 0,
       "reused": 2,
       "none": 0,
       "failed": 0,
-      "proposed": 10,
+      "proposed": 0,
       "droppedPoints": 0,
-      "pagesFetched": 2,
+      "pagesFetched": 0,
       "samples": [
         {
-          "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "headline": "Despite higher inflation than expected, experts say economy is growing at health",
           "result": "reused saved series"
         },
         {
-          "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-          "result": "chart",
-          "proposed": 4,
-          "checked": 4,
-          "pagesFetched": 1
-        },
-        {
-          "headline": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "headline": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
           "result": "reused saved series"
-        },
-        {
-          "headline": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
-          "result": "chart",
-          "proposed": 6,
-          "checked": 6,
-          "pagesFetched": 1
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 17,
-        "inputTokens": 62137,
-        "outputTokens": 25933,
-        "cost": 0.0193
+        "calls": 11,
+        "inputTokens": 37499,
+        "outputTokens": 15482,
+        "cost": 0.0114
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
-        "calls": 4,
-        "inputTokens": 12411,
-        "outputTokens": 14402,
-        "cost": 0.1689
-      },
-      "stats": {
-        "model": "claude-sonnet-5-5",
-        "calls": 2,
-        "inputTokens": 106835,
-        "outputTokens": 1596,
-        "searches": 3,
-        "fetches": 4,
-        "cost": 0.2596
+        "calls": 3,
+        "inputTokens": 9745,
+        "outputTokens": 9814,
+        "cost": 0.1176
       },
       "analysis": {
         "model": "claude-opus-5-5",
-        "calls": 2,
-        "inputTokens": 11886,
-        "outputTokens": 16303,
-        "cost": 0.3736
+        "calls": 1,
+        "inputTokens": 4388,
+        "outputTokens": 6287,
+        "cost": 0.1433
       },
       "threads": {
         "model": "claude-sonnet-5-5",
-        "calls": 7,
-        "inputTokens": 21844,
-        "outputTokens": 3631,
-        "cost": 0.0799
+        "calls": 4,
+        "inputTokens": 18326,
+        "outputTokens": 2880,
+        "cost": 0.0655
       }
     },
     "spend": {
-      "thisDesk": 0.9013,
-      "today": 0.9013,
+      "thisDesk": 0.3379,
+      "today": 2.2066,
       "cap": 6
     }
   },
