@@ -2,12 +2,749 @@
   "schema": 4,
   "region": "India",
   "since": "2026-10-02",
-  "updatedAt": "2026-12-24T10:45:35.317Z",
+  "updatedAt": "2026-12-24T19:02:21.879Z",
   "sectors": [
     {
       "id": "energy",
       "name": "Energy",
       "items": [
+        {
+          "id": "s8sn4yd",
+          "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+          "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+          "source": "cnbc",
+          "date": "2026-12-21T05:04:04.000Z",
+          "relevance": "high",
+          "why": "The US–Iran war shows no sign of ending. Attacks continue in the Strait of Hormuz, and Iran's Revolutionary Guards claim a missile strike on a US base in Kuwait. This threatens India's Gulf oil supplies and Indians working in the region.",
+          "implications": [
+            "Continued attacks around the Strait of Hormuz keep risk high for tankers carrying Gulf crude and gas, which can raise freight and insurance costs and feed into the prices India pays for energy.",
+            "Iran's claimed strike on a base in Kuwait brings fighting closer to a Gulf state that hosts a large Indian workforce, raising safety concerns for those workers and their families in India.",
+            "Iran's top security official has vowed \"painful revenge\" after deadly attacks in Iraq and Tehran, so further strikes on US targets in Gulf countries could follow.",
+            "Secretary of State Marco Rubio's statement that the US is no closer to a resolution suggests that disruption to Gulf energy routes may persist rather than ease soon."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-23T19:16:17.228Z",
+            "tier": "deep",
+            "primary": "disruption_map",
+            "complement": "escalation",
+            "features": [
+              "disruption",
+              "armed_conflict",
+              "trade_flow",
+              "fast_moving",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "high",
+              "reason": "The war touches India's crude oil and gas imports through the Strait of Hormuz and the safety of Indian workers in Gulf states such as Kuwait, both household-level concerns."
+            },
+            "horizon": {
+              "value": "now",
+              "reason": "Attacks in Hormuz and on a Gulf base are already taking place, so effects on shipping risk and worker safety are immediate."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "CNBC, CBS, BBC and Africanews report the attacks, and Rubio is on the record, but the Kuwait strike is an Iranian claim and the US has not commented on the Iraq strike."
+            },
+            "outlets": 7,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "up",
+                "what": "fuel and LPG prices",
+                "effect": "Continued attacks on the Hormuz route could raise crude and gas import costs for Indian refiners, which may feed through to petrol, diesel and cooking gas prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "down",
+                "what": "safety of workers in Kuwait",
+                "effect": "Iran's claimed missile strike on a US base in Kuwait raises the risk facing Indian workers there and adds to worry among their families in India.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Government finances",
+                "direction": "down",
+                "what": "oil import bill",
+                "effect": "A prolonged war that keeps energy prices high could enlarge India's oil import bill and put pressure on fuel subsidies and the current account.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Iranian retaliation following its top security official's vow of \"painful revenge\"",
+                "why": "New attacks on US bases or Gulf states would show whether the war is widening further into countries where Indians live and work.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "A US response to Iran's accusation over the deadly drone strike in Iraq",
+                "why": "A US confirmation or denial would clarify whether a new front of strikes in Iraq is opening.",
+                "when": "",
+                "where": "US Department of Defense"
+              },
+              {
+                "what": "Kuwaiti army statements on further missile and drone threats",
+                "why": "Repeated attacks on Kuwait would raise concern for Indian workers there and could prompt Indian advisories.",
+                "when": "",
+                "where": "Kuwaiti Ministry of Defence"
+              }
+            ],
+            "context": [
+              "India imports most of its crude oil and much of its liquefied natural gas, and a large share of these cargoes comes from Gulf producers through the Strait of Hormuz.",
+              "Millions of Indians work in Gulf states, including Kuwait, and the money they send home is a major source of income for many Indian households, especially in Kerala.",
+              "Iran has warned that it will act against any country supporting the US naval blockade of its ports, and it has demanded compensation from five Arab countries over the war."
+            ],
+            "terms": [
+              {
+                "term": "Revolutionary Guards",
+                "meaning": "Iran's Islamic Revolutionary Guard Corps, an elite military force separate from the regular army that controls much of Iran's missile and naval capability."
+              },
+              {
+                "term": "Patriot missile defence system",
+                "meaning": "A US-made air defence system that detects and shoots down incoming missiles and aircraft, deployed at bases including in Gulf states."
+              },
+              {
+                "term": "US blockade",
+                "meaning": "A US naval operation that stops ships from carrying cargo to or from Iranian ports, used here to cut off Iran's oil exports."
+              }
+            ],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Strait of Hormuz",
+                  "type": "strait",
+                  "status": "unknown",
+                  "as_of": "21 Dec 2026"
+                },
+                "cause": {
+                  "text": "Attacks in the Strait of Hormuz are continuing as part of the US–Iran war, which the US Secretary of State says is no closer to resolution.",
+                  "status": "confirmed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "Much of India's imported crude from Gulf producers passes through the Strait of Hormuz, so attacks there may disrupt supplies to Indian refiners.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "LNG",
+                    "india_link": "India buys liquefied natural gas from Gulf suppliers such as Qatar, shipped through the strait, which feeds city gas networks, fertiliser plants and power stations.",
+                    "basis": "inferred"
+                  },
+                  {
+                    "flow": "workers",
+                    "india_link": "Indian workers in Gulf states, including Kuwait, could face greater risk as Iranian strikes reach US bases on their territory.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              },
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "Iran's Revolutionary Guards claimed a missile strike on a US Patriot system in Kuwait, and Iran blamed the US for a deadly drone strike in Iraq.",
+                "evidence": "Strikes on third countries and on the Hormuz energy route were already under way when the war reached rung 6, and these new attacks continue that pattern without reaching full-scale war.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "A US or Iranian ground invasion, or a declared all-out mobilisation of national forces against each other, would show a move to full-scale war."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Attacks on Gulf states and the Strait of Hormuz stopping while strikes continue only between US and Iranian forces would show a step down."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "shipping",
+                  "remittances",
+                  "diaspora safety"
+                ],
+                "conflict": "w1ye2krf",
+                "applied": "none",
+                "from": 6
+              }
+            },
+            "reading": [
+              {
+                "headline": "Why Iran is demanding compensation from five Arab countries over Iran war",
+                "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+                "source": "aljazeera",
+                "date": "2026-12-18T13:38:16.000Z"
+              },
+              {
+                "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+                "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+                "source": "aljazeera",
+                "date": "2026-12-17T15:43:36.000Z"
+              }
+            ]
+          },
+          "place": {
+            "name": "Strait of Hormuz",
+            "country": "Iran",
+            "lat": 26.6,
+            "lon": 56.3,
+            "involves": [
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "cnbc",
+              "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+              "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+              "date": "2026-12-21T05:04:04.000Z",
+              "kind": "hard",
+              "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080"
+            },
+            {
+              "source": "bbc",
+              "headline": "Iran blames US for deadly drone strike in Iraq",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+              "date": "2026-12-22T12:47:13.000Z",
+              "kind": "breaking",
+              "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+              "summaryV": 3,
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
+              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
+            },
+            {
+              "source": "cbs",
+              "headline": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
+              "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+              "date": "2026-12-22T12:48:00.000Z",
+              "kind": "hard",
+              "summary": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
+              "summaryV": 3
+            },
+            {
+              "source": "africanews",
+              "headline": "Iran's Guards claim missile strike on US military base in Kuwait",
+              "url": "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
+              "date": "2026-12-22T12:56:27.000Z",
+              "kind": "hard",
+              "summary": "Iran's Revolutionary Guards on Tuesday claimed a strike against a US Patriot missile defence system located at a base in Kuwait, while the Kuwaiti army said it was responding to \"hostile missile and drone threats.\"",
+              "summaryV": 3
+            },
+            {
+              "source": "dw",
+              "headline": "Iran-US conflict: Will tensions escalate again in 2027?",
+              "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+              "date": "2026-12-22T14:39:00.000Z",
+              "kind": "feature",
+              "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
+              "summaryV": 3
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Are the US and Israel shifting strategy in the war on Iran?",
+              "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
+              "date": "2026-12-23T10:07:28.000Z",
+              "kind": "feature",
+              "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+              "summaryV": 3
+            },
+            {
+              "source": "nyt",
+              "headline": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+              "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+              "date": "2026-12-23T17:22:47.000Z",
+              "kind": "feature",
+              "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "Two Indian crew missing after tankers struck off Oman coast",
+              "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+              "date": "2026-12-24T16:04:11.000Z",
+              "kind": "breaking",
+              "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+              "summaryV": 3
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-21T10:57:10.082Z",
+            "series": [
+              {
+                "title": "Oil flows through Strait of Hormuz, by quarter",
+                "unit": "million barrels per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 20.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 21,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 21.3,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 21.6,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "1Q26",
+                    "value": 14.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 1,
+                "why": "Both series directly measure energy flows through the Strait of Hormuz, the chokepoint whose ongoing attacks the story describes as a key route for Gulf energy that India depends on.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              },
+              {
+                "title": "LNG flows through Strait of Hormuz, by quarter",
+                "unit": "billion cubic feet per day",
+                "publisher": "U.S. Energy Information Administration",
+                "points": [
+                  {
+                    "period": "1Q25",
+                    "value": 11.7,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "2Q25",
+                    "value": 11,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "3Q25",
+                    "value": 10.9,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  },
+                  {
+                    "period": "4Q25",
+                    "value": 10.5,
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
+                  }
+                ],
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
+                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ],
+                "dropped": 2,
+                "why": "Both series directly measure energy flows through the Strait of Hormuz, the chokepoint whose ongoing attacks the story describes as a key route for Gulf energy that India depends on.",
+                "reused": true,
+                "checkedAt": "2026-11-28T17:58:04.928Z"
+              }
+            ]
+          },
+          "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
+          "thread": "t2ogxay",
+          "conflict": "w1ye2krf"
+        },
+        {
+          "id": "s1mpy6eq",
+          "headline": "Libya restarts key oil pipeline shuttered by militia",
+          "url": "http://www.africanews.com/2026/12/24/libya-restarts-key-oil-pipeline-shuttered-by-militia/",
+          "source": "africanews",
+          "date": "2026-12-24T15:58:15.000Z",
+          "relevance": "medium",
+          "why": "Libya has restarted an oil pipeline that a militia had shut, linking the Hamada oilfield to the Zawiya refinery near Tripoli. India is affected only indirectly, through global crude supply and prices.",
+          "implications": [
+            "The pipeline feeds a refinery on Libya's coast, so the restart mainly restores Libyan domestic fuel processing. It adds to world crude supply only if more oil then reaches export markets.",
+            "Indian refiners buy crude on international markets, so a steadier Libyan supply could slightly ease price pressure. The effect would depend on how long the pipeline keeps running."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T19:00:07.185Z",
+            "tier": "quick",
+            "primary": "disruption_map",
+            "complement": null,
+            "features": [
+              "disruption",
+              "armed_conflict"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The pipeline serves a Libyan refinery rather than carrying oil to India. Any effect would come only through global crude prices, and the report gives no sign of a large change in supply."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "Any effect on Indian fuel costs would depend on whether Libyan flows stay stable over time and on how global crude prices respond."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single Africanews report, and the cause of the shutdown, the volumes involved and the durability of the restart are not detailed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "crude price pressure",
+                "effect": "A steadier Libyan supply could modestly ease global crude prices, which affect Indian refiners' costs and, over time, petrol and diesel prices. The size of any effect is unknown.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Whether the pipeline keeps operating without another militia-forced shutdown",
+                "why": "Sustained flows would show whether the restart is durable and whether Libyan supply is becoming more reliable.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "India imports most of the crude oil it uses, so disruptions or recoveries in supply anywhere in the world can influence the prices Indian refiners pay.",
+              "Armed groups in Libya have repeatedly interrupted oil facilities in the past, which is why restarts there are watched as signs of how reliable supply will be."
+            ],
+            "terms": [],
+            "frameworks": {
+              "disruption_map": {
+                "node": {
+                  "name": "Hamada oilfield to Zawiya refinery pipeline",
+                  "type": "pipeline",
+                  "status": "open",
+                  "as_of": "24 Dec 2026"
+                },
+                "cause": {
+                  "text": "A militia shut the pipeline, which connects the inland Hamada oilfield in north-western Libya to the Zawiya refinery on the Mediterranean coast, and it has now been restarted.",
+                  "status": "claimed"
+                },
+                "flows": [
+                  {
+                    "flow": "crude",
+                    "india_link": "The pipeline carries oil to a Libyan coastal refinery rather than directly to India. Any effect on India would come through global crude supply and prices that Indian refiners pay.",
+                    "basis": "inferred"
+                  }
+                ],
+                "alternatives": [],
+                "duration": "not reported"
+              }
+            }
+          },
+          "place": {
+            "name": "Zawiya",
+            "country": "Libya",
+            "lat": 32.76,
+            "lon": 12.73
+          },
+          "reports": [
+            {
+              "source": "africanews",
+              "headline": "Libya restarts key oil pipeline shuttered by militia",
+              "url": "http://www.africanews.com/2026/12/24/libya-restarts-key-oil-pipeline-shuttered-by-militia/",
+              "date": "2026-12-24T15:58:15.000Z",
+              "kind": "hard",
+              "summary": "The pipeline connects the inland Hamada oilfield in north-western Libya to the Zawiya refinery on the Mediterranean coast, about 45 kilometres west of Tripoli",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://images.euronews.com/articles/stories/10/04/76/74/1024x538_cmsv2_1f709c63-8cb6-5c94-b179-bd5b7fac76c6-10047674.jpg"
+            }
+          ],
+          "stats": {
+            "v": 2,
+            "at": "2026-12-24T19:00:41.896Z",
+            "series": [
+              {
+                "title": "U.S. imports of crude oil and products from Libya, monthly",
+                "unit": "thousand barrels",
+                "publisher": "U.S. Energy Information Administration",
+                "why": "This series shows month-to-month swings in Libyan oil leaving the country, but only for one buyer, so it is a rough guide to how Libya's output disruptions can change global supply.",
+                "points": [
+                  {
+                    "period": "Aug 2025",
+                    "value": 3179,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Sep 2025",
+                    "value": 2354,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Oct 2025",
+                    "value": 3232,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Nov 2025",
+                    "value": 1935,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Dec 2025",
+                    "value": 2242,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Jan 2026",
+                    "value": 1345,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Feb 2026",
+                    "value": 3114,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Mar 2026",
+                    "value": 1456,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Apr 2026",
+                    "value": 1754,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "May 2026",
+                    "value": 607,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Jun 2026",
+                    "value": 2260,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  },
+                  {
+                    "period": "Jul 2026",
+                    "value": 1421,
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "source": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)"
+                  }
+                ],
+                "dropped": 0,
+                "sources": [
+                  {
+                    "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MTTIMLY1&f=M",
+                    "title": "U.S. Imports from Libya of Crude Oil and Petroleum Products (Thousand Barrels)",
+                    "domain": "eia.gov"
+                  }
+                ],
+                "domains": [
+                  "eia.gov"
+                ]
+              }
+            ]
+          },
+          "image": "https://images.euronews.com/articles/stories/10/04/76/74/1024x538_cmsv2_1f709c63-8cb6-5c94-b179-bd5b7fac76c6-10047674.jpg",
+          "thread": "t1etsqsv"
+        },
+        {
+          "id": "s1xpvxnv",
+          "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+          "source": "guardian",
+          "date": "2026-12-22T13:27:25.000Z",
+          "relevance": "medium",
+          "image": "https://i.guim.co.uk/img/media/3f6e14d57a7bf8bf06e02156e9d52360fdecef00/338_0_4169_3335/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b5c4305c00d889845fb8f7cb7201b",
+          "why": "A US strike on the Basra–Baghdad highway in Iraq killed three Iranians and an Iraqi militant, and Tehran vowed painful revenge. The risk of retaliation inside Iraq could threaten a crude-supplying country and Gulf shipping on which India relies.",
+          "implications": [
+            "Iraq's prime minister called the strike a blatant violation of international law, which shows Baghdad is under pressure from both Washington and Tehran.",
+            "If Iran retaliates against US targets in Iraq, fighting could spread closer to southern oil infrastructure around Basra, which may add to risk premiums on Gulf crude bought by Indian refiners.",
+            "Analysts say Iraq's push to curb Iranian influence and deepen ties with the US risks turning the country into a direct battleground between the two powers.",
+            "Indian workers in Iraq and the wider Gulf could face greater safety risks if Iranian retaliation targets locations where foreign workers live and work."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T19:02:14.984Z",
+            "tier": "standard",
+            "primary": "escalation",
+            "complement": null,
+            "features": [
+              "armed_conflict",
+              "pending_outcome"
+            ],
+            "exposure": {
+              "level": "medium",
+              "reason": "The strike reaches India through the risk that Iranian retaliation in Iraq disrupts crude supplies or endangers Indian workers. Supplies have not been reported disrupted, so the channel is a risk rather than a direct effect."
+            },
+            "horizon": {
+              "value": "weeks",
+              "reason": "Any effect depends on whether and when Iran carries out its threatened revenge, which has not yet been reported."
+            },
+            "confidence": {
+              "level": "medium",
+              "reason": "The strike rests mainly on one hard report from The Guardian, with an on-record statement from Iraq's prime minister. The form of any Iranian retaliation remains unknown."
+            },
+            "outlets": 2,
+            "affected": [
+              {
+                "group": "Fuel & LPG users",
+                "direction": "unclear",
+                "what": "fuel price risk",
+                "effect": "If retaliation disrupts Iraqi oil exports or Gulf shipping, Indian refiners' crude costs could rise and may eventually feed through to petrol, diesel and LPG prices.",
+                "basis": "inferred"
+              },
+              {
+                "group": "Gulf & overseas workers and families",
+                "direction": "down",
+                "what": "safety of workers in region",
+                "effect": "Indian workers in Iraq and Gulf states could face greater danger if Iranian revenge attacks spread, which may worry families relying on their remittances.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "An Iranian or Iran-backed attack on US forces or interests in Iraq",
+                "why": "It would show whether Tehran is acting on its vow of painful revenge and widening fighting inside Iraq.",
+                "when": "",
+                "where": ""
+              },
+              {
+                "what": "Iraqi government steps on the US presence or Iranian influence",
+                "why": "These would show whether Baghdad is being drawn further into the conflict as a direct battleground.",
+                "when": "",
+                "where": "Office of the Prime Minister of Iraq"
+              },
+              {
+                "what": "Any disruption to oil exports from southern Iraq",
+                "why": "It would indicate a direct threat to crude supplies bought by Indian refiners.",
+                "when": "",
+                "where": ""
+              }
+            ],
+            "context": [
+              "Iraq is one of India's largest suppliers of crude oil, and most Iraqi crude is exported from the south near Basra and shipped through the Gulf and the Strait of Hormuz.",
+              "India imports most of the crude oil and much of the liquefied petroleum gas (LPG) it uses, so supply risks in the Gulf can raise refiners' costs and eventually pump and cylinder prices.",
+              "Iran has warned that it will act against any country supporting the US naval blockade of its ports, which widens the range of possible targets for retaliation."
+            ],
+            "terms": [
+              {
+                "term": "Basra-Baghdad highway",
+                "meaning": "The main road linking Iraq's southern oil hub of Basra with the capital, Baghdad."
+              }
+            ],
+            "frameworks": {
+              "escalation": {
+                "move": "none",
+                "rung": 6,
+                "current_rung": 6,
+                "previous_rung": null,
+                "development": "A US strike killed three Iranians and an Iraqi militant inside Iraq, and Iran vowed painful revenge, adding a new flashpoint on Iraqi territory.",
+                "evidence": "The deadly strike in Iraq is serious, but the war was already at the level of strikes on third countries and disruption of the Strait of Hormuz, so this does not mark a higher rung.",
+                "next_signals": [
+                  {
+                    "rung": 7,
+                    "signal": "The United States or Iran launches full-scale military operations, such as a ground invasion or nationwide campaign against the other's territory."
+                  },
+                  {
+                    "rung": 5,
+                    "signal": "Iranian attacks on third countries stop and the Strait of Hormuz reopens, while the two sides continue strikes against each other."
+                  }
+                ],
+                "india_channels": [
+                  "oil",
+                  "shipping",
+                  "diaspora safety",
+                  "remittances"
+                ],
+                "conflict": "w1ye2krf",
+                "applied": "none",
+                "from": 6
+              }
+            },
+            "reading": [
+              {
+                "headline": "Why Iran is demanding compensation from five Arab countries over Iran war",
+                "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+                "source": "aljazeera",
+                "date": "2026-12-18T13:38:16.000Z"
+              },
+              {
+                "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+                "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+                "source": "aljazeera",
+                "date": "2026-12-17T15:43:36.000Z"
+              }
+            ]
+          },
+          "conflict": "w1ye2krf",
+          "place": {
+            "name": "Baghdad",
+            "country": "Iraq",
+            "lat": 33.3,
+            "lon": 44.4,
+            "involves": [
+              "Iran",
+              "United States"
+            ]
+          },
+          "reports": [
+            {
+              "source": "guardian",
+              "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+              "date": "2026-12-22T13:27:25.000Z",
+              "kind": "breaking",
+              "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’",
+              "summaryV": 3,
+              "lede": "Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway.",
+              "image": "https://i.guim.co.uk/img/media/3f6e14d57a7bf8bf06e02156e9d52360fdecef00/338_0_4169_3335/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b5c4305c00d889845fb8f7cb7201b"
+            },
+            {
+              "source": "aljazeera",
+              "headline": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+              "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq",
+              "date": "2026-12-24T13:54:46.000Z",
+              "kind": "feature",
+              "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+              "summaryV": 3
+            }
+          ],
+          "thread": "t2ogxay"
+        },
         {
           "id": "s1j7cgfw",
           "headline": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
@@ -343,369 +1080,6 @@
           },
           "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
           "thread": "t2ogxay"
-        },
-        {
-          "id": "s8sn4yd",
-          "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-          "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-          "source": "cnbc",
-          "date": "2026-12-21T05:04:04.000Z",
-          "relevance": "high",
-          "why": "The US–Iran war shows no sign of ending. Attacks continue in the Strait of Hormuz, and Iran's Revolutionary Guards claim a missile strike on a US base in Kuwait. This threatens India's Gulf oil supplies and Indians working in the region.",
-          "implications": [
-            "Continued attacks around the Strait of Hormuz keep risk high for tankers carrying Gulf crude and gas, which can raise freight and insurance costs and feed into the prices India pays for energy.",
-            "Iran's claimed strike on a base in Kuwait brings fighting closer to a Gulf state that hosts a large Indian workforce, raising safety concerns for those workers and their families in India.",
-            "Iran's top security official has vowed \"painful revenge\" after deadly attacks in Iraq and Tehran, so further strikes on US targets in Gulf countries could follow.",
-            "Secretary of State Marco Rubio's statement that the US is no closer to a resolution suggests that disruption to Gulf energy routes may persist rather than ease soon."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-23T19:16:17.228Z",
-            "tier": "deep",
-            "primary": "disruption_map",
-            "complement": "escalation",
-            "features": [
-              "disruption",
-              "armed_conflict",
-              "trade_flow",
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "high",
-              "reason": "The war touches India's crude oil and gas imports through the Strait of Hormuz and the safety of Indian workers in Gulf states such as Kuwait, both household-level concerns."
-            },
-            "horizon": {
-              "value": "now",
-              "reason": "Attacks in Hormuz and on a Gulf base are already taking place, so effects on shipping risk and worker safety are immediate."
-            },
-            "confidence": {
-              "level": "medium",
-              "reason": "CNBC, CBS, BBC and Africanews report the attacks, and Rubio is on the record, but the Kuwait strike is an Iranian claim and the US has not commented on the Iraq strike."
-            },
-            "outlets": 7,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "up",
-                "what": "fuel and LPG prices",
-                "effect": "Continued attacks on the Hormuz route could raise crude and gas import costs for Indian refiners, which may feed through to petrol, diesel and cooking gas prices.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "down",
-                "what": "safety of workers in Kuwait",
-                "effect": "Iran's claimed missile strike on a US base in Kuwait raises the risk facing Indian workers there and adds to worry among their families in India.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Government finances",
-                "direction": "down",
-                "what": "oil import bill",
-                "effect": "A prolonged war that keeps energy prices high could enlarge India's oil import bill and put pressure on fuel subsidies and the current account.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Iranian retaliation following its top security official's vow of \"painful revenge\"",
-                "why": "New attacks on US bases or Gulf states would show whether the war is widening further into countries where Indians live and work.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "A US response to Iran's accusation over the deadly drone strike in Iraq",
-                "why": "A US confirmation or denial would clarify whether a new front of strikes in Iraq is opening.",
-                "when": "",
-                "where": "US Department of Defense"
-              },
-              {
-                "what": "Kuwaiti army statements on further missile and drone threats",
-                "why": "Repeated attacks on Kuwait would raise concern for Indian workers there and could prompt Indian advisories.",
-                "when": "",
-                "where": "Kuwaiti Ministry of Defence"
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil and much of its liquefied natural gas, and a large share of these cargoes comes from Gulf producers through the Strait of Hormuz.",
-              "Millions of Indians work in Gulf states, including Kuwait, and the money they send home is a major source of income for many Indian households, especially in Kerala.",
-              "Iran has warned that it will act against any country supporting the US naval blockade of its ports, and it has demanded compensation from five Arab countries over the war."
-            ],
-            "terms": [
-              {
-                "term": "Revolutionary Guards",
-                "meaning": "Iran's Islamic Revolutionary Guard Corps, an elite military force separate from the regular army that controls much of Iran's missile and naval capability."
-              },
-              {
-                "term": "Patriot missile defence system",
-                "meaning": "A US-made air defence system that detects and shoots down incoming missiles and aircraft, deployed at bases including in Gulf states."
-              },
-              {
-                "term": "US blockade",
-                "meaning": "A US naval operation that stops ships from carrying cargo to or from Iranian ports, used here to cut off Iran's oil exports."
-              }
-            ],
-            "frameworks": {
-              "disruption_map": {
-                "node": {
-                  "name": "Strait of Hormuz",
-                  "type": "strait",
-                  "status": "unknown",
-                  "as_of": "21 Dec 2026"
-                },
-                "cause": {
-                  "text": "Attacks in the Strait of Hormuz are continuing as part of the US–Iran war, which the US Secretary of State says is no closer to resolution.",
-                  "status": "confirmed"
-                },
-                "flows": [
-                  {
-                    "flow": "crude",
-                    "india_link": "Much of India's imported crude from Gulf producers passes through the Strait of Hormuz, so attacks there may disrupt supplies to Indian refiners.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "LNG",
-                    "india_link": "India buys liquefied natural gas from Gulf suppliers such as Qatar, shipped through the strait, which feeds city gas networks, fertiliser plants and power stations.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "flow": "workers",
-                    "india_link": "Indian workers in Gulf states, including Kuwait, could face greater risk as Iranian strikes reach US bases on their territory.",
-                    "basis": "inferred"
-                  }
-                ],
-                "alternatives": [],
-                "duration": "not reported"
-              },
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "Iran's Revolutionary Guards claimed a missile strike on a US Patriot system in Kuwait, and Iran blamed the US for a deadly drone strike in Iraq.",
-                "evidence": "Strikes on third countries and on the Hormuz energy route were already under way when the war reached rung 6, and these new attacks continue that pattern without reaching full-scale war.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "A US or Iranian ground invasion, or a declared all-out mobilisation of national forces against each other, would show a move to full-scale war."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "Attacks on Gulf states and the Strait of Hormuz stopping while strikes continue only between US and Iranian forces would show a step down."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "shipping",
-                  "remittances",
-                  "diaspora safety"
-                ],
-                "conflict": "w1ye2krf",
-                "applied": "none",
-                "from": 6
-              }
-            },
-            "reading": [
-              {
-                "headline": "Why Iran is demanding compensation from five Arab countries over Iran war",
-                "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-                "source": "aljazeera",
-                "date": "2026-12-18T13:38:16.000Z"
-              },
-              {
-                "headline": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
-                "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
-                "source": "aljazeera",
-                "date": "2026-12-17T15:43:36.000Z"
-              }
-            ]
-          },
-          "place": {
-            "name": "Strait of Hormuz",
-            "country": "Iran",
-            "lat": 26.6,
-            "lon": 56.3,
-            "involves": [
-              "United States"
-            ]
-          },
-          "reports": [
-            {
-              "source": "cnbc",
-              "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-              "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-              "date": "2026-12-21T05:04:04.000Z",
-              "kind": "hard",
-              "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080"
-            },
-            {
-              "source": "bbc",
-              "headline": "Iran blames US for deadly drone strike in Iraq",
-              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-              "date": "2026-12-22T12:47:13.000Z",
-              "kind": "breaking",
-              "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
-            },
-            {
-              "source": "cbs",
-              "headline": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
-              "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
-              "date": "2026-12-22T12:48:00.000Z",
-              "kind": "hard",
-              "summary": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
-              "summaryV": 3
-            },
-            {
-              "source": "africanews",
-              "headline": "Iran's Guards claim missile strike on US military base in Kuwait",
-              "url": "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
-              "date": "2026-12-22T12:56:27.000Z",
-              "kind": "hard",
-              "summary": "Iran's Revolutionary Guards on Tuesday claimed a strike against a US Patriot missile defence system located at a base in Kuwait, while the Kuwaiti army said it was responding to \"hostile missile and drone threats.\"",
-              "summaryV": 3
-            },
-            {
-              "source": "dw",
-              "headline": "Iran-US conflict: Will tensions escalate again in 2027?",
-              "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
-              "date": "2026-12-22T14:39:00.000Z",
-              "kind": "feature",
-              "summary": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
-              "summaryV": 3
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Are the US and Israel shifting strategy in the war on Iran?",
-              "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
-              "date": "2026-12-23T10:07:28.000Z",
-              "kind": "feature",
-              "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
-              "summaryV": 3
-            },
-            {
-              "source": "nyt",
-              "headline": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-              "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-              "date": "2026-12-23T17:22:47.000Z",
-              "kind": "feature",
-              "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg"
-            }
-          ],
-          "stats": {
-            "v": 2,
-            "at": "2026-12-21T10:57:10.082Z",
-            "series": [
-              {
-                "title": "Oil flows through Strait of Hormuz, by quarter",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "1Q25",
-                    "value": 20.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "2Q25",
-                    "value": 21,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "3Q25",
-                    "value": 21.3,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "4Q25",
-                    "value": 21.6,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "1Q26",
-                    "value": 14.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 1,
-                "why": "Both series directly measure energy flows through the Strait of Hormuz, the chokepoint whose ongoing attacks the story describes as a key route for Gulf energy that India depends on.",
-                "reused": true,
-                "checkedAt": "2026-11-28T17:58:04.928Z"
-              },
-              {
-                "title": "LNG flows through Strait of Hormuz, by quarter",
-                "unit": "billion cubic feet per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "1Q25",
-                    "value": 11.7,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "2Q25",
-                    "value": 11,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "3Q25",
-                    "value": 10.9,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  },
-                  {
-                    "period": "4Q25",
-                    "value": 10.5,
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "source": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/outlooks/steo/report/energysecurity/article.php",
-                    "title": "Short-Term Energy Outlook - U.S. Energy Information Administration (EIA)",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 2,
-                "why": "Both series directly measure energy flows through the Strait of Hormuz, the chokepoint whose ongoing attacks the story describes as a key route for Gulf energy that India depends on.",
-                "reused": true,
-                "checkedAt": "2026-11-28T17:58:04.928Z"
-              }
-            ]
-          },
-          "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
-          "thread": "t2ogxay",
-          "conflict": "w1ye2krf"
         },
         {
           "id": "sw1dbzn",
@@ -1127,132 +1501,6 @@
             "series": []
           },
           "thread": "te54sec"
-        },
-        {
-          "id": "s1xpvxnv",
-          "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-          "source": "guardian",
-          "date": "2026-12-22T13:27:25.000Z",
-          "relevance": "medium",
-          "image": "https://i.guim.co.uk/img/media/3f6e14d57a7bf8bf06e02156e9d52360fdecef00/338_0_4169_3335/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b5c4305c00d889845fb8f7cb7201b",
-          "why": "Iran has vowed 'painful revenge' after a US strike on Monday killed three Iranians and an Iraqi militant in Iraq. Wider retaliation could threaten Gulf oil flows and the safety of Indians in the region.",
-          "implications": [
-            "Iraq's prime minister called the strike a 'blatant violation of international law'. That could strain Baghdad's position between Washington and Tehran and complicate conditions for foreign workers and companies in Iraq.",
-            "Any Iranian retaliation against US interests or Gulf states could add to the existing disruption around the Strait of Hormuz, a route that carries much of the oil India depends on."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-12-23T05:55:52.495Z",
-            "tier": "quick",
-            "primary": "escalation",
-            "complement": null,
-            "features": [
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The channel is possible wider Gulf fighting that disrupts oil shipments and endangers Indians in the region. The reports describe only one strike and a threat, so no direct effect on India is confirmed yet."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Iran has threatened revenge but has not yet acted, so any effect on oil or travel would depend on how quickly retaliation follows."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "This rests on a single early Guardian report, and Iran's vow of revenge is a claim by one party to the conflict."
-            },
-            "outlets": 1,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel supply and prices",
-                "effect": "If retaliation widens Gulf fighting and disrupts oil shipping, India's import costs could rise, which may eventually reach petrol, diesel and LPG prices.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "safety and remittance flows",
-                "effect": "Further escalation in Iraq or the Gulf could put Indian workers at risk and disrupt the money they send to their families.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "Any Iranian military retaliation against US forces, Iraqi territory or Gulf states following the vow of 'painful revenge'",
-                "why": "Actual retaliation would show whether the war is widening beyond rhetoric and affecting oil routes.",
-                "when": "",
-                "where": ""
-              },
-              {
-                "what": "Official advisories for Indian nationals in Iraq and the wider Gulf",
-                "why": "A formal advisory would signal that the government sees a real rise in danger for Indians there.",
-                "when": "",
-                "where": "Ministry of External Affairs"
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil, and a large share comes from West Asia, so conflict in the Gulf quickly affects Indian fuel costs and supply planning.",
-              "Large numbers of Indians live and work across the Gulf and Iraq, so escalation there raises concerns about their safety and about the remittances they send home."
-            ],
-            "terms": [],
-            "frameworks": {
-              "escalation": {
-                "move": "none",
-                "rung": 6,
-                "current_rung": 6,
-                "previous_rung": null,
-                "development": "The United States struck and killed three Iranians and an Iraqi militant inside Iraq, and Iran responded with a public vow of 'painful revenge'.",
-                "evidence": "A strike on Iraqi territory is an attack touching a third country, which is already the war's current level. It is a single attack and not yet full-scale war.",
-                "next_signals": [
-                  {
-                    "rung": 7,
-                    "signal": "Iran carries out large-scale direct attacks on US forces or Gulf states, and the United States responds with a broad campaign across Iran."
-                  },
-                  {
-                    "rung": 5,
-                    "signal": "Both sides halt strikes and a truce is announced and holds, with attacks on Iraqi territory and Gulf targets stopping."
-                  }
-                ],
-                "india_channels": [
-                  "oil",
-                  "shipping",
-                  "diaspora safety"
-                ],
-                "conflict": "w1ye2krf",
-                "applied": "none",
-                "from": 6
-              }
-            }
-          },
-          "conflict": "w1ye2krf",
-          "place": {
-            "name": "Baghdad",
-            "country": "Iraq",
-            "lat": 33.3,
-            "lon": 44.4,
-            "involves": [
-              "Iran",
-              "United States"
-            ]
-          },
-          "reports": [
-            {
-              "source": "guardian",
-              "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-              "date": "2026-12-22T13:27:25.000Z",
-              "kind": "breaking",
-              "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’",
-              "summaryV": 3,
-              "lede": "Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway.",
-              "image": "https://i.guim.co.uk/img/media/3f6e14d57a7bf8bf06e02156e9d52360fdecef00/338_0_4169_3335/master/4169.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b5c4305c00d889845fb8f7cb7201b"
-            }
-          ],
-          "thread": "t2ogxay"
         },
         {
           "id": "s1d6un4e",
@@ -37591,336 +37839,6 @@
               }
             ]
           }
-        },
-        {
-          "id": "s1kd7mh7",
-          "headline": "Iran says indirect talks with U.S. on ceasefire proposal continue",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-ceasefire-talks-ongoing/",
-          "source": "cbs",
-          "date": "2026-10-21T20:17:43.000Z",
-          "relevance": "medium",
-          "why": "Iran's president blamed the United States for the failure of an interim deal to pause Iran's war with the US and Israel, but urged a new attempt. A prolonged war may keep Gulf energy shipments to India at risk.",
-          "implications": [
-            "Iran said on 21 October that the United States was seeking changes to a seven-day ceasefire proposal that President Trump rejected last month, so the terms of any pause remain contested.",
-            "President Masoud Pezeshkian's call for a new attempt at an agreement means diplomacy has not been abandoned, so the outlook for the war could still change.",
-            "Without a pause in fighting, Indian refiners and shippers sourcing oil and gas from the Gulf may keep facing higher freight and insurance costs.",
-            "Both accounts come from the Iranian side. No United States account of the talks appears in the reports, so Washington's position is known only as Iran describes it."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-25T16:37:30.364Z",
-            "tier": "deep",
-            "primary": "conflicting",
-            "complement": "impact_chain",
-            "features": [
-              "conflict",
-              "armed_conflict",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The reports describe no new attack, so the effect on India runs indirectly through the risk that a continuing war poses to Gulf oil and gas shipping and to Indians in the region."
-            },
-            "horizon": {
-              "value": "months",
-              "reason": "No timeline for a new ceasefire attempt is reported, so any effect on India depends on how long the war continues."
-            },
-            "confidence": {
-              "level": "low",
-              "reason": "The account rests on two outlets that both report statements by Iranian officials, and no United States confirmation of the state of the talks is reported."
-            },
-            "outlets": 2,
-            "affected": [
-              {
-                "group": "Fuel & LPG users",
-                "direction": "unclear",
-                "what": "fuel import costs",
-                "effect": "A continuing war could keep tanker freight and insurance costs high on Gulf routes, which may raise the cost of the crude and LPG that India imports.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "regional security",
-                "effect": "The failure of a pause could prolong insecurity in the Gulf region, where many Indians live and work.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Importers & traders",
-                "direction": "unclear",
-                "what": "shipping costs",
-                "effect": "Prolonged conflict near Gulf sea lanes could keep freight and insurance charges elevated for Indian traders moving goods through the region.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "A new ceasefire proposal announced by Iran or the United States",
-                "why": "It would show whether Pezeshkian's call for a fresh attempt has turned into actual negotiations.",
-                "when": "",
-                "where": "Iranian Ministry of Foreign Affairs"
-              },
-              {
-                "what": "A United States statement on the state of indirect talks with Iran",
-                "why": "It would confirm or contradict Iran's account of why the interim deal failed.",
-                "when": "",
-                "where": "The White House"
-              },
-              {
-                "what": "A ceasefire between Iran, the US and Israel actually taking effect",
-                "why": "It would mark a real reduction in risk to Gulf shipping routes used by Indian energy imports.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "India imports most of its crude oil and much of its liquefied petroleum gas from Gulf producers, and a large share of these cargoes passes through the Strait of Hormuz.",
-              "Wars near the Strait of Hormuz typically raise shipping insurance premiums and freight rates for tankers, which can push up the delivered cost of fuel for importing countries such as India.",
-              "Indirect talks are negotiations in which the two sides do not meet but pass messages through third-country mediators, which often makes progress slow and hard to verify."
-            ],
-            "terms": [
-              {
-                "term": "indirect talks",
-                "meaning": "Negotiations in which the two sides exchange positions through intermediaries rather than meeting face to face."
-              },
-              {
-                "term": "interim peace deal",
-                "meaning": "A temporary agreement intended to pause fighting while the parties negotiate a fuller settlement to end the war."
-              }
-            ],
-            "frameworks": {
-              "conflicting": {
-                "disputed": {
-                  "item": "state of the interim ceasefire effort",
-                  "unit": "status of negotiations"
-                },
-                "accounts": [
-                  {
-                    "outlet": "CBS News",
-                    "value": "Indirect talks continue, with the US seeking changes to a seven-day ceasefire proposal that Trump rejected last month",
-                    "origin": "Iran",
-                    "time": "2026-10-21"
-                  },
-                  {
-                    "outlet": "Africanews",
-                    "value": "The interim peace deal has failed, and a new attempt should be made to reach an agreement to end the war",
-                    "origin": "Iranian President Masoud Pezeshkian",
-                    "time": "2026-10-25"
-                  }
-                ],
-                "agreed": [
-                  "Both reports describe Iranian statements about diplomatic efforts with the United States to pause or end the war.",
-                  "Neither report describes a ceasefire in force."
-                ],
-                "explanations": [
-                  {
-                    "type": "different time",
-                    "note": "The talks may have broken down between 21 October, when Iran said they were continuing, and 25 October, when its president described the interim deal as failed."
-                  },
-                  {
-                    "type": "different definition",
-                    "note": "The seven-day ceasefire proposal and the interim peace deal may refer to different stages or versions of the negotiations, which the reports do not clarify."
-                  }
-                ],
-                "status": "unresolved"
-              },
-              "impact_chain": {
-                "chain": [
-                  {
-                    "step": "US seeks changes to ceasefire proposal",
-                    "detail": "Iran said the United States sought changes to a seven-day ceasefire proposal that Trump had rejected, while indirect talks continued. This left the terms of any pause unsettled.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Iran says interim deal has failed",
-                    "detail": "President Pezeshkian blamed the United States for the failure of the interim deal but called for a new attempt. The war with the US and Israel therefore continues without an agreed pause.",
-                    "basis": "reported"
-                  },
-                  {
-                    "step": "Gulf shipping risk may persist",
-                    "detail": "A continuing war may keep tankers and cargo ships in Gulf waters exposed to attack, which could hold freight and insurance costs high on routes serving India.",
-                    "basis": "inferred"
-                  },
-                  {
-                    "step": "India's fuel import costs could rise",
-                    "detail": "Higher shipping costs and supply risks could raise the price Indian refiners pay for crude and LPG, which may feed through to fuel prices or government subsidy bills.",
-                    "basis": "inferred"
-                  }
-                ],
-                "breaks_if": "A ceasefire takes effect, or Gulf shipping continues without disruption despite the war, so that freight, insurance and crude costs for India do not rise."
-              }
-            },
-            "reading": [
-              {
-                "headline": "Troubled waters: life during wartime for Iranians on the strait of Hormuz",
-                "url": "https://www.theguardian.com/artanddesign/2026/oct/21/strait-of-hormuz-life-amid-wartime-iran",
-                "source": "guardian",
-                "date": "2026-10-21T05:00:02.000Z"
-              },
-              {
-                "headline": "Dire straits: why Filipino sailors continue to brave troubled Middle East waters",
-                "url": "https://www.scmp.com/week-asia/economics/article/3371457/dire-straits-why-filipino-sailors-continue-brave-troubled-middle-east-waters",
-                "source": "scmp",
-                "date": "2026-10-20T05:00:05.000Z"
-              }
-            ]
-          },
-          "conflict": "w1ye2krf",
-          "place": {
-            "name": "Tehran",
-            "country": "Iran",
-            "lat": 35.69,
-            "lon": 51.39,
-            "involves": [
-              "United States"
-            ]
-          },
-          "reports": [
-            {
-              "source": "cbs",
-              "headline": "Iran says indirect talks with U.S. on ceasefire proposal continue",
-              "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-ceasefire-talks-ongoing/",
-              "date": "2026-10-21T20:17:43.000Z",
-              "kind": "hard",
-              "summary": "Iran says the U.S. is seeking changes to a seven-day ceasefire proposal Trump rejected last month as indirect talks continue.",
-              "summaryV": 3,
-              "ogTried": true,
-              "descTried": true,
-              "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/21/f1a47408-34a0-47ec-a0b0-6151ebf80a4a/thumbnail/1200x630/19fa8992d497e5e98adf93ab2c3d0021/gettyimages-2300722944.jpg"
-            },
-            {
-              "source": "africanews",
-              "headline": "Iranian president blames United States for failure of interim peace deal",
-              "url": "http://www.africanews.com/2026/10/25/iranian-president-blames-united-states-for-failure-of-interim-peace-deal/",
-              "date": "2026-10-25T13:55:33.000Z",
-              "kind": "hard",
-              "summary": "Masoud Pezeshkian emphasised, however, that a new attempt should be made to reach an agreement to end the war with the US and Israel.",
-              "summaryV": 3
-            }
-          ],
-          "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/21/f1a47408-34a0-47ec-a0b0-6151ebf80a4a/thumbnail/1200x630/19fa8992d497e5e98adf93ab2c3d0021/gettyimages-2300722944.jpg",
-          "thread": "t2ogxay",
-          "priority": 65,
-          "stats": {
-            "v": 2,
-            "at": "2026-10-25T18:30:43.420Z",
-            "series": [
-              {
-                "title": "Crude oil and condensate through the Strait of Hormuz",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 14.4,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 14.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 16.2,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2023",
-                    "value": 15.8,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2024",
-                    "value": 14.6,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "1H25",
-                    "value": 14.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "title": "eia.gov",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series track oil flows through the Strait of Hormuz, the Gulf shipping route whose disruption by the Iran conflict the story says threatens energy shipments to India.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:50.395Z"
-              },
-              {
-                "title": "Oil flows through the Strait of Hormuz, total",
-                "unit": "million barrels per day",
-                "publisher": "U.S. Energy Information Administration",
-                "points": [
-                  {
-                    "period": "2020",
-                    "value": 19.2,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2021",
-                    "value": 19.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2022",
-                    "value": 21.9,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2023",
-                    "value": 21.8,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "2024",
-                    "value": 20.7,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  },
-                  {
-                    "period": "1H25",
-                    "value": 20.9,
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "source": "eia.gov"
-                  }
-                ],
-                "sources": [
-                  {
-                    "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/",
-                    "title": "eia.gov",
-                    "domain": "eia.gov"
-                  }
-                ],
-                "domains": [
-                  "eia.gov"
-                ],
-                "dropped": 0,
-                "why": "Both series track oil flows through the Strait of Hormuz, the Gulf shipping route whose disruption by the Iran conflict the story says threatens energy shipments to India.",
-                "reused": true,
-                "checkedAt": "2026-10-13T23:16:50.395Z"
-              }
-            ]
-          }
         }
       ]
     },
@@ -46697,100 +46615,101 @@
           "date": "2026-12-23T21:47:01.000Z",
           "relevance": "medium",
           "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/24b5da41-547e-4975-9566-b0b0464182d9_f29f8b5f.jpg?itok=YT8vDL2G&v=1798069068",
-          "why": "The US says it has agreed with China to extend their trade truce by six months, to 10 July 2027. This keeps tariffs low and eases export restrictions, including on rare earths. Indian exporters and manufacturers could be affected.",
+          "why": "The United States and China have extended their trade truce by six months to 10 July 2027. Tariffs stay at current levels and Chinese export curbs on goods such as rare earths stay eased, which shapes the trade and supply conditions Indian manufacturers and exporters face.",
           "implications": [
-            "Keeping US tariffs on Chinese goods at current levels means Indian exporters may keep competing with Chinese products in the US market without the tariff gap that an escalation could have created.",
-            "China's eased restrictions on rare earth elements, which are used in electric vehicles and defence equipment, could keep supplies flowing to manufacturers worldwide, including Indian firms that depend on Chinese inputs.",
-            "The extension could head off Chinese retaliation against new US chip curbs. That would lower the risk of a wider trade fight disrupting the supply chains and markets India trades with.",
-            "Beijing has not confirmed the deal, and President Trump is still weighing the chip export bill. The truce could therefore come under strain if the bill becomes law."
+            "Low US tariffs on Chinese goods keep Chinese products price-competitive in the American market, which may limit how far Indian exporters can win US orders away from Chinese suppliers.",
+            "China's eased export restrictions on rare earth elements could keep supplies of these inputs flowing to manufacturers worldwide, including Indian makers of electric vehicles and electronics that rely on Chinese material.",
+            "The truce remains fragile, because President Trump is considering tighter US chip restrictions that Beijing has criticised, and the agreement reportedly came close to unravelling during the Miami talks.",
+            "Washington announced the extension first, and Beijing confirmed it only a day later, which suggests the two sides did not present the deal jointly."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-24T10:45:30.487Z",
+            "at": "2026-12-24T19:02:14.983Z",
             "tier": "deep",
             "primary": "trade_flow",
-            "complement": "winners_losers",
+            "complement": "scenarios",
             "features": [
-              "trade_flow"
+              "trade_flow",
+              "pending_outcome"
             ],
             "exposure": {
               "level": "medium",
-              "reason": "The truce reaches India through competition with Chinese goods in US markets and through supplies of rare earths. Both channels affect particular industries rather than household essentials."
+              "reason": "The extension reaches India indirectly, through the competition Indian exporters face from Chinese goods in the US and through Indian manufacturers' reliance on Chinese inputs such as rare earths. Both channels touch specific industries rather than household essentials."
             },
             "horizon": {
               "value": "months",
-              "reason": "The extended truce runs until 10 July 2027, so its effects would play out over the coming months."
+              "reason": "The truce freezes conditions until 10 July 2027, so any effect on Indian trade and supply chains will build over the coming months rather than immediately."
             },
             "confidence": {
-              "level": "medium",
-              "reason": "Many outlets report the extension on the record from US officials Scott Bessent and Jamieson Greer. Beijing has not confirmed it, and The Guardian gives a January 2027 expiry instead."
+              "level": "high",
+              "reason": "Seven outlets report the extension, which US Treasury Secretary Bessent and Trade Representative Greer announced on record and Beijing later confirmed. One Guardian summary gives a conflicting January 2027 expiry."
             },
-            "outlets": 9,
+            "outlets": 10,
             "affected": [
               {
                 "group": "Large exporters",
                 "direction": "mixed",
-                "what": "competition in US market",
-                "effect": "Indian exporters selling to the US may keep facing Chinese competitors that pay low tariffs, which limits any advantage an escalation might have given them.",
+                "what": "competition with China in US",
+                "effect": "Indian exporters selling to the US may keep facing price competition from Chinese rivals, because US tariffs on Chinese goods stay at current levels.",
                 "basis": "inferred"
               },
               {
-                "group": "MSME exporters",
-                "direction": "mixed",
-                "what": "price competition with Chinese goods",
-                "effect": "Smaller Indian exporters in goods that China also ships to the US could face continued price pressure while tariffs stay at current levels.",
+                "group": "Manufacturing workers",
+                "direction": "unclear",
+                "what": "rare earth input supply",
+                "effect": "Eased Chinese export restrictions on rare earths could support steadier production at Indian factories making electric vehicles and electronics, which may affect work at those plants.",
                 "basis": "inferred"
               },
               {
                 "group": "Importers & traders",
-                "direction": "up",
-                "what": "rare earth supply stability",
-                "effect": "China's eased export restrictions on rare earths could make it easier for Indian importers to secure these materials for vehicle and electronics production.",
+                "direction": "unclear",
+                "what": "supply of Chinese inputs",
+                "effect": "Indian firms importing Chinese components may see fewer supply disruptions while export restrictions remain eased under the truce.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Beijing publicly confirms the six-month extension of the trade truce",
-                "why": "Confirmation from China would show the deal is agreed by both sides rather than announced only by Washington.",
+                "what": "A US decision on tighter restrictions on chip exports to China",
+                "why": "New chip curbs, which Beijing has criticised, would show whether the truce is at risk before its expiry.",
                 "when": "",
-                "where": "Ministry of Commerce of China"
+                "where": ""
               },
               {
-                "what": "President Trump decides on the AI chip export-control bill",
-                "why": "Signing the bill could provoke Chinese retaliation and test whether the truce holds.",
-                "when": "",
-                "where": "The White House"
-              },
-              {
-                "what": "The extended US-China trade truce expires",
-                "why": "Its expiry would reopen the question of whether tariffs and export restrictions between the two economies rise again.",
+                "what": "Expiry of the extended US–China trade truce",
+                "why": "Expiry without a further extension could bring renewed tariffs and export curbs, reshaping trade conditions for Indian exporters and manufacturers.",
                 "when": "2027-07-10",
                 "where": "Office of the US Trade Representative"
+              },
+              {
+                "what": "Chinese statements on rare earth export licensing",
+                "why": "These would show whether eased rare earth export restrictions are reaching foreign buyers in practice.",
+                "when": "",
+                "where": "Ministry of Commerce of China"
               }
             ],
             "context": [
-              "India has been trying to attract companies that want to move part of their manufacturing out of China. US tariffs on Chinese goods affect how attractive India looks as an alternative production base.",
-              "China dominates the global mining and processing of rare earths. When Beijing restricts their export, manufacturers of vehicles and electronics around the world, including in India, can face shortages.",
-              "India buys large amounts of electronics, machinery and components from China, so trade tensions between the US and China can affect both its import costs and its export competitiveness."
+              "India imports a large share of its electronics, machinery and industrial inputs from China, so supply disruptions or price swings in Chinese exports tend to reach Indian factories quickly.",
+              "Companies seeking to reduce their dependence on China have looked to India as an alternative manufacturing base. That interest tends to strengthen when US–China tariffs rise and weaken when they fall.",
+              "China dominates global processing of rare earth elements and the magnets made from them. Indian automakers have previously faced production difficulties when Chinese export licences for these materials were tightened."
             ],
             "terms": [
               {
-                "term": "trade truce",
-                "meaning": "A temporary agreement between countries to pause raising tariffs or imposing new trade restrictions on each other."
-              },
-              {
                 "term": "rare earth elements",
-                "meaning": "A group of metals used in magnets, electronics, electric vehicles and weapons, most of which are mined or processed in China."
+                "meaning": "A group of metals used to make powerful magnets and electronics, essential for electric vehicles, wind turbines and weapons, and largely processed in China."
               },
               {
                 "term": "Busan agreement",
-                "meaning": "The US-China trade truce reached at Busan, which keeps tariffs low and eases export restrictions between the two countries."
+                "meaning": "The US–China trade truce, named after the South Korean city where it was reached, which keeps tariff rates low and eases export restrictions."
+              },
+              {
+                "term": "G20",
+                "meaning": "The Group of Twenty, a forum of the world's largest economies whose leaders meet at an annual summit."
               }
             ],
             "frameworks": {
               "trade_flow": {
-                "good": "Goods traded between the US and China, including rare earth elements",
+                "good": "Goods traded between the United States and China, including rare earth elements",
                 "actors": [
                   {
                     "country": "United States",
@@ -46801,46 +46720,39 @@
                     "country": "China",
                     "role": "exporter",
                     "is_india": false
+                  },
+                  {
+                    "country": "India",
+                    "role": "third_party",
+                    "is_india": true
                   }
                 ],
                 "change": {
                   "type": "deal",
-                  "effective": ""
+                  "effective": "10 Jul 2027 (expiry)"
                 },
                 "india_position": {
                   "role": "rival_exporter",
-                  "note": "India competes with China to sell goods to the US and buys Chinese inputs such as rare earths. Steady low tariffs may limit Indian exporters' advantage, while eased rare earth restrictions could help Indian manufacturers."
+                  "note": "India competes with China for US market share and buys Chinese industrial inputs, including rare earth materials. A stable truce may limit the tariff advantage Indian exporters hold over China, while it could ease supply risks for Indian manufacturers."
                 },
                 "volumes": []
               },
-              "winners_losers": {
-                "groups": [
+              "scenarios": {
+                "question": "Will the extended US–China trade truce hold until 10 July 2027, or will disputes such as proposed US chip restrictions trigger fresh escalation?",
+                "scenarios": [
                   {
-                    "group": "Large exporters",
-                    "direction": "mixed",
-                    "directness": "indirect",
-                    "mechanism": "Because US tariffs on Chinese goods stay at current levels, Indian exporters do not gain the price advantage that higher tariffs on Chinese rivals could have given them."
+                    "name": "Truce holds to July",
+                    "what": "Tariffs stay at current levels and China keeps rare earth export restrictions eased until the truce expires on 10 July 2027.",
+                    "signal": "Neither side announces new tariffs or export curbs, and Chinese rare earth shipments continue without fresh licensing restrictions.",
+                    "india_effect": "Indian manufacturers may enjoy steadier access to Chinese inputs, while Indian exporters could find it harder to win US orders from Chinese competitors."
                   },
                   {
-                    "group": "MSME exporters",
-                    "direction": "mixed",
-                    "directness": "indirect",
-                    "mechanism": "Smaller Indian firms that sell goods China also exports to the US may keep facing Chinese competitors whose costs are not raised by new tariffs."
-                  },
-                  {
-                    "group": "Importers & traders",
-                    "direction": "gain",
-                    "directness": "indirect",
-                    "mechanism": "China's eased export restrictions on rare earth elements could make supplies of these materials steadier for Indian firms that import them."
-                  },
-                  {
-                    "group": "Manufacturing workers",
-                    "direction": "gain",
-                    "directness": "indirect",
-                    "mechanism": "Steadier rare earth supplies could reduce the risk of production stoppages at Indian factories making electric vehicles and electronics that rely on these materials."
+                    "name": "Chip curbs unsettle truce",
+                    "what": "Washington adopts the tighter chip restrictions President Trump is considering, and Beijing responds to measures it has already criticised.",
+                    "signal": "The US announces new chip export restrictions on China and Beijing issues countermeasures, such as renewed limits on rare earth exports.",
+                    "india_effect": "Renewed rare earth curbs could disrupt Indian electric vehicle and electronics production, though higher barriers between the two powers might push some buyers to consider Indian suppliers."
                   }
-                ],
-                "not_affected": "Indian buyers of petrol, diesel and LPG are not directly affected, because the truce concerns tariffs and export restrictions rather than energy supplies to India."
+                ]
               }
             },
             "reading": [
@@ -46957,6 +46869,25 @@
               "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
               "summaryV": 3,
               "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg"
+            },
+            {
+              "source": "scmp",
+              "headline": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+              "date": "2026-12-24T13:59:06.000Z",
+              "kind": "feature",
+              "summary": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling.",
+              "summaryV": 3,
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/5c49ec67-88a4-4629-843b-6c9429e66f6e_a518f1af.jpg?itok=T64J3C-z&v=1798111258"
+            },
+            {
+              "source": "africanews",
+              "headline": "China and US agree to extend trade truce by six months",
+              "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+              "date": "2026-12-24T15:55:42.000Z",
+              "kind": "hard",
+              "summary": "China and the United States are extending their trade truce by six months, Beijing confirmed on Thursday. The truce keeps tariff rates low and eases export restrictions.",
+              "summaryV": 3
             }
           ],
           "finChecked": true,
@@ -71854,37 +71785,6 @@
             }
           ],
           "thread": "t7odqsr",
-          "finChecked": true
-        },
-        {
-          "id": "s1adzin1",
-          "headline": "Business Daily",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggp",
-          "source": "bbc",
-          "date": "2026-10-25T19:00:00.000Z",
-          "relevance": "medium",
-          "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pj3vqn.jpg",
-          "why": "",
-          "implications": [],
-          "reports": [
-            {
-              "source": "bbc",
-              "headline": "Business Daily",
-              "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggp",
-              "date": "2026-10-25T19:00:00.000Z",
-              "kind": "feature",
-              "summary": "A Chinese export surge has implications far beyond its borders",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pj3vqn.jpg"
-            }
-          ],
-          "place": {
-            "name": "Beijing",
-            "country": "China",
-            "lat": 39.9,
-            "lon": 116.41
-          },
-          "thread": "tiqxbxc",
           "finChecked": true
         }
       ]
@@ -108688,6 +108588,125 @@
       "name": "Environment & Climate",
       "items": [
         {
+          "id": "s1p5hvsq",
+          "headline": "Trump administration to scrap rules around preventing methane emissions",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+          "source": "guardian",
+          "date": "2026-12-24T13:00:25.000Z",
+          "relevance": "medium",
+          "image": "https://i.guim.co.uk/img/media/e925b4a00dad5fadc341becd7ffe727344c9bf65/509_0_3001_2400/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=772c380f6a848497c4ceedf44c0af460",
+          "why": "The Trump administration's Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter programme created under Biden. Weaker controls on a powerful warming gas could add to global warming, which India also faces.",
+          "implications": [
+            "The programme targeted rules for detecting and preventing methane leaks, and the leaks come overwhelmingly from a small number of oil and gas operators, so removing it ends oversight of the biggest sources.",
+            "If methane emissions rise as a result, the added warming could over time worsen heat and rainfall extremes in India, though the size of any effect has not been reported."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T18:59:21.276Z",
+            "tier": "quick",
+            "primary": "policy_tracker",
+            "complement": null,
+            "features": [
+              "policy_stage"
+            ],
+            "exposure": {
+              "level": "low",
+              "reason": "The effect on India is indirect, through global warming, and the report describes no trade, price or regulatory channel that reaches Indian households or firms."
+            },
+            "horizon": {
+              "value": "years",
+              "reason": "The measure is only a proposal, and any change in global methane levels and warming would take years to show."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, The Guardian, and the proposal's final form and timing have not been confirmed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Farmers",
+                "direction": "unclear",
+                "what": "long-term climate risk",
+                "effect": "If weaker methane controls add to global warming, Indian farmers could face greater heat stress and rainfall variability over time, although the report does not make this link.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Publication of the EPA proposal and the opening of public comment on abolishing the programme",
+                "why": "This would show how far the proposal has advanced towards becoming a final rule.",
+                "when": "",
+                "where": "US Environmental Protection Agency"
+              }
+            ],
+            "context": [
+              "Methane is a potent greenhouse gas, and oil and gas operations are among the main human sources of it. India is widely regarded as vulnerable to climate impacts such as heatwaves and erratic monsoons.",
+              "Rules proposed by US federal agencies usually go through a public comment period before they are finalised."
+            ],
+            "terms": [
+              {
+                "term": "methane super emitter program",
+                "meaning": "A US programme aimed at the small number of oil and gas sites that release most of the methane, requiring them to detect and prevent leaks."
+              }
+            ],
+            "frameworks": {
+              "policy_tracker": {
+                "instrument": {
+                  "name": "Methane super emitter program",
+                  "issuer": "US Environmental Protection Agency (EPA)",
+                  "jurisdiction": "United States"
+                },
+                "stages": [
+                  {
+                    "stage": "in_force",
+                    "date": "",
+                    "status": "done"
+                  },
+                  {
+                    "stage": "draft",
+                    "date": "",
+                    "status": "current"
+                  },
+                  {
+                    "stage": "adopted",
+                    "date": "",
+                    "status": "next"
+                  }
+                ],
+                "obligations": [
+                  {
+                    "who": "Oil and gas operators in the United States",
+                    "what": "Under the current programme they face rules to detect and prevent methane emissions, and the proposal would remove those requirements.",
+                    "from": ""
+                  }
+                ],
+                "applies_to_india": "partly",
+                "india_note": "The rule applies only to US operators, so India faces no direct obligation. India could feel the climate effect of any rise in global methane emissions, though the report gives no estimate."
+              }
+            }
+          },
+          "place": {
+            "name": "Washington",
+            "country": "United States",
+            "lat": 38.9,
+            "lon": -77.04
+          },
+          "reports": [
+            {
+              "source": "guardian",
+              "headline": "Trump administration to scrap rules around preventing methane emissions",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+              "date": "2026-12-24T13:00:25.000Z",
+              "kind": "hard",
+              "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration",
+              "summaryV": 3,
+              "lede": "The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators.",
+              "image": "https://i.guim.co.uk/img/media/e925b4a00dad5fadc341becd7ffe727344c9bf65/509_0_3001_2400/master/3001.jpg?width=700&quality=85&auto=format&fit=max&s=772c380f6a848497c4ceedf44c0af460"
+            }
+          ],
+          "thread": "t1bsaqkg"
+        },
+        {
           "id": "s1ce7oqw",
           "headline": "Exceptional El Niño expected to peak in January 2027, UN agency says",
           "url": "http://www.africanews.com/2026/12/23/exceptional-el-nino-expected-to-peak-in-january-2027-un-agency-says/",
@@ -115774,108 +115793,134 @@
           "relevance": "medium",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
           "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-          "why": "Sheikh Hasina, Bangladesh's exiled former prime minister, plans to return home from India by land on Saturday, her aide says. Her move from Indian territory could deepen already simmering India-Bangladesh tensions.",
+          "why": "Sheikh Hasina, Bangladesh's ousted prime minister who has lived in India since 2024 and faces a death sentence at home, plans to return by land from India on Saturday, according to her aide. The move could strain India–Bangladesh relations and border security.",
           "implications": [
-            "Because Hasina would cross the border from India, Bangladesh may see India as linked to her return, which could strain diplomatic ties further.",
-            "Hasina faces a death sentence in Bangladesh, so her arrival could provoke political confrontation there that may spill into security concerns along the shared border.",
-            "Unrest in Bangladesh could disrupt cross-border trade and travel through land crossings, which would affect traders and residents in Indian border states.",
-            "Her return is dividing Bangladesh, and New Delhi's response will be closely watched by Bangladeshi political groups that are critical of India."
+            "Because Hasina would cross from Indian territory, Dhaka may see New Delhi as linked to her return, which could deepen tensions between the two governments that are already simmering.",
+            "Bangladesh has tightened security ahead of the planned return, and unrest at or near the border could affect Indian border states and cross-border movement.",
+            "Hasina was sentenced to death in absentia for crimes against humanity over the 2024 crackdown on protesters, so her arrival could trigger a confrontation with Bangladeshi authorities.",
+            "Her promised return is dividing Bangladesh, and political turmoil there could disrupt overland trade and travel between the two countries."
           ],
           "analysis": {
             "v": 3,
-            "at": "2026-12-24T01:38:24.405Z",
-            "tier": "standard",
+            "at": "2026-12-24T19:02:14.984Z",
+            "tier": "deep",
             "primary": "impact_chain",
-            "complement": null,
+            "complement": "scenarios",
             "features": [
               "pending_outcome"
             ],
             "exposure": {
               "level": "medium",
-              "reason": "The effect reaches India through a single bilateral relationship and the shared land border. It does not directly touch household essentials or a top Indian import or export."
+              "reason": "The return reaches India through its bilateral relationship with Bangladesh and the shared border, because Hasina would cross from Indian territory. Trade, travel and border-state security could be affected, but no household essential is directly involved."
             },
             "horizon": {
               "value": "now",
-              "reason": "Her aide says Hasina will cross into Bangladesh on Saturday, so any political or border effects would appear within days."
+              "reason": "Hasina's aide says she will cross the border on Saturday, so any diplomatic or border reaction could follow within days."
             },
             "confidence": {
-              "level": "low",
-              "reason": "The return date comes from Hasina's own political aide, reported by the South China Morning Post and BBC News. Neither the Indian nor the Bangladeshi government has confirmed the plan."
+              "level": "medium",
+              "reason": "Several outlets report the plan, but it rests on a claim by Hasina's political aide, and Indian approval of the crossing has not been reported."
             },
-            "outlets": 2,
+            "outlets": 4,
             "affected": [
-              {
-                "group": "A named state or region",
-                "direction": "unclear",
-                "what": "border security and movement",
-                "effect": "Indian states bordering Bangladesh could see tighter security or disrupted crossings if Hasina's return triggers unrest on the Bangladeshi side.",
-                "basis": "inferred"
-              },
               {
                 "group": "Importers & traders",
                 "direction": "down",
-                "what": "cross-border trade flows",
-                "effect": "Traders using land ports between India and Bangladesh could face delays if political tension or unrest slows the movement of goods across the border.",
+                "what": "overland trade disruption",
+                "effect": "Traders using land crossings with Bangladesh could face delays if tightened security or political unrest slows the movement of goods across the border.",
                 "basis": "inferred"
               },
               {
                 "group": "Travellers & pilgrims",
-                "direction": "unclear",
+                "direction": "down",
                 "what": "cross-border travel",
-                "effect": "People travelling between India and Bangladesh by land could face disruption if border crossings are restricted during her return.",
+                "effect": "Travellers moving between India and Bangladesh may face stricter checks or disruption while Bangladesh tightens security around Hasina's return.",
                 "basis": "inferred"
               }
             ],
             "watch": [
               {
-                "what": "Sheikh Hasina's planned crossing from India into Bangladesh by land",
-                "why": "It will show whether the return goes ahead and how Bangladeshi authorities and the public react.",
+                "what": "Whether Sheikh Hasina crosses the land border from India into Bangladesh",
+                "why": "The crossing would show whether her return goes ahead and how directly India is involved.",
                 "when": "2026-12-26",
                 "where": ""
               },
               {
-                "what": "An official statement from India on Hasina's departure from Indian territory",
-                "why": "It would show how New Delhi positions itself and whether it seeks to limit diplomatic fallout.",
+                "what": "Any statement from India's Ministry of External Affairs on Hasina's planned return",
+                "why": "It would show New Delhi's position and how it intends to manage strains with Dhaka.",
                 "when": "",
                 "where": "Ministry of External Affairs, India"
               },
               {
-                "what": "The Bangladeshi government's response to Hasina's arrival, given her death sentence",
-                "why": "It would indicate whether her return leads to arrest, confrontation or wider unrest.",
+                "what": "Bangladeshi authorities' response, including any arrest or border security measures",
+                "why": "This would show whether her return leads to confrontation or unrest that could spill into bilateral ties and border areas.",
                 "when": "",
                 "where": "Government of Bangladesh"
               }
             ],
             "context": [
-              "India and Bangladesh share a long land border, and land ports along it carry a large share of trade between the two countries, linking Indian border states closely to events in Bangladesh.",
-              "Hasina's government was seen as close to New Delhi, and after her fall from power, relations between India and Bangladesh became more strained."
+              "India and Bangladesh share a long land border running along West Bengal and several north-eastern states, and land crossings carry substantial trade and passenger traffic between them.",
+              "Hasina's government was widely seen as close to New Delhi, and her stay in India after fleeing in 2024 has been a persistent irritant in relations with Dhaka.",
+              "Bangladesh is one of India's largest trading partners in South Asia, so political instability there can affect Indian exporters who sell into its market."
             ],
-            "terms": [],
+            "terms": [
+              {
+                "term": "in absentia",
+                "meaning": "A trial or sentence carried out while the accused person is not present in court or in the country."
+              },
+              {
+                "term": "crimes against humanity",
+                "meaning": "Serious offences such as murder or persecution committed as part of a widespread or systematic attack on civilians."
+              }
+            ],
             "frameworks": {
               "impact_chain": {
                 "chain": [
                   {
                     "step": "Hasina announces return from India",
-                    "detail": "Sheikh Hasina's aide says she will cross into Bangladesh from India by land on Saturday. The move puts Indian territory at the centre of her return.",
+                    "detail": "Hasina's aide says she will return to Bangladesh on Saturday by crossing the land border from India, where she has lived since fleeing in 2024.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Bilateral tensions come into focus",
-                    "detail": "India-Bangladesh tensions are already simmering. Her departure from India may lead Bangladeshi groups opposed to her to direct criticism at New Delhi.",
+                    "step": "Bangladesh tightens security",
+                    "detail": "Bangladesh has tightened security ahead of her return, because she faces a death sentence for crimes against humanity over the 2024 crackdown.",
                     "basis": "reported"
                   },
                   {
-                    "step": "Political confrontation inside Bangladesh",
-                    "detail": "Hasina faces a death sentence and her vow to return is dividing the country. Her arrival could therefore lead to arrests, protests or clashes.",
-                    "basis": "inferred"
+                    "step": "India–Bangladesh tensions rise",
+                    "detail": "Tensions between India and Bangladesh are already simmering, and a return launched from Indian soil could intensify friction between the two governments.",
+                    "basis": "reported"
                   },
                   {
-                    "step": "Pressure on the shared border",
-                    "detail": "Unrest could prompt tighter security and slower movement at land crossings. This may affect trade, travel and residents in Indian border states.",
+                    "step": "Border trade and travel affected",
+                    "detail": "Heightened security or unrest could slow goods and people crossing the land border, affecting traders and travellers in West Bengal and north-eastern states.",
                     "basis": "inferred"
                   }
                 ],
-                "breaks_if": "Hasina's return is called off, or she arrives and the handover passes peacefully, with both governments keeping the border open and diplomatic exchanges calm."
+                "breaks_if": "The effect would not reach India if Hasina postpones or abandons her return, or if the crossing passes without unrest or diplomatic friction between New Delhi and Dhaka."
+              },
+              "scenarios": {
+                "question": "Will Sheikh Hasina cross from India into Bangladesh on Saturday as her aide says, and how will Bangladeshi authorities respond?",
+                "scenarios": [
+                  {
+                    "name": "Return goes ahead",
+                    "what": "Hasina crosses the land border from India on Saturday and enters a country where she faces a death sentence and tightened security.",
+                    "signal": "Hasina is seen crossing the border, and Bangladeshi security forces or courts act on her sentence.",
+                    "india_effect": "Dhaka could hold New Delhi responsible for allowing the crossing, which may strain diplomatic ties and could bring tighter controls at the border."
+                  },
+                  {
+                    "name": "Return postponed",
+                    "what": "Hasina does not cross on Saturday and remains in India while she continues to promise a return.",
+                    "signal": "Saturday passes without a crossing, and her aides announce a delay or new date.",
+                    "india_effect": "Her continued presence in India may keep bilateral tensions simmering without an immediate crisis at the border."
+                  },
+                  {
+                    "name": "Return sparks unrest",
+                    "what": "Her arrival or the attempt to cross deepens divisions in Bangladesh and leads to protests or clashes.",
+                    "signal": "Reports emerge of protests, clashes or curfews in Bangladesh linked to her return.",
+                    "india_effect": "Unrest could disrupt overland trade and travel, and India may face pressure on border security in West Bengal and north-eastern states."
+                  }
+                ]
               }
             }
           },
@@ -115931,10 +115976,123 @@
               "summaryV": 3,
               "lede": "Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on Saturday by crossing over the border from India by land, her political aide has said.",
               "image": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=700&quality=85&auto=format&fit=max&s=927fa5804b9bb19351bc8339791acb63"
+            },
+            {
+              "source": "nyt",
+              "headline": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+              "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+              "date": "2026-12-24T13:11:49.000Z",
+              "kind": "hard",
+              "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+              "summaryV": 3,
+              "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-bangladesh-hasina-vpcf/24int-bangladesh-hasina-vpcf-mediumSquareAt3X.jpg"
             }
           ],
           "finChecked": true,
           "thread": "t9atzme"
+        },
+        {
+          "id": "s1szt339",
+          "headline": "India and Pakistan close 2026 with old rows, new accusations",
+          "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
+          "source": "dw",
+          "date": "2026-12-24T12:56:00.000Z",
+          "relevance": "medium",
+          "why": "India and Pakistan are again trading accusations over Balochistan and Punjab, a month after a Pakistani minister visited New Delhi. Old disputes could flare in 2027, which would affect India's security and diplomatic position.",
+          "implications": [
+            "The renewed accusations come soon after a rare ministerial visit, so the contact between the two governments has not stopped the public exchange of blame.",
+            "If the disputes harden, India may have less room for cooperation with Pakistan, and its border regions could face greater security concerns."
+          ],
+          "analysis": {
+            "v": 3,
+            "at": "2026-12-24T18:59:21.274Z",
+            "tier": "quick",
+            "primary": "impact_chain",
+            "complement": null,
+            "features": [],
+            "exposure": {
+              "level": "medium",
+              "reason": "The channel is the bilateral relationship between India and Pakistan, which shapes security and diplomacy. No household essential or major trade flow is mentioned in the report."
+            },
+            "horizon": {
+              "value": "months",
+              "reason": "The report points to the disputes possibly reigniting during 2027, so any effect would build over the coming year rather than within days."
+            },
+            "confidence": {
+              "level": "low",
+              "reason": "This rests on a single outlet, DW, with no named official source, and the specific accusations by each government are not detailed."
+            },
+            "outlets": 1,
+            "affected": [
+              {
+                "group": "Travellers & pilgrims",
+                "direction": "unclear",
+                "what": "cross-border travel conditions",
+                "effect": "If tensions rise, cross-border travel and pilgrimage arrangements between the two countries could become harder to maintain, although the report does not mention any such change.",
+                "basis": "inferred"
+              }
+            ],
+            "watch": [
+              {
+                "what": "Further public accusations or official statements from either government over Balochistan or Punjab",
+                "why": "Repeated or sharper exchanges would show whether the disputes are escalating or fading.",
+                "when": "",
+                "where": "Ministry of External Affairs"
+              }
+            ],
+            "context": [
+              "India and Pakistan have had a strained relationship for decades, and each government has often accused the other of interfering in its internal affairs. High-level visits between them are infrequent, so they are closely watched as signs of a thaw."
+            ],
+            "terms": [],
+            "frameworks": {
+              "impact_chain": {
+                "chain": [
+                  {
+                    "step": "Accusations resume after minister's visit",
+                    "detail": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again blaming each other over Balochistan and Punjab. This shows that the visit did not end the public disputes.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Old feuds threaten to reignite",
+                    "detail": "The report says the long-running feuds could flare up again in 2027. That would turn the current exchange of blame into a wider dispute between the two governments.",
+                    "basis": "reported"
+                  },
+                  {
+                    "step": "Strain on India's security and diplomacy",
+                    "detail": "A renewed dispute could narrow room for cooperation and raise security concerns for India, especially in regions near the border.",
+                    "basis": "inferred"
+                  }
+                ],
+                "breaks_if": "The two governments let the accusations lapse and keep the contact begun by the minister's visit, so the disputes do not escalate."
+              }
+            }
+          },
+          "place": {
+            "name": "New Delhi",
+            "country": "India",
+            "lat": 28.61,
+            "lon": 77.21,
+            "involves": [
+              "Pakistan"
+            ]
+          },
+          "reports": [
+            {
+              "source": "dw",
+              "headline": "India and Pakistan close 2026 with old rows, new accusations",
+              "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
+              "date": "2026-12-24T12:56:00.000Z",
+              "kind": "hard",
+              "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
+              "summaryV": 3,
+              "ogTried": true,
+              "descTried": true,
+              "image": "https://static.dw.com/image/80246920_6.jpg"
+            }
+          ],
+          "finChecked": true,
+          "image": "https://static.dw.com/image/80246920_6.jpg",
+          "thread": "taix5py"
         },
         {
           "id": "s182u3k3",
@@ -138063,247 +138221,6 @@
           ],
           "finChecked": true,
           "thread": "tdsm8xq"
-        },
-        {
-          "id": "s6oxaog",
-          "headline": "Ebola Outbreak in Africa Reaches Widest Expansion Ever",
-          "url": "https://www.nytimes.com/2026/10/22/health/ebola-nigeria-congo-kenya.html",
-          "source": "nyt",
-          "date": "2026-10-22T16:41:13.000Z",
-          "relevance": "medium",
-          "image": "https://static01.nyt.com/images/2026/10/22/multimedia/22dc-ebola-mcvt/22dc-ebola-mcvt-mediumSquareAt3X.jpg",
-          "why": "The Ebola outbreak in Africa has reached its widest expansion ever, covering four countries after Nigeria's first case and a second death in Kenya. This could reach India through Indians living in, working in or travelling to affected countries.",
-          "implications": [
-            "Nigeria's case is the outbreak's first in West Africa, and health officials there are still trying to trace where the infection came from.",
-            "Kenya's health ministry says it has found no evidence of community spread, because the second victim was a close relative of the first patient and was already in quarantine.",
-            "Kenya's first patient had travelled from the Democratic Republic of Congo, which shows how cross-border travel has carried the virus between countries in the region.",
-            "Indian communities and business travellers in East and West Africa could face health precautions or travel disruption if the outbreak keeps spreading."
-          ],
-          "analysis": {
-            "v": 3,
-            "at": "2026-10-24T04:52:28.653Z",
-            "tier": "deep",
-            "primary": "timeline",
-            "complement": "scenarios",
-            "features": [
-              "fast_moving",
-              "pending_outcome"
-            ],
-            "exposure": {
-              "level": "medium",
-              "reason": "The outbreak reaches India mainly through the safety and travel of Indians in affected African countries. The reports describe no direct case or trade link to India, so the level is medium."
-            },
-            "horizon": {
-              "value": "weeks",
-              "reason": "Whether new cases appear beyond known contacts in Kenya and Nigeria over the coming weeks will decide whether travel precautions become relevant for Indians."
-            },
-            "confidence": {
-              "level": "high",
-              "reason": "Five outlets agree on the facts, and Kenya's health ministry is on record. The origin of Nigeria's case remains unconfirmed."
-            },
-            "outlets": 5,
-            "affected": [
-              {
-                "group": "Gulf & overseas workers and families",
-                "direction": "unclear",
-                "what": "health risk in Africa",
-                "effect": "Indians working in Kenya, Nigeria and neighbouring countries, and their families in India, could face health worries and precautions if the outbreak spreads further.",
-                "basis": "inferred"
-              },
-              {
-                "group": "Travellers & pilgrims",
-                "direction": "unclear",
-                "what": "travel screening and disruption",
-                "effect": "Travellers between India and affected African countries could face health screening or changed travel plans if authorities respond to the outbreak's spread.",
-                "basis": "inferred"
-              }
-            ],
-            "watch": [
-              {
-                "what": "The finding of Nigerian health officials on where the country's first Ebola case came from",
-                "why": "A traced source would point to contained spread, while an unknown source could signal undetected transmission in West Africa.",
-                "when": "",
-                "where": "Nigeria's health authorities"
-              },
-              {
-                "what": "Any Kenyan Ebola case outside the first patient's quarantined contacts",
-                "why": "Such a case would contradict Kenya's statement that there is no evidence of community spread.",
-                "when": "",
-                "where": "Kenya Ministry of Health"
-              },
-              {
-                "what": "Confirmed Ebola cases in a fifth country",
-                "why": "A further country would show the outbreak is still widening beyond its current record reach.",
-                "when": "",
-                "where": ""
-              }
-            ],
-            "context": [
-              "Ebola spreads through direct contact with the blood or bodily fluids of infected people, not through the air. Outbreaks are usually contained by tracing contacts and quarantining them.",
-              "India has long-standing trade and diaspora links with both East and West Africa, and many Indian nationals live and work in countries such as Kenya and Nigeria.",
-              "During past Ebola outbreaks, Indian health authorities have screened passengers arriving from affected regions at international airports."
-            ],
-            "terms": [
-              {
-                "term": "community spread",
-                "meaning": "Transmission of a disease among people with no known link to an existing case, which suggests the infection is circulating undetected."
-              },
-              {
-                "term": "quarantine",
-                "meaning": "Keeping people who may have been exposed to a disease apart from others until it is clear whether they are infected."
-              }
-            ],
-            "frameworks": {
-              "timeline": {
-                "entries": [
-                  {
-                    "when": "2026-10-22",
-                    "what": "Health officials identified Nigeria's first Ebola case and were urgently seeking its origins, as the outbreak reached its widest expansion ever.",
-                    "actor": "Health officials",
-                    "outlet": "The New York Times",
-                    "type": "action",
-                    "verification": "confirmed"
-                  },
-                  {
-                    "when": "2026-10-23",
-                    "what": "Kenya's health ministry announced a second Ebola death: a 65-year-old woman, a close relative of the first patient, who developed symptoms while in quarantine.",
-                    "actor": "Kenya Ministry of Health",
-                    "outlet": "South China Morning Post",
-                    "type": "confirmation",
-                    "verification": "confirmed"
-                  },
-                  {
-                    "when": "2026-10-23",
-                    "what": "Kenya said there was no evidence of community spread, while the outbreak was reported to have reached four countries across eastern, central and western Africa.",
-                    "actor": "Kenya Ministry of Health",
-                    "outlet": "Al Jazeera",
-                    "type": "claim",
-                    "verification": "claimed"
-                  },
-                  {
-                    "when": "2026-10-24",
-                    "what": "The BBC reported that Kenya's first victim was a man who had travelled from the Democratic Republic of Congo.",
-                    "actor": "BBC News",
-                    "outlet": "BBC News",
-                    "type": "confirmation",
-                    "verification": "confirmed"
-                  }
-                ],
-                "current_status": "The outbreak covers four African countries. Kenya has recorded two deaths within one family and says it sees no community spread, while Nigeria is investigating the origin of its first case.",
-                "open_questions": [
-                  "How did Nigeria's first Ebola patient become infected?",
-                  "Have all contacts of Kenya's two victims been traced and isolated?",
-                  "Will health authorities outside Africa, including India's, introduce screening for travellers from affected countries?"
-                ]
-              },
-              "scenarios": {
-                "question": "Will the outbreak stay limited to known contacts, or will community spread be confirmed in Kenya or Nigeria?",
-                "scenarios": [
-                  {
-                    "name": "Contained among contacts",
-                    "what": "New cases stay limited to quarantined contacts of known patients, which would bear out Kenya's statement that there is no community spread.",
-                    "signal": "Health ministries report no new cases outside traced contact lists over the following weeks.",
-                    "india_effect": "Any effect on Indians in Africa or on travel would likely remain limited to routine precautions."
-                  },
-                  {
-                    "name": "Community spread confirmed",
-                    "what": "Cases appear among people with no known link to existing patients in Kenya or Nigeria, showing undetected transmission.",
-                    "signal": "A health ministry reports a case it cannot link to any known patient or contact.",
-                    "india_effect": "Indian nationals in affected countries could face greater health risk, and Indian authorities could consider screening travellers from the region."
-                  },
-                  {
-                    "name": "Further geographic spread",
-                    "what": "The outbreak extends beyond its current four countries and widens its record reach.",
-                    "signal": "A fifth country confirms an Ebola case.",
-                    "india_effect": "Wider spread could increase the number of Indian communities and travel routes exposed to health precautions."
-                  }
-                ]
-              }
-            }
-          },
-          "place": {
-            "name": "Nigeria",
-            "country": "Nigeria",
-            "lat": 9.08,
-            "lon": 8.68
-          },
-          "filter": {
-            "verdict": "analyse",
-            "channel": "health_travel",
-            "status": "done",
-            "effect": "medium",
-            "reach": "national",
-            "reason": "Ebola spreads to Nigeria, a new country, raising travel and health risks",
-            "at": "2026-10-23T05:05:13.279Z"
-          },
-          "reports": [
-            {
-              "source": "nyt",
-              "headline": "Ebola Outbreak in Africa Reaches Widest Expansion Ever",
-              "url": "https://www.nytimes.com/2026/10/22/health/ebola-nigeria-congo-kenya.html",
-              "date": "2026-10-22T16:41:13.000Z",
-              "kind": "hard",
-              "summary": "Health officials are urgently seeking answers about the origins of a case newly identified in Nigeria, the first in that West African nation.",
-              "summaryV": 3,
-              "image": "https://static01.nyt.com/images/2026/10/22/multimedia/22dc-ebola-mcvt/22dc-ebola-mcvt-mediumSquareAt3X.jpg"
-            },
-            {
-              "source": "france24",
-              "headline": "Building collapse in Nairobi search for survivors under way",
-              "url": "https://www.france24.com/en/building-collapse-in-nairobi-search-for-survivors-under-way",
-              "date": "2026-10-23T20:31:50.000Z",
-              "kind": "hard",
-              "summary": "In tonight's programme, scramble to get through rubble to trapped survivors after a more than 10 storeys building being built in Nairobi goes down. Also, Kenya says that there's been a second Ebola death.",
-              "summaryV": 3,
-              "image": "https://s.france24.com/media/display/6ca47780-cf20-11f1-a61d-4d317af013fd/w:1024/p:16x9/capture-bed663fa.jpg"
-            },
-            {
-              "source": "scmp",
-              "headline": "Kenya reports second Ebola death, a close relative of first patient",
-              "url": "https://www.scmp.com/news/world/africa/article/3371988/kenya-reports-second-ebola-death-close-relative-first-patient",
-              "date": "2026-10-23T21:19:15.000Z",
-              "kind": "hard",
-              "summary": "Kenya’s health ministry announced the country’s second Ebola death on Friday, saying a 65-year-old woman who was a close relative of the first patient died after developing symptoms while in quarantine.",
-              "summaryV": 3,
-              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/10/24/20714293-743e-4461-9b00-4d5e4ba45a1f_6a157fa0.jpg?itok=7a5bpfMY&v=1792790345"
-            },
-            {
-              "source": "aljazeera",
-              "headline": "Kenya announces second Ebola death, says ‘no evidence’ of community spread",
-              "url": "https://www.aljazeera.com/news/2026/10/23/kenya-announces-second-ebola-death-says-no-evidence-of-community-spread",
-              "date": "2026-10-23T22:33:48.000Z",
-              "kind": "hard",
-              "summary": "The Ebola outbreak has now spread to four countries across eastern, central ⁠⁠and western Africa.",
-              "summaryV": 3
-            },
-            {
-              "source": "bbc",
-              "headline": "Woman, 65, becomes second patient to die of Ebola in Kenya",
-              "url": "https://www.bbc.co.uk/news/articles/c6x2355448eyo",
-              "date": "2026-10-24T00:05:43.000Z",
-              "kind": "hard",
-              "summary": "She was a close family member of the first victim, a man who had travelled from the Democratic Republic of Congo.",
-              "summaryV": 3,
-              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d0b/live/15946bd0-cf39-11f1-a003-d5e5a8cb108b.jpg",
-              "imageLarge": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d0b/live/15946bd0-cf39-11f1-a003-d5e5a8cb108b.jpg"
-            },
-            {
-              "source": "africanews",
-              "headline": "Red Cross trains staff as Kenya records its second death from Ebola",
-              "url": "http://www.africanews.com/2026/10/25/red-cross-trains-staff-as-kenya-records-its-second-death-from-ebola/",
-              "date": "2026-10-25T10:45:43.000Z",
-              "kind": "hard",
-              "summary": "It says the fight to contain the virus does not end when a patient dies, saying the handling and burial of the body is just as important.",
-              "summaryV": 3
-            }
-          ],
-          "finChecked": true,
-          "thread": "t1ye80mu",
-          "stats": {
-            "v": 2,
-            "at": "2026-10-24T11:18:56.123Z",
-            "series": []
-          }
         }
       ]
     }
@@ -138380,14 +138297,17 @@
   "source": "BBC News & The Guardian & NPR & Al Jazeera & MercoPress & ABC News & The New York Times & CNBC & CBS News & DW & France 24 & Africanews & South China Morning Post & The Hindu & Mint & The Indian Express",
   "lastRun": {
     "filter": {
-      "judged": 146,
-      "kept": 7,
+      "judged": 123,
+      "kept": 11,
       "guarded": 0
     },
     "health": {
       "day": "2026-12-24",
-      "newStories24h": 13,
-      "keepRate2d": 0.104
+      "newStories24h": 9,
+      "keepRate2d": 0.102,
+      "alarm": [
+        "only 9 new stories in 24 hours (expected 10+)"
+      ]
     },
     "wars": {
       "linked": 0,
@@ -138400,49 +138320,43 @@
       "waiting": 0
     },
     "skipped": {
-      "since": "2026-12-24T01:38:54.040Z",
+      "since": "2026-12-24T10:45:35.317Z",
       "counts": {
-        "live_blog": 3,
-        "section": 15,
-        "podcast_quiz_gallery": 1
+        "section": 30,
+        "live_blog": 1
       },
       "examples": {
-        "live_blog": [
-          "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-          "It should be easier for women to have more babies, says minister – UK politics live",
-          "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business li"
-        ],
         "section": [
-          "Andy Burnham delivers Christmas message to the country – video",
-          "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been the",
-          "Suicide attack kills several at funeral in Pakistan",
-          "Church vandalised ahead of Christmas in Syria",
-          "The Arab world must tame the panther of identity"
+          "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "Why talk of US military action against Cuba is growing",
+          "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+          "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation"
         ],
-        "podcast_quiz_gallery": [
-          "Chinese podcast platform accuses Anthropic of aggressive data scraping"
+        "live_blog": [
+          "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened"
         ]
       }
     },
     "finance": {
       "moved": 0,
-      "checked": 0
+      "checked": 1
     },
-    "analysed": 146,
-    "added": 1,
-    "merged": 6,
-    "rejected": 139,
+    "analysed": 123,
+    "added": 3,
+    "merged": 5,
+    "rejected": 115,
     "failedBatches": 0,
     "feeds": {
       "bbc": {
         "feedsOk": 6,
         "feedsFailed": 0,
-        "items": 159
+        "items": 157
       },
       "guardian": {
         "feedsOk": 7,
         "feedsFailed": 0,
-        "items": 200
+        "items": 204
       },
       "npr": {
         "feedsOk": 4,
@@ -138452,7 +138366,7 @@
       "aljazeera": {
         "feedsOk": 1,
         "feedsFailed": 0,
-        "items": 16
+        "items": 14
       },
       "mercopress": {
         "feedsOk": 3,
@@ -138467,7 +138381,7 @@
       "nyt": {
         "feedsOk": 5,
         "feedsFailed": 0,
-        "items": 186
+        "items": 177
       },
       "cnbc": {
         "feedsOk": 3,
@@ -138477,7 +138391,7 @@
       "cbs": {
         "feedsOk": 2,
         "feedsFailed": 0,
-        "items": 44
+        "items": 46
       },
       "dw": {
         "feedsOk": 3,
@@ -138485,9 +138399,9 @@
         "items": 32
       },
       "france24": {
-        "feedsOk": 2,
-        "feedsFailed": 1,
-        "items": 49
+        "feedsOk": 3,
+        "feedsFailed": 0,
+        "items": 67
       },
       "africanews": {
         "feedsOk": 1,
@@ -138497,17 +138411,17 @@
       "scmp": {
         "feedsOk": 3,
         "feedsFailed": 0,
-        "items": 145
+        "items": 147
       }
     },
     "shareImages": {
-      "tried": 1,
-      "found": 1,
+      "tried": 2,
+      "found": 2,
       "summaries": 0
     },
     "threads": {
-      "assigned": 1,
-      "created": 0,
+      "assigned": 3,
+      "created": 2,
       "failedBatches": 0
     },
     "summaries": {
@@ -138526,53 +138440,65 @@
     },
     "stats": {
       "searched": 1,
-      "found": 0,
-      "reused": 1,
+      "found": 1,
+      "reused": 0,
       "none": 0,
       "failed": 0,
-      "proposed": 0,
+      "proposed": 12,
       "droppedPoints": 0,
-      "pagesFetched": 0,
+      "pagesFetched": 1,
       "samples": [
         {
-          "headline": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-          "result": "reused saved series"
+          "headline": "Libya restarts key oil pipeline shuttered by militia",
+          "result": "chart",
+          "proposed": 12,
+          "checked": 12,
+          "pagesFetched": 1
         }
       ]
     },
     "models": {
       "filter": {
         "model": "claude-haiku-5-5",
-        "calls": 10,
-        "inputTokens": 46432,
-        "outputTokens": 19905,
-        "cost": 0.0145
+        "calls": 13,
+        "inputTokens": 41929,
+        "outputTokens": 19507,
+        "cost": 0.014
       },
       "analysis_quick": {
         "model": "claude-sonnet-5-5",
+        "calls": 4,
+        "inputTokens": 12623,
+        "outputTokens": 8035,
+        "cost": 0.1057
+      },
+      "stats": {
+        "model": "claude-sonnet-5-5",
         "calls": 1,
-        "inputTokens": 3436,
-        "outputTokens": 2958,
-        "cost": 0.0365
+        "inputTokens": 54933,
+        "outputTokens": 1380,
+        "searches": 2,
+        "fetches": 2,
+        "cost": 0.1437
       },
       "analysis": {
         "model": "claude-opus-5-5",
         "calls": 1,
-        "inputTokens": 6718,
-        "outputTokens": 10874,
-        "cost": 0.2444
+        "inputTokens": 6350,
+        "outputTokens": 10089,
+        "cost": 0.2272
       },
       "threads": {
         "model": "claude-sonnet-5-5",
         "calls": 2,
-        "inputTokens": 11923,
-        "outputTokens": 484,
-        "cost": 0.0287
+        "inputTokens": 9246,
+        "outputTokens": 616,
+        "cost": 0.0246
       }
     },
     "spend": {
-      "thisDesk": 0.3241,
-      "today": 2.8335,
+      "thisDesk": 0.515,
+      "today": 0.515,
       "cap": 6
     }
   },
